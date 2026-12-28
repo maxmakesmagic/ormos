@@ -76,7 +76,7 @@ Game two was all about mulligans. Ulanov had a tough call when he looked at four
 
 **Christopher Goldsmith (Abzan Midrange) - Daniel Scheid (GR Monsters)** 
 
-![](http://media.wizards.com/2014/events/gpla14/QF%20-%20Scheid.jpg)
+![](https://i.ormos.uk/b6/1e/b61e60855a6fdab50f659f5d76f6080a3e08b4c4773b382ecfa98eb5105941ae.jpg)
 
 *Daniel Scheid* 
 

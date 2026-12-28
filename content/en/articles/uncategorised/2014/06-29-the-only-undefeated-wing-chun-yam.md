@@ -79,7 +79,7 @@ It's been a quick rise to the top for Yam, who first finished Day 1 of a premier
 
 "Compared to a year ago I've improved a lot," he said. "I've had a lot of help from \[12th-ranked player\] Lee Shi Tian. I've gotten to watch him and learn from him and the rest of the team. They've taught me a lot."
 
-![](http://media.wizards.com/2014/events/gpdc14/undef_yam.jpg)
+![](https://i.ormos.uk/bc/5f/bc5f2655f19d6c318395a7f1825ac4d6ec4c1e91d3900e6f5a36d70754edd600.jpg)
 
 *Wing Chun Yam's career has been heating up, and he's looking to add his first Grand Prix Top 8 to that list today.*
 

@@ -54,7 +54,7 @@ As the news broke across the *Magic* community, it didn't take long for Team Pan
 
 Several prominent members of the community have campaigned to raise awareness for the cause, from small things like creating the #TeamPanda tag for use in social media to wearing panda-themed gear at tournaments to donating winnings to the cause. 
 
-![](http://media.wizards.com/2014/events/gpdc14/teampanda.jpg)
+![](https://i.ormos.uk/7f/64/7f64eea92b717aab34c2eca99547c92c1d91d9f6ab97a42443a9204af63c99e4.jpg)
 
 *Well-known pros Craig Wescoe and Christian Calcano were spotted wearing #TeamPanda gear at Grand Prix Chicago last week to help raise awareness for the cause.* 
 

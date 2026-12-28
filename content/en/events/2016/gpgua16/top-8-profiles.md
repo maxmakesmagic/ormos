@@ -58,7 +58,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Jia Hao
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Jia.jpg)
+![](https://i.ormos.uk/af/ea/afeab7da970ba3b7ae8d197db130806644e04341f6890ca291d2a988cf4c0861.jpg)
 
 **Age:** 32  
 **Occupation:** Businessman  
@@ -79,7 +79,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Ryoichi Tamada
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Tamada.jpg)
+![](https://i.ormos.uk/8d/e9/8de9e09e042cbc5ceaf978a349d9828217b92c93bf145a88a1d73315a675b7c2.jpg)
 
 **Age:** 31  
 **Occupation:** Shop Owner  
@@ -100,7 +100,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Wu Kon Fai
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Wu.jpg)
+![](https://i.ormos.uk/8c/c2/8cc240ae778ab4a3c0da20850cc19d41a83e8bd94c19080867ddd64def9331b5.jpg)
 
 **Age:** 27  
 **Occupation:** Bank Employee  
@@ -121,7 +121,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Lim Zhong Yi
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Lim.jpg)
+![](https://i.ormos.uk/a3/7e/a37e207205ea674abab9f154d58d6485e019625c46d13cb8f1bb57a936a621d5.jpg)
 
 **Age:** 29  
 **Occupation:** Information Technology  
@@ -142,7 +142,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Kentaro Yamamoto
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Yamamoto.jpg)
+![](https://i.ormos.uk/04/57/0457202acb3002048f7b8b4ec12755b9abc06bf90c9930fe442fd1802b796f66.jpg)
 
 **Age:** 31  
 **Occupation:** Team Cygames pro player  
@@ -160,7 +160,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Keita Kawasaki
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Kawasaki.jpg)
+![](https://i.ormos.uk/ba/d6/bad6cc931c1b09b4757e243dda38ff285eaee954f9c1b990720c648d77a0ea37.jpg)
 
 **Age:** 30  
 **Occupation:** Office Worker  
@@ -178,7 +178,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Kelvin Chew
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Chew.jpg)
+![](https://i.ormos.uk/de/b5/deb5ca5156331faee7e10bf71059b7eca4ccbada62d39d6b6a79a7fb3af04590.jpg)
 
 **Age:** 30  
 **Occupation:** Games Haven Manager & MTG Mint Card pro player  
@@ -199,7 +199,7 @@ After many great games of *Magic*, the Top 8 of Grand Prix Guangzhou is set! Lea
 
 ### Albertus Law
 
-![](http://media.wizards.com/2016/events/gpgua16/Top-8-Law.jpg)
+![](https://i.ormos.uk/68/c8/68c8b299797fd7e10ad50280719a63f41511c069daa9fa360be7087da18c6ae6.jpg)
 
 **Age:** 35  
 **Occupation:** Self-Employed  

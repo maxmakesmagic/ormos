@@ -56,7 +56,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Donovan.jpg)
+![](https://i.ormos.uk/02/a9/02a92212e9b447ff22f057d899b18d6b6525b7bc2154c8229a41bb9623193df3.jpg)
 
 **Name:** Tate Donovan
 
@@ -80,7 +80,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Corwith.jpg)
+![](https://i.ormos.uk/2a/9b/2a9b2dbab97847303d747b964bf191ad78ed287fef99e01aee8c79d20d88638a.jpg)
 
 **Name:** Alexander Corwith
 
@@ -104,7 +104,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Nass.jpg)
+![](https://i.ormos.uk/99/38/993861c3d0e2ff5f1b4f7beed375f7465e6494130400f3a6e4c6216a05a8591c.jpg)
 
 **Name:** Matt Nass
 
@@ -128,7 +128,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Kudva.jpg)
+![](https://i.ormos.uk/84/5e/845e4b60c060904b36e51da5ab5d24123fa6f9b3ba6e35ff97796b306cb24f7d.jpg)
 
 **Name:** Vikram Kudva
 
@@ -152,7 +152,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Ahn.jpg)
+![](https://i.ormos.uk/28/ed/28edae98bfa3e0c5604e2b570ba940dd66acd1727faf838f99aa405fadca34d6.jpg)
 
 **Name:** Sung-Jin Ahn
 
@@ -176,7 +176,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Locke.jpg)
+![](https://i.ormos.uk/1c/fb/1cfb827ee015adfd1ec20e96e17a65d0c4fa2f74402f73dea213feb1fe8c9470.jpg)
 
 **Name:** Steve Locke
 
@@ -200,7 +200,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Hughes.jpg)
+![](https://i.ormos.uk/b4/e9/b4e90dd8fa8c2876441caa3947e76257b706dd55ae98f3ed269e020ce2ef2749.jpg)
 
 **Name:** Michael Hughes
 
@@ -224,7 +224,7 @@ Eight players, eight different decks. That's the headline entering the Top 8 of 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppho18/T8-Laughlin.jpg)
+![](https://i.ormos.uk/ee/7d/ee7d63657e15ab9077b1b087fa5ba1c810d2e0fa6c8e2a4a3cc99fc7e8143845.jpg)
 
 **Name:** Pierson Laughlin
 

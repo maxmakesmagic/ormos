@@ -351,7 +351,7 @@ To view the regular cards, check out our [*Modern Horizons 2* Card Image Gallery
 ![Dakkon, Shadow Slayer](https://media.wizards.com/2021/mh2/en_B4X4fnyEqs.png)  
  Dakkon, Shadow Slayer
 
-![Garth One-Eye](https://media.wizards.com/2021/mh2/en_sOiOyaA6Z5.png)  
+![Garth One-Eye](https://i.ormos.uk/1d/de/1dde8619272373870647babe3d8c11b144a2d1440f2ccead683bac73a3c39aa4.png)\
  Garth One-Eye
 
 ![General Ferrous Rokiric](https://media.wizards.com/2021/mh2/en_YjzwdWPT4p.png)  

@@ -69,7 +69,7 @@ Holiday, who entered today undefeated and sat at the second seed, had the luxury
 
 Holiday had a back-breaking start with [Tidebinder Mage](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), [Thassa, God of the Sea](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), and his one main-deck copy of Domesication for Bercovich's [Nightveil Specter](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) on the second through fourth turns, prompting Bercovich to burn a [Hero's Downfall](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on his stolen creature to prevent himself from an early demise. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_bercovich.jpg)
+![](https://i.ormos.uk/39/44/3944e53241006cc877408a20a240f0f9c2128d5b60e9eaf32198dd3ba852da4a.jpg)
 
 *Brandon Bercovich* 
 
@@ -79,7 +79,7 @@ However, it was to little avail. Despite a Desecration racing to take our Holida
 
 Holiday fought through a first-turn [Thoughtseize](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the second game, building his board early with [Judge's Familiar](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) and [Nightveil Specter](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). However, both creatures paled in comparison to Bercovich's fourth-turn [Desecration Demon](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), which threatened to go the distance as Holiday struggled to find a fourth land or any relevant action. Despite the 6/6 flying creature staring him down, the Nighveil Specter did a good job of keeping the Demon back, as Bercovich instead held the demon on defense. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_holiday.jpg)
+![](https://i.ormos.uk/ea/64/ea64fb2c61d3134d2526944a2c3fea3fd35d4a58055f7b5ff6a76e5601e2b9d8.jpg)
 
 *Nathan Holiday* 
 

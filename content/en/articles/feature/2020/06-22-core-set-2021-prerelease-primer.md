@@ -233,7 +233,7 @@ While you're at your store to pick up Prerelease packs, you can also buy other t
 
 And as a fun extra bonus, in addition to the Buy-a-Box card, if you buy a box, you'll also receive two *Jumpstart* boosters as well! (While supplies last.)
 
-![Rin and Seri, Inseparable](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)
+![Rin and Seri, Inseparable](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
 ![JMP Boosters](https://media.wizards.com/2020/images/daily/jk6hi4xCIb.png)
 

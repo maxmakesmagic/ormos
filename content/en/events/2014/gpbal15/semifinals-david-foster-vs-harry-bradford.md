@@ -64,7 +64,7 @@ Could Foster's Anafenza still be the Foremost against a flying army?
 
 "What's blocking?" Bradford asked as he fell to 9 life.
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-bradford.jpg)
+![](https://i.ormos.uk/c0/0d/c00ddba65c8410a47a8ee83383c9502ef2376dd074acb1ef90b8bed6d531c2ba.jpg)
 
   
 

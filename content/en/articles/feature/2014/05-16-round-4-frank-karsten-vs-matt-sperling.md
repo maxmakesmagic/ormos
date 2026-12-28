@@ -67,7 +67,7 @@ But winning a Pro Tour is an accomplishment even the hallowed of the Hall of Fam
 
 Matt Sperling isn't a Hall of Famer – at least not yet if he has anything to say about it. With a team Grand Prix win almost two years ago in San Jose, Sperling has remained qualified for the Pro Tour through his status as a Silver level pro. Finding success this weekend would ignite an otherwise cool season that saw his Top 8 chances at Grand Prix Albuquerque lose narrowly on tiebreakers after giving friend, San Jose teammate, and fellow pro Paul Reitzl a guaranteed place.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r4_karsten_sperling.jpg)
+![](https://i.ormos.uk/bf/93/bf9369d75192675f4ab21e2ee88ccb1816b153f7acb9bb806294ccf59ac12a78.jpg)
 
  *Hall of Famer Frank Karsten was guaranteed his Pro Tour qualification. Matt Sperling, who needed to maintain his Silver-level status if he wished to keep playing, was not.* 
 

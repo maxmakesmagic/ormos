@@ -80,7 +80,7 @@ Jensen said that it would be really special to put an exclamation point on his c
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017WC/t4_utter-leyton.jpg)  
+![](https://i.ormos.uk/58/0a/580ac76b424294444417d173d816810dd7877b34d0d2947977b38811216db022.jpg)
   
 **Josh Utter-Leyton**
 
@@ -106,7 +106,7 @@ In Standard, Utter-Leyton played Blue-Black Control featuring [Search for Azcant
 
 * * *
 
-![](https://media.wizards.com/2017/events/2017WC/t4_dominguez.jpg)  
+![](https://i.ormos.uk/41/48/4148bf137429616bc249030798de346993c5771f6607f575babcdba609d3d7ba.jpg)
   
 **Javier Dominguez**
 

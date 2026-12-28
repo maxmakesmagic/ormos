@@ -86,7 +86,7 @@ Lévy finally summoned his Champion, along with a [Chief of the Edge](https://we
 
 "Have fun," Dickmann threw back at him.
 
-![](http://media.wizards.com/2014/events/gpstr14/FM4-Dickmann.jpg)
+![](https://i.ormos.uk/67/00/6700d7ed13591316e0234642bf0250ace0cdffe7e4cf3eb3b014be53ffe2ec09.jpg)
 
 *Patrick Dickmann*
 

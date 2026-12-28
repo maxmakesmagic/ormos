@@ -76,7 +76,7 @@ Nagy started pressuring Dagen right off the bat with [Temur Charger](https://web
 
 Dagen succesfully managed to rid himself off [Temur Charger](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charger) when he put another morph in its way, but Nagy simply upgraded his team with [Rakshasa Deathdealer](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer). 
 
-![](http://media.wizards.com/2014/events/gpstr14/f_nagy.jpg)
+![](https://i.ormos.uk/ef/54/ef54f363ce0b1c6fea1eae14b6a037b622a275fb3e37dc14a41c5606e17e876a.jpg)
 
 *Tamás Nagy* 
 

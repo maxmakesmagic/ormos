@@ -65,7 +65,7 @@ render_recovery: []
 
 Pu was able to fling a plethora of burn at Shimizu before [Ephara, God of the Polis](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) and [Master of Waves](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) could seal the game for Shimizu. A combination of [Skullcrack](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack), [Searing Blood](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood), [Lightning Strike](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) and [Warleader's Helix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), coupled with some early damage from [Mutavault](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) brought the game to a speedy end.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_pu.JPG)
+![](https://i.ormos.uk/ca/35/ca358a2cdcc46c8ef77bac86cb5dd3adba2745f7916e70eb45c96a3cc97b100e.jpg)
 
 *Sherwin Pu was able to outrace [Master of Waves](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) to clinch Game One.* 
 
@@ -87,7 +87,7 @@ Pu was in serious trouble right now. Down to just 7 life, not only did he need t
 
 With his [Chandra's Phoenix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) tapped down with [Tidebinder Mage](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), Pu wondered if he could still win this one. The idea seemed far-fetched and even though he was holding on to [Boros Charm](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), it seemed like a futile attempt.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_naoki.JPG)
+![](https://i.ormos.uk/78/87/788759d4115f5a141f39267938fd0eb22c5041f29f02a405f2606bd1f266f167.jpg)
 
 *Chandra was behind Naoki Shimizu, but most certainly not on his side.*
 

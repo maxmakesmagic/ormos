@@ -58,7 +58,7 @@ After last year's humiliating defeat at the hands of the Community Team, the Wiz
 
 # Robert Schuster
 
-![](http://media.wizards.com/2015/events/cc15/Robert-Schuster-Portrait.jpg)
+![](https://i.ormos.uk/12/11/121197cb0cfaa8bc947da202d135cceca8ed90b486a8b48f2d617e1be106d422.jpg)
 
 **What do you do at Wizards?**
 
@@ -86,7 +86,7 @@ Sweat beads on my opponents' brow. Kenji is behind him crying. Jimmy has defecte
 
 # Aaron Forsythe
 
-![](http://media.wizards.com/2015/events/cc15/Aaron-Forsythe-Portrait.jpg)
+![](https://i.ormos.uk/2a/2c/2a2c09d0d7ee94e7599783810b6a91459ace7ae87deeac4d6befd9b3983c13d5.jpg)
 
 **What do you do at Wizards?** 
 
@@ -112,7 +112,7 @@ Joel Larsson. I'm decking him while at 235 life.
 
 # Sam Stoddard
 
-![](http://media.wizards.com/2015/events/cc15/Sam-Stoddard-Portrait.jpg)
+![](https://i.ormos.uk/5c/6f/5c6f85df7ca9f23e185a6783e7f456bed7089a0fce64193203e564e49956280c.jpg)
 
 **What do you do at Wizards?**
 
@@ -138,7 +138,7 @@ Kenji Egashira, and I will win by tricking him into a 24-hour streaming marathon
 
 # Worth Wollpert
 
-![](http://media.wizards.com/2015/events/cc15/Worth-Wollpert-Portrait.jpg)
+![](https://i.ormos.uk/af/80/af8003ea9200f2f877b0a149f8df355f6fffbd91340a577f516ce188dbd509c7.jpg)
 
 **What do you do at Wizards?**
 
@@ -164,7 +164,7 @@ Obviously Kenji, and he's probably punting more than I'm winning.
 
 # Allison Medwin
 
-![](http://media.wizards.com/2015/events/cc15/Allison-Medwin-Portrait.jpg)
+![](https://i.ormos.uk/13/ab/13abc92ac2e3d6bb12c389cc13bf1e8405edcfb1f8d97878e8039bbe88325cac.jpg)
 
 **What do you do at Wizards?**
 
@@ -190,7 +190,7 @@ Probably Joel, because by the time we get to the last game, the Community team w
 
 # Mike Turian
 
-![](http://media.wizards.com/2015/events/cc15/Mike-Turian-Portrait.jpg)
+![](https://i.ormos.uk/02/59/025976ba6819403b58fadd9941925d8316bff7b64cc4d3ed9822285ce2ddd2d1.jpg)
 
 **What do you do at Wizards?** 
 
@@ -216,7 +216,7 @@ I would hope to beat Kenji with a perfect victory, 20 life to 0, having annihila
 
 # Ryan Spain
 
-![](http://media.wizards.com/2015/events/cc15/Ryan-Spain-Portrait.jpg)
+![](https://i.ormos.uk/dd/22/dd22b875d5840980b4cc72a112bedca51a85077fe9b1e58b4ecca84ee4b1e6b1.jpg)
 
 **What do you do at Wizards?**
 
@@ -256,7 +256,7 @@ I'm absolutely destroying Kenji in a friends-of-Limited-Resources battle by the 
 
 # Melissa DeTora
 
-![](http://media.wizards.com/2015/events/cc15/Melissa-DeTora-Portrait.jpg)
+![](https://i.ormos.uk/2d/bc/2dbc798bde93df6cb2a2e7d26e5bfc204dd093ffaf0796271ba76d49ab034083.jpg)
 
 **What do you do at Wizards?**
 

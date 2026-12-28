@@ -56,7 +56,7 @@ Congratulations to the GP Pittsburgh Top 8 players, who topped the field after f
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-jack-kiefer.jpg)
+![](https://i.ormos.uk/8c/b2/8cb255b7514c794c7ea878b44c89685e700e4bc36acee51037c09d206666605e.jpg)
 
 **Name:** Jack Kiefer
 
@@ -86,7 +86,7 @@ I would be the youngest person to win a GP.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-scott-matthews.jpg)
+![](https://i.ormos.uk/78/39/7839ac285d00113444a26ec9aa8d3853d46fe909c0eebbcd7d9730244fda4768.jpg)
 
 **Name:** Scott Matthews
 
@@ -116,7 +116,7 @@ Everything.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-paul-dean.jpg)
+![](https://i.ormos.uk/39/19/3919c7d38fff1a030e96c313def0efb192ab49ecbffd65dc7f3449c24dd60365.jpg)
 
 **Name:** Paul Dean
 
@@ -146,7 +146,7 @@ It would mean I could afford to buy my own [Goblin Chainwhirler](https://web.arc
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-morgan-mclaughlin.jpg)
+![](https://i.ormos.uk/a0/e3/a0e3ad766c2cd60961a247637ed07c9f655066d65c4a8c9a55e12aca93e222a8.jpg)
 
 **Name:** Morgan McLaughlin
 
@@ -180,7 +180,7 @@ Last 6 weeks have already been incredible. Another win would have me looking for
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-braham-thomas.jpg)
+![](https://i.ormos.uk/6f/14/6f14d780eb49b68f3b023e966b61282fedb663262a6ce6355481e20647f10dbb.jpg)
 
 **Name:** Braham Thomas
 
@@ -210,7 +210,7 @@ Hi Mom, thanks for driving me to a million FNMs as a kid.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-zach-allen.jpg)
+![](https://i.ormos.uk/08/0b/080ba0d8b183e7824ae9231b7e9624673cd882dc2106f864957bc9704952e04c.jpg)
 
 **Name:** Zach Allen
 
@@ -240,7 +240,7 @@ Exposure for my store, RIW, and my podcast, Turn1Thoughtseize.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-mike-sigrist.jpg)
+![](https://i.ormos.uk/6a/26/6a26c7437cf0cb4c789e6a7e2274c587ede36754921601d9093337cd3762e026.jpg)
 
 **Name:** Mike Sigrist
 
@@ -270,7 +270,7 @@ Insta Platinum
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-oliver-tiu.jpg)
+![](https://i.ormos.uk/bf/11/bf11d07fdda85fd42217ca8829e2845e3e17ce8c64a10d5621fc7d7566a8606f.jpg)
 
 **Name:** Oliver Tiu
 

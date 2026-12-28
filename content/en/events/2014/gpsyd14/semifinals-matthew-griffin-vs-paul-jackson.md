@@ -68,7 +68,7 @@ Jackson pressured with [Soulmender](https://web.archive.org/web/20140824000000/h
 
 Griffin was forced to mulligan his initial seven but was able to cough up [Netcaster Spider](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider), [Invasive Species](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) and [Xathrid Slyblade](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Slyblade).
 
-![](http://media.wizards.com/2014/events/gpsyd14/T4_Griffin.jpg)
+![](https://i.ormos.uk/f3/21/f321f79b736c052dc3f022ec7d37989661603cc39cdfa9427b8102c212f6ae4a.jpg)
 
 *Matt Griffin's mulligan could have been worse.*
 

@@ -116,7 +116,7 @@ Slipping away in the game, Fennell cast [Scout the Borders](https://web.archive.
 
 "Do I just go for it this turn?" Fennell asked. With exactly the mana to clear a blocker and cast a morph face-down, Fennell was sure he could close the game out on the spot.
 
-![](http://media.wizards.com/2014/events/gpnas14/fennell_team_talk.jpg)
+![](https://i.ormos.uk/89/59/895904299674412495064b6ecb858e86b87de9739b71fa306f7bec0230897bbb.jpg)
 
 *Fennell sought a second opinion from teammate Reeves in a critical turn of decisive game.* 
 

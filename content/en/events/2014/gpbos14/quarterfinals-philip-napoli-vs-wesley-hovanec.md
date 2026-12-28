@@ -90,7 +90,7 @@ Napoli was unable to produce a second infect creature, and, on his third turn, H
 
 **Phillip Napoli 1 - 1 Wesley Hovanec**
 
-![](http://media.wizards.com/2014/events/gpbos14/Hovanec.JPG)
+![](https://i.ormos.uk/6f/89/6f89bc4f0170df3896e2b28afdb94b3257b6e5ba5fc8828fb062e96bc453bf9d.jpg)
 
 *Wesley Hovanec*
 

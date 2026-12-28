@@ -160,7 +160,7 @@ Triple *Champions of Kamigawa* Flashback Drafts run until the Wednesday, Februar
 
 The March MOPR period runs from February 24, 2016, through March 30, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_smash_to_smithereens.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_burst_lightning.png)
+![](https://i.ormos.uk/e9/ed/e9ed54734d83b20a38f99134302d39d0438eb83c059a987b11d5826ea5175bea.png)![](https://i.ormos.uk/cb/13/cb1301d5551b50df099cb92c489a8dc75a9bc760ab034646451ca8853134b99b.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning">Burst Lightning</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -170,7 +170,7 @@ Play in one or more events during the MOPR period, and you’ll get a non-premiu
 
 And remember, this means it's your last chance to get the February MOPR promos, like this [Clash of Wills](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills).
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_clash_of_wills.png)
+![](https://i.ormos.uk/15/51/1551557c736ce99a0bb6817c3f5911c08b5d4344cd66578e9f88ed88d5ba725a.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160216000000/http://magic.wizards.com/en/content/2015-magic-online-player-rewards).
 

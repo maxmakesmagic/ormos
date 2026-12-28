@@ -99,7 +99,7 @@ Whether prophetic or preordained, Chapin returned to claim the throne back as Me
 
 In facing another Junk Constellation deck, Chapin seemed prepared to handle the new interloper for the title, Nam Sung Wook. Unlike when it was at the hands of Wafo-Tapa, Chapin fell to the powerful midrange deck. But in taking the loss that boosted Nam into firm Top 8 contention, Chapin remained at the top of the standing to also claim a place. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/nam_koth.jpg)
+![](https://i.ormos.uk/8d/1b/8d1bd8642240d2f8906ea0e2be73f47d56175a3736e540a70b3c25e6b0d3bd85.jpg)
 
 *At this late stage it's still good to be king, win or lose.* 
 

@@ -184,7 +184,7 @@ The official rules for exert are as follows:
 
 Cards with aftermath are split cards with a new twist. Start with the top half that you can cast from your hand like normal. Follow up with the bottom half that you can cast only from your graveyard. You don't have to cast both halves on the same turn, but doing so will frequently be awesome.
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)
+![](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)
 
 Destined  
  1B  
@@ -737,7 +737,7 @@ Defiant Greatmaw
 
 * * *
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)
+![](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)
 
 Destined  
  1B  
@@ -1332,7 +1332,7 @@ Neheb, the Worthy
 
 * * *
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_fz9045jzQI.png)
+![](https://i.ormos.uk/68/e2/68e2d46af774de9240221338e5c4954c5d985da18b365eb7ae765d65d59850af.png)
 
 Nest of Scarabs  
  2B  

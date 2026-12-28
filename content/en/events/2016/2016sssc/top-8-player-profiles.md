@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Samuel Black
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_sam-black.jpg)
+![](https://i.ormos.uk/a0/7c/a07c5358e863d3e26667053ff191ad19ee5f8513cecde8cbe0a7081801dbb708.jpg)
 
 **Hometown:** Madison, Wisconsin
 
@@ -76,7 +76,7 @@ Drafting!
 
 # Thiago Rodrigues
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_rodrigues.jpg)
+![](https://i.ormos.uk/18/0b/180b12a082f1f9f1ce3c2526aeb9a91f056ca947238deb61b7e67439ac1c31ef.jpg)
 
 **Hometown:** Manaus, Brazil | Paris, France
 
@@ -98,7 +98,7 @@ Definitely the environment. Being able to play in Wizards HQ is such a friendly 
 
 # Yukihiro Shimokobe
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_shimokobe.jpg)
+![](https://i.ormos.uk/20/fb/20fb586f6cd3060a3f23c609ba3a1da56abd7a955a96157124a6590b1023d408.jpg)
 
 **Hometown:** Sendai, Japan
 
@@ -120,7 +120,7 @@ Everything!
 
 # Luis Salvatto
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_salvatto.jpg)
+![](https://i.ormos.uk/cf/f6/cff6883a20ccc9595481cfd2eb69075a40f58fe83ef81242a458ec98d4d9c17f.jpg)
 
 **Hometown:** Lujań, Buenos Aires, Argentina
 
@@ -142,7 +142,7 @@ The whole weekend was amazing, just like last year. Being able to play ping pong
 
 # Gustavo Coraiola
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_coraiola.jpg)
+![](https://i.ormos.uk/aa/b7/aab7e1d53a753a5203ab209b900fb43f2f26f00177db3fde82e366b10a4e1428.jpg)
 
 **Hometown:** Curitiba, Brazil
 
@@ -164,7 +164,7 @@ There was no favorite part. The whole weekend has been perfect.
 
 # Archibal Raziel Sánchez Peralta
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_peralta.jpg)
+![](https://i.ormos.uk/c7/39/c7390327208929cba87decc063ee7b2e70adad2e221c5fae033813307c10dc2e.jpg)
 
 **Hometown:** Mexico City, Mexico
 
@@ -186,7 +186,7 @@ It's been such a great weekend. Lots of *Magic*, food, friends from other countr
 
 # Alex Black
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_alex-black.jpg)
+![](https://i.ormos.uk/c8/1a/c81ae53e3943c387148f189894c249f9adb51cfe0ef562e8a8585c0c7b5f558c.jpg)
 
 **Hometown:** Phoenix, Arizona
 
@@ -208,7 +208,7 @@ Making the Top 8. The whole weekend has been fun. The tour of the Wizards office
 
 # Yiwen Chen
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_t8_yiwen.jpg)
+![](https://i.ormos.uk/c6/35/c635177cbf4ba363232920b2d03511036f0b93c4aaaaeb0018fce2bb05dc787f.jpg)
 
 **Hometown:** Beijing, China
 

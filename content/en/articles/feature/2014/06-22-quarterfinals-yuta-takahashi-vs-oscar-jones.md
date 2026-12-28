@@ -83,7 +83,7 @@ Takahashi was unphased, though, a removal spell and a [Pack Rat](https://web.arc
 
 **Takahashi 1 - 0 Jones**
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_takahashi.jpg)
+![](https://i.ormos.uk/79/a6/79a60b88dc8964cbacaca4bcd68047a4581047f646654618ab19822852be3f68.jpg)
 
 *Yuta Takahashi*
 

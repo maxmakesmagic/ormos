@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Atlantic City's Top 8 competitors by taking a look through their profiles!  
   
 
-![](http://media.wizards.com/2015/events/gpatc15/t8_gau.jpg)Name: Gaudenis Vidugiris
+![](https://i.ormos.uk/69/83/698391cf1592051fd3f48348d75b2c18dc93bf82ea4d4bda12e4f2c6dfc4903b.jpg)Name: Gaudenis Vidugiris
 
   
  Age: 30
@@ -85,7 +85,7 @@ What did you draft today?
 
   
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_neal.jpg)Name: Stephen Neal
+![](https://i.ormos.uk/f1/81/f18150dc45a3a4ccf247c0716f91298690acfd547ea18eeab7dd4fc33b6dc559.jpg)Name: Stephen Neal
 
   
  Age: 29
@@ -117,7 +117,7 @@ What did you draft today?
 
   
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_hayne.jpg)Name: Alexander Hayne
+![](https://i.ormos.uk/75/fb/75fba9054753b60957a838e52f41278e6766b79a1f3e4edee526bdec314f53a2.jpg)Name: Alexander Hayne
 
   
  Age: 26
@@ -150,7 +150,7 @@ What did you draft today?
 
   
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_esse.jpg)Name: Zachary Jesse
+![](https://i.ormos.uk/93/b7/93b7b788007c54f9e58506be0382979f046ece4e4639ae32a61d9ec0c281b513.jpg)Name: Zachary Jesse
 
   
  Age: 30
@@ -183,7 +183,7 @@ What did you draft today?
 
   
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_gotlieb.jpg)Name: Bryan Gottlieb
+![](https://i.ormos.uk/34/3f/343fa0be3c791680f6baca7708802d2808fe2271ff105c74de71a36d7c5c3d50.jpg)Name: Bryan Gottlieb
 
   
  Age: 32
@@ -215,7 +215,7 @@ What did you draft today?
 
   
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_wilson.jpg)Name: Jacob Wilson
+![](https://i.ormos.uk/56/54/565419d562f46a01271367bf451cac49937a2783b9338ba8591f522ae6cc3dda.jpg)Name: Jacob Wilson
 
   
  Age: 20
@@ -245,7 +245,7 @@ What did you draft today?
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpatc15/t8_calcano.jpg)Name: Christian Calcano
+![](https://i.ormos.uk/94/f4/94f442d190992d72d1d7c38a8bbd566b6e1aa40807ffca43ff0a8117e60e5685.jpg)Name: Christian Calcano
 
   
  Age: 26
@@ -273,7 +273,7 @@ What did you play on Saturday, and why?
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpatc15/t8_scott-vargas.jpg)Name: Luis Scott-Vargas
+![](https://i.ormos.uk/96/2f/962fab95ab3769b016aff62a43d342d769fbf70b5eb8ed40989aa42ce23d90e1.jpg)Name: Luis Scott-Vargas
 
 Age: 32
 

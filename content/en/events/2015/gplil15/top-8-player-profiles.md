@@ -58,7 +58,7 @@ After fifteen rounds of Legacy, with 1,385 others eliminated, just eight players
 
 ### Alex Mortimer
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_mortimer.jpg)
+![](https://i.ormos.uk/78/83/788341710048a5ad0d4f4f2370d9daf0588c03dbb01d9ba321cc7d730bdd0839.jpg)
 
 **Age:** 24
 
@@ -88,7 +88,7 @@ Lands.
 
 ### Thomas Van der Paelt
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_vdpaelt.jpg)
+![](https://i.ormos.uk/97/d6/97d60123ee74406be9dfb325ed460a0bc0af9e8052da3ad85d48ad2189bb0bcd.jpg)
 
 **Age:** 28
 
@@ -118,7 +118,7 @@ Resolved a [Red Elemental Blast](https://web.archive.org/web/20150705000000/http
 
 ### Petr Sochůrek
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_sochurek.jpg)
+![](https://i.ormos.uk/9e/bf/9ebf82d94fc3a771faf0bf89e4493c14da538214b279b7ee505422e9bd2d503b.jpg)
 
 **Age:** 21
 
@@ -148,7 +148,7 @@ Cast [Lightning Bolt](https://web.archive.org/web/20150705000000/http://gatherer
 
 ### Claudio Bonanni
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_bonanni.jpg)
+![](https://i.ormos.uk/38/67/38676008a549bdd56e7113362c63f259caf1870d28637e02bfcc0477a20c4c82.jpg)
 
 **Age:** 26
 
@@ -178,7 +178,7 @@ Against Omni-Tell, I cast [Vendilion Clique](https://web.archive.org/web/2015070
 
 ### Ricardo Sánchez
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_sanchez.jpg)
+![](https://i.ormos.uk/85/3e/853ecabd2be33a07c39e25c3d3c9a624604d9fb04ed3ff49f8e6a3315968193f.jpg)
 
 **Age:** 21
 
@@ -208,7 +208,7 @@ When I killed through a [Force of Will](https://web.archive.org/web/201507050000
 
 ### Christoph Alsheimer
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_alsheimer.jpg)
+![](https://i.ormos.uk/14/75/1475c28d089382bbf3396639a9da7b5dd305533c7775f97d28a1dfbf05a74376.jpg)
 
 **Age:** 25
 
@@ -238,7 +238,7 @@ Honestly, I don't remember anything special.
 
 ### Olivier Ruel
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_ruel.jpg)
+![](https://i.ormos.uk/6a/a9/6aa9358471a5fdab362dc8ee65e1230fb975fa3051c4173029cef5fddb4a1af9.jpg)
 
 **Age:** 33.9
 
@@ -268,7 +268,7 @@ An intentional draw into eighth and ninth place which a miracle turned into seve
 
 ### Jaroslav Boucek
 
-![](http://media.wizards.com/2015/events/gplil15/gplil15_t8_boucek.jpg)
+![](https://i.ormos.uk/8e/a9/8ea91bf6d03165a47c43d8c5aef0fc75bc7a8613f289af273c55aab45a337515.jpg)
 
 **Age:** 27
 

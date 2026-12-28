@@ -129,7 +129,7 @@ To view the Mystical Archive, alternate, and promo versions of cards, check out 
 ![Kasmina, Enigma Sage](https://media.wizards.com/2021/stx/en_9wcEW2ktrR.png)  
  Kasmina, Enigma Sage
 
-![Lorehold Apprentice](https://media.wizards.com/2021/stx/en_MLxz4qXRq1.png)  
+![Lorehold Apprentice](https://i.ormos.uk/07/fe/07fe31e6220c2328d1ad9c6f1b04341b673535db0f8815938970459017dc6506.png)\
  Lorehold Apprentice
 
 ![Lorehold Command](https://media.wizards.com/2021/stx/en_vV0F3cJN6J.png)  
@@ -138,13 +138,13 @@ To view the Mystical Archive, alternate, and promo versions of cards, check out 
 ![Pest Summoning](https://media.wizards.com/2021/stx/en_weUCsPx0jb.png)  
  Pest Summoning
 
-![Prismari Apprentice](https://media.wizards.com/2021/stx/en_PJkK1nzLyJ.png)  
+![Prismari Apprentice](https://i.ormos.uk/76/61/7661696a198cb929b631998945b9f288f507fd707f7c2c1317f522d1cd8a993f.png)\
  Prismari Apprentice
 
 ![Prismari Command](https://media.wizards.com/2021/stx/en_9Gk59P6XdZ.png)  
  Prismari Command
 
-![Quandrix Apprentice](https://media.wizards.com/2021/stx/en_nkR4wjeBhM.png)  
+![Quandrix Apprentice](https://i.ormos.uk/4e/75/4e7550669ca0db0f952baa45cb7eb415c518ecfd1d01c5b1fba3b52e2450b15c.png)\
  Quandrix Apprentice
 
 ![Quandrix Command](https://media.wizards.com/2021/stx/en_YKtrpGddjt.png)  
@@ -156,13 +156,13 @@ To view the Mystical Archive, alternate, and promo versions of cards, check out 
 ![Shadrix Silverquill](https://media.wizards.com/2021/stx/en_XEZWLElCgu.png)  
  Shadrix Silverquill
 
-![Silverquill Apprentice](https://media.wizards.com/2021/stx/en_gdgmOWYFlE.png)  
+![Silverquill Apprentice](https://i.ormos.uk/1d/a1/1da1128f400edf175d355f02315020a66c5c9a6d5af7b5ed8ce7482ba2f31176.png)\
  Silverquill Apprentice
 
 ![Silverquill Command](https://media.wizards.com/2021/stx/en_Fod0dWBGuh.png)  
  Silverquill Command
 
-![Witherbloom Apprentice](https://media.wizards.com/2021/stx/en_AYuIMnxNT4.png)  
+![Witherbloom Apprentice](https://i.ormos.uk/36/f1/36f1e750dcb2616908dfca76c30590238a66ca62df09f837b58ffd5150a8d650.png)\
  Witherbloom Apprentice
 
 ![Witherbloom Command](https://media.wizards.com/2021/stx/en_YLBxEBkb5h.png)  
@@ -213,9 +213,9 @@ Kianne, Dean of Substance
 
 Plargg, Dean of Chaos
 
-![Rowan, Scholar of Sparks](https://media.wizards.com/2021/stx/en_tpUFWeCZYn.png)
+![Rowan, Scholar of Sparks](https://i.ormos.uk/42/38/4238d21fd0b269e77cd4d00e9b40c312a99984929db9091bfd07fb0b5f1879f6.png)
 
-![Will, Scholar of Frost](https://media.wizards.com/2021/stx/en_MMIqUP8lG7.png)
+![Will, Scholar of Frost](https://i.ormos.uk/9f/ea/9feadc31d1da21271fac80b7f78264a8c26e02dd4c651f0e833402b9ca59e011.png)
 
 Rowan, Scholar of Sparks
 

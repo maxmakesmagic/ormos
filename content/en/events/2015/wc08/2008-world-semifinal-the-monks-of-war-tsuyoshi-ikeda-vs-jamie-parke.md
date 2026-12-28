@@ -56,7 +56,7 @@ Considering how popular Faeries was during the tournament, and the population of
   
 **Game 1**  
   
-![](http://media.wizards.com/2015/events/wc08/sf1_parke.jpg)
+![](https://i.ormos.uk/05/0c/050c0634de374f41c6a2ab099ccbf067bf75df4faf0752cfa9d02aa51abbbacb.jpg)
 
 Both players had an uneventful first turn, simply playing lands and saying go. Ikeda did have a [Figure of Destiny](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) that he played on the second turn. He would have had it on the first, but his first land drop was an [Auntie's Hovel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auntie%27s+Hovel) that had to come into play tapped. Parke had a [Rhox War Monk](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk) to sit across from the Figure, but Ikeda cleared the path with a [Flame Javelin](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) and sent his Figure in.
 
@@ -76,7 +76,7 @@ Jamie Parke 1, Tsuyoshi Ikeda 0
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/sf1_ikeda.jpg)
+![](https://i.ormos.uk/3e/50/3e50ab1a9cef0bda829d2f3895f2374476d78003bc2bc64f1548f32b4212fd65.jpg)
 
 Ikeda managed a much stronger start to the second game. His second-turn [Bitterblossom](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) was something Parke would have to deal with, and fast. When Ikeda attacked with a [Boggart Ram-Gang](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang) on the next turn, Parke used [Condemn](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) to get rid of it, which gave Ikeda even more resources to trade for Faeries. Parke did manage to find himself a [Rhox War Monk](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox%C2%A0War+Monk) on his turn, but it met an early death at the beak of an evoked Shriekmaw.
 
@@ -96,7 +96,7 @@ During his upkeep, Parke played an [Esper Charm](https://web.archive.org/web/201
 
 Jamie just sent his monster over, and it was promptly blocked by Ikeda's Faerie Rogue token. With nothing else to do, Parke just passed the turn back. For his turn, Ikeda simply replaced the [Spiteful Visions](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Visions) he'd lost the turn before and passed the turn. During his next upkeep, Parke snagged [Spiteful Visions](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Visions) to give it a read. “I gotta make sure I do this right,” he said. He thought for a minute and drew the first card, taking a point of damage. After a good thirty seconds or so, he finally relented and decided to just draw the other card and take the other point of damage. That put him down to 8. After edicting Ikeda with his Thresher, he passed the turn.
 
-![](http://media.wizards.com/2015/events/wc08/sf1_crowd.jpg)
+![](https://i.ormos.uk/ec/f9/ecf971cda1dd81a3ee0a85a3c0a750042b3f88e07231aee662ee2a0db7cde496.jpg)
 
 Ikeda drew his cards and made his next token, dropping him to 4. When he said go, Parke used a [Cryptic Command](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to bounce the last defender, clearing a path for his [Cloudthresher](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) to finish Ikeda off. As Ikeda scooped up his cards, a cheer erupted from the assembled American masses in the viewing room.
 
@@ -118,7 +118,7 @@ Things looked incredibly bad for Ikeda's chances of extending the match. On the 
 
 Ikeda got started with a pair of Ghitu Encampments on the opening turns of the game, then found his way to a hasty turn-three Boggart Ram-Gang. The Ram-Gang would once again fail to reach Parke, as aCondemn sent them packing just like the last time. Even stronger, though, was the [Condemn](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) the following turn that got to send an Encampment to the bottom of Ikeda's deck.
 
-![](http://media.wizards.com/2015/events/wc08/sf1_ikeda_parke.jpg)
+![](https://i.ormos.uk/37/6f/376fdce950fdc147e7e0feca1b24a5fc7fc5a46c735c21668283970cb5710b57.jpg)
 
 With Ikeda now sitting on only one Encampment among his three lands, Parke decided to play a [Rhox War Monk](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk). All Ikeda could do on his turn was play a land and a [Bitterblossom](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), leaving him with two cards. Parke got to attack with his War Monk, which pushed him up to 23. Ikeda was also riding high on life, thanks to the pair of Condemns, and, after the hit from the Monk and a shot from his [Bitterblossom](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), he was finally reduced back down to his original 20. He passed the turn to Parke, but had a surprise waiting for him. During Parke's upkeep, Ikeda aimed a [Flame Javelin](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) at the Monk with a bit of a flourish. It was the right time to do it, since Parke would have to almost tap out to stop it. Parke did have a [Cryptic Command](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) for it, and Dismissed the Javelin, tapping out in the process. He attacked with his War Monk and ended the turn up by a decent margin, 17–26.
 

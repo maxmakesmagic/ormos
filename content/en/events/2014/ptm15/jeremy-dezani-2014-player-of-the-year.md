@@ -56,7 +56,7 @@ When the last player in the Top 8 of Pro Tour *Magic 2015* was announced, all ey
 
 "It is the worst feeling, and there is nothing you can do. It is just the math. Trying for Top 8 in Dublin it was different. You know I was something like 13-1, so I knew with rounds to go that I was in. Here I had four losses early and had to run the tables... and then I did! So it was all this stress. Today was better. Actually even later that night was better. We went out and had a big celebration."
 
-![](http://media.wizards.com/2014/events/ptm15/dezani_poty.jpg)
+![](https://i.ormos.uk/e9/45/e9455d682fb591319a8d900c45e8343280521d9087ba8c5b00adc20e35076411.jpg)
 
 *Congratulations to Jeremy Dezani, 2013-2014 Player of the Year.*
 

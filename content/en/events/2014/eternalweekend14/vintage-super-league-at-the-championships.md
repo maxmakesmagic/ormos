@@ -75,7 +75,7 @@ Rich Shay, David Williams, Steve Menendian, and Bob Maher will all be battling i
 
  *Rich Shay* 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/VLSMaher1.JPG)
+![](https://i.ormos.uk/cc/8f/cc8f05486634707f69e35b7d5d3703ce105ac255b7fb3d6cf3e698825fbefcb1.jpg)
 
  *Bob Maher* 
 

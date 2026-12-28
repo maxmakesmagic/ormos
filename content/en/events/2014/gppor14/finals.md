@@ -62,7 +62,7 @@ The field began with more than 600 teams, and now the three teammates were just 
 
 Skallerup sat down to the finals with an aggressive black-red deck that had the potential to outpace Duke's slower blue-black deck. That is, unless Duke found the perfect answer in [Jorubai Murk Lurker](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jorubai+Murk+Lurker), which he did in Game 1. Skallerup kept it from blocking thanks to [Crippling Blight](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Blight), but between the lifelink it could provide and the [Indulgent Tormentor](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indulgent+Tormentor) that soon followed he quickly found himself down a game.
 
-![](http://media.wizards.com/2014/events/gppor14/f_duke.jpg)
+![](https://i.ormos.uk/e1/5e/e15e49b8d33ae93f3774ce4df16898d48b96771803a5f2f5b2e4fb771c80550f.jpg)
 
   
 

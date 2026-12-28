@@ -82,7 +82,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_deltour.jpg)**Louis Samuel-Deltour
+### **![](https://i.ormos.uk/73/e5/73e595a344db008c8c5810e14f55f0c2e8f6b06a0100e36ef417f41b673218f1.jpg)**Louis Samuel-Deltour
 
 **Age:** 24
 
@@ -107,7 +107,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_majors.jpg)**Michael Majors
+### **![](https://i.ormos.uk/bc/98/bc98dfb0f7023331fc16d8a6902586099326f320b1f28be000db0cbaee7d537d.jpg)**Michael Majors
 
 **Age:** 24
 
@@ -132,7 +132,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_sigrist.jpg)**Mike Sigrist
+### **![](https://i.ormos.uk/69/fe/69fec6b97ca6e75a26f6ded02a08756d44e4665acdaafa9c7fb472a3ff1f1a0f.jpg)**Mike Sigrist
 
 **Age:** 33
 
@@ -183,7 +183,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_betesh.jpg)**Ralph Betesh
+### **![](https://i.ormos.uk/23/e5/23e550e49fad3ae3d221e9f7691e1ac9fb78b8856fec501357d704d721817dc2.jpg)**Ralph Betesh
 
 **Age:** 30
 
@@ -208,7 +208,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_lipp.jpg)**Scott Lipp
+### **![](https://i.ormos.uk/1a/7d/1a7d5525ffe9b4c13f2643fdc8dbf3b484f3148c32a4c0afefbeb39309e7bdc2.jpg)**Scott Lipp
 
 **Age:** 31 (32 tomorrow!)
 
@@ -233,7 +233,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpny16/t8_manfield.jpg)**Seth Manfield
+### **![](https://i.ormos.uk/7d/da/7dda60371a93da01c74aa60a8680e3316fd334417cd5509bc9f2614e23100f1f.jpg)**Seth Manfield
 
 **Age:** 25
 

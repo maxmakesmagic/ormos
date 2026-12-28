@@ -70,7 +70,7 @@ render_recovery:
 ---
 Sitting in seventh place heading into the first draft pod of Day 2, Ari Lax stood six Pro Points shy of hitting gold this season, with this draft and the next three rounds going a long way toward determining if he could reach that goal today.
 
-![](http://media.wizards.com/2014/events/gpdc14/draft_lax.jpg)
+![](https://i.ormos.uk/92/ce/92ce6196c562954bd2a684082752546f0b6dc6948fa9c2feba757e35d8c4424c.jpg)
 
   
 

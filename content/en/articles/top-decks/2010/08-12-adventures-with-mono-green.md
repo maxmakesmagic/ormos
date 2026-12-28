@@ -311,7 +311,7 @@ Game 2 was super depressing. Though he or she got a quick Emrakul, I felt like I
 
 Game 3 my opponent "randomly" cast Into the Roil on one of my two Overgrown Battlements. I was pretty sure I knew why. Yep. Naturally, he or she drew Khalni Garden (turn one) and Polymorph on turn four for Emrakul. I had a Summoning Trap that would have gotten me an Emrakul of my own to deuce, but the Into the Roil did its work.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_0_1.jpg) 
+![](https://i.ormos.uk/96/63/966363fcab56e4eb27ead8bc3affaba6c7585481c9b8b34b0795023762495b81.jpg)
 
   
 
@@ -383,7 +383,7 @@ In the second game I had an interesting draw. I figured I would win by using All
 
 I often wonder what percentage of the time a Naya deck wins on Manabarbs. I had two Obstinate Baloths on the battlefield (i.e. 8 free life) and quickly put my opponent into a position where he or she could no longer attack. Even if I had to kill Manabarbs, I had All Is Dust, Eye of Ugin, Eldrazi Temple, and Overgrown Battlement on the 'field; meaning I wasn't going to take a lot of damage if I did have to kill it.
 
-![](http://media.wizards.com/images/magic/daily/td/td103_2_3.jpg) 
+![](https://i.ormos.uk/c1/1c/c11c6f54dad67fc375cee04512ef0c0b77fc95de9d2e08532657c6c4216eb2a5.jpg)
 
   
 

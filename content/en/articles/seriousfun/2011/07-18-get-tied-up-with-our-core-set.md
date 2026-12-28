@@ -79,7 +79,7 @@ Core sets are now full of the juicy things that make **Magic** memorable, and th
 
 How many friends and acquaintances do you know who *don't* play **Magic**?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf152_ponder.jpg)  
+![](https://i.ormos.uk/df/6a/df6ad1d15f1f809440a193c8d1e2af2dd23fefb467afa458e5a7cfa1c3ccfeb2.jpg)
 
 The "simple stuff" of **Magic** is surprisingly complex, but core sets are built to handle that complexity in a package that matches **Magic** as a whole. There are three huge reasons to use a core set to show off **Magic**:
 

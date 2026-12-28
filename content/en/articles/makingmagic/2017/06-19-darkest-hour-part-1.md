@@ -146,11 +146,11 @@ The first set did a lot of work to set up this reveal. We established that on th
 
 To capture this, we needed a way to mechanically show off the Eternals. They are mindless, undead killing machines. We experimented with various mechanics but ended up settling on two. First, we decided that we wanted to take the embalm mechanic and twist it. Bolas was also creating preprogrammed mummies, just his were more powerful, tougher, and a little more vicious in their skill set. The new mechanic, eternalize, works just like embalm but with one important difference—instead of the creature token copy being the same power and toughness as the original creature, it's always a 4/4. Also, instead of white, the Zombie creature tokens made by eternalize are black. All the eternalize designs take advantage of the upgrade to 4/4. Eternalize, like embalm, is focused in white and blue, but shows up once in each of the other colors (even black, which embalm did not do).
 
-![](http://media.wizards.com/2017/hou/en_0nhPN8uzVc.png)
+![](https://i.ormos.uk/d7/e5/d7e5b14f6f7aa1c581fd61f3f48c86ffefed1a92f8f9140823a1ce175497b1b6.png)
 
 The second mechanic is a brand-new mechanic called afflict. Called "unstoppable" in design, the mechanic was created to convey the futility in trying to stop the Eternals. Here's how it works. Afflict comes with a number. If your opponent blocks a creature with afflict, they lose life equal to the creature's afflict number.
 
-![](http://media.wizards.com/2017/hou/en_oG3JO3ErST.png)
+![](https://i.ormos.uk/2c/ae/2caebdfbfa030f378556a702c96a8fb3d0d8e554d5632dc2cb9b16538b265b3f.png)
 
 For example, Khenra Eternal is a 2/2 for 1B. If it's ever blocked, the defending player loses 1 life. Eternal creatures are on average larger than Khenra Eternal and have higher afflict numbers. Eternals are restricted to blue, black, and red, Bolas's three colors. The creatures with eternalize can be other colors because they aren't made into Eternals until they die, at which point they're black.
 
@@ -176,7 +176,7 @@ We played around a lot with "Desert-matters" mechanics in *Amonkhet* design, but
 
 Another way we mechanically showed the ruthlessness of Bolas was to bring back the exert mechanic but with two new tweaks. First, there are creatures with activated abilities with exert. Instead of being an attack trigger, these creatures exert themselves (aka choose to not untap on the next turn) when they use a specific activated ability.
 
-![](http://media.wizards.com/2017/hou/en_OqudZpvqrM.png)
+![](https://i.ormos.uk/26/df/26dfeb4b3b43203c6131f1e40960197139099f272c29981a5aba09abf4645e20.png)
 
 For instance, let's take Oasis Ritualist. It's a 2/4 for 3G that can tap to add one mana of any color to your mana pool. Oasis Ritualist is able to tap for two mana of any color, but only if you choose to exert it. This essentially allows you to have one mana every turn or two mana every other turn.
 

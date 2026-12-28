@@ -98,7 +98,7 @@ The coverage team as well as our friends from the community team have gathered i
 
 ### **[Solidarity of Heroes](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solidarity+of+Heroes)**
 
-![](http://media.wizards.com/2015/events/gputr15/mv_Solidarity%20of%20Heroes.jpg)  
+![](https://i.ormos.uk/81/12/8112d04c52ac07c443aa7d25754dd11e1323edab9ee2716bda5e4002ae601136.jpg)\
 *"I hope I do well, but mostly I hope I pull something good. I'm actually a disgusting casual Commander player."*
 
 "Aren't we all?"  

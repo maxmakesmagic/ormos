@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Indianapolis' Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_pascal.jpg)Name:** Brandon Pascal
+**![](https://i.ormos.uk/22/16/2216872d5032e039b99ef930febf70cea0e6c456432429d88866bc5f950abb12.jpg)Name:** Brandon Pascal
 
 **Age:** 20
 
@@ -89,7 +89,7 @@ Affinity, it's my baby. Been playing it for years and felt it was still well pos
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_solave.jpg)Name:** Ryan Solave
+**![](https://i.ormos.uk/da/b7/dab7ba9d2ad9730af66998e15f501aad0e07abac10809d9fc2eaf4b1c4189211.jpg)Name:** Ryan Solave
 
 **Age:** 23
 
@@ -120,7 +120,7 @@ They're all great, but I love [Stony Silence](https://web.archive.org/web/201608
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_normandin.jpg)Name:** Ryan Normandin
+**![](https://i.ormos.uk/4b/59/4b59ac887e6e7f0db3f75589d2714759a3251d8cedf76d8e623b77756011804f.jpg)Name:** Ryan Normandin
 
 **Age:** 25
 
@@ -151,7 +151,7 @@ Bant Eldrazi. Turn-two [Thought-Knot Seer](https://web.archive.org/web/201608280
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_mason.jpg)Name:** Mason Linne
+**![](https://i.ormos.uk/ad/bf/adbfc001d189388a21a4256e31f6dd916c6f000625db0f95b3ab10cffd722862.jpg)Name:** Mason Linne
 
 **Age:** 23 + 362/365
 
@@ -180,7 +180,7 @@ Affinity, because the world is already run by all manner of machines and one day
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_semerau.jpg)Name:** Brandon Semerau
+**![](https://i.ormos.uk/82/39/823965f3cef85e10fa5df1bfdad0b5dbed929f5a05e3bc1913efcd1f62d21c4e.jpg)Name:** Brandon Semerau
 
 **Age:** 28
 
@@ -207,7 +207,7 @@ Hatebears, Ken told me to.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_lipp.jpg)Name:** Scott “Spanky” Lipp
+**![](https://i.ormos.uk/5c/de/5cde606a552530f2b85dc51ea96fdf0e6b42453b9240d6bf8b5a6a9b17453473.jpg)Name:** Scott “Spanky” Lipp
 
 **Age:** 32
 
@@ -238,7 +238,7 @@ VALAKUT!
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_burton.jpg)Name:** Brandon M. Burton
+**![](https://i.ormos.uk/6e/2c/6e2c81186d7e952840d62451dad39879e7df7e80cdcbabd701ad3888a907b085.jpg)Name:** Brandon M. Burton
 
 **Age:** 22
 
@@ -269,7 +269,7 @@ Burn is my favorite deck. I always play it and it just feels good.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpind16/t8_pisano.jpg)Name:** Rob Pisano
+**![](https://i.ormos.uk/c6/22/c622bcda1ddbc4440b538d546d8fccbddb57a587ef68490cc19949f284ce6527.jpg)Name:** Rob Pisano
 
 **Age:** 32
 

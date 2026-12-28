@@ -1605,9 +1605,9 @@ Rootha, Mercurial Artist
 
 * * *
 
-![Rowan, Scholar of Sparks](https://media.wizards.com/2021/stx/en_tpUFWeCZYn.png)
+![Rowan, Scholar of Sparks](https://i.ormos.uk/42/38/4238d21fd0b269e77cd4d00e9b40c312a99984929db9091bfd07fb0b5f1879f6.png)
 
-![Will, Scholar of Frost](https://media.wizards.com/2021/stx/en_MMIqUP8lG7.png)
+![Will, Scholar of Frost](https://i.ormos.uk/9f/ea/9feadc31d1da21271fac80b7f78264a8c26e02dd4c651f0e833402b9ca59e011.png)
 
 Rowan, Scholar of Sparks  
  {2}{R}\

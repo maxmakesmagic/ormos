@@ -78,7 +78,7 @@ Pro Tour *Theros* runner-up Pierre Dagen beat Thommy Christensson 2-0 in an all-
 
 Pro Tour *Born of the Gods* Top 8 competitor Patrick Dickmann and his Green Devotion deck won 2-0 against Miesko Sujak and his Jeskai deck. In game one, [Arbor Colossus](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) was instrumental, providing a blocker that could handle the fliers. Game two was all about having an excellent opening with second-turn [Courser of Kruphix](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) while Sujak was stalled on two lands.
 
-![](http://media.wizards.com/2014/events/gpsto14/r9-Martin-Juza.jpg)
+![](https://i.ormos.uk/d3/5b/d35ba3d0c3453dc6c3a2e6ec90991683f7e03a77abda3d6e07f37a78c6fc7d34.jpg)
 
 *Martin Jůza*
 

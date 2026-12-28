@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_batesh.jpg)**Ralph Betesh
+### **![](https://i.ormos.uk/f3/29/f3297aca60fc56cb27241e05c3b2e842cf6ec69019c145f62ddf8b464f529f43.jpg)**Ralph Betesh
 
 **Age:** 30
 
@@ -76,7 +76,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_zomes.jpg)**James Zornes
+### **![](https://i.ormos.uk/e1/1c/e11cbb0e873e12d26774ebbf5b13399d43341db40ad9836a4e1abecae2ca1e0e.jpg)**James Zornes
 
 **Age:** 33
 
@@ -96,7 +96,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_english.jpg)**Eric English
+### **![](https://i.ormos.uk/b8/72/b872536fb2339b50d6ba68b307524571fb40c6857a8b8ce13198f22d3e1eb2b4.jpg)**Eric English
 
 **Age:** 27
 
@@ -116,7 +116,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_thompson.jpg)**Gerry Thompson
+### **![](https://i.ormos.uk/32/bb/32bb9e07587efe31bbaaf25325e5fdac1f23a27deebf9abc11a05aee42c1f06f.jpg)**Gerry Thompson
 
 **Age:** 31
 
@@ -136,7 +136,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_ritner.jpg)**Ronald Ritner
+### **![](https://i.ormos.uk/7d/a4/7da40115c937e0f8b9174569be701f6a88a58c6c3c038ae93bc583bb6c18eace.jpg)**Ronald Ritner
 
 **Age:** 25
 
@@ -156,7 +156,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_huang.jpg)**Hao-Shan Huang
+### **![](https://i.ormos.uk/9e/95/9e95d0621b569344f5fe390fbb5f13c31c5bc788c71dd762139fda806bf947b6.jpg)**Hao-Shan Huang
 
 **Age:** 33
 
@@ -176,7 +176,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_sajgalik.jpg)**Eduardo Sajgalik
+### **![](https://i.ormos.uk/a9/48/a948c9ac758ba34127b6313a8aff416ac1925fae24a61bdebce9947628ff54d6.jpg)**Eduardo Sajgalik
 
 **Age:** 28
 
@@ -196,7 +196,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpdet16/gpdet16_t8_buchholz.jpg)**Evan Buchholz
+### **![](https://i.ormos.uk/79/07/7907b09592cca7163e58b908c9c4ee6bcec1981df5b1be1ecfc3a108137c3d6d.jpg)**Evan Buchholz
 
 **Age:** 23
 

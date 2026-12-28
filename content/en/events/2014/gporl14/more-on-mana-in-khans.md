@@ -60,7 +60,7 @@ With one draft already complete at Grand Prix Orlando, we caught up with a few f
 
 "Tell Rich I had the pick order set on Monday," Frank Karsten said as we chatted up, referring to coverage reporter and all-around *Magic* legend Rich Hagon's Day 2 introduction where he predicted Karsten would have a pick order by lunch time. Karsten, a seven-time Grand Prix Top 8 competitor with a win in Copenhagen long ago and a couple World Championship and Pro Tour Top 8s thrown in to boot, is a member of the Pro Tour Hall of Fame and all-around man of the numbers. Known for dissecting what matters and why in decks, he always has insight into which cards matter most – relatively speaking – for draft formats.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_karsten_mana.jpg)
+![](https://i.ormos.uk/7d/c7/7dc7341c84436f6575d1ecae9f32f9a847c4bea8ffb053f74f93eeb80329d43d.jpg)
 
 *Frank Karsten is a Hall of Fame member with a skill for making *Magic*'s numbers tell their tales.* 
 

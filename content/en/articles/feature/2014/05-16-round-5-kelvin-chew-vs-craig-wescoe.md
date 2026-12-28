@@ -73,7 +73,7 @@ Coincidentally, his opponent this round, Kelvin Chew, had put in some good work 
 
 Chew also knows his way around an attack step, claiming that Pro Tour Top 8 on the back of Modern Infect. But he had opted for a starkly different approach this weekend, one that, color aside, couldn't have put him further from the Wescoe school of **Magic**. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r5_chew_wescoe.jpg)
+![](https://i.ormos.uk/6f/65/6f65c27411677471cc790a8ebd0165a37834ce2a08a406b4f3b266a2f82a0a46.jpg)
 
  *Both Kelvin Chew and Craig Wescoe have some huge accomplishments in the past two seasons.* 
 

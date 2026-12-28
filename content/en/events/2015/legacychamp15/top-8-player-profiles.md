@@ -60,7 +60,7 @@ Learn more about the Legacy Championship Top 8 competitors by taking a look thro
 
 ### Charlie Holland
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_holland.jpg)
+![](https://i.ormos.uk/18/8b/188bfcf43d1991202f292e6cfe625f111bb0569e2a805c2886a64046809b9e01.jpg)
 
 **Age:** 29
 
@@ -94,7 +94,7 @@ I wanted to be greedy.
 
 ### Bob Huang
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_huang.jpg)
+![](https://i.ormos.uk/2a/56/2a568ebb3b4ffb4f6a223b2a4a6fd31bad3423f8465c05b4e687a1c445d7a686.jpg)
 
 **Age:** 24
 
@@ -124,7 +124,7 @@ Long tournaments are about finding the deck you can play the best of autopilot.
 
 ### Geroge Flete
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_flete.jpg)
+![](https://i.ormos.uk/82/8a/828a72790faaf159437e17cd2c25afa660d8ba19c408ad21cf7f6cb30caefb19.jpg)
 
 **Age:** 32
 
@@ -158,7 +158,7 @@ Merfolk, 10-0-1
 
 ### Akash Naidu
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_naidu.jpg)
+![](https://i.ormos.uk/10/46/10464825018455db289c989dd2bd0703fefb7cda05474ed37ad01a34a517ee28.jpg)
 
 **Age:** 24
 
@@ -192,7 +192,7 @@ It has done me well in the past and I can't resist combo decks.
 
 ### Ed Demicco
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_demicco.jpg)
+![](https://i.ormos.uk/f1/f6/f1f60d9c0598380a34e8b0f8ee3c6e98dcef9512850759d3d18fcd33c2a2bcdb.jpg)
 
 **Age:** 32
 
@@ -226,7 +226,7 @@ It's great. Good matchups except Temur Delver.
 
 ### Kyle Roen
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_roen.jpg)
+![](https://i.ormos.uk/fa/a7/faa73c0d771b473a0fc14ea4e90fe773d1f1729e948e57ceb88d5e3bc0f10048.jpg)
 
 **Age:** 30
 
@@ -260,7 +260,7 @@ I like the tempo strategy and I had most of the cards already.
 
 ### Max Ansbro
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_ansbro.jpg)
+![](https://i.ormos.uk/0b/b5/0bb5161b554c1877d4537e5e5ffad3f713176565335a75e3a877f6273f5e3f0c.jpg)
 
 **Age:** 25
 
@@ -294,7 +294,7 @@ Legacy? Oh man, my bad.
 
 ### Kevin King
 
-![](http://media.wizards.com/2015/events/legacychamp15/ew15_legacy_king.jpg)
+![](https://i.ormos.uk/1f/97/1f97173f87175701a7102f5fa336a6d8b36621549a6ac02145f5390bcb74ca12.jpg)
 
 **Age:** 23
 

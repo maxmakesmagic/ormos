@@ -116,7 +116,7 @@ That puppet ... it looks somehow familiar, doesn't it? If not, Click here to see
 
 No, not the one in the foreground with the scissors. The one in the back. The marionette.
 
-![](http://media.wizards.com/images/magic/daily/arcana/822_creepydoll.jpg) 
+![](https://i.ormos.uk/4a/c1/4ac10b8135e1bd68ddd7ba46664bd73a1cea9f1eecbe0591e2a7de67b709d1b7.jpg)
 
 Creepy Doll | Art by [Matt Stewart](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22matt+stewart%22])
 

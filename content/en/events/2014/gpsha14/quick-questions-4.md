@@ -62,7 +62,7 @@ Which clan do you like to draft the most?
 
  ***Shouta Yasooka:** Sultai or five-color control. Delve is very powerful.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Zhang-Mengqiu.jpg)
+![](https://i.ormos.uk/19/d2/19d223dedd9ea77bdc7ed354a0094ca00c6d1296b20d6b9fc3c90223eae8ea74.jpg)
 
  ***Zhang Mengqiu:** Abzan. Outlast is a very good mechanic and cards like [Abzan Falconer](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) can dominate the board.* 
 

@@ -95,7 +95,7 @@ I'd have to take time off work for the rest of the year's Pro Tours.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_yasooka.jpg)Name:** Shota Yasooka
+**![](https://i.ormos.uk/57/04/57045d7c89da8eb4e1cca0a26d803204346d5debdeae30e3615022862dd89d02.jpg)Name:** Shota Yasooka
 
 **Age:** 32
 
@@ -138,7 +138,7 @@ I can take it easy for the rest of the season.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_matsoukas.jpg)Name:** Makis Matsoukas
+**![](https://i.ormos.uk/83/ca/83ca63b9ac8ddde2ed05c6200a246e1f28ffcab2d992354e0644d41992184a59.jpg)Name:** Makis Matsoukas
 
 **Age:** 24
 
@@ -177,7 +177,7 @@ Getting to play in the World Championship would be pretty special.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_dagen.jpg)Name:** Pierre Dagen
+**![](https://i.ormos.uk/0a/17/0a175331df34c1ec218a49a260a7b4da770576a7ab670b767ea63d8cd20822d6.jpg)Name:** Pierre Dagen
 
 **Age:** 29
 
@@ -218,7 +218,7 @@ Proof that I still progress as a *Magic* player even though I cannot grind as mu
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_manner.jpg)Name:** Joey Manner
+**![](https://i.ormos.uk/22/cd/22cdeacb5a9f2daf9a5adae6a701311b4de33cb5e2901043ea4da369a527874b.jpg)Name:** Joey Manner
 
 **Age:** 21
 
@@ -257,7 +257,7 @@ It would be a dream come true. I've imagined being on the Sunday Stage ever sinc
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_lee.jpg)Name:** Lee Shi Tian
+**![](https://i.ormos.uk/71/f7/71f751c03eaad5b8375cdd211dee134cea3f92d39b8c2321516c3dcba5b10c2a.jpg)Name:** Lee Shi Tian
 
 **Age:** 29
 
@@ -335,7 +335,7 @@ It would mean the world. I've been playing on the Pro Tour for a long time witho
 * * *
 
   
-**![](http://media.wizards.com/2016/events/ptkld/t8_romao.jpg)Name:** Carlos Romão
+**![](https://i.ormos.uk/20/3c/203c0d5c9582507dc6f04d92291422990d87ce01ddc5ebab3bdf8adc1e7d2e2a.jpg)Name:** Carlos Romão
 
 **Age:** 34
 

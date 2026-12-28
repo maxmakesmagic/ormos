@@ -106,7 +106,7 @@ History has a way of repeating itself.
 
 The second game started off with a mulligan and slow start for Mondon, and Malka took advantage with early attacks and [Mardu Skullhunter](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter). At least until Sidisi's Pet put the brakes on Malka's plans. While Mondon attacked and lost his Sidisi's Pet a turn later, the follow up [Mardu Heart-Piercer](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer) took out a morphed [Sagu Mauler](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler). 
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Sol.jpg)
+![](https://i.ormos.uk/24/54/2454a96c1669fed94472549e483fe1379ce6ad80f76f8e3ddbeaffec1f8450c4.jpg)
 
   
 

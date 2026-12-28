@@ -58,7 +58,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Xie Hao Chen
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8XieHaoChen.jpg)
+![](https://i.ormos.uk/59/87/598753143765bd916920c504fe0bdf63f591da56d28c2c2e2a6296337c4313ac.jpg)
 
 **Hometown:** Beijing, China  
 **Age:** 25  
@@ -79,7 +79,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Yang Dehua
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8YangDeHua.jpg)
+![](https://i.ormos.uk/2c/b2/2cb261a7a395924a89923fead89b081233417ed3996e4e8112d3d3615cbc3173.jpg)
 
 **Hometown:** Hangzhou, China  
 **Age:** 27  
@@ -100,7 +100,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Lin Yang
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8LinYang.jpg)
+![](https://i.ormos.uk/18/6c/186c30950de09f41cff0e2cc3e71a6bfbdd0c628b2dce4d443233c524fa3ec28.jpg)
 
 **Hometown:** Taiwan  
 **Age:** 29  
@@ -121,7 +121,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Devsharan Singh
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8SinghDevsharan.jpg)
+![](https://i.ormos.uk/e8/40/e8402cf3b5cd067c2aa599105a67f72f0faa452464c53e25fc4f72e64d3a29fe.jpg)
 
 **Hometown:** Kuala Lumpur, Malaysia  
 **Age:** 35  
@@ -143,7 +143,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Li Bo
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8LiBo.jpg)
+![](https://i.ormos.uk/12/99/1299fbbcc24705c69804849e703c2326a3abea49046fc21b02859cc2c391c36e.jpg)
 
 **Hometown:** Beijing, China  
 **Age:** 29  
@@ -165,7 +165,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Nam Sung Wook
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8NamSungWook.jpg)
+![](https://i.ormos.uk/d7/ad/d7ad1071cbcaca9dcf1d10e232f6e2784cfed065ed52f497538445d00b317ff2.jpg)
 
 **Hometown:** Seoul, South Korea  
 **Age:** 34  
@@ -187,7 +187,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Yuuki Ichikawa
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8YuukiIchikawa.jpg)
+![](https://i.ormos.uk/78/db/78dbf4d09e278b202f6f7d24ecba2a0d68fff78506ba06663ab264f5106bf985.jpg)
 
 **Hometown:** Kanagawa, Japan  
 **Age:** 27  
@@ -209,7 +209,7 @@ These are the Top 8 Players of Grand Prix Shanghai 2015.
 
 # Hu Jin
 
-![](http://media.wizards.com/2015/events/gpsha15/Top8HuJin.jpg)
+![](https://i.ormos.uk/c8/c3/c8c3cf3edd4223bfcabb495b09b7133191ff1f15779c3db6c9dd844759a57615.jpg)
 
 **Hometown:** Wuhan, China  
 **Age:** 33  

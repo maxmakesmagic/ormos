@@ -67,15 +67,15 @@ It's time once again to return to the M-Files! Frequent readers of this column w
 
 But first, our cast of characters:
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markrosewater.jpg) MR—Mark Rosewater
+![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg) MR—Mark Rosewater
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) KEN—Ken Nagle
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN—Ken Nagle
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg) TML—Tom LaPille
+![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg) TML—Tom LaPille
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL—Del Laugel
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF—Aaron Forsythe
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF—Aaron Forsythe
 
 ![](http://media.wizards.com/2015/images/daily/RND_Greg-Marques.jpg) GM—Greg Marques
 

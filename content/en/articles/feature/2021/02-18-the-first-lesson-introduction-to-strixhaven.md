@@ -155,7 +155,7 @@ Whatever area of study you should choose, you will have access to our vast libra
 
 This collection, housed in what we call our Mystical Archive, contains a litany of spells from simple mind-spells to powerful and deadly spells most shudder to look toward. We house them in our Biblioplex and, lucky us! Professor Onyx happens to be sifting through several tomes right here with students Rowan and Will. Normally, only students get a look, but we'll make an exception for today.
 
-![Mystical Archive Demonic Tutor](https://media.wizards.com/2021/stx/en_vguvAM0djy.png)![Mystical Archive Opt](https://media.wizards.com/2021/stx/en_VoOTzlGkF7.png)![Mystical Archive Swords to Plowshares](https://media.wizards.com/2021/stx/en_GvGcna4vRF.png)
+![Mystical Archive Demonic Tutor](https://media.wizards.com/2021/stx/en_vguvAM0djy.png)![Mystical Archive Opt](https://i.ormos.uk/bf/31/bf3155c0b63fb7ade241e31e2c9a7e7d3895baba89a72fe607729419d950d337.png)![Mystical Archive Swords to Plowshares](https://i.ormos.uk/d1/f9/d1f9a18e62f9bb46d0aef9053a6341f0d7c66e08e58622bea657fe64ee30c1d6.png)
 
 Additionally, since we have a significant portion of foreign language students, the Mystical Archive is available in all languages, but we have something additional and special for our Japanese students! To learn more (and see more), visit [here](https://mtg-jp.com/reading/publicity/0034793/) later today.
 
@@ -191,17 +191,17 @@ What we can tell you is that you'll notice some differences with the packaging f
 
 There are many ways to visit Strixhaven! From Draft Boosters and Set Boosters to Bundles and more—including enjoying the benefits the college of your choice at Prerelease events—there are options aplenty to tailor your experience. We will, of course, be sharing more details closer to your orientation.
 
-![STX Draft Booster Display](https://media.wizards.com/2021/images/daily/en_I132zfi1gq.png)
+![STX Draft Booster Display](https://i.ormos.uk/35/d7/35d796c25cae4997c46d5c4c6b6ca6994fdd2cc474a3d27722964befff36255a.png)
 
 ![STX Draft Boosters](https://media.wizards.com/2021/images/daily/en_YlYuPXIleU.png)
 
-![STX Set Booster Display](https://media.wizards.com/2021/images/daily/en_PkTepMkUuV.png)
+![STX Set Booster Display](https://i.ormos.uk/13/a9/13a988bd1b616d044c509e368af2e748de325b381dd398641651b0e588666a02.png)
 
 ![STX Set Boosters](https://media.wizards.com/2021/images/daily/en_8MwCq4F1OA.png)
 
 ![STX Theme Boosters](https://media.wizards.com/2021/images/daily/en_ayJXhoRop5.png)
 
-![STX Bundle](https://media.wizards.com/2021/images/daily/en_PsMMh0tLby.png)
+![STX Bundle](https://i.ormos.uk/74/0c/740c75855e627a90f416e7a72708f8a25a3dddb82684a40abfe0a01a5690546f.png)
 
 # Mystical Archive Details
 

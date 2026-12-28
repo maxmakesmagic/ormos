@@ -88,7 +88,7 @@ Woodall started things off early with [Typhoid Rats](https://web.archive.org/web
 
 A [Shaman of Spring](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Spring) from Badran prevented Woodall from continuing to attack all-out, but [Haunted Plate Mail](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Plate+Mail) on [Black Cat](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat) made a creature large enough for Badran to use his blocker, saving himself 5 damage. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Badran.jpg)
+![](https://i.ormos.uk/b5/63/b563ddc411398d67c43c4396b6ec8c5315617283c193b1fb64d97763784e443e.jpg)
 
   
 

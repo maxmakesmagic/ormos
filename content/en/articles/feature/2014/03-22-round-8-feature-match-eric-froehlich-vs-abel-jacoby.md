@@ -79,7 +79,7 @@ To make room for the red cards, Froehlich cut what has been one of the stars of 
 
 On the other side of the table was another mono-black deck, though it was one that really couldn't be any further on the other end of the spectrum. With cards like [Tormented Hero](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero) and [Rakdos Cackler](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler), Jacoby's plan is obvious: reduce the opponent's life total to zero and quickly as possible.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/jacoby.JPG)  
+![](https://i.ormos.uk/30/26/302629bf4e2ae9aeed600fc63f2e7dc56cf87bcec02cbbd85106c6f1b6a9b203.jpg)\
 *Abel Jacoby shuffles up his Mono-Black Aggro deck for a match against the Br Devotion variant that has been doing well today.* 
 
   

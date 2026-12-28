@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's not just about the cool decks that make the Top 8 – it’s the players piloting them. These eight players fought through 15 rounds of swiss and everything the Modern format could throw at them to advance to the elimination rounds.
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_li.jpg)Name:** Larry Li
+**![](https://i.ormos.uk/2f/e5/2fe5e496f735d20a6f285fb6774d3619780c23b20bfc879a00342f2c728765df.jpg)Name:** Larry Li
 
 **Age:** 21
 
@@ -70,7 +70,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_john.jpg)Name:** Julian John
+**![](https://i.ormos.uk/12/4a/124a2cfa88ceb05e10208b63d46f638051fd21c5ca7ca8afa870b843550c1646.jpg)Name:** Julian John
 
 **Age:** 20
 
@@ -88,7 +88,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_manfield.jpg)Name:** Seth Manfield
+**![](https://i.ormos.uk/b3/dc/b3dc6021da544353ae65cc888e13f35262fed30354685f2af7aecf0393868219.jpg)Name:** Seth Manfield
 
 **Age:** 27
 
@@ -106,7 +106,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_smith.jpg)Name:** Nathan Smith
+**![](https://i.ormos.uk/bf/a8/bfa8606e9d7723397c8bbf669cf8ff5c6371449f8c51cd51b5cfe5c1ac196770.jpg)Name:** Nathan Smith
 
 **Age:** 22
 
@@ -124,7 +124,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_detiveaux.jpg)Name:** Raymond Detiveaux
+**![](https://i.ormos.uk/ef/8b/ef8bcd60113234c8cf328f5314e4abfa2e42d6958a7a84b618e29329e21e3aa0.jpg)Name:** Raymond Detiveaux
 
 **Age:** 37
 
@@ -142,7 +142,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_tierney.jpg)Name:** Patrick Tierney
+**![](https://i.ormos.uk/21/7f/217f6be3a28842a01730c31795412fd4c219bdaba13aee4e3dc12ab37bfb6f55.jpg)Name:** Patrick Tierney
 
 **Age:** 24
 
@@ -160,7 +160,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_panonne.jpg)Name:** Adam Pannone
+**![](https://i.ormos.uk/ee/29/ee29b66aa971417b6293ced1a2a9d916fe26032d5f465c26b855b6b3b7985a3b.jpg)Name:** Adam Pannone
 
 **Age:** 36
 
@@ -178,7 +178,7 @@ It's not just about the cool decks that make the Top 8 – it’s the players pi
 
 * * *
 
-**![](https://media.wizards.com/2017/events/gpokc17/t8_byars.jpg)Name:** Michael Byars
+**![](https://i.ormos.uk/ed/92/ed920ddc0b1851750c16220bfc614cbb24d0429b258ee4538e44ab23450125b5.jpg)Name:** Michael Byars
 
 **Age:** 19
 

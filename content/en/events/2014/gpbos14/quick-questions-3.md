@@ -70,11 +70,11 @@ render_recovery: []
 
 ***Denniz Rachid**: Blue-Black Teachings. I'm playing Infect and kept what I thought was a good hand. Then he played turn-one [Darkblast](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast). I could've conceded right there.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Guillaume_Wafo-TapaQQ.jpg)
+![](https://i.ormos.uk/97/60/9760e7da5d0591db7e62110c3764817fc9561bd2ccfdb787afb9bdc70be97c48.jpg)
 
 ***Guillaume Wafo-Tapa**: Mono-Blue Control, with [Scrying Sheets](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets) and snow-covered Islands.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Alexander_HayneQQ.jpg)
+![](https://i.ormos.uk/3a/e2/3ae2154ae5fae5c48dae648b6530a76bedd7c12dbc722df0be082da1495c79be.jpg)
 
 ***Alexander Hayne** : Burn with [Keldon Megaliths](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Megaliths).* 
 

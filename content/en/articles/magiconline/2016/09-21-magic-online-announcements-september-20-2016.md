@@ -152,7 +152,7 @@ This Streamer Showdown will feature a *Legacy Cube* Draft! Check out the streame
 
 The October MOPR period runs from September 21, 2016, through October 26, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_rise_from_the_tides.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_gush.png)
+![](https://i.ormos.uk/c0/41/c0413b1d03f2a321f4858795a0a73084f00bd7373436e32da71c094304c02bcf.png)![](https://i.ormos.uk/5c/10/5c10f12ac1f68685d8abd0195624fd40b3cf35594f517473643383dc70adb9a5.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Tides">Rise from the Tides</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush">Gush</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -160,7 +160,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the September MOPR promos, like this [Flaying Tendrils](https://web.archive.org/web/20160921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_flaying_tendrils.png)
+![](https://i.ormos.uk/45/f9/45f98fa5cc7dee4a0431eaa6c12426cbe9390970b8ad3a07eb6463671a585229.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160921000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 
@@ -182,7 +182,7 @@ It's 2016: The Year of Modern Flashbacks! If you want to build up a collection f
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20160921000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, September 24 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

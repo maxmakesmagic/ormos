@@ -73,7 +73,7 @@ Are there archetypes to *Theros* block Draft? If so, do they define the format?
 
 "Not really," Duke said. "I think that the most important thing is a well-balanced deck with a nice curve and some removal spells. You don't want any holes in your deck. Once you accomplish that it definitely benefits to have key synergies that benefit you as the games go on to get an advantage in the late game."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/rduke.jpg)
+![](https://i.ormos.uk/b4/30/b4306946fac6ef71e54ee42aa0c626a85ce2c66f901a5ef7971c51e485d9427d.jpg)
 
 *No. 2 Ranked Player Reid Duke's assessment on the draft format? Build a well-balanced deck with a nice curve and removal. Don't leave holes in your curve.* 
 

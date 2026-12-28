@@ -68,7 +68,7 @@ He may not have liked it at the time, but all that time on *Magic Online* paid o
 
 "I didn't even know *Magic* was still around," he admitted. "But I gave it a shot again and then I started to get more competitive and started playing a lot online."
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn-Ted-Felicetti.jpg)  
+![](https://i.ormos.uk/6b/a8/6ba88b1e10e8585314a568c2efefd47d3fa4024ba7c1608392f2f4727eeca509.jpg)\
 *Ted Felicetti*
 
 *Magic Online* soon turned into SCG Tour events and then Grand Prix as well. And it was clear before long that Felicetti had what it took to succeed in the game, but no matter how many deep runs or SCG Top 8 appearances he amassed, the ultimate goal of reaching the Pro Tour remained just out of reach.

@@ -89,7 +89,7 @@ My Dream.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_kurata.jpg)Name:** Shintaro Kurata
+**![](https://i.ormos.uk/5d/1c/5d1c0f0bedb732806b3fe2b8be6db485a10d3f604aa72c7db07792ebf1c0b2c5.jpg)Name:** Shintaro Kurata
 
 **Age:** 27
 
@@ -160,7 +160,7 @@ A dream come true. Also, I would get to play in the World Championship with the 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_darosa.jpg)Name:** Paulo Vitor Damo da Rosa
+**![](https://i.ormos.uk/11/ec/11ecce98157bfae3c28cca3548489e6d4c4cffe2faa7620e665a560d052fe38c.jpg)Name:** Paulo Vitor Damo da Rosa
 
 **Age:** 29
 
@@ -193,7 +193,7 @@ I’d be player of the year!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_leong.jpg)Name:** Felix Leong
+**![](https://i.ormos.uk/1b/68/1b6853b1715842ad0dc855350102ba07179c8e6894fa195e4f955d402aa16843.jpg)Name:** Felix Leong
 
 **Age:** 34
 
@@ -271,7 +271,7 @@ I play *Magic* every day waiting for an opportunity like this. It would be amazi
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_pardee.jpg)Name:** Samuel Pardee
+**![](https://i.ormos.uk/80/a0/80a0a20e9a87a95eac09dbcbb2fef9754f4b8799156bbff37ae3e52868720749.jpg)Name:** Samuel Pardee
 
 **Age:** 28
 
@@ -306,7 +306,7 @@ A fulfillment of a decades-long dream.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_black.jpg)Name:** Sam Black
+**![](https://i.ormos.uk/87/f0/87f08d3e1b038f936aff23efbae1e406d239d47ebe79d14006a0add0b32772ae.jpg)Name:** Sam Black
 
 **Age:** 35
 

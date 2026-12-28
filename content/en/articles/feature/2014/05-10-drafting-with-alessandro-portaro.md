@@ -65,7 +65,7 @@ With both a Grand Prix and a Pro Tour Top 8 to his name, Alessandro Portaro is n
 
 It all began with a *Journey into Nyx* pack in which the top five cards likely were: [Riddle of Lightning](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning), [Spawn of Thraxes](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawn+of+Thraxes), [Sigiled Skink](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Skink), [Starfall](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starfall), and [Sigiled Starfish](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish). Portaro decided to let others fight over the red and picked the Starfish. The next booster brought a few options to venture into another color with [Quarry Colossus](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarry+Colossus) and [Forgeborn Oreads](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgeborn+Oreads), but Portaro was happy to pick up another [Sigiled Starfish](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_portaro.jpg)
+![](https://i.ormos.uk/3c/e5/3ce58a78124ce35ce587de8497fdc6002b61794b610b3ca425933dd35ce2558a.jpg)
 
 *Alessandro Portaro* 
 

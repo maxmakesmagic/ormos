@@ -90,7 +90,7 @@ render_recovery: []
 
 ***Nathan Holiday:** [Thrun, the Last Troll](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll). My opponent was holding up mana with [Mana Leak](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), [Remand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and [Restoration Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)s, and Thrun just beat him.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Guillaume_Wafo-TapaQQ.jpg)
+![](https://i.ormos.uk/97/60/9760e7da5d0591db7e62110c3764817fc9561bd2ccfdb787afb9bdc70be97c48.jpg)
 
 ***Guillaume Wafo-Tapa:** Probably [Teferi, Mage of Zhalfir](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir). Against blue decks he's game over.* 
 

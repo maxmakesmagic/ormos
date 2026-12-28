@@ -54,7 +54,7 @@ render_recovery: []
 ---
 There are always a lot of fun things to do on Friday at the Grand Prix site. Yesterday in Los Angeles, there were Last-Chance Trials, a "Foiled Again!" tournament with cool prizes, and more. One of the events was a Standard seminar held by none other than No. 9 William Jensen and No. 13 Josh Utter-Leyton. 
 
-![](http://media.wizards.com/2014/events/gpla14/seminar.jpg)
+![](https://i.ormos.uk/b7/58/b758a475000a60960ad2ea58d66961054ec2e0e6c2153f6cd1f3a21b27cbfd23.jpg)
 
 *The Standard seminar on Friday evening with Jensen and Utter-Leyton.* 
 

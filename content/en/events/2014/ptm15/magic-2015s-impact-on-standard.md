@@ -78,7 +78,7 @@ Sperling is also running the new star burn spell, [Stoke the Flames](https://web
 
 Newly-inducted Hall of Famer Makihito Mihara was carrying the banner for Revelation decks, and says that the expected metagame is behind his decision to go full Esper. "[Caves of Koilos](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caves+of+Koilos) means you can, and black gives you so many good sideboard options. [Pack Rat](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), [Blood Baron of Vizkopa](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), they're very good." I asked him about some players finding room in their sideboards for things like [Jace's Ingenuity](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) and [Ætherspouts](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therspouts) but he dismissed those as misguided. "Being aggro-control is the most powerful option." Mihara posted a perfect 5-0 on Day 1.
 
-![](http://media.wizards.com/2014/events/ptm15/mihara_standard.jpg)
+![](https://i.ormos.uk/bd/aa/bdaa988bea081ace6c68e49544dbede8ab6ef76efe823799d835781120723c15.jpg)
 
 *While newly-inducted Hall of Famer Makihito Mihara was also a pain-land advocate, the main advantage to those lands was the ability to play a more aggressive game plan out of the sideboard of [Sphinx's Revelation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks.* 
 

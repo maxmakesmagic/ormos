@@ -87,7 +87,7 @@ And in that finale, it was Ochoa's Kraken that took over. Ochoa laid the card wi
 
 **No. 4 Josh Utter-Leyton vs. Eric Krangel**
 
-![](http://media.wizards.com/2014/events/gpdc14/bubble_leyton.jpg)
+![](https://i.ormos.uk/6d/6d/6d6d7d904a19b80fecbe4d0889a9412635b353d69566a6e2b6d8391cddb1edda.jpg)
 
 *The game's fourth-ranked player watch his match — and Day 2 chances — come down to the final turn.* 
 

@@ -115,7 +115,7 @@ The MOCS 2015 June Season runs from May 27, 2015, through June 24, 2015. The pro
 
 The June MOPR period runs from May 27, 2015, through June 24, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_sunscorch_regent.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_frost_walker.png)
+![](https://i.ormos.uk/b7/52/b7529ed1860d01cb89a5cb0a97d5c470545200f77071701592f5c00c7656e02a.png)![](https://i.ormos.uk/84/8b/848b2f181cedd82a9f94c9bfc35ed8c69328314db11869fcbe7638add99f9257.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent">Sunscorch Regent</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Walker">Frost Walker</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

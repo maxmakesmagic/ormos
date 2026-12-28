@@ -68,33 +68,33 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ## Click to Reveal
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)**SPS** – Sam Stoddard, *Ixalan* lead developer
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, *Ixalan* lead developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, *Ixalan* lead designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, *Ixalan* lead designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, development team
 
 ![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg)**SOOYJ** – James Sooy, *Magic: The Gathering Arena* designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg)**MJG** – Mark Globus, product architect
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, product architect
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA** – Tim Aten, former editor
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA** – Tim Aten, former editor
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, development team
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg)**DEL** – Del Laugel, editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL** – Del Laugel, editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV** – Gavin Verhey, designer
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)**DOUG** – Doug Beyer, creative lead
+![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DOUG** – Doug Beyer, creative lead
 
 ![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, development team
 
 ![](https://media.wizards.com/2017/images/daily/authorpic_peteingram.jpg)**PI** – Pete Ingram, development team
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, play designer
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, play designer
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
 

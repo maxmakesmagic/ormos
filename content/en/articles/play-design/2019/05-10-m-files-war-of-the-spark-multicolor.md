@@ -70,7 +70,7 @@ We are in the middle of a war. Stay with me, do not stray. The way forward is fr
 
 ## Cast of Commenters
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)**DGH** – Dave Humpherys, lead set designer
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DGH** – Dave Humpherys, lead set designer
 
 ![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg)**DSJ** – Donald Smith, Jr., play designer
 
@@ -78,15 +78,15 @@ We are in the middle of a war. Stay with me, do not stray. The way forward is fr
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK** – Matt Tabak, senior editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, senior editor
 
 ![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF** – Aaron Forsythe, senior director of R&D
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, lead play designer
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, lead play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)**DOUGB** – Doug Beyer, lead writer
+![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DOUGB** – Doug Beyer, lead writer
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, editor
 
@@ -96,7 +96,7 @@ We are in the middle of a war. Stay with me, do not stray. The way forward is fr
 
 ![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg)**PC** – Paul Cheon, play designer
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV** – Gavin Verhey, product designer
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, product designer
 
 ![](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg)**MT** – Mike Turian, principal product designer
 
@@ -106,7 +106,7 @@ We are in the middle of a war. Stay with me, do not stray. The way forward is fr
 
 ![](http://media.wizards.com/2019/images/daily/Authorpic_Michael-Majors.jpg)**MMAJ** – Michael Majors, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, set designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, set designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS** – Yoni Skolnik, designer
 

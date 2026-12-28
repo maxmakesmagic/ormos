@@ -67,7 +67,7 @@ And despite the content out there, players are still going to have their prefere
 
 Conveniently, this draft did not deviate much from Alkio's preferences. "I want to be as aggressive as possible, but that's a given in this format" Alkio said. "I think red is my favorite color. I just try to force it every time. It's just so deep in *Born of the Gods* that it gives you a good base going into *Theros*."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/anssi_btt.jpg)  
+![](https://i.ormos.uk/7e/09/7e09d148c892a62654f92d6cfd1f9c26a967eb5d603f545d6b70ceb0cc52b0ec.jpg)\
 *Alkio prefers red above all else in the current *Theros* block Limited environment.* 
 
  
@@ -88,7 +88,7 @@ Then there are players like Dmitriy Butakov, whose preferred cards do not includ
 
 While Butakov had his preference, he did not necessarily have the games under his belt that he'd like to in preparing for today's draft format. "I expected to play a lot of **Magic** in Grand Prix Vienna, but my laptop broke so I played only like 5-6," he said. "I did a lot of theory and research because nothing else was available for me."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/butakov_btt.jpg)  
+![](https://i.ormos.uk/7c/fb/7cfba6653ebdd6863d413bb4ca650165b0583051697da82217a31afe0b447896.jpg)\
 *Dmitriy Butakov's draft deck for today is a spicy one.* 
 
  
@@ -109,7 +109,7 @@ And while it does have the capability of winning with damage, it also has access
 
 Unfortunately for Glied, the draft did not start out well for him, with a loss due to time against Lars Dam in the first draft round. The issue in the match and the cause for the long games, he said, was primarily in Dam's [Sealock Monster](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster). While the monstrous creature has a tendency to be nothing more than a wall until a certain amount of lands are reached in most match-ups, it tends to be a pretty brutal form of damage when your opponent naturally has Islands in their deck, and this is what the Monster threatened to do against Glied in their match. And when combat racing proved to be tricky, the two players ended up winding down their timers to the last minute, with Glied running out of time before he could find a win.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/dam_glied_match.jpg)  
+![](https://i.ormos.uk/76/41/76416d7147b0955031a8bd89202ad4b1bcfc1cb5b241fabe29efe681e0ee974f.jpg)\
 *While Glied was confident in his deck, the matches, as we saw in his showdown against Lars Dam, have not been falling into his favor.* 
 
  

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The dust has settled and only eight remain.
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Jones-2.jpg)
+![](https://i.ormos.uk/ca/92/ca9227c2014ac378b66668ce597d19e1d56626a0b8990889aad772b2f98976cf.jpg)
 
 # Kevin Jones
 
@@ -75,7 +75,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Grudzina-2.jpg)
+![](https://i.ormos.uk/9c/49/9c49f39e1d6e88d0ad22c2396ee4022224d12bcc8c7ab58eacfc28bf72c52a03.jpg)
 
 # John Grudzina
 
@@ -93,7 +93,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Markowicz-2.jpg)
+![](https://i.ormos.uk/e0/eb/e0eb0b98b5187488e5ea28de03f8689d0e2e6c0536da4db1ebc3a9eb1aeb306d.jpg)
 
 # Eric Markowicz
 
@@ -115,7 +115,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Betesh-2.jpg)
+![](https://i.ormos.uk/64/38/6438900e40336d6c99be64bee4e5d2b794a57eaa9d4fafbbcc9c0e2a4c9753ee.jpg)
 
 # Ralph Betesh
 
@@ -137,7 +137,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Chiarlanza-2.jpg)
+![](https://i.ormos.uk/db/ff/dbffdf828a2ef2a45e73924ead4c87ec76928f41fc5ef2ffc6c83d3582c5735d.jpg)
 
 # Tony Chiarlanza
 
@@ -159,7 +159,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8DeLuca-2.jpg)
+![](https://i.ormos.uk/da/a7/daa7f5ec1f34fb6294f8aac0effc501164016ff8b6aa315bf2fd67031a1dd246.jpg)
 
 # Eric De Luca
 
@@ -181,7 +181,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Dobbin-2.jpg)
+![](https://i.ormos.uk/10/63/10635f2918396dd7f22d6e9d698f3d4a213eaf2318e2c172ef9f2f804c05031e.jpg)
 
 # Zach "Dobs" Dobbin
 
@@ -203,7 +203,7 @@ The dust has settled and only eight remain.
 
 * * *
 
-![](http://media.wizards.com/2015/events/eternalweekend14/T8Sturm-2.jpg)
+![](https://i.ormos.uk/58/84/58844ef32d68d8defa765a8d617d729ed80f72ac54d61678b6bcbf89ffffffb4.jpg)
 
 # Nate Sturm
 

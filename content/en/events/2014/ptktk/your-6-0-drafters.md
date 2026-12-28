@@ -93,7 +93,7 @@ And that's all you need to know about Calafell's approach to the format. He play
 
 "I felt like in this format would be hard to read signals when you're drafting, but the trick is to read it by the lands that come through," he said. "The best thing to do is start in enemy colors (like black-green or blue-red) because they share two clans and you're able to go into either. You don't want to force it, but from there you can take the lands that come through, and it's easy to end up in four or five colors."
 
-![](http://media.wizards.com/2014/events/ptktk/calafell_draft.jpg)
+![](https://i.ormos.uk/48/bf/48bff8bff4cdbb4b55ebc262e7fbf169a819f518eb950edb14c122bbde132b71.jpg)
 
 *Joel Calafell has no problem playing four or even five colors in his draft decks, and that strategy led him to a 6-0 finish in the draft rounds of Pro Tour* Khans of Tarkir*.* 
 

@@ -70,7 +70,7 @@ Both players mulliganed to six, then agreed to keep. Zhang went on the offensive
 
 Cameron was the aggressor in Game 2, spurting out a veritable token army with two [Raise the Alarm](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) and a [Triplicate Spirits](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits). Although Zhang puts down the beats with a [Juggernaut](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) and a [Necrogen Scudder](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Scudder), Cameron managed to remove both thanks to the efforts of his [Selfless Cathar](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar). Zhang reassembled his ground forces and and the two traded blows in the air, Cameron with his two remaining Spirit tokens and Zhang with a [Shadowcloak Vampire](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowcloak+Vampire). Zhang found just enough removal to eliminate the two Spirit tokens, and even with the vampire bringing Zhang's life total perilously close to zero, Cameron can't find an opening and his tokens get overrun.
 
-![](http://media.wizards.com/2014/events/gpsyd14/T4_Zhang.jpg)
+![](https://i.ormos.uk/af/e3/afe35ba3871a1e96dee1c9fc3a7e698db5d816032574bacc250b81674aa3481f.jpg)
 
 *James Zhang makes his way to another Grand Prix finals.*
 

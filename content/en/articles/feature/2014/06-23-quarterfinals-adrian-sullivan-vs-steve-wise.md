@@ -83,7 +83,7 @@ The first game of this match was significantly quicker than expected, as Wise ju
 
 Almost as if to make up for the relative disappointment of the first game, the second game showcased the true awesomeness of a WU mirror match. Sullivan spent the early turns of the game under assault by [Mutavault](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and a [Fiendslayer Paladin](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiendslayer+Paladin) from Wise's sideboard. Matters appeared worse when Wise was also the first to resolve and activate [Jace, Architect of Thought](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). This kept his hand full of permission, which he used to prevent Sullivan from drawing cards with [Sphinx's Revelation](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). The Jace also provided Wise with an Elspeth. The game appeared set up to end just as the last one had, with Wise protected behind a wall of planeswalking allies.
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_wise.jpg)
+![](https://i.ormos.uk/8a/0c/8a0c8cdf39cdeb47844e1e0f6632944ac0f51dda57d914bc54ff3a792b17b2f4.jpg)
 
 *Steve Wise*
 

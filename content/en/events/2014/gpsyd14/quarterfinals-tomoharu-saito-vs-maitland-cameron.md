@@ -56,7 +56,7 @@ Despite a Grand Prix taking place in Kobe, hardcore globetrotter Tomoharu Saito 
 
 Saito's already qualified for Pro Tour Khans of Tarkir, set to take place in the island paradise of Honolulu in a couple of month's time. He narrowly missed the Top 8 at grand Prix Chicago, costing him complimentary return airfare to Honolulu, but that little problem took care of itself today. The new and improved Organized Play policy now grants all Grand Prix Top 8 competitors airfare to the affiliated Pro Tour. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_Saito.jpg)
+![](https://i.ormos.uk/f5/27/f52748ec3447898456b7c8e3cbb39054a6a6612703501cbd879fd9308157b4f6.jpg)
 
  *Tomoharu Saito in his 20th Grand Prix Top 8.* 
 

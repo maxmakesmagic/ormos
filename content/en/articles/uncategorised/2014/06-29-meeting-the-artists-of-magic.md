@@ -68,7 +68,7 @@ Allen Sun had traveled to Grand Prix D.C. for one reason: To play *Theros* Block
 
 "I love Sealed Deck. Sealed is my wheelhouse and I had to two byes so I registered as a VIP." Sun said. While a few extra creature comforts were what he signed up for, there was a bonus he wasn't expecting. From among those who registered as VIP as well as from among everyone who came to the Grand Prix – whether they played in an event or not – eight were selected to attend a dinner to meet the artists that had come for the weekend.
 
-![](http://media.wizards.com/2014/events/gpdc14/lars.jpg)
+![](https://i.ormos.uk/dd/13/dd13baef1b93f174a972a21b79c0834101b62761da6985a472bad342ddf0f19a.jpg)
 
 *Lars Grant-West was one of four artists players could visit to sign cards and buy *Magic* art.* 
 

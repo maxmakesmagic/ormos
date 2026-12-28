@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Let's take a little trip back in time. It's a cold day in Chicago back in November 2012. A young Jacob Wilson travels to The Windy City from Northern California with dreams of hoisting a trophy in the air. The dust has settled and only one opponent remains. Josh Utter-Leyton, one of the greatest *Magic* players in the world, is calm and deliberate, making every with play with surgical precision. Wilson is unphased, striving for perfection in his plays until the last card hits the table. Utter-Leyton smiles, extends his hand, and Wilson is crowned the Grand Prix Chicago Champion.
 
-![](http://media.wizards.com/2014/events/gpchi14/jwilson2012.jpg)
+![](https://i.ormos.uk/7c/09/7c09ab58eb34029741ce34417251a78eb1f43545f5d791ec6b79949f46ca7e34.jpg)
 
  
 
@@ -76,7 +76,7 @@ Jacob Wilson started playing *Magic* in 2009. He quickly buried himself in the c
 
 Last weekend, Wilson, Pardee, and Nathan Holiday all piloted Blue Devotion to an X-1 record at the Starcitygames Invitational. Their lackluster performances in Legacy prevented them from reaching the elimination rounds, but they had found a deck they liked for this weekend. Coming into Grand Prix Chicago, Wilson and friends were very confident in their deck choice.
 
-![](http://media.wizards.com/2014/events/gpchi14/jwilson2014.jpg)
+![](https://i.ormos.uk/37/11/3711947b248b027df3f390cc32b8c9df158cde55e75514929a608c8020ba9512.jpg)
 
  
 

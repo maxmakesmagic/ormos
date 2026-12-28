@@ -195,11 +195,11 @@ As with *Commander Legends*, the Vision Design team (and later the Set Design te
 
 First, they wanted to continue with the flavor words (aka italicized words that come before the rules text that help give it flavor context). *Magic*'s creative is designed specifically to work well with how the game is presented. Other properties weren't built as such, so it's sometimes hard to get the words you want on a card. Flavor words have proven a valuable tool to help with this problem, and I expect them to be a staple tool for many Universes Beyond sets (which, yes, *Adventures in the Forgotten Realms* was not technically, but a precursor to). In conjunction with flavor words, *Commander Legends: Battle for Baldur's Gate* also uses them as anchor words to describe modes on a card. This allows more cards that introduce an event one might expect in a D&D roleplaying session along with multiple choices of what you can do.
 
-![Wand of Wonder](https://media.wizards.com/2022/clb/en_OzNC0xgJhK.png) ![Extended-art Wand of Wonder](https://media.wizards.com/2022/clb/en_O5WeA9TIZ4.png) ![Promo Wand of Wonder](https://media.wizards.com/2022/clb/en_kH6E2V9kNr.png)
+![Wand of Wonder](https://media.wizards.com/2022/clb/en_OzNC0xgJhK.png) ![Extended-art Wand of Wonder](https://i.ormos.uk/a4/5e/a45eabe3891e9a9b2416dc8da36a00039411aad6ec98ce2f3ffc0c7f1207f133.png) ![Promo Wand of Wonder](https://media.wizards.com/2022/clb/en_kH6E2V9kNr.png)
 
 Second, they wanted to bring back dice rolling and dice charts. Rolling twenty-sided dice is so iconic to D&D that we created cards for *Adventures in the Forgotten Realms* with the mechanic "roll a d20" and a chart to show the outcome based on your roll. *Commander Legends: Battle for Baldur's Gate* repeated what *Adventures in the Forgotten Realms* did and then added their own new twists. There are charts impacted by more than just the die roll, cards that roll more than once, and a cycle of mythic rare creatures that use a d20 without a chart.
 
-![Elminster](https://media.wizards.com/2022/clb/en_CRrefgk1O6.png) ![Alt Elminster](https://media.wizards.com/2022/clb/en_SZTq10UyZz.png)
+![Elminster](https://media.wizards.com/2022/clb/en_CRrefgk1O6.png) ![Alt Elminster](https://i.ormos.uk/a9/7a/a97a3c90b5442869144096ee1e1b5e18751bf308757e91ec1fdb57d4ac1206a8.png)
 
 Third, the teams included a huge amount of top-down card designs based on popular elements from D&D. (The Set Design team did, by the way, pay attention to what fans were unhappy didn't show up in *Adventures in the Forgotten Realms*.) It turns out my preview card is a fun top-down design, so I thought I'd share it with all of you.
 

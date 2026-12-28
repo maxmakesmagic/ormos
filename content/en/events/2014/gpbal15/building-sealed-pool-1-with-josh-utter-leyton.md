@@ -71,7 +71,7 @@ Eight nonbasic lands covering the spectrum of colors, but plenty of red and whit
 
 It's the texture, however, the makes the difference. That's why we caught up with World Championship competitor, and twentieth-ranked, Josh Utter-Leyton to see what he thought of things.
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_utter-leyton_Day1.jpg)
+![](https://i.ormos.uk/99/1b/991b53bdbb37a1f077a935bd88a614484947ca903ddc9be199e76ebd1ad5ae0b.jpg)
 
 *Josh Utter-Leyton battled in Grand Prix Strasbourg and had spent a week further in France for the World Championship. Baltimore was the next stop on his global tour.*
 

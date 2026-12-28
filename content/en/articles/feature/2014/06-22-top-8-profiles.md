@@ -102,7 +102,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpchi14/t8_klomparens.jpg)
+![](https://i.ormos.uk/ce/cd/cecd5f7623ff11c358980498c5c815d6ede9e1cc463eac1dd4799384df23ad49.jpg)
 
  
 

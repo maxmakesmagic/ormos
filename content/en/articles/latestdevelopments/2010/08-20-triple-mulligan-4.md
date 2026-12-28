@@ -218,7 +218,7 @@ How We Mulligan
 
 I am often asked practical questions about life inside **Magic** Ramp;D. How do we proxy cards? How do we build packs for drafting? How quickly can cards change? Every once in a while, I also get asked how we handle mulligans. Because it's Opening Hand Week, I get to answer that one today! Best of all, I get to correct Mark Rosewater's [statements](/en/articles/makingmagic/2010/08-16-gimme-a-hand) earlier in the week! Well, I get to go into more detail, at least.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld104_Leyline_of_Anticipation.jpg)  
+![](https://i.ormos.uk/51/bf/51bf8bf8bcc3c624de5a894cf2e294cdc4ff4141a3d76c3783698d78714e7cb2.jpg)
 
 As Mark said on Monday, during design we are more interested in finding out whether the thing we are doing is fun in broad strokes. Therefore, we always mulligan back to seven cards, trusting each other not to abuse the rule to mulligan mediocre but keepable hands into better ones in search of victory. During most of development, we mulligan back to seven cards whenever a mulliganed hand contains zero, one, six, or seven lands, and go down a card under any other circumstance. This includes color screw, top-heavy spells, or whatever else. This is because the extreme ends of land quantity distribution don't teach us a lot, but we do need to know how decks are punished when they have the wrong mana colors or somewhat land-light or land-heavy draws. During Future Future League tournaments, we always go down a card for mulligans in order to simulate real world conditions.
 

@@ -106,7 +106,7 @@ Grasp of Phantoms | Sketch by [Izzy](https://web.archive.org/web/20111017000000/
 
 Sometimes, the creative team takes this opportunity to suggest directions that they'd like the artist to consider. Not this time! They liked it and gave Izzy the go-ahead to finish the piece.
 
-![](http://media.wizards.com/images/magic/daily/arcana/821_final.jpg) 
+![](https://i.ormos.uk/d5/ba/d5ba384207420a272e02af695d0f8dfd2670369cd5aad250ef285f446be79999.jpg)
 
 Grasp of Phantoms | Art by [Izzy](https://web.archive.org/web/20111017000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22izzy%22])
 

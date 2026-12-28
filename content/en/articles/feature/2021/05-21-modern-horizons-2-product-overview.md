@@ -87,7 +87,7 @@ As each of these products is designed to match up best with the different motiva
 
 # Set Boosters
 
-![Set Booster packaging](https://media.wizards.com/2021/images/daily/en_237Dnweysd.png)
+![Set Booster packaging](https://i.ormos.uk/98/e1/98e182e961bdfe6001a21691f40dd8de8e889c34523b9325e252a3a60b94de7a.png)
 
 For those players who love busting into packs of *Magic* for that visceral feeling of leafing through a booster and experiencing all the tactile joy of that moment, Set Boosters are designed for you. *Modern Horizons 2* was designed to evoke the feelings of classic *Magic* and reward those players who have embraced *Magic* fully. There is a lot to love in *Modern Horizons 2* Set Boosters including these guaranteed slots in every *Modern Horizons 2* Set Booster.
 
@@ -114,7 +114,7 @@ Set Boosters are available individually or in displays of 30 packs. Each display
 
 # Draft Booster
 
-![Draft Booster packaging](https://media.wizards.com/2021/images/daily/en_2DwydEudnf.png)
+![Draft Booster packaging](https://i.ormos.uk/d4/08/d4089b789f1797364b6e438e55ede54e928131eedea816c42ce4663a736738be.png)
 
 The key art of *Modern Horizons 2* features Dakkon Blackblade. I spoke with Bree Heiss, the lead packaging art director for *Modern Horizons 2*, about the creation of the art that is featured on its products. She said, "I got the pleasure of working with Adam Paquette to create the key art for packaging, update the character model for Dakkon, and bring the menace to the masses. Adam did an outstanding job of not only highlighting the power and presence of this character but also adding such stunning detail to him that you can almost feel the grit of the patina on that armor."
 

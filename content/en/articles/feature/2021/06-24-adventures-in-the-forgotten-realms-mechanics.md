@@ -78,7 +78,7 @@ Dungeons don't go in your deck. Rather, they start outside the game and end up i
 
 The way to bring dungeons into the game is a new keyword action: venture into the dungeon. Several traditional *Magic* cards (the ones that *do* go in your deck) will instruct you to venture into the dungeon. This could be the effect of a spell, an activated ability, or a triggered ability, as seen here on Shortcut Seeker.
 
-![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_GCvMA3GTcE.png)![Variant Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)![Shortcut Seeker](https://media.wizards.com/2021/afr/en_IMJhi7Pn2R.png)
+![Nadaar, Selfless Paladin](https://i.ormos.uk/93/a5/93a5d2035d7be22f1190c3c3ada8e2c46f08a1d81adf0cca284ddc540e51c385.png)![Variant Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)![Shortcut Seeker](https://media.wizards.com/2021/afr/en_IMJhi7Pn2R.png)
 
 If you venture into the dungeon while you don't have any dungeons in the command zone, meaning you're not in a dungeon, it's time to start your journey! Put the dungeon of your choice into the command zone and put a venture marker on the first room, at the top. Your venture marker is a way for you to track which room you're in, just like a mini tells you where you are on a D&D map. Each player has their own dungeon all to themselves. There are no cards (as of this set; the future is long) that allow other players to interfere with your dungeon or your venture marker.
 

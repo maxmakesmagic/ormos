@@ -63,13 +63,13 @@ render_recovery: []
 ---
 While the main attraction of a Grand Prix weekend, that is, the actual Grand Prix itself, only begins on Saturday, most attendees spend a big chunk of their Friday at the tournament venue as well. Even discounting the last-chance Grand Prix Trials and the very real possibility of earning two byes for the main event, there's a lot of stuff to do on Day Zero of a Grand Prix. The dealers were happily slinging their cards, Gordian Knot Games offered free Mini Master tournaments, and Rich Hagon hosted his infamous trivia game show—superb entertainment as usual.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_friday1.jpg)
+![](https://i.ormos.uk/56/88/568856c23e4323820084bc456e888c982dcae61c2e56c952144163c490f95e6f.jpg)
 
 Another item on the agenda here in Warsaw was "The Sealed Deck Showdown." This time featuring Pro Tour veterans Marijn Lybaert and Matej Zatlkaj in battle for fame and glory, this program gives spectators a chance to closely watch two of the game's greats build and play a sealed deck. What better way to learn about the intricacies of the Sealed Deck format?
 
 Rich Hagon gave a short introduction and explained the few rules of the contest. Lybaert and Zatlkaj would each have 20 minutes to build a deck from their pool of cards. After a die-roll, Lybaert had won the right to go first ... "And go!"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_friday2.jpg)
+![](https://i.ormos.uk/42/21/4221f25a2eaa85ea3361511fa8c5ad45333d34c884d269e5c29eb43179e05f6a.jpg)
 
 *Marijn Lybaert*
 
@@ -77,13 +77,13 @@ Lybaert quickly sorted through his cards, commenting on some of the *Journey int
 
 Filmed in front of a live audience who could watch the proceedings on screen and had also been handed copies of Lybaert's pool list, Lybaert asked the crowd for a bit of help. "Show of hands! Who thinks I should play black? Red?" The two colors were soon moved aside. Having opened [Bow of Nylea](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bow+of+Nylea) and [Courser of Kruphix](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), Lybaert joked, "I guess, I don't need to ask for green, do I?"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_friday3.jpg)
+![](https://i.ormos.uk/00/8f/008f258272b49f59bc37429b0d6989d5ac4136a60c55a7f78edb5f87c2044212.jpg)
 
 He tried out the three remaining color combinations and green-white was the perfect fit. Said Lybaert, "White has the early creatures, green the late drops. [Bow of Nylea](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bow+of+Nylea) is also best in such an aggressive build, and I even get to play [Reap What Is Sown](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+What+Is+Sown)!"
 
 Lybaert was happy, but now it was time for his opponent Matej Zatlkaj to try his luck. He, too, laid out all the colors, and gave valuable imput regarding some potential *Journey into Nyx* additions. "[Sightless Brawler](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sightless+Brawler) won't always do what you want it to do, but it's not a bad card by any means." He said he wasn't a big fan of [Feast of Dreams](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Dreams), though he wouldn't discount it either. "What I'm really excited about is [Doomwake Giant](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant). It's an awesome card, a strong rare, and exactly what I need against Marijn's smaller creatures," he said, immediately adding: "No spoilers!"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_friday4.jpg)
+![](https://i.ormos.uk/bd/88/bd886cc0aafd687fb6af499b807752e5d29dcec828f6a83500fd32b52daf7129.jpg)
 
 *Matej Zatlkaj*
 
@@ -91,6 +91,6 @@ Black and white offered yet more solid to strong cards, including two [Wingsteed
 
 There was a little more back and forth between the audience and Zatlkaj regarding a few card choices, and then it was done; the two contestants were ready to determine the winner. Their match was caught on camera as well, and if you want to see who won, check out our video coverage stream!
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blog_friday5.jpg)
+![](https://i.ormos.uk/c3/b8/c3b8353df46c6f2ef84541d781b11cc68f210b399dc31b8b4091f5d93d115c8a.jpg)
 
 *Marijn Lybaert and Matej Zatlkaj*

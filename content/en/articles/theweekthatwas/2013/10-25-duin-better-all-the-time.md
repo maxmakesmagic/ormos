@@ -94,7 +94,7 @@ One of my favorite aspects of covering **Magic** is watching the progress of pla
 
 Unlike many of the lifers I have covered in this column and who have been playing the game for more than half their lives, Braun-Duin only began playing with friends as a freshman in college when *Time Spiral* was released. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw270_duin.jpg)
+![](https://i.ormos.uk/bd/4b/bd4b56fcbb212a0d81dfdf5d2d36cac2d1870478d6067bff5f71121758f64b2a.jpg)
 
 *Braun-Duin after winning GP Louisville*
 

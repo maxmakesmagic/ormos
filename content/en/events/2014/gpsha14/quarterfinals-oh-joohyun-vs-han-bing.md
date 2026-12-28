@@ -64,7 +64,7 @@ Oh chose to play first and flooded the board with [Wetland Sambar](https://web.a
 
 That didn't discourage Han from swinging with his entire team the next turn, and Oh scooped up his cards.
 
-![](http://media.wizards.com/2014/events/gpsha14/QF-Han-Bing.jpg)
+![](https://i.ormos.uk/74/b0/74b0edf66cd6e6fb4f762f834211b8dcfa041ea0ad815d1ffc3cdcbf8e4dc54e.jpg)
 
  *Han Bing's [Highspire Mantis](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Mantis) clinched him Game One.* 
 

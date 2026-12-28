@@ -178,7 +178,7 @@ This Streamer Showdown will feature an *Oath of the Gatewatch* Prerelease Event!
 
 Play in the upcoming [Power Nine Challenge](/en/articles/magiconline/2015/10-19-october-2015-event-changes#powerninechallenge) on Saturday, January 30, at 11:00 a.m. Pacific (UTC-8) for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

@@ -279,7 +279,7 @@ I win the roll and keep Terramorphic Expanse, Swamp, Swamp, Nest Invader, Vampir
 
 I draw a Swamp, play it, cast Mitotic Slime, and attack with Nest Invader and Vampire Aristocrat. I sacrifice the Slime to the Aristocrat and my opponent lets it resolve. I sacrifice both Spawns to the Vampire Aristocrat, and sacrifice each Slime token one by one. Vampire Aristocrat gets in for 20 damage all by itself and I win the game. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -292,7 +292,7 @@ I win the roll again and keep Forest, Swamp, Swamp, Evolving Wilds, Bloodthrone 
 
 I draw a Vampire Aristocrat, cast it, and attack with my team. My opponent has a Condemn, but I cast the Vampire Artistocrat before combat so I could sacrifice something if I needed to. My opponent targets the Slime, and I sacrifice it and make a pair of 2/2s. My opponent blocks both Bloodghasts, and it becomes his turn again. He untaps and casts a Gideon Jura, he uses the +2 ability and passes the turn. I draw an Eldrazi Monument and cast it. I attack with my team. Gideon goes in the bin and I pass the turn back to my opponent. My opponent has an Oblivion Ring for my Monument, but with only 1 life point remaining he concedes to my lethal attack the next turn. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 
@@ -303,7 +303,7 @@ I draw a Vampire Aristocrat, cast it, and attack with my team. My opponent has a
 
 I lose the roll and keep Forest, Swamp, Swamp, Bloodthrone Vampire, Mitotic Slime, Vampire Aristocrat, Kozilek's Predator. My opponent plays a Goblin Guide and attacks for 2—I reveal another Mitotic Slime. I draw the Slime, play a Swamp, and pass the turn. My opponent casts a Hellspark Elemental and attacks me for 5. I reveal an Evolving Wilds and it goes to my hand. I draw a Doom Blade, play a Swamp, cast Bloodthrone Vampire, and pass the turn. My opponent plays a Teetering Peaks to pump the Goblin Guide, casts a Searing Blaze on my Bloodthrone Vampire, and attacks me for 4. I go to 6. I draw the Eldrazi Monument I revealed last turn, play my Forest, and pass the turn. My opponent unearths Hellspark Elemental, casts another Hellspark Elemental, and attacks me for lethal I'm forced to use Doom Blade on a Hellspark Elemental and I go to 1. I revealed another Kozilek's Predator. I draw the Predator, cast it, and pass the turn. My opponent shows me a Burst Lightning and the game is over. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_1.jpg) 
+![](https://i.ormos.uk/f0/ff/f0ffcd68a768f6a45008e4de1fe205132eea0b5c4a346a4289a502a51a28f432.jpg)
 
   
 

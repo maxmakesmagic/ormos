@@ -353,7 +353,7 @@ That's when Karn finally spoke: "Jhoira . . . Jhoira is my friend . . . my best 
 
 With a growl, Tezzeret turned and walked away.
 
-![](https://media.wizards.com/2022/images/daily/j287bsdywe.jpg)
+![](https://i.ormos.uk/21/a1/21a16e33f2e59248b94daa038152b586f3e0a221ac6f708dbde7e8e2b674e77c.jpg)
 
 Art by: [Camille Alquier](https://web.archive.org/web/20221025000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Camille%20Alquier%22])
 

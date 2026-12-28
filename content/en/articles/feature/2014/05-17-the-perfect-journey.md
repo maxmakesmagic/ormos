@@ -69,7 +69,7 @@ The reigning Player of the Year has had a bit of a slow first half of this seaso
 
 "Yeah, we had two horrible Pro Tours in a row," Utter-Leyton admitted, referring to the combined efforts of Team ChannelFireball. "We felt really good going into the events, so it was frustrating for things to end up like they did."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/un_wrapter.jpg)
+![](https://i.ormos.uk/c0/57/c057b00c713866e6d0b87242dc169d14986a77cbcefe98f94e17bc51b5556fc0.jpg)
 
 *No. 13 Ranked Player Josh Utter-Leyton put up an incredible showing yesterday, hoping to turn around what has been a rough season for him and his team.*
 

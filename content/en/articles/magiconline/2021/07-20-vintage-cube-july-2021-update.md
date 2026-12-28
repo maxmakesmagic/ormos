@@ -74,7 +74,7 @@ Howdy, gamers!
 
 It's that time again. The time for everyone's favorite part of *Magic Online*: *Vintage Cube*! It's only been gone a few months, but there's surprisingly a ton of changes going into this update. Why?
 
-![MH2 Logo](https://media.wizards.com/2021/images/daily/en_7Hweyd23yD.png)
+![MH2 Logo](https://i.ormos.uk/d0/ac/d0ac4982258bf5b9e7325c8470e4065323503dce41bd1bcf9213678c4213646d.png)
 
 *Modern Horizons 2* being pointed at Modern means that there's a potpourri of new flavors being added to Eternal formats, and *Vintage Cube* is no exception. The biggest winner easily being red.
 

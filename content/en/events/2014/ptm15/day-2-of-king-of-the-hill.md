@@ -92,7 +92,7 @@ One of the running points of the weekend was how both Midrange and Control decks
 
 In an epic three game showdown between aggressive decks, Patrick Cox chose to play for the right to enter Top 8 as the top seed and put himself on the play in doing so. Cunningham, offering twice to draw, fought hard to avoid taking a loss. While he wasn't successful in defending the King of the Hill spot, he still earned what he was looking for in a seat at the Sunday Top 8 of Pro Tour *Magic 2015*. 
 
-![](http://media.wizards.com/2014/events/ptm15/r16_cox.jpg)
+![](https://i.ormos.uk/c2/dc/c2dc16057c42680d536ffd2de3d3713d1293e27defdadbfd57abb2ee8f2db0a0.jpg)
 
 *What would Cox do as reigning King of the Hill and top seed? That's another story for Sunday.* 
 

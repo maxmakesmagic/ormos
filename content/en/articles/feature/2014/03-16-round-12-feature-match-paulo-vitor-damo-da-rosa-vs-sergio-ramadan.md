@@ -89,7 +89,7 @@ But then, Ramadan didn't make a token with his in-play [Voice of Resurgence](htt
 
 When Ramadan passed the turn, Damo da Rosa let out a breath of relief, immediately untapping to cast [Jace, Architect of Thought](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), which made Ramadan's offense significantly less daunting. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r12_ramadan.jpg)
+![](https://i.ormos.uk/81/54/8154bd8e99005801d5f39863c15b1405e57d60f54a7c2af5df42c07934c79e7b.jpg)
 
 *Sergio Ramadan* 
 

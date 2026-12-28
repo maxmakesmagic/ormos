@@ -76,7 +76,7 @@ I sat down with some familiar faces to ask, "What's the most interesting play yo
   
   
 
-![](http://media.wizards.com/2014/events/gpnj14/FloresQQ.JPG)
+![](https://i.ormos.uk/67/80/6780f516dad0775a07cc2d4cea1cdf6ad902ec850fc1b0eaee77f258a90fca2e.jpg)
 
  ***Michael Flores:** "Tom Ross was playing against Dredge. His opponent had a stocked graveyard with a Zombie and [Ichorid](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) ready to start attacking. Upon seeing the coast was clear with [Cabal Therapy](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), his opponent went all-in with a [Breakthrough](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) for zero. With his opponent's graveyard stocked, Ross cast Crop-Rotation at instant speed to find [Bojuka Bog](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bojuka+Bog)."* 
 

@@ -72,7 +72,7 @@ Watanabe continued to draw cards with two [Underworld Connections](https://web.a
 
 However, Watanabe put a stop to that plan. He attacked with [Desecration Demon](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) for 7 and drained Sun for 8 more with [Gray Merchant of Asphodel](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). [Cyclonic Rift](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) could only delay his death. Ignoring the [Mutavault](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s still in play, Grey Merchant would enter play for yet another time seal the deal regardless.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r8_watanabe.JPG)
+![](https://i.ormos.uk/35/22/35225ccc689fda2b1572409e00071812cb76497df11af949fdcdf6571e207022.jpg)
 
 *Watanabe keeps things in check with a pair of [Desecration Demon](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s and [Underworld Connections](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections).* 
 

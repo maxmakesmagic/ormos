@@ -132,7 +132,7 @@ Did the French have the answer?
 
 He did, [Gainsay](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)! 
 
-![](http://media.wizards.com/2014/events/gputr14/boussaud-webels.jpg)
+![](https://i.ormos.uk/21/78/217898971583d399c2a82717746e8eaa127a88d4528fcbec87888d31e56de659.jpg)
 
  *Boussaud had enough threats to keep Webels busy throughout the game!* 
 

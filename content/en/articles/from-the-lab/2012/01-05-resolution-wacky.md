@@ -161,7 +161,7 @@ I hate to start the new year off on a sour note, but I have never found the earl
 
 Good thing I have this column back (now I can document the process). Unfortunately, I have no theme week to guide me this week, and can only gaze wistfully at *Dark Ascension* previews, which start next Monday. I guess the only thing I can really do is serve up a classic Lab recipe: three decks, all built around a quirky *Innistrad* card. As always, these decks in this column are aimed at Johnny sensibilities and purposefully avoid the rigid styles that crop up in tournament lists. I know many of my frequent visitors already understand this, but I think it's important to repeat the mantra for any possible newcomers (if they haven't already been scared off).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl168_theme.jpg) 
+![](https://i.ormos.uk/cf/73/cf73bb9c4fc4550f608b698322e25c12160f6bfd85a154efa4e793eacf2a9560.jpg)
 
   
 

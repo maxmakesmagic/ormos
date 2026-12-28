@@ -55,7 +55,7 @@ render_recovery: []
 After fifteen rounds, with a total of 1,661 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_neilsen.jpg)Name:** Simon Nielsen
+**![](https://i.ormos.uk/f5/7e/f57ef1e9c8df65e89fbc1be2040308b903565238c1ba09ac2b3cca75d2ffd68f.jpg)Name:** Simon Nielsen
 
 **Age:** 22
 
@@ -82,7 +82,7 @@ Blue-red, 3-0—again?! [Hazoret the Fervent](https://web.archive.org/web/201705
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_dominguez.jpg)Name:** Javier Dominguez
+**![](https://i.ormos.uk/8f/38/8f38f8e4a700877a9b7490354ac874660b2fae5d2f5933b1f19c0b66324f2912.jpg)Name:** Javier Dominguez
 
 **Age:** 30
 
@@ -109,7 +109,7 @@ Jund. 3-0. [Sweltering Suns](https://web.archive.org/web/20170507000000/http://g
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_giorgio.jpg)Name:** Francesco Giorgio
+**![](https://i.ormos.uk/83/aa/83aaa0170019a2d107be433691e903cb9fd117cb6d069b9bb8bb4756fff4bbcd.jpg)Name:** Francesco Giorgio
 
 **Age:** 29
 
@@ -136,7 +136,7 @@ Second place at Grand Prix Madrid 2015, third place at the 2014 World Magic Cup.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_veneri.jpg)Name:** Dario Veneri
+**![](https://i.ormos.uk/67/75/6775eb67f2b948462d2a97fcaf4fdd5a2a6494822029543161efe872e7458ab4.jpg)Name:** Dario Veneri
 
 **Age:** 24
 
@@ -163,7 +163,7 @@ Hooded Naga. Red-green. 8-1.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_juza.jpg)Name:** Martin Jůza
+**![](https://i.ormos.uk/35/9b/359b3d7792ce4a1f0eab06cbcca181f2f8a8ca105fb9a73ff2fdab0a9350283f.jpg)Name:** Martin Jůza
 
 **Age:** 29
 
@@ -190,7 +190,7 @@ Blue-black and green-white out of the sideboard, 9-0. [Rags // Riches](https://w
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_desio.jpg)Name:** Corrado De Sio
+**![](https://i.ormos.uk/47/7c/477cae64925c7ae2213781fb5fc0f6ea262db1644279b7106eb5ffc1310bffd8.jpg)Name:** Corrado De Sio
 
 **Age:** 28
 
@@ -217,7 +217,7 @@ None.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_parazzoli.jpg)Name:** Dario Parazzoli
+**![](https://i.ormos.uk/55/37/55377fd09e94925d0728bbe264f12b19bc759c5798c0e0c816af8250d84d006d.jpg)Name:** Dario Parazzoli
 
 **Age:** 39
 
@@ -244,7 +244,7 @@ Dawn // Dusk. Mono-white. 2-1.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpbol17/t8_vieren.jpg)Name:** Pascal Vieren
+**![](https://i.ormos.uk/53/1c/531c37570bdafc5ab9bd874a76b3c192dd79d9759ecf6f43bf27ae6f203db008.jpg)Name:** Pascal Vieren
 
 **Age:** 29
 

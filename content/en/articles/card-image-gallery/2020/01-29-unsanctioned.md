@@ -114,7 +114,7 @@ render_recovery: []
 
 ## BLUE
 
-![Alexander Clamilton](https://media.wizards.com/2020/und/en_dXF3dJodQ8.png)  
+![Alexander Clamilton](https://i.ormos.uk/51/d1/51d18ebfea50c4263e02707f707d4a8d224ac0564f33b92ab765cab275d2df41.png)\
  Alexander Clamilton
 
 ![Avatar of Me](https://media.wizards.com/2020/und/en_EYuR6fxIuL.png)  
@@ -161,7 +161,7 @@ render_recovery: []
 
 ## BLACK
 
-![Acornelia, Fashionable Filcher](https://media.wizards.com/2020/und/en_APxa8BPet2.png)  
+![Acornelia, Fashionable Filcher](https://i.ormos.uk/e5/8d/e58de6d3bb659e04fe3df1f17a2b07b58af96179e58123b5dd6738186c4f5480.png)\
  Acornelia, Fashionable Filcher
 
 ![Bat-](https://media.wizards.com/2020/und/en_vExR5klx3I.png)  
@@ -366,7 +366,7 @@ render_recovery: []
 ![Forest](https://media.wizards.com/2020/und/en_So7qhEKyPN.png)  
  Forest
 
-![Forest](https://media.wizards.com/2020/und/en_QUxh6NrnNx.png)  
+![Forest](https://i.ormos.uk/7e/9f/7e9fb6d33def17acd78dc6032099d5208c25ee02fe10b52ecb558a9a374aeb8a.png)\
  Forest
 
  

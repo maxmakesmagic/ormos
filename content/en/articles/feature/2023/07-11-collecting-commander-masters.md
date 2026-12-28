@@ -153,15 +153,15 @@ Originally appearing in *Double Masters 2022*, the textured foil treatment retur
 
 **Textured Foil Borderless Frame Break Jeweled Lotus**
 
-![Foil-Etched Land Tax](https://media.wizards.com/2023/images/daily/en_hIuX9slx0j1p.png)
+![Foil-Etched Land Tax](https://i.ormos.uk/a4/11/a411f090e68803846ebbcfba9457fb6be62eb25be18c79099c905ff23f1b7933.png)
 
 **Foil-Etched Land Tax**
 
-![Foil-Etched Capture of Jingzhou](https://media.wizards.com/2023/images/daily/en_XAxzAvMMX6Cn.png)
+![Foil-Etched Capture of Jingzhou](https://i.ormos.uk/3d/a0/3da0df01df129f60e0b30ebbd0484d96bf01df09a27e5f1ccfc3c4d25130a003.png)
 
 **Foil-Etched Capture of Jingzhou**
 
-![Foil-Etched Pearl Medallion](https://media.wizards.com/2023/images/daily/en_2TrysHWlfnPc.png)
+![Foil-Etched Pearl Medallion](https://i.ormos.uk/ea/51/ea5138e1cb7b3f8ca006ec83f6ac85f901515ae5e46b6406c1f5ad3e487e2532.png)
 
 **Foil-Etched Pearl Medallion**
 
@@ -287,7 +287,7 @@ Here are all the places you can find these exciting cards and treatments:
 
 **Traditional Foil Borderless Profile Azusa, Lost but Seeking**
 
-![Traditional Foil Borderless Arcane Signet](https://media.wizards.com/2023/images/daily/en_KvrNos0yFMyh.png)
+![Traditional Foil Borderless Arcane Signet](https://i.ormos.uk/c6/ee/c6ee1a938a5f64b51f157bfe6deb1adcac6428b8d5b2d387d727522c1929b09c.png)
 
 **Traditional Foil Borderless Arcane Signet**
 

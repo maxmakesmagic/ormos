@@ -162,7 +162,7 @@ So let's dive into the thick of today's column, which contains straightforward a
 
 ### Desperate Youth, Bloodthirsty Vampires
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl154_bloodlord.jpg) 
+![](https://i.ormos.uk/9a/07/9a077c5d8d6e8ec47ef355d45de78d108bdc4d08102eb803a9f12be4027e8c1b.jpg)
 
   
 

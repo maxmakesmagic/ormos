@@ -96,7 +96,7 @@ Crested Sunmare
 ![Dauntless Aven](http://media.wizards.com/2017/hou/en_XybyWh99Sf.png)  
 Dauntless Aven
 
-![Desert’s Hold](http://media.wizards.com/2017/hou/en_hv4QCuB2vq.png)  
+![Desert’s Hold](https://i.ormos.uk/b6/da/b6dabf5ef08a119fd659aa1352cc3c446d26c5348eee4bcf3defc6b1045693ce.png)\
 Desert’s Hold
 
 ![Disposal Mummy](http://media.wizards.com/2017/hou/en_lb3vLfqLVn.png)  
@@ -144,7 +144,7 @@ Solemnity
 ![Solitary Camel](http://media.wizards.com/2017/hou/en_gRme6rj7L0.png)  
 Solitary Camel
 
-![Steadfast Sentinel](http://media.wizards.com/2017/hou/en_0nhPN8uzVc.png)  
+![Steadfast Sentinel](https://i.ormos.uk/d7/e5/d7e5b14f6f7aa1c581fd61f3f48c86ffefed1a92f8f9140823a1ce175497b1b6.png)\
 Steadfast Sentinel
 
 ![Steward of Solidarity](http://media.wizards.com/2017/hou/en_eK7nRwVEnO.png)  
@@ -274,7 +274,7 @@ Grisly Survivor
 ![Hour of Glory](http://media.wizards.com/2017/hou/en_9LbKfiUIeo.png)  
 Hour of Glory
 
-![Khenra Eternal](http://media.wizards.com/2017/hou/en_oG3JO3ErST.png)  
+![Khenra Eternal](https://i.ormos.uk/2c/ae/2caebdfbfa030f378556a702c96a8fb3d0d8e554d5632dc2cb9b16538b265b3f.png)\
 Khenra Eternal
 
 ![Lethal Sting](http://media.wizards.com/2017/hou/en_86PtEp1T4V.png)  
@@ -375,7 +375,7 @@ Hour of Devastation
 ![Imminent Doom](http://media.wizards.com/2017/hou/en_hUvR1TPnnt.png)  
 Imminent Doom
 
-![Inferno Jet](http://media.wizards.com/2017/hou/en_4VGmon365b.png)  
+![Inferno Jet](https://i.ormos.uk/e3/a7/e3a7e139ccbd739a783446d019c26ef271e387d2d10a6a92952f276f28dccec9.png)\
 Inferno Jet
 
 ![Khenra Scrapper](http://media.wizards.com/2017/hou/en_KMdxqcdNI6.png)  
@@ -452,7 +452,7 @@ Majestic Myriarch
 ![Nissa’s Defeat](http://media.wizards.com/2017/hou/en_wmTjOimAMS.png)  
 Nissa’s Defeat
 
-![Oasis Ritualist](http://media.wizards.com/2017/hou/en_OqudZpvqrM.png)  
+![Oasis Ritualist](https://i.ormos.uk/26/df/26dfeb4b3b43203c6131f1e40960197139099f272c29981a5aba09abf4645e20.png)\
 Oasis Ritualist
 
 ![Overcome](http://media.wizards.com/2017/hou/en_YLxIgCYIZc.png)  
@@ -547,7 +547,7 @@ Leave // Chance
 ![Reason // Believe](http://media.wizards.com/2017/hou/en_HZT93fdrn3.png)  
 Reason // Believe
 
-![Grind // Dust](http://media.wizards.com/2017/hou/en_NSWhEB66tt.png)  
+![Grind // Dust](https://i.ormos.uk/c2/35/c235b32f0084cc8a47f8e0c872df456d8fce7d373232e2c1be4cc0fb180574a0.png)\
 Grind // Dust
 
 ![Refuse // Cooperate](http://media.wizards.com/2017/hou/en_mTjBgXxd6l.png)  

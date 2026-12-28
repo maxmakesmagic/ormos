@@ -56,7 +56,7 @@ Brad Nelson is currently ranked 23rd in the Top 25 Pro Rankings. The 2010 player
 
 I sat down with Nelson to talk about his fall and rise since his incredible 2010 Player of the Year run.
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0324.JPG)
+![](https://i.ormos.uk/93/e5/93e58cd5b42e9db9b49417d6e207ff12d2318748720f76cc023ad265122c4087.jpg)
 
 *Brad Nelson*
 

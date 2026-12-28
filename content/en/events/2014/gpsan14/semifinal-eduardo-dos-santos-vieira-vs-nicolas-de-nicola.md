@@ -76,7 +76,7 @@ De Nicola made the early running with a [Fleecemane Lion](https://web.archive.or
 
 # Game 3
 
-![](http://media.wizards.com/2014/events/gpsan14/Eduardo-dos-Santos-Vieira.jpg)
+![](https://i.ormos.uk/08/da/08da28b7fcf6fac686400a1af2af607f2b8ab0d3f2dd5a39abb47ff7d3044d15.jpg)
 
 *Eduardo dos Santos Vieira*
 

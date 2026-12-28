@@ -130,7 +130,7 @@ The first week of what expansion's design was done in my father's house in Lake 
 
  
 
-![Logo for Invasion](https://media.wizards.com/2024/images/daily/039_INV_SymbolProduct.png)
+![Logo for Invasion](https://i.ormos.uk/0e/25/0e2513d29da9cf510039c9b7bb3e23182fb2744339687d586adea371d4603a3e.png)
 
 *Invasion*. Bill Rose, Mike Elliott, and I traveled to my father's house to get away for the first week of *Invasion* design. We worked out most of the basic structure for the set during that week. Interestingly, the first week of *Tempest* design was done at Richard Garfield's parents' house in Portland. Two examples of parental support in *Magic* design.
 

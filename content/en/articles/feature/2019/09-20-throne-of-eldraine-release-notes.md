@@ -2711,7 +2711,7 @@ Wishclaw Talisman enters the battlefield with three wish counters on it.
 
 * * *
 
-![Wishful Merfolk](https://media.wizards.com/2019/eld/en_PBwgNAtHNf.png)
+![Wishful Merfolk](https://i.ormos.uk/48/1b/481bd84c3531171c5d157e43cc16d135106fd5182a185f8d410b37fa93e66d6d.png)
 
 Wishful Merfolk  
 1U  

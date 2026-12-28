@@ -53,7 +53,7 @@ archive_source:
   sha256: 72e64f946615ba99d8ed056e89353a00d2ac9dbc24109f0e974f3c78047e61f3
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/qf4_asahara2.jpg)
+![](https://i.ormos.uk/5a/6a/5a6ad6de27b09e571bc2ca711e78e8ee99b8a4015345787f380c8ff0cfdcf711.jpg)
 
 Finland’s Antti Malin isn’t one of the best-known pros, but his resume is solid. He appeared in the Top 8 at Pro Tour–London a couple years ago and has posted a few strong non-Sunday showings. After a dismal 2007, he was in danger of losing his Pro Club invitation coming into that year’s World Championships. In the last round he played Steve Sadin, and the two were going to draw on time. Sadin graciously conceded the match, giving Malin enough pro points to keep his Pro Club level. Fast forward a year and Malin is playing for Sunday glory.
 
@@ -79,7 +79,7 @@ The two players went to their sideboards. Asahara took out one copy of [Broken A
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/qf4_malin2.jpg)
+![](https://i.ormos.uk/90/fd/90fd08431ca6a711aff72c8ab3d9f3a650cf0ab1a8482947644fd52830be64a1.jpg)
 
 Asahara brought his Secluded Gleninto play untapped with the help of [Mistbind Clique](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) and [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)d Malin. He stripped away one of two [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)s, leaving behind [Cryptic Command](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), two [Sunken Ruins](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunken+Ruins), and a [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). Malin untapped and ripped [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) off the top to return the favor. He saw Asahara had two [Cryptic Command](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), [Jace Beleren](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), [Mistbind Clique](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique), and two lands. Naturally, he took Jace.
 
@@ -105,7 +105,7 @@ Asahara swapped out one [Peppersmoke](https://web.archive.org/web/20081214000000
 
 **Game 3**
 
-![](http://media.wizards.com/2015/events/wc08/qf4_asahara_malin.jpg)
+![](https://i.ormos.uk/f1/ae/f1ae77969dd1b8c3f992287e4ea5d8462ba3f0ebf9ecd0b9139fc58f494f17c5.jpg)
 
 It might have been acting, but Malin indulged himself with a sigh and a frown before keeping his opening hand. He did have a turn-two [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), but Ashara had [Broken Ambitions](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Ambitions).They clashed, and Asahara sent Faerie Conclaveto the bottom of his deck. Malin looked at Jace, but sent him away as well, signaling a need for land.
 
@@ -123,7 +123,7 @@ Asahara made another correction for Game 4, trading out [Peppersmoke](https://we
 
 They shuffled up and began again. Malin led with [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). He stole [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) from Asahara and left behind two [Scion of Oona](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona), [Cryptic Command](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite), and [Swamp](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). He followed up with [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). Asahara’s hand dictated beatdown, and so he played an end-of-turn [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) and powered it up with [Scion of Oona](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona). Malin, stuck on two lands, cut down the Scion with [Agony Warp](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp). Asahara played another and swung. Malin fell to 12 after getting his next Faerie Rogue token.
 
-![](http://media.wizards.com/2015/events/wc08/qf4_malin1.jpg)
+![](https://i.ormos.uk/40/9f/409f9774dc1e1f80f892644dc5e06c229751b29ca3f639882687568daa8dcad0.jpg)
 
 His deck decided to cooperate and gave him Sunken Ruins. This let him have Jace and another draw. Asahara played another [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and looked over his options. He was still a blue mana shy of [Cryptic Command](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). He turned on his [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and attacked with it and his Sprite, sending both at Jace. Malin made no blocks and put the planeswalker into his bin. His top card was not a land, and he sat behind his three tokens.
 
@@ -135,7 +135,7 @@ He didn’t expect Malin to drop his hand so triumphantly: Three [Sower of Temp
 
 It wasn’t. Asahara’s Clique stood in front of a token, and they stacked damage. Malin showed a Clique of his own. Now his board advantage was overwhelming. Asahara drew [Broken Ambitions](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Ambitions) and managed to stop the second Sower, but Malin had more than enough creatures to swing for lethal past Asahara’s blockers. Asahara checked the math five times before extending the hand in congratulations.  
   
-![](http://media.wizards.com/2015/events/wc08/qf4_shake.jpg)
+![](https://i.ormos.uk/71/99/7199e650c953a6c059660883d79df0e5750986a62e2ddafce412aa868868352a.jpg)
 
 Antti Malin defeats Akira Asahara 3–1 and advances to the Semifinals!
 

@@ -86,7 +86,7 @@ As I said in my last [article](/en/articles/magiconline/2015/09-28-september-201
 
 In these events, the [Power Nine](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&rarity=+%5BB%5D&set=+%5B%22Vintage%20Masters%22%5D) cards from *Vintage Masters* will be distributed among the Top 8 competitors in the event, along with other prizes!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 Here are the complete event details:
 

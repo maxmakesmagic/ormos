@@ -81,7 +81,7 @@ This time, Dezani led the charge with a pair of [Oreskos Sun Guide](https://web.
 
 Game 3
 
-![](http://media.wizards.com/2014/events/gpmil14/sf1_dezani.jpg)
+![](https://i.ormos.uk/f2/4a/f24ae387f9dbbfedb7883318d2f3d5e58602bcd9a30093f042a7352b66a65ba8.jpg)
 
 The all-deciding third duel mirrored the first game, with Carvalho again putting up early pressure with [Deathbellow Raider](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider), [Akroan Skyguard](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard), and [Fanatic of Mogis](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis). By turn four, he already had Dezani down to 13.
 

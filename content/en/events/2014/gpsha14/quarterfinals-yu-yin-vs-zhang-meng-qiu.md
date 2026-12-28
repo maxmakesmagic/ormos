@@ -62,7 +62,7 @@ Yu could only manage [Disowned Ancestor](https://web.archive.org/web/20141005000
 
 Zhang tried to find a solution with a second [Bitter Revelation](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation), and it seemed like he was in trouble. [Deprive](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive)d of any blue mana, it seemed like he was unable to deploy some of the powerful spells in his hand. He found [Murderous Cut](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) to deal with the rhino, but [Ivorytusk Fortress](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivorytusk+Fortress) was too much for Zhang to handle and he bowed down to the mighty elephant. 
 
-![](http://media.wizards.com/2014/events/gpsha14/QF-Yu-Yin.jpg)
+![](https://i.ormos.uk/19/41/194109adf544c1d9187813c5a8284f406f703bc7771c3a64b37baa1e9d2e6b73.jpg)
 
  *Yu Yin wields the power of [Abzan Ascendancy](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy) and [Ivorytusk Fortress](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivorytusk+Fortress).* 
 

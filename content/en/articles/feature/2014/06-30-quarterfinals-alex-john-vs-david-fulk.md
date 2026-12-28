@@ -95,7 +95,7 @@ Fulk's flourish of white cards from the first game meant he knew where those pla
 
 The second game was a slow start for Fulk: His first creature joined the battlefield on turn five: A humble [Harvestguard Alseids](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harvestguard+Alseids). [Chorus of the Tides](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides) and [Oakheart Dryads](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oakheart+Dryads) went unanswered for several turns on John's side, though again Fulk used Banishing light to fend off [Bident of Thassa](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). [Gold-Forged Sentinel](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold-Forged+Sentinel) finally put an aerial blocker up for Fulk, but at just 7 life the advantage was keenly in John's favor. Mortal's Resolve helped overpower the flying blocker, and Fulk's song was being sung. 
 
-![](http://media.wizards.com/2014/events/gpdc14/q_john.jpg)
+![](https://i.ormos.uk/a0/52/a05213bb6919fa33bdde779742bab40db9107c5c0101861f94915d2d9a3667ad.jpg)
 
 *Alex John's air force proved superior in every game.* 
 

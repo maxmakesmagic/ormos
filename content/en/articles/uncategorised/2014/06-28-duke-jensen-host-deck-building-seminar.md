@@ -70,7 +70,7 @@ Reid and Jensen covered a vast array of topics, from the details of how Sealed D
 
 "I came because I recognized their names and this was reasonably helpful even for someone who knows a little about limited," said Jamie Ellis, a Richmond, VA native who is playing in his third Grand Prix this weekend. "Some of the info was basic but it was really good to hear their insights. And it's great that they're taking the time to do this. I give that a 10 out of 10. In fact, I really just want to ask for autographs right now."
 
-![](http://media.wizards.com/2014/events/gpdc14/dukeJensen_Sealed.jpg)
+![](https://i.ormos.uk/4c/ca/4ccaaa24f4a3631eb98c1868c2ed1c8ed402e529f81620b397d9356568ad8c3e.jpg)
 
  
 

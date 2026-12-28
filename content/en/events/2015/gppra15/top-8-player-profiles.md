@@ -56,7 +56,7 @@ After 15 rounds of Standard, with a total of 1,456 others eliminated, only eight
 
 ### Oliver Polak-Rottman
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_polak-rottmann2.jpg)
+![](https://i.ormos.uk/c5/f5/c5f5178e06818f126eb16eca974714bf1344cc4b9a100d3563481fae93fa18e2.jpg)
 
 **Age:** 27 
 
@@ -84,7 +84,7 @@ I would add a [Glare of Heresy](https://web.archive.org/web/20150830000000/http:
 
 ### Davor Detecnik
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_detecnik2.jpg)
+![](https://i.ormos.uk/4a/ce/4aceff1e5fdda49e4d8fe2ca30d60ff535a9b8701277f298a8939dac456758f7.jpg)
 
 **Age:** 26 
 
@@ -112,7 +112,7 @@ More [Wingmate Roc](https://web.archive.org/web/20150830000000/http://gatherer.w
 
 ### Alex Hottman
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_hottmann2.jpg)
+![](https://i.ormos.uk/0e/b5/0eb5bbc3eeabeade32354ef391b06c1920f6d1800cd4eb060df1a342886af2d3.jpg)
 
 **Age:** 25 
 
@@ -140,7 +140,7 @@ Some sideboard changes. Main deck was good, could also probably play two to thre
 
 ### Mattia Rizzi
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_rizzi2.jpg)
+![](https://i.ormos.uk/3d/59/3d59704cc666e01bb53d6805a1a50d655b21fb2fe78865869cb6011c60a60532.jpg)
 
 **Age:** 22 
 
@@ -168,7 +168,7 @@ In the sideboard, I would remove one [Self-Inflicted Wound](https://web.archive.
 
 ### Eliott Boussaud
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_boussaud2.jpg)
+![](https://i.ormos.uk/ef/ab/efab64d669cd231da946e419252542651971bd16da4998cd85c3d15ebaa5129d.jpg)
 
 **Age:** 26 
 
@@ -196,7 +196,7 @@ Right now more [Bile Blight](https://web.archive.org/web/20150830000000/http://g
 
 ### Hannes Kerem
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_kerem2.jpg)
+![](https://i.ormos.uk/1e/5a/1e5aa39351e5ae1ee3140379b1833087df9f0673346edf2d42e81cdf92b3b64d.jpg)
 
 **Age:** 27 
 
@@ -224,7 +224,7 @@ Maybe [Dromoka's Command](https://web.archive.org/web/20150830000000/http://gath
 
 ### Steve Hatto
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_hatto2.jpg)
+![](https://i.ormos.uk/42/75/427549f7bbb544eff1cf794879a6475c5b919fe78cd5ccb4ba104a660e393319.jpg)
 
 **Age:** 32 
 
@@ -252,7 +252,7 @@ Jeskai can easily adapt to whatever you expect next weekend.
 
 ### Peter Vieren
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_t8_vieren2.jpg)
+![](https://i.ormos.uk/b1/9f/b19f1be7ff943c33f63e76eb4844ce87240aea182570858f0ee5fb6610e449ee.jpg)
 
 **Age:** 29 
 

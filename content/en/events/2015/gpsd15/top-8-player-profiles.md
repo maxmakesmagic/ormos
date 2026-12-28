@@ -58,7 +58,7 @@ Learn more about Grand Prix San Diego's Top 8 competitors by taking a look throu
 
 ### 
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Loren-Eakins.jpg)Loren Eakins
+### ![](https://i.ormos.uk/38/f5/38f598e16d956f0228954e2d512db5b537a21be386f9d8c68aac561d77d10aa4.jpg)Loren Eakins
 
 **Age:** 25
 
@@ -82,7 +82,7 @@ Green-White Megamorph. I felt it was the most well-positioned deck in the format
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Corey-Burkhart.jpg)Corey Burkhart
+### ![](https://i.ormos.uk/6c/91/6c91afd2a123ecb591f33a20f26b878ee380d2a0f861883a626e0cbf85966ca4.jpg)Corey Burkhart
 
 **Age:** 23
 
@@ -106,7 +106,7 @@ Abzan Aggro. The deck applies heavy pressure to the linear decks while having ga
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Daniel-Ward.jpg)Dan Ward
+### ![](https://i.ormos.uk/d5/16/d51675d574d19506b14989f7cfee49309a94985f462eef27f7b1c7ac7be91789.jpg)Dan Ward
 
 **Age:** 30
 
@@ -131,7 +131,7 @@ Strombreath Dragon! It's hard to kill and it kills quick. A lot of removal playe
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Soohwang-Yeem.jpg)Paul (Soohwang) Yeem
+### ![](https://i.ormos.uk/1b/2f/1b2ff24d8d2a4ed7ef2784bb7328444f08fcba67617c43eb804b0d2b313d9e68.jpg)Paul (Soohwang) Yeem
 
 **Age:** 24
 
@@ -157,7 +157,7 @@ Draognlord Ojutai. It finds [Dig Through Time](https://web.archive.org/web/20150
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Ben-Weitz.jpg)Ben Weitz
+### ![](https://i.ormos.uk/31/c7/31c78dcf53d202cb80a88202812e7a965437cfb5c7885913fa9532b8f7a317f5.jpg)Ben Weitz
 
 **Age:** 25
 
@@ -187,7 +187,7 @@ Jeskai Midrange because Blue-Red [Ensoul Artifact](https://web.archive.org/web/2
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Michael-Majors.jpg)Michael Majors
+### ![](https://i.ormos.uk/f0/b9/f0b9811959f674fa0dddf3bc634edbcb501148eb2890a2674ac269a4923b5b14.jpg)Michael Majors
 
 **Age:** 24
 
@@ -213,7 +213,7 @@ Sphinx's Tutelage—can't actually win without it.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Arthur-Villela.jpg)Artur Villela
+### ![](https://i.ormos.uk/b5/d0/b5d04377e11a027df0ff5185371d8590855880196d8fe8d2867ce6a893be03d7.jpg)Artur Villela
 
 **Age:** 33
 
@@ -239,7 +239,7 @@ Abzan Constellation, Jonathan “Jonais” Lobo told me to, and I trust him blin
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpsd15/T8---Paul-Rietzl.jpg)Paul Rietzl
+### ![](https://i.ormos.uk/b4/a3/b4a391054cfc382afa9dc67d49acbd4bc81933ecf4feab9ae8a6a187913a2979.jpg)Paul Rietzl
 
 **Age:** 30
 

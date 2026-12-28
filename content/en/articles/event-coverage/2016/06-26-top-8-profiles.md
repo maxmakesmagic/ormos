@@ -66,7 +66,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_petre.jpg)Name:** Evan Petre  
+**![](https://i.ormos.uk/b3/da/b3da5c62bbdf80c5bc704d52cf4b9860eb45d6c5afb248404d5fdb5474e655c5.jpg)Name:** Evan Petre
   
 **Age:** 24  
   
@@ -88,7 +88,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_maynard.jpg)Name:** Pascal Maynard  
+**![](https://i.ormos.uk/a0/12/a0123d28824e84c5619a6e47ac7e9171807874c94f189b25270370e4c8dbd63b.jpg)Name:** Pascal Maynard
   
 **Age:** 23  
   
@@ -113,7 +113,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_rubin.jpg)Name:** Steve Rubin  
+**![](https://i.ormos.uk/c7/13/c713d936cf7c4c00f1e1a93374c1a8bc6cba38d0bd9ccda4227ea63b829d6a1b.jpg)Name:** Steve Rubin
   
 **Age:** 24  
   
@@ -136,7 +136,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_cruse.jpg)Name:** William Cruse  
+**![](https://i.ormos.uk/5f/61/5f613ffed3edcbf3f2ec12df93a9a4495df76bde6b4695e525d7a124f20bdb70.jpg)Name:** William Cruse
   
  Age: 32  
   
@@ -161,7 +161,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_ragsdale.jpg)Name:** Adam Ragsdale  
+**![](https://i.ormos.uk/06/1e/061e9d9c9727828514820384eee7d84c69a2c54abd26400e4aeb11d3036fcea1.jpg)Name:** Adam Ragsdale
   
 **Age:** 28  
   
@@ -186,7 +186,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_flickinger.jpg)Name:** Eric Flickinger  
+**![](https://i.ormos.uk/5b/7f/5b7f5af778f56e6284758cee83d297755312f43d32c064ff9a2b348520742efa.jpg)Name:** Eric Flickinger
   
 **Age:** 20  
   
@@ -210,7 +210,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_tumavitch.jpg)Name:** Matt Tumavitch  
+**![](https://i.ormos.uk/02/fe/02fe37f033b4b7f80094ad7554d677715150745b2e1e90c3221f387993b8307c.jpg)Name:** Matt Tumavitch
   
 **Age:** 22  
   
@@ -233,7 +233,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppit16/t8_telarov.jpg)Name:** Aleksa Telerov  
+**![](https://i.ormos.uk/cb/6b/cb6bbba91f71eb02ef4f1dfdf1a470e5ab6249d66ec3764d0769372f7319287c.jpg)Name:** Aleksa Telerov
   
 **Age:** 26  
   

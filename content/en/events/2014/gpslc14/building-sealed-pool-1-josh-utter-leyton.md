@@ -61,7 +61,7 @@ render_recovery:
 ---
 2013 Player of the Year and current 9th-ranked Josh Utter-Leyton is a mainstay of the Pro Tour. With plenty of top, high-level finishes across the years including a whopping five Pro Tour Top 8s, Utter-Leyton is a player that understands the game on a fundamental level.
 
-![](http://media.wizards.com/2014/events/gpslc14/utter-leyton_d1.jpg)
+![](https://i.ormos.uk/62/78/62785817af8fe3cad616e353f7487ed4eba6e9a066a76259509b40af8e1d962c.jpg)
 
 *Standing at ninth in the Top 25 rankings, Josh Utter-Leyton's resume puts him on the short list as one of the game's greatest players.* 
 

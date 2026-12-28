@@ -74,7 +74,7 @@ Then Friedman played [Soul of Innistrad](https://web.archive.org/web/20140802000
   
  Both players had defensive armies that kept life totals from dropping, but Friedman was drawing cards from both his library and his graveyard.  After a few turns, his turns were generally going something like: attack with [Child of Night](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night), Necromancer's Apprentice, and [Living Totem](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Totem).  Lose both in combat, gaining two life in the process, then fetch them back from the graveyard with [Soul of Innistrad](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad) and replay them, building up his blockers with [Living Totem](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Totem) and hunting for more goodies with the Apprentice.  For Dezani's part, he was managing to build up his board, but mostly he was watching Friedman build out a pile of creatures.
 
-![](http://media.wizards.com/2014/events/ptm15/r9_friedman.jpg)
+![](https://i.ormos.uk/a3/34/a3341f2e248ed7a5f7be6775fc00be218eca5035f91b621bb6fa9fe5e4d1bb37.jpg)
 
 *Ben Friedman is well-outfitted for a day under the bright lights of the feature match area.*
 

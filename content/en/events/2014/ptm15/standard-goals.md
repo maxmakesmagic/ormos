@@ -58,7 +58,7 @@ I started by asking, "Which decks were the most important to test against?"
 
 Christian Calcano took aim at White-Black Midrange, Black Devotion variants, Blue Devotion, and Jund Monsters. His most important goal coming into the event was to beat Blue Devotion. He stated quite plainly that he refused to play a deck that didn't have a strong match-up against the Blue Devotion deck. 
 
-![](http://media.wizards.com/2014/events/ptm15/calcano_standard.jpg)
+![](https://i.ormos.uk/cc/15/cc1518bce7bcc972c0b8db66894e5d590f4f3ad9a9a778a7d126a94987abe958.jpg)
 
 *Christian Calcano had his testing sights set on taking down Blue Devotion.* 
 

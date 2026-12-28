@@ -79,7 +79,7 @@ Watanabe's early [Brain Maggot](https://web.archive.org/web/20140630000000/https
 
 The second game started fast for the Japanese star: [Nyxborn Eidolon](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Eidolon) bestowed with [Spiteful Returned](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Returned), letting Watanabe take 5 life point chunks out of League's total. [Shipwreck Singer](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) joined the fray, and League quickly fell to just 2 life with only [Voyaging Satyr](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and a hand – not battlefield – full of creatures to work with. [Brain Maggot](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) revealed that horde to Watanabe, including Disciple of Nylea. While Watanabe left the life gain in League's hand, after it was cast on League's turn Watanabe revealed the [Cast into Darkness](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+into+Darkness) waiting to keep the path clear.
 
-![](http://media.wizards.com/2014/events/gpdc14/q_watanabe.jpg)
+![](https://i.ormos.uk/63/5f/635fd058661269aade49de353d59746df8582137bba5e733bbbed3497e4f2ca6.jpg)
 
 *Yuuya Watanabe came out with an aggressive start, overwhelming Charles League quickly.*
 

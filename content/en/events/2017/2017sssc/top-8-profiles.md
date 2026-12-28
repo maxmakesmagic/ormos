@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Learn more about the 2017 Super Sunday Series' Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_nagai.jpg)**
+**![](https://i.ormos.uk/f3/11/f3113742d2f80963414446debec1cf4741c776486d8642ec96423d5e9b057061.jpg)**
 
   
  **Name:** Mamoru Nagoi
@@ -77,7 +77,7 @@ I haven't seen any cards, so I don't know!
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_saito.jpg)  
+**![](https://i.ormos.uk/54/30/5430a4b65e0f4b9256d82cf82087e40b429ff7930c6dd452e00443d6b501d76f.jpg)\
  Name:** Shin'ya Saito
 
 **Hometown:** Nagoya
@@ -98,7 +98,7 @@ Felidar Guardian
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_bonde.jpg)  
+**![](https://i.ormos.uk/c2/c6/c2c60ccdb756695a1ad3db6847fa9cfd699c69649367094f09184d55d63cf469.jpg)\
  Name:** Michael Bonde
 
 **Hometown:** Aarhos, Denmark
@@ -119,7 +119,7 @@ Heart of Kiran looks insane and it's a mythic, but mostly I'm just looking forwa
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_breitman.jpg)  
+**![](https://i.ormos.uk/9b/19/9b19df440045fb4b00dc09c49a2dfa4970e8b0bf71c29cd36dab914db6dafdda.jpg)\
  Name:** Alex Breitman
 
 **Hometown:** Elmont, Long Island
@@ -140,7 +140,7 @@ Yaheeni's Expertise, because [Ancestral Vision](https://web.archive.org/web/2017
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_ruggiu.jpg)  
+**![](https://i.ormos.uk/85/c5/85c59311d77f749cfb0c8a759f1541ae98adfb6d102ea3260a218a2af18f8264.jpg)\
  Name:** Gianmaria Ruggiu
 
 **Hometown:** Italy
@@ -161,7 +161,7 @@ I haven't seen a single card yet. I'm really looking forward to playing with tho
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_chung.jpg)  
+**![](https://i.ormos.uk/d1/27/d1278606a1164cf22faad79a755c0d571fdad882f16bbc9802315b3e4bf145a8.jpg)\
  Name:** Jason Chung
 
 **Hometown:** Auckland, New Zealand
@@ -174,7 +174,7 @@ I haven't seen a single card yet. I'm really looking forward to playing with tho
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_mcgovern.jpg)  
+**![](https://i.ormos.uk/9d/a4/9da43f7737a90da10e6672973c5077df305d1bb5807e5b2b949a74467b0513ad.jpg)\
  Name:** Mark McGovern
 
 **Hometown:** Dublin, Ireland
@@ -195,7 +195,7 @@ I haven't looked at the previews yet so…something with a super sweet enter-the
 
 * * *
 
-**![](http://media.wizards.com/2017/events/2017sssc/t8_barich.jpg)  
+**![](https://i.ormos.uk/f3/65/f36582c6a481b4d4c477e9ebf10a13d549705339f57f93d2c40c10c2c471bff9.jpg)\
  Name:** Aaron Barich
 
 **Hometown:** Gulfport, Mississippi

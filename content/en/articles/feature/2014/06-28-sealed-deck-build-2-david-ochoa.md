@@ -70,7 +70,7 @@ render_recovery:
 ---
 One of the players in the hunt for Pro Points this weekend is David Ochoa. With Pro Tour *Return to Ravnica* Top 8 and attendance at the last two World Championship events as the highlights of his Pro Tour career, Ochoa is looking to ensure qualification and benefits for all of next year's Pro Tours by battling Sealed in D.C. 
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_ochoa.jpg)
+![](https://i.ormos.uk/08/40/084043fbb4fa9e293a2267904d9fa69b6b5342ccdc7cd4dd67b17fbf987d99a3.jpg)
 
 *David Ochoa was on a mission to find Pro Points. Sorin would approve of such domination.* 
 

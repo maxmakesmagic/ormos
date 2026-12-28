@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### Ray Cornely![](http://media.wizards.com/2016/events/gpcol16/t8_ray2.jpg)
+### Ray Cornely![](https://i.ormos.uk/d6/7a/d67a5c5ebf727bfba4dcfa05770a67bdfff5f6c48be23c81e6b163a9ae67e2c8.jpg)
 
 **Hometown:**
 
@@ -73,7 +73,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_noah.jpg)Noah Walker
+### ![](https://i.ormos.uk/1e/6c/1e6ccf95298faa6f8768635883b71f5837b9c6d5b04ecdbf0226596fafb8e7b4.jpg)Noah Walker
 
 **Hometown**: Amherst, MA
 
@@ -107,7 +107,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_jarvis.jpg)Jarvis Yu
+### ![](https://i.ormos.uk/80/f2/80f2c0c376f549b64a4705ee470ff5f1a6cab5180add270613eec2c3a63940bb.jpg)Jarvis Yu
 
 **Hometown:** Rockville, MD
 
@@ -124,7 +124,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpcol16/t8_walton.jpg)**Christopher Walton
+### **![](https://i.ormos.uk/59/f7/59f7400e087bacb344998e433197c814a9a521f9b0d53b05bf0c58dcb451b9a4.jpg)**Christopher Walton
 
 **Hometown:** Sort of Detroit (Milford, MI)
 
@@ -158,7 +158,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_joe.jpg)Joe Lossett
+### ![](https://i.ormos.uk/dc/44/dc44b5ac1f466b634dd1f871ffbb56a87a4804751dd4b5ed63004c0e77fa2c35.jpg)Joe Lossett
 
 **Hometown:** Newport Beach, CA
 
@@ -175,7 +175,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_wilson.jpg)Wilson Hunter
+### ![](https://i.ormos.uk/41/9a/419a34a9ffd8d009966bb91d0b7da039774af74dfcbd04d1cb5a793eeb45fe71.jpg)Wilson Hunter
 
 **Hometown:** Johnson City, TN
 

@@ -96,7 +96,7 @@ Finally, [Obzedat, Ghost Council](https://web.archive.org/web/20140802000000/htt
 
 [Foundry Street Denizen](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) and Satyr Firedrinker were early aggressors, as Finkel fended off [Goblin Rabblemaster](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) with [Pharika's Cure](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure). Without an early creature, like [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), Finkel was forced to use the removal in his hand to stay alive. 
 
-![](http://media.wizards.com/2014/events/ptm15/r7_detora.jpg)
+![](https://i.ormos.uk/b0/74/b07455d04d16bf5ca2905465a6ce1204858324700d6c183a426a05997bbf7682.jpg)
 
 *DeTora's deck does not let up on the pressure.* 
 

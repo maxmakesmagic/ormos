@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Magic 2015* is a Core Set, meaning that the cards aren't as complicated as Expert Sets such as *Theros*, *Born of the Gods* or Journey Into Nyx. Nonetheless, new players may struggle with certain interactions and I'm here with Level 5 Judge Riccardo Tessitori to discuss some of the interesting things you can (or can't) do with cards from the latest Core Set to hit the shelves!
 
-![](http://media.wizards.com/2014/events/gptai14/01_R7_Riccardo_Rules.jpg)
+![](https://i.ormos.uk/d1/2a/d12ab8492fbfd900257e07355b338df14462846c5840a84f63c4f8534a5d090a.jpg)
 
 *Level 5 judge Riccardo Tessitori talks Chapman Sim through some of the more interesting* Magic 2015 *rules interactions.* 
 

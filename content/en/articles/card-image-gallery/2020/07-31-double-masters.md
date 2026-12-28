@@ -685,7 +685,7 @@ Woodland Champion
 ![Arixmethes, Slumbering Isle](https://media.wizards.com/2020/2xm/en_5ZTKtmTkPF.png)  
 Arixmethes, Slumbering Isle
 
-![Atraxa, Praetors' Voice](https://media.wizards.com/2020/2xm/en_qkDjMcFrlR.png)  
+![Atraxa, Praetors' Voice](https://i.ormos.uk/b4/00/b400e9054025ad234dbd7ada3a53ce2628a42447a98a692e33f970cebfe81aeb.png)\
 Atraxa, Praetors' Voice
 
 ![Baleful Strix](https://media.wizards.com/2020/2xm/en_NRhWXwkhQt.png)  
@@ -932,7 +932,7 @@ Lux Cannon
 ![Magnifying Glass](https://media.wizards.com/2020/2xm/en_9dgsEh3QMa.png)  
 Magnifying Glass
 
-![Mana Crypt](https://media.wizards.com/2020/2xm/en_hc7PStjmpI.png)  
+![Mana Crypt](https://i.ormos.uk/ec/08/ec08c0bde94d6e7b7145cdb63f6f9942aeca5a180be91fd69534960571785c3f.png)\
 Mana Crypt
 
 ![Masterwork of Ingenuity](https://media.wizards.com/2020/2xm/en_VmNlkvUYiB.png)  

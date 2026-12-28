@@ -56,7 +56,7 @@ Behind the seven unique archetypes in the Top 8 of Grand Prix Hartford are the p
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_mcvety.jpg)
+![](https://i.ormos.uk/1b/04/1b041c071d7a5ba08f081dd49c341c9d95e62205dac20dcd495f1754fc1eb7a0.jpg)
 
 ****Name:**** Max Mcvety
 
@@ -88,7 +88,7 @@ It locks me for Silver Pro Players Club status, and shows that Oliver Tomajko an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_mapson.jpg)
+![](https://i.ormos.uk/e6/0a/e60a7053889b91bce2addb8464e181d6c48b56177e8358b6e5e7f31be9ce1a69.jpg)
 
 **Name:** Michael Mapson
 
@@ -120,7 +120,7 @@ I’ve finally cashed a Grand Prix that I wasn’t judging.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_friedman.jpg)
+![](https://i.ormos.uk/cf/ef/cfefb921cf62ed0316d8f954a51e6817b486f07221eba2bf24ca89325cd9d0cb.jpg)
 
 **Name:** Gene Friedman
 
@@ -152,7 +152,7 @@ Every. I’m going to the Pro Tour for the first time regardless of how I do in 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_grahn.jpg)
+![](https://i.ormos.uk/2e/6d/2e6dcdbf4f3c7eda5381a820ae719a76ce4f50731be8d90da3b9e66e082a050a.jpg)
 
 **Name:** Matt Grahn
 
@@ -174,7 +174,7 @@ Every. I’m going to the Pro Tour for the first time regardless of how I do in 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_skarren.jpg)
+![](https://i.ormos.uk/1b/ba/1bba2fbc4babb7e6a9c1475a13dad9eab67c6b5c11dc322c8bd25d485404face.jpg)
 
 **Name:** Frank Skarren
 
@@ -196,7 +196,7 @@ Every. I’m going to the Pro Tour for the first time regardless of how I do in 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_sharp.jpg)
+![](https://i.ormos.uk/f7/25/f725c6464ff72dffac7e9fd76fee93e73cc8d3405923bbff89ddab0207acad5b.jpg)
 
 **Name:** John Sharp
 
@@ -218,7 +218,7 @@ Every. I’m going to the Pro Tour for the first time regardless of how I do in 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18-nass.jpg)
+![](https://i.ormos.uk/ca/63/ca635f9bc8e6240a9693d7eb9ed9d0d64946467693b02fa7a27491b429ea5a62.jpg)
 
 **Name:** Matt Nass
 
@@ -240,7 +240,7 @@ Every. I’m going to the Pro Tour for the first time regardless of how I do in 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_pastore.jpg)
+![](https://i.ormos.uk/e7/8c/e78cc53e4ee5a11c67744e46e0a9d51880777c9150abbb69dff8e997ab801a54.jpg)
 
 **Name:** Kellen Pastore
 

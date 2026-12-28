@@ -364,7 +364,7 @@ As a bonus, 1 in every 10 Set Boosters will have a foil-stamped art card with th
 
 ### *Wilds of Eldraine* Bundle
 
-![Wilds of Eldraine Bundle](https://media.wizards.com/2023/images/daily/Uj2ndhgS_Bundle_EN.png)
+![Wilds of Eldraine Bundle](https://i.ormos.uk/4f/d0/4fd0d8c711ed98be0da8e44615012b57ef86fdfd7da50f69201cd2e45ad11a49.png)
 
 *Wilds of Eldraine* Bundle
 
@@ -379,7 +379,7 @@ As a bonus, 1 in every 10 Set Boosters will have a foil-stamped art card with th
 
 ### *Wilds of Eldraine* Prerelease Pack
 
-![Wilds of Eldraine Prerelease Pack](https://media.wizards.com/2023/images/daily/Uj2ndhgS_Prerelease_EN.png)
+![Wilds of Eldraine Prerelease Pack](https://i.ormos.uk/c3/78/c3782e88ce91f2b49e9f0c2608ff4b1ded0e2344e59a8c038c6bba29b024181c.png)
 
 *Wilds of Eldraine* Prerelease Pack
 

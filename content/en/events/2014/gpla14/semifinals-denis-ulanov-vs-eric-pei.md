@@ -82,7 +82,7 @@ This time, Pei had something to say about it. [Searing Blood](https://web.archiv
 
 Pei's next play was a counterintuitive one: He cast a [Dragon Mantle](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) on Ulanov's [Frenzied Goblin](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin). It earned some chuckles, but Ulanov had to consider for a moment whether it should resolve. [Clear](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clear)ly Pei needed the extra card, so it was worth at least a second of thought. It did resolve and Pei tried to draw out of his land glut. 
 
-![](http://media.wizards.com/2014/events/gpla14/SF%20-%20Eric%20Pei.jpg)
+![](https://i.ormos.uk/80/0b/800b8b741e5ed19b886212208b4fbf79395f11baa1a4d4a48ea5325f11c9b716.jpg)
 
 *Eric Pei* 
 

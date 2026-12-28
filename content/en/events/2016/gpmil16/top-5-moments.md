@@ -92,7 +92,7 @@ Ari Lax, Eric Severson, Benjamin Weitz and Brandon Fischer all advanced to the e
 
 ### 2) Burkhart Breaks Through After Near-Miss
 
-![](http://media.wizards.com/2016/events/gpmil16/t8_burkhart2.jpg)
+![](https://i.ormos.uk/fd/a0/fda0561921a79e1dba6c5ce4e835b76a4ff8e717696bdeedf5677a4d3fdb9074.jpg)
 
 One of the worst feelings in *Magic* is finishing in ninth place and just out of the Top 8. For Corey Burkhart, fresh off the finals of Grand Prix Dallas last month, that feeling came just a week ago when he finished in ninth at Grand Prix Denver.
 

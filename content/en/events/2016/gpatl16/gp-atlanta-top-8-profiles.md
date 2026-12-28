@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/gpatl16/t8_romao.jpg)Name:** Carlos Romao
+**![](https://i.ormos.uk/ab/60/ab607fcbd53481cc8f8f4d41cb01c05c2ce0c34971e4e516eb0ec1d480093f1a.jpg)Name:** Carlos Romao
 
 **Age:** 34
 
@@ -88,7 +88,7 @@ Renegade Freighter. The train never stops.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_cooper.jpg)Name:** Geddes Cooper
+**![](https://i.ormos.uk/7d/e6/7de6d8b289b54491ff312a31a1e129501b28f62815e14a6636c38a0f1f045fd1.jpg)Name:** Geddes Cooper
 
 **Age:** 35
 
@@ -123,7 +123,7 @@ Common - Renegade Freighter
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_nguyen.jpg)Name:** Thien Nguyen
+**![](https://i.ormos.uk/a6/67/a667f658d22134b515645f38580068ce045f15445e27899795ce7b8255432997.jpg)Name:** Thien Nguyen
 
 **Age:** 25
 
@@ -162,7 +162,7 @@ Common - Appetite for the Unnatural
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_walker.jpg)Name:** Noah Walker
+**![](https://i.ormos.uk/b0/91/b091843bbaa5ea4a6338a60c52f9b7edaf3f5cdbd3d33ba4ec8332e7b2d1b4ee.jpg)Name:** Noah Walker
 
 **Age:** 20
 
@@ -193,7 +193,7 @@ Smuggler’s Copter for rare, Longtusk Cub for uncommon, Peema Outrider for comm
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_fennell.jpg)Name:** Chris Fennell
+**![](https://i.ormos.uk/22/04/22040099d481fa2773f3bf713f11104d16ad1398d9d46be546ceb8bd737b731a.jpg)Name:** Chris Fennell
 
 **Age:** 33
 
@@ -228,7 +228,7 @@ Verderous Gearhulk, Wispweaver Angel, Renegade Freighter
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_perez.jpg)Name:** Raymond Perez Jr.
+**![](https://i.ormos.uk/f8/6c/f86c44d583cf167ab016af8370839f2e3069c96ff0d4dd618a64954b2014f3ce.jpg)Name:** Raymond Perez Jr.
 
 **Age:** 26
 
@@ -265,7 +265,7 @@ Common - Inventor’s Goggles now. I like gaining free mana from my plays
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_frank.jpg)Name:** Matt Frank
+**![](https://i.ormos.uk/d9/11/d911956253fc6828ec05adafb594aaf998fb073567cd2e5d5d792129958b7e5c.jpg)Name:** Matt Frank
 
 **Age:** 38
 
@@ -300,7 +300,7 @@ Rare: Cultivator of Blades + Spontaneous Artist haste combo kill
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpatl16/t8_turner.jpg)Name:** Cash Turner
+**![](https://i.ormos.uk/ad/c4/adc49e546854594c91ee218b5263754d062256d3fd0d21dd9cd930295f078b0d.jpg)Name:** Cash Turner
 
 **Age:** 32
 

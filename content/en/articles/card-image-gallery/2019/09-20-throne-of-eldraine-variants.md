@@ -263,7 +263,7 @@ Beanstalk Giant
 ![Curious Pair](https://media.wizards.com/2019/eld/en_HvcV4BrZy8.png)  
 Curious Pair
 
-![Flaxen Intruder](https://media.wizards.com/2019/eld/en_oSL3ssptHT.png)  
+![Flaxen Intruder](https://i.ormos.uk/a1/ab/a1abcdf08a2a5d95fa0f1926cca116d2679310d58d88aef42b52c292c432f060.png)\
 Flaxen Intruder
 
 ![Garenbrig Carver](https://media.wizards.com/2019/eld/en_BQ1yLFIsYQ.png)  
@@ -310,7 +310,7 @@ Yorvo, Lord of Garenbrig
 ![Garruk, Cursed Huntsman](https://media.wizards.com/2019/eld/en_FqHA3ZW64F.png)  
 Garruk, Cursed Huntsman
 
-![Oko, Thief of Crowns](https://media.wizards.com/2019/eld/en_58yaJTkRNs.png)  
+![Oko, Thief of Crowns](https://i.ormos.uk/9a/44/9a44078f34f21213d5428aef0c8abb2aa61ad2cb4b5b473d755f676afc21ba46.png)\
 Oko, Thief of Crowns
 
 ![The Royal Scions](https://media.wizards.com/2019/eld/en_SEq4AMN4Fb.png)  

@@ -71,7 +71,7 @@ As a writer, I tend to be both plodding and deliberate. I can sit at my computer
 
 Not today. In honor of Chandra Week here on DailyMTG, I'm abandoning my normal writing process and embracing my impulsive side. No revisions. No overthinking things. It's fire logic time, and my ideas and emotions are about to flow freely onto the page. Here we go!
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Chandra-Ablaze.jpg)
+![](https://i.ormos.uk/d9/f4/d9f4aaaeb9ed31dfd17dfd4d5a574276b8aa5152127da7e1d56f78033221140e.jpg)
 
 [Chandra Ablaze](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze) | Art by [Steve Argyle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Argyle%22%5D)
 

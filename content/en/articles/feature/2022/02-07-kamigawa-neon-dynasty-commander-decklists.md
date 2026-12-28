@@ -88,7 +88,7 @@ render_recovery:
 ---
 On February 18, [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220207000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty) releases in stores worldwide, and with it, two new Commander decks that feature awesome reprints and powerful new cards.
 
-![NEO Commander decks](https://media.wizards.com/2022/images/daily/en_n238sdnwDT.png)
+![NEO Commander decks](https://i.ormos.uk/fd/af/fdafdc74a88a9eab58074600816533ef5dd6c31829ee0edd9dd86f14be096263.png)
 
 Check out all the new and returning cards in the [*Kamigawa: Neon Dynasty* Commander Card Image Gallery](/en/articles/card-image-gallery/2022/02-08-kamigawa-neon-dynasty-commander), extended-art versions of *Kamigawa: Neon Dynasty* Commander cards available in Collector Boosters in the [*Kamigawa: Neon Dynasty* Variant Card Image Gallery](/en/articles/card-image-gallery/2021/12-17-kamigawa-neon-dynasty-variants)—including cards not found in these decks [exclusive to *Kamigawa: Neon Dynasty* Set and Collector Boosters](/en/articles/feature/2022/01-27-collecting-kamigawa-neon-dynasty)!
 

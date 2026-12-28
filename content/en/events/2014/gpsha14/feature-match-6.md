@@ -80,7 +80,7 @@ Finally, [Longshot Squad](https://web.archive.org/web/20141004000000/https://gat
 
 Nakamura was firmly in grip of the game and started to tear through his library and Li's life total. With just a single card in his library, he managed to clinch the game in the nick of time.
 
-![](http://media.wizards.com/2014/events/gpsha14/FM6-Shuhei-Nakamura.jpg)
+![](https://i.ormos.uk/57/ef/57ef5b9e992a2c5f568c1371e6946fc5abd3f7ad6295e465ce6769e00ef7536c.jpg)
 
  *Shuhei Nakamura takes Game One, with double [Murderous Cut](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) and double [Abomination of Gudul](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul).* 
 

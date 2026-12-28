@@ -1038,7 +1038,7 @@ Attendance for the SCG Open events has been climbing steadily as players scrambl
 
 "We're in Nashville on the weekend of October 16th-17th and Charlotte on the weekend of October 30th-31st. With the inaugural StarCityGames.com Invitational coming up in December, we're expecting sizable turnouts as players try to qualify for the big show!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw110_scars.jpg) 
+![](https://i.ormos.uk/67/ef/67ef2ea64474f65464b3dee2aaf5a882b51ebe2fc995ed4ba2eff438419e74b3.jpg)
 
   
 

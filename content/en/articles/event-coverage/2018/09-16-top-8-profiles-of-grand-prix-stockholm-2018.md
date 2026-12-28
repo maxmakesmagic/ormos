@@ -48,7 +48,7 @@ After fifteen rounds of Modern, with a total of 1,314 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-BrancoNeirynck.jpg)
+![](https://i.ormos.uk/99/01/99013acf0ff15fb3e61d163cfebe074195c988341f1f00f8fcddd0d34bdfa8c1.jpg)
 
 **Name:** Branco Neirynck
 
@@ -76,7 +76,7 @@ Jeskai. Couldn't lose with it online.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-JariRentsch.jpg)
+![](https://i.ormos.uk/35/2c/352cbbd47cea05d5913c93187ac85b44bb8b6c6941de46786cd9aa49812cc3d8.jpg)
 
 **Name:** Jari Rentsch
 
@@ -104,7 +104,7 @@ I was very unsure about whether I should play my pet deck Green-White Hatebears 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-OliverMoon.jpg)
+![](https://i.ormos.uk/c1/3b/c13bd10a3263902f45bc782483b1c3f2f662417a41abe52be25dc755691de1b6.jpg)
 
 **Name:** Oliver Moon
 
@@ -132,7 +132,7 @@ Probably [Collected Company](https://web.archive.org/web/20180916000000/https://
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-EliasKlocker.jpg)
+![](https://i.ormos.uk/51/5e/515e9e24126ef041ad633a53354b8c2b44e1d3baefa46755c037872b9f70df06.jpg)
 
 **Name:** Elias Klocker
 
@@ -160,7 +160,7 @@ The second [Archangel Avacyn](https://web.archive.org/web/20180916000000/https:/
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-JoelLarsson.jpg)
+![](https://i.ormos.uk/c2/db/c2dbb623cc2c239783783a3b536eed01ab0bdc4ea8bf03b09f94e2610e481d03.jpg)
 
 **Name:** Joel Larsson
 
@@ -188,7 +188,7 @@ White-Blue Control. Best deck. Played over 140 leagues with it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-RasmusEnegren.jpg)
+![](https://i.ormos.uk/46/74/467449ece728ebfd853e8d6a2516552f728ee95ea843aa3080ead730a9f45cc2.jpg)
 
 **Name:** Rasmus Enegren
 
@@ -216,7 +216,7 @@ I played White-Blue Control. I love playing control decks and white-blue seemed 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-LuisSalvatto.jpg)
+![](https://i.ormos.uk/ef/99/ef992bcbe30c51f426be5c1b09616354aaa9d4aa80bb8a6a472b2b957db9410d.jpg)
 
 **Name:** Luis Salvatto
 
@@ -244,7 +244,7 @@ White-Blue, because it's the best deck and fits my playstyle.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-OndrejStrasky.jpg)
+![](https://i.ormos.uk/38/ce/38cedc4d4ab0745bd2fd2a53de54d9fe10dfb12b38253d1b951ab6a8d29b7ca7.jpg)
 
 **Name:** Ondřej Stráský
 

@@ -98,7 +98,7 @@ Ichikawa used [Roar of Challenge](https://web.archive.org/web/20141004000000/htt
 
 With his board decimated to a point of no return, Park scooped up his cards and moved on to the rubber game, with less than 15 minutes on the clock.
 
-![](http://media.wizards.com/2014/events/gpsha14/FM4-Yuuki-Ichikawa.jpg)
+![](https://i.ormos.uk/b8/9f/b89fa47182fb527f9d8e153cdaf3d4b171c8106f4010cdbc3e14f592a7ea6f86.jpg)
 
  *Ichikawa sets up a series of plays, eventually leading to a lethal blowout.* 
 

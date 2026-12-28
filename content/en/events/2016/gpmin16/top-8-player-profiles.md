@@ -59,7 +59,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
  
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_turtenwald.jpg)
+![](https://i.ormos.uk/95/87/95872123a29c8b1112a43ebcf82f918fb3fbd547173274f021a564263f31e15e.jpg)
 
 ### Owen Turtenwald
 
@@ -86,7 +86,7 @@ White-Black Control
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_mcvety.jpg)Max McVety
+### ![](https://i.ormos.uk/c6/ea/c6ea09e7baae429edb61d86fae36932954246ca60946f97797aaf877120e5d16.jpg)Max McVety
 
 **Age:** 22
 
@@ -111,7 +111,7 @@ Humans. I have won every tournament I played it in.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_johnson.jpg)Alex Johnson
+### ![](https://i.ormos.uk/4d/23/4d23bbb4bbc0160c8b86c4f68d8b20b9f38683721ab75d25248a5bb00f37f817.jpg)Alex Johnson
 
 **Age:** 27
 
@@ -132,7 +132,7 @@ Green-White Tokens. The matchups for this deck are mostly favorable. Dodging Fou
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_severa.jpg)Matt Severa
+### ![](https://i.ormos.uk/00/80/00802c9e39a1f7707aeebd77a1b8905f15806a2c23399d900fbfcf045030d888.jpg)Matt Severa
 
 **Age:** 36
 
@@ -161,7 +161,7 @@ Bant Human Company. I was playing Grixis and kept getting crushed by it on Magic
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_hartman.jpg)Reed Hartman
+### ![](https://i.ormos.uk/be/8b/be8b69272748173b3287903564fa825a6e435f90c705dea68ca3be89031beda9.jpg)Reed Hartman
 
 **Age:** 28
 
@@ -182,7 +182,7 @@ All the cards in foreign languages! [Mana Crypt](https://web.archive.org/web/201
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_takao.jpg)Shota Takao
+### ![](https://i.ormos.uk/85/d8/85d85edb2fb7e7d6a210078de20df6285ea8ea35440a31655c6023a8e781378a.jpg)Shota Takao
 
 **Age:** 27
 
@@ -211,7 +211,7 @@ White-Red Humans. Bushwhacker is spicy!
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_elenbogen.jpg)Andrew Elenbogen
+### ![](https://i.ormos.uk/43/78/437810b8a8f52b3dd5a3197aa902fc3c16d1e22c421d23ec02b5a24443590c81.jpg)Andrew Elenbogen
 
 **Age:** 22
 
@@ -240,7 +240,7 @@ Max McVety's Clue Token
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpmin16/gpmin16_t8_watanabe.jpg)Yuuya Watanabe
+### ![](https://i.ormos.uk/04/43/0443dafe7be6560ea522e5e3a5e60f3f2b13794f15080e2ffed6de0f37bd0f4d.jpg)Yuuya Watanabe
 
 **Age:** 27
 

@@ -195,7 +195,7 @@ That's seventy-one national communities who speak the same language as you, the 
 
 The inaugural [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) in Indianapolis last year was a fantastic event, and while I can't absolutely guarantee a repeat of the Chinese Taipei v Puerto Rico final, I can promise you every bit as much drama, pomp, circumstance, and thrilling **Magic** action as we close toward a **Magic** Sunday that will never be forgotten. That road to Sunday begins for our teams with the fifth format of the weekend, ***Magic** 2014* Team Sealed. Although all four team members get to take part in the deck-building process, only three play the matches, with decks built out of twelve M14 boosters per team. That usually gives you enough synergy that the decks are way more powerful than you'd get in conventional Sealed Deck play, and sometimes even beyond that of a normal booster draft too—after all, nobody else at the table is trying to steal the best cards out of your deck (or if they are, your team is probably doing it wrong!). 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_2012champions.jpg) 
+![](https://i.ormos.uk/16/0f/160f34bf15d31c7873cd5a768a73583062db50cc5bd39b514a146b798c52f15d.jpg)
 
   
 

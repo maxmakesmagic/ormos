@@ -72,7 +72,7 @@ While Gotou's hand was not explosive, [Cranial Plating](https://web.archive.org/
 
 Gotou's start in the second game consisted of a singleton [Vault Skirge](https://web.archive.org/web/20140824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge). When Ichikawa used [Lightning Bolt](https://web.archive.org/web/20140824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to remove the 1/1 flyer, Gotou was unable to attain Metalcraft, leaving him with a useless [Mox Opal](https://web.archive.org/web/20140824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) and only a single mana source.
 
-![](http://media.wizards.com/2014/events/gpkob14/QF_gotou.jpg)
+![](https://i.ormos.uk/49/e9/49e9b83a9ed60edb55185c1454ea9ba17115a6b01cd50b2c3d2f1c6284f73d42.jpg)
 
 *Yuusei Gotou*
 

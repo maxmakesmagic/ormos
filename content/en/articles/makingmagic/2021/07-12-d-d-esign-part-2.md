@@ -134,7 +134,7 @@ But *Adventures in the Forgotten Realms* brought a whole new host of challenges:
 
 Now that you've met the Set Design team, lets dive into the mechanics of the set. First up is venturing and dungeons.
 
-![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_GCvMA3GTcE.png)![Variant Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)
+![Nadaar, Selfless Paladin](https://i.ormos.uk/93/a5/93a5d2035d7be22f1190c3c3ada8e2c46f08a1d81adf0cca284ddc540e51c385.png)![Variant Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)
 
 ![Lost Mine of Phandelver](https://media.wizards.com/2021/afr/en_4MqeT8nWd9.png)![Tomb of Annihilation](https://media.wizards.com/2021/afr/en_fZkwUeSE1i.png)![Dungeon of the Mad Mage](https://media.wizards.com/2021/afr/en_yu0OoWrZHr.png)
 

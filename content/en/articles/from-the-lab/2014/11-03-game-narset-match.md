@@ -60,7 +60,7 @@ render_recovery:
 ---
 Greetings, friends and comrades. It's Jeskai Week here on DailyMTG, and to prepare I've spent the last several days in a secluded mountaintop monastery learning from the monks of the Jeskai Way. Although where the monks meditated in search of enlightenment and understanding, I was more interested in new deck ideas. I returned from my journey just in time to pen this article, and not without a few decklists scribbled on scrolls in my pack.
 
-![](http://media.wizards.com/2014/images/daily/cardart_ftl20141103.jpg)
+![](https://i.ormos.uk/59/ad/59ad55985f0f94a277602e6e1a3cc5b49a492b59d5f1b28b396a596d8465319b.jpg)
 
 [Warden of the Eye](https://web.archive.org/web/20141103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye) | Art by [Howard Lyon](https://web.archive.org/web/20141103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Howard%20Lyon%22])
 

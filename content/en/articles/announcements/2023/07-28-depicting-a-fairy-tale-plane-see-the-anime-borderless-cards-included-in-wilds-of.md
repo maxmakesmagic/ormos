@@ -131,7 +131,7 @@ These anime borderless cards can be found in the same slot as other Enchanting T
 
 Also, in *Wilds of Eldraine* Collector Boosters, confetti foil versions of these anime borderless cards can be found. These have a special confetti-like foil treatment that looks truly magical!
 
-![Rhystic Study Confetti Foil](https://media.wizards.com/2023/images/daily/D3Ci4009Mmnd_EN.png)
+![Rhystic Study Confetti Foil](https://i.ormos.uk/64/f9/64f9ce5d64711ea699d03c8b0559570002a4caf91e4bd9f3d803e074ef99b76a.png)
 
 **Rhystic Study Confetti Foil**
 

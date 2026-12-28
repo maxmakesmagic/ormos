@@ -96,7 +96,7 @@ Beginning at 10:00 a.m. Monday, April 6, Release Events run until the downtime o
 
 # *Dragons of Tarkir* Participation Avatars
 
-![](http://media.wizards.com/2015/mtgo/avatar_sarkhan_unbroken.png)  
+![](https://i.ormos.uk/98/51/98514bde63e8c3462bac1681a08a74c615a123936cf22eb49d1030a9cd99809b.png)\
  Sarkhan Unbroken
 
 Participate in any of the events below to earn a Sarkhan Unbroken avatar:  
@@ -104,7 +104,7 @@ Participate in any of the events below to earn a Sarkhan Unbroken avatar:
 [*Dragons of Tarkir* Prerelease Friendly Sealed](#prefriendlysealed)  
 [*Dragons of Tarkir* Prerelease Competitive Sealed](#precompetitivesealed)
 
-![](http://media.wizards.com/2015/mtgo/avatar_narset_transcendent.png)  
+![](https://i.ormos.uk/d5/58/d5581b19fb76f4001c38d2196318f13c58fa485ab0ebff542b42a41d1a24f1b8.png)\
  Narset Transcendent
 
 Participate in any of the events below to earn a Narset Transcendent avatar:  

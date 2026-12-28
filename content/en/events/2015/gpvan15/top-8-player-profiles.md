@@ -52,7 +52,7 @@ archive_source:
   sha256: d925eed5d37d16ffb8dd55cbcc8647401742381b13f5057d309cb731c29d5180
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_schmidt.jpg)
+![](https://i.ormos.uk/16/5b/165bab5ceaaeb6a98bc847ed6e27649949c86ba58b5fa74e101c567397ce3901.jpg)
 
 ### **Name**: Robbie Schmidt
 
@@ -84,7 +84,7 @@ My best card against Abzan is [Etched Champion](https://web.archive.org/web/2015
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_hayne.jpg)
+![](https://i.ormos.uk/30/55/30558f89d1853739b9288b45817d24ac8c34742606c6c6b113f996dcc1e9f705.jpg)
 
 ### **Name**: Alexander Hayne
 
@@ -116,7 +116,7 @@ I would have played more Infect and Twin hate, probably some more Nature’s Cla
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_koch.jpg)
+![](https://i.ormos.uk/bb/d3/bbd392cb1658560e3e52e4bb5ccc62ad970db4845a395281222542c3fb8cb056.jpg)
 
 ### **Name**: Florian Koch
 
@@ -150,7 +150,7 @@ Some cards in the board were never used, but I am still happy with the deck.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_lanthier.jpg)
+![](https://i.ormos.uk/df/f9/dff92edcb12b9a3ca1241c5c9c9a03e1d6d42069bb602560707ada53c73aa2aa.jpg)
 
 ### **Name**: Dan Lanthier
 
@@ -182,7 +182,7 @@ Dying on turn one to Amulet Bloom.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_speck.jpg)
+![](https://i.ormos.uk/36/3f/363f36b868cf4ceef60677e0a24f25f6a52c913d8bed987ad2cc5a89d00d6a33.jpg)
 
 ### **Name**: Stephen Speck
 
@@ -214,7 +214,7 @@ Absolutely not.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_ward.jpg)
+![](https://i.ormos.uk/0c/89/0c89c7ed47baebaa0918de7696e88920e8142b382028495e4a4119f59a5308ed.jpg)
 
 ### **Name**: Daniel Ward
 
@@ -246,7 +246,7 @@ More [Choke](https://web.archive.org/web/20150222000000/http://gatherer.wizards.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_moulton.jpg)
+![](https://i.ormos.uk/48/39/483900b56794c03aa725a55b55b2779513f9c3fe06fa860d1ef8efecab41677a.jpg)
 
 ### **Name**: Jesse Moulton
 
@@ -272,7 +272,7 @@ More [Choke](https://web.archive.org/web/20150222000000/http://gatherer.wizards.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvant8_martell.jpg)
+![](https://i.ormos.uk/6a/41/6a4111abc742a12a8fa87b1723364d4fee2a8198c833da13284999aa14e88687.jpg)
 
 ### **Name**: Tom Martell
 

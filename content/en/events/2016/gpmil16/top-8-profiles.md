@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Milwaukee's Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_severson2.jpg)Name:** Eric Severson 
+**![](https://i.ormos.uk/ac/89/ac89d5c85dc8bd3dd62f8dd579111f26e33236e62e3740dd324b2b02c8dff003.jpg)Name:** Eric Severson
 
 **Age:** 24 
 
@@ -76,7 +76,7 @@ Learn more about Grand Prix Milwaukee's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_weitz2.jpg)Name:** Benjamin Weitz 
+**![](https://i.ormos.uk/42/22/4222d026f30d76e398912087f52c0794effec9569329e3dc6e2e47a654cc21a3.jpg)Name:** Benjamin Weitz
 
 **Age:** 26 
 
@@ -99,7 +99,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_petre2.jpg)Name:** Evan Petre 
+**![](https://i.ormos.uk/42/d7/42d79291f7daa7579e53d6f30ea088a9c123efda15a0d930687307bfae994c05.jpg)Name:** Evan Petre
 
 **Age:** 24 
 
@@ -120,7 +120,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_fischer3.jpg)Name:** Brandon Fischer 
+**![](https://i.ormos.uk/c9/55/c955504b7e969f79a5226c9f8d0aa1c78fb5c2677235c1cc876403b52e690f23.jpg)Name:** Brandon Fischer
 
 **Age:** 26 
 
@@ -141,7 +141,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_carter2.jpg)Name:** Steve Carter 
+**![](https://i.ormos.uk/dc/0c/dc0c64c6c3b2a8387f05857141500e2e5cfbf627df1060a817460b2d99b678bd.jpg)Name:** Steve Carter
 
 **Age:** 27 
 
@@ -162,7 +162,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_lax2.jpg)Name:** Ari Lax 
+**![](https://i.ormos.uk/09/a6/09a62f9b3fffe6b1ea7997c5a9759b47d87a42959235378625338e022a7641a0.jpg)Name:** Ari Lax
 
 **Age:** 26 
 
@@ -183,7 +183,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_burkhart2.jpg)Name:** Corey Burkhart 
+**![](https://i.ormos.uk/fd/a0/fda0561921a79e1dba6c5ce4e835b76a4ff8e717696bdeedf5677a4d3fdb9074.jpg)Name:** Corey Burkhart
 
 **Age:** 24 
 
@@ -204,7 +204,7 @@ Second draft I went Black-Red Aggro. [Night Market Lookout](https://web.archive.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmil16/t8_kanegawa2.jpg)Name:** Toshiya Kanegawa 
+**![](https://i.ormos.uk/a5/51/a551ed743b4bf336d1e99df239f058446df297be7c8514f9fcd6efddb97ba9b0.jpg)Name:** Toshiya Kanegawa
 
 **Age:** 36 
 

@@ -147,7 +147,7 @@ So enjoy today's previews if you haven't already seen them, and know that we're 
 
 ![](http://media.wizards.com/2017/xln/en_APATUYl9Wm.png)![](http://media.wizards.com/2017/xln/en_Okd58Nyuhd.png)
 
-![](http://media.wizards.com/2017/xln/en_lrdJDXzb6a.png)![](http://media.wizards.com/2017/xln/en_2S0d70qzYk.png)
+![](https://i.ormos.uk/35/11/3511c258ce3308e3f27fcb82a48082fdb397671d4b165ad134317bd8cc56999c.png)![](http://media.wizards.com/2017/xln/en_2S0d70qzYk.png)
 
 ![](http://media.wizards.com/2017/xln/en_C1oC1OiTqv.png)![](http://media.wizards.com/2017/xln/en_P9FMMTi6df.png)
 

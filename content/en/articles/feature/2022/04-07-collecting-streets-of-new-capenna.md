@@ -265,15 +265,15 @@ Another 1 in 8 *Streets of New Capenna* Set Boosters contains a card from *The L
 
 You can find all of the cards in golden age, art deco, skyscraper, Phyrexian, and borderless treatments in Set, Draft, and Collector Boosters, in both traditional foil and non-foil. Gilded cards can be opened in Set and Collector Boosters. The foil-etched versions of the art deco cards are exclusive to Collector Boosters. Gilded cards are always in English, though they can be opened in boosters of any language. The metropolis lands can be found in both traditional foil and non-foil in Set and Draft boosters. Each Collector Booster contains one traditional foil metropolis land.
 
-![SNC Set Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_set.png)
+![SNC Set Booster display](https://i.ormos.uk/22/be/22be853081d5b3e6c48c47870001e3165605742d5208c6754715f6a5be35eddc.png)
 
 Set Boosters are the most fun *Streets of New Capenna* boosters to open: the commons and uncommons tell little stories, there's a guaranteed foil and art card in every booster, and 30% of Set Boosters contain at least two rares or mythic rares.
 
-![SNC Draft Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_draft.png)
+![SNC Draft Booster display](https://i.ormos.uk/a0/6c/a06c92b2e722df00d89a7234f432fb54b5bcc975c6cdc997a6d961edd5c95f92.png)
 
 And, if you're drafting, you'll want Draft Boosters.
 
-![SNC Collector Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_collector.png)
+![SNC Collector Booster display](https://i.ormos.uk/8c/4c/8c4c0f9f3264907de77962d754359c2713c2f9561d57cfbdd359cda7fc9d8b19.png)
 
 Collector Boosters are the best way to collect [variant rares and mythic rares](/en/articles/card-image-gallery/2022/04-05-streets-of-new-capenna-variant-card-image-gallery), as well as traditional foil cards, and they're the only place to collect foil-etched and extended-art cards.
 

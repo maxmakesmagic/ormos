@@ -128,7 +128,7 @@ You can't start a legend without an adventure, and you'll have plenty of opportu
 
 There's plenty of *Magic* leading the way in the Summer of Legend, starting with *Modern Horizons 2*.
 
-![MH2 Logo](https://media.wizards.com/2021/images/daily/en_7Hweyd23yD.png)
+![MH2 Logo](https://i.ormos.uk/d0/ac/d0ac4982258bf5b9e7325c8470e4065323503dce41bd1bcf9213678c4213646d.png)
 
 ![MH2 Set Symbol](https://media.wizards.com/2021/images/daily/en_8UUsheDysS.png)
 
@@ -150,11 +150,11 @@ But there's so much more to share, too. Here's what's on the horizon:
 
 And, [as we shared earlier](/en/articles/feature/2021/03-18-strixhaven-school-of-mages-previews-and-more-2021-magic-release-dates), *Modern Horizons 2* features more ways to collect and explore Modern's newest cards. In addition to the Draft Boosters you love, you'll also find Set Boosters, Collector Boosters, Bundles, plus Prerelease Packs for tabletop head-to-head battles.
 
-![MH2 Draft Booster display](https://media.wizards.com/2021/images/daily/en_2DwydEudnf.png)
+![MH2 Draft Booster display](https://i.ormos.uk/d4/08/d4089b789f1797364b6e438e55ede54e928131eedea816c42ce4663a736738be.png)
 
-![MH2 Set Booster display](https://media.wizards.com/2021/images/daily/en_237Dnweysd.png)
+![MH2 Set Booster display](https://i.ormos.uk/98/e1/98e182e961bdfe6001a21691f40dd8de8e889c34523b9325e252a3a60b94de7a.png)
 
-![MH2 Collector Booster display](https://media.wizards.com/2021/images/daily/en_7uywe3eDs1.png)
+![MH2 Collector Booster display](https://i.ormos.uk/3b/5c/3b5c4cbef5a845436b250bf65209a88b7217b62ad5402805889d93ac82a01ef0.png)
 
 ![MH2 Bundle](https://media.wizards.com/2021/images/daily/en_38DnewuYYd.png)
 
@@ -182,7 +182,7 @@ In fact, the Buy-a-Box promotional card for *Modern Horizons 2* not only adds to
 
 But there's one common request we've heard since the beginning of the format. For those of you who have felt like you're out on an island alone, casting out messages in bottles to someday reach us: we got them—and you'll just need to get to your second Island first to enjoy it.
 
-![Counterspell](https://media.wizards.com/2021/mh2/en_bfRPBIr2N1.png)
+![Counterspell](https://i.ormos.uk/53/49/53492ba409c83195081ebde5826530533a1d1dfd4157c9877652d543d9635461.png)
 
 One of *Magic*'s most iconic spells—all the way from its initial 1993 release in *Limited Edition Alpha*—is joining Modern this summer. "Two untapped Islands" is already a dangerous amount of mana for an opponent to have, and those of you wishing for the original way to say "no" will have it in Modern.
 
@@ -301,7 +301,7 @@ As more opportunities to play arrive, we'll have five more foil retro frame prom
 
 But there's one more special way to celebrate play coming to your local game store.
 
-![Mystery Booster Convention Edition](https://media.wizards.com/2019/images/daily/ABfb7VQuaQ.png)
+![Mystery Booster Convention Edition](https://i.ormos.uk/a4/3c/a43ca5eac4d253f19bd66d02b64a6519432c81f739b92160df04fa7cd8603948.png)
 
 Later this year, we'll be sharing a highly limited amount of *Mystery Booster* Convention Edition exclusively with WPN stores. These boosters are meant for Draft and in-store play for a welcome-back experience you can only find there.
 

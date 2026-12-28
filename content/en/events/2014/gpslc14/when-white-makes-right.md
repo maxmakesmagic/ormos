@@ -68,7 +68,7 @@ Sutcliffe said the evolution folds back on itself in an interesting way. "Later 
 
 Owen added to that, "It's because they think with too many white drafters they'll be stretched too thin. But white is really deep. Stretched-thin white is still good." He said, "Your neighbor might be taking the [Oreskos Swiftclaw](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw), but you can take the [Kinsbaile Skirmisher](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Skirmisher)." Sutcliffe said that although he liked red initially in the format, it was that exact depth of white that made it so overwhelmingly powerful.
 
-![](http://media.wizards.com/2014/events/gpslc14/Ben%20Seck,%20Owen%20Turtenwald%20and%20Mashall%20Sutcliffe.jpg)
+![](https://i.ormos.uk/87/2b/872b6dc2a493190e2d7883f6141648b57ff4fa3a6a4a98e914770daecd783d37.jpg)
 
 "People think white's the best because it is the best," Owen added.
 

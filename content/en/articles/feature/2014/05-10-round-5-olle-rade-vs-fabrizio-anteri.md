@@ -71,7 +71,7 @@ Råde led with [Setessan Oathsworn](https://web.archive.org/web/20140510000000/h
 
 Instead Råde played land after land. "Now I know what's wrong with my deck. I probably shouldn't have played 20 lands," the usually soft-spoken Swede mocked.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm5_anteri.jpg)
+![](https://i.ormos.uk/1c/97/1c97896eea493fa85f0d72a234da670d4b0b970bf648139f538a263d1532c1f4.jpg)
 
 *Fabrizio Anteri*
 
@@ -91,7 +91,7 @@ Nevertheless, after some trades and tricks on both sides, a race developed, all 
 
 Anteri took a long time figuring out his blocks. On the one hand, he didn't want to lose both his blockers to still be able to deal lethal damage on his next turn. On the other hand, he didn't want to die to potential tricks from Råde. In the end, Anteri decided that, "If you have a pump effect, I'm dead no matter what," and blocked [Elite Skirmisher](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Skirmisher) with his 2/4 and [Setessan Oathsworn](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Oathsworn) with his 3/3. Råde cast [Hold at Bay](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hold+at+Bay) on his [Akroan Skyguard](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard), dealing exactly lethal damage.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm5_rade.jpg)
+![](https://i.ormos.uk/26/da/26daf6ecad1fc92df492169bff4fa10e2e36225f21b4dc7469c4e536a9b9b8fe.jpg)
 
 *Olle Råde*
 

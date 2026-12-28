@@ -240,7 +240,7 @@ Everything else considered, writing a Top 8 rundown of a Pro Tour or World Champ
 
 Voting has been excruciatingly tough for me this year. Only LSV and Huey were locks for me. Huey, by the way, is an absolute lock. I think Osyp Lebedowicz said it best: If Jon Finkel says Huey was the best in the world *and* Kai Budde says Huey belongs in the Hall it isn't really up for debate anymore. *Of course* I am voting for LSV, but there is no more proud vote that I will cast this year than the one for William Jensen.
 
-![](http://media.wizards.com/images/magic/daily/td/tw256_hueyjensen.jpg)
+![](https://i.ormos.uk/0d/fa/0dfa5828b4c5781d6c8d72d157fc052f4d92e7e7dfed0ae26780b0f819c00b8a.jpg)
 
 Am I only going to vote for two? What about four? Of all the potential candidates the most bedeviling for me is Saito. I don't want to dredge up infinite—or any—negativity in the last paragraphs of my last Top Decks in a section devoted to the game's highest honor... but from many dimensions there is no player I respect more than Tomoharu Saito. He is the titan on the *Theros* art, towering ove other mages with his brilliantly simple beatdown decks and disruptive publication models; and yet, I cannot in good conscience cast my ballot for him this year.
 

@@ -62,7 +62,7 @@ Lee laid out the cards from his sealed pool, and immediately lamented the lack o
 
 He initially toyed with red and white for a [Hoarding Dragon](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon) and a [Seraph of the Masses](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seraph+of+the+Masses), but eventually settled on black and green, as a pair of [Unmake the Graves](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake+the+Graves) would at least allow him to make use of what creatures he did have.
 
-![](http://media.wizards.com/2014/events/gptai14/01_R5_Sealed_Lee.jpg)
+![](https://i.ormos.uk/5f/8d/5f8dd2b92ba6920ccd40a3717720d9437420c6b87603a011eca63a2551759e3f.jpg)
 
 *Lee Shi Tian struggles to find 40 cards he'd be happy to play with.* 
 

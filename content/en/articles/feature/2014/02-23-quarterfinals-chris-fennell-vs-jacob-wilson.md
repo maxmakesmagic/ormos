@@ -121,7 +121,7 @@ A pair of [Manamorphose](https://web.archive.org/web/20140223000000/https://gath
 
 9 life, however, meant three turns if Wilson had nothing else, two if he had something with at least two power to play. Neither deck seemed to be able to initiate its primary game plan, instead relying on their backup plans to power them through some weak draws.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_wilson1.jpg)
+![](https://i.ormos.uk/8f/c4/8fc48a77ea21bcd8595a79a56ab6690594616b6def6f61e5dc4c12db42adc2e1.jpg)
 
 *Wilson keeps up the pressure, taking a lead after Fennell's combo fizzled.*
 

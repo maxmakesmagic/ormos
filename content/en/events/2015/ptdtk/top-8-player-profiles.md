@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Jason Chung
 
-![](http://media.wizards.com/2015/events/ptdtk/jasonchung_ptdtk.jpg)
+![](https://i.ormos.uk/05/9d/059da6d2578cd250e530f94d45fceb55d6e8e0177b5eead0d00f34d7e7fa0f28.jpg)
 
 **Age:** 22
 
@@ -94,7 +94,7 @@ Lots of selfies with my trophy.
 
 # Shota Yasooka
 
-![](http://media.wizards.com/2015/events/ptdtk/yasooka_ptdtk.jpg)
+![](https://i.ormos.uk/b6/e5/b6e54fdb66b00d1936adfec251c8b6ccb87fc1bbe6ff1527a05daa4ffcb97df6.jpg)
 
 **Age:** 30
 
@@ -134,7 +134,7 @@ I'm happy.
 
 # Marco Cammilluzzi
 
-![](http://media.wizards.com/2015/events/ptdtk/cammilluzzi_ptdtk.jpg)
+![](https://i.ormos.uk/09/47/09472cf6b62bbb9de4cb0f4f540c1e148868c1951db5a2900dd971a7c76c6750.jpg)
 
 **Age:** 28
 
@@ -174,7 +174,7 @@ Make a dream come true.
 
 # Thomas Hendriks
 
-![](http://media.wizards.com/2015/events/ptdtk/hendricks_ptdtk.jpg)
+![](https://i.ormos.uk/8c/40/8c402406f56c5bd53d461810b9c49f3ad0a6f718ee2c6aa4903b89f98c1b404a.jpg)
 
 **Age:** 22
 
@@ -214,7 +214,7 @@ An even better ending to what looked to become a horrible Pro Tour. Also, my bes
 
 # Andrew Ohlschwager
 
-![](http://media.wizards.com/2015/events/ptdtk/ohlschwagger_ptdtk.jpg)
+![](https://i.ormos.uk/27/98/2798e2b7a4073fc65376dc8fa2737c98749d3f0366a1e4a6e5b2a0ce52af4b04.jpg)
 
 **Age:** 28 (today)
 
@@ -254,7 +254,7 @@ A great birthday present/achievement.
 
 # Adrian Sullivan
 
-![](http://media.wizards.com/2015/events/ptdtk/sullivan_ptdtk.jpg)
+![](https://i.ormos.uk/0c/a3/0ca312839520f0f25afdcb7e37ae2e162a408be78a39e81693a9e30cd59533bb.jpg)
 
 **Age:** 38
 
@@ -294,7 +294,7 @@ The culmination of 22 years of living *Magic*.
 
 # Martin Dang
 
-![](http://media.wizards.com/2015/events/ptdtk/dang_ptdtk.jpg)
+![](https://i.ormos.uk/e6/92/e692d810b7523ff3ccdf6ab48193c9328868f53b89f9a35d8f9be453f39c8572.jpg)
 
 **Age:** 33
 
@@ -334,7 +334,7 @@ Everything.
 
 # Ondrej Strasky
 
-![](http://media.wizards.com/2015/events/ptdtk/strasky_ptdtk.jpg)
+![](https://i.ormos.uk/e6/fe/e6fe52106962077119b6aa92fd0782ac8f7e699c6a71c283c77251c93984d35d.jpg)
 
 **Age:** 19
 

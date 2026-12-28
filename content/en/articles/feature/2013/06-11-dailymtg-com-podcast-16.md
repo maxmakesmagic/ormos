@@ -83,7 +83,7 @@ On this episode we talk about the show's hiatus, *Dragon's Maze*, as well as bri
 [**DailyMTG.com Podcast #15**](https://media.ormos.uk/00/c0/00c08aacf251e0ef594f332fa2e54b494cd5db1fac21cb7c0b157f7dd5a6df1e.mp3) *by Daily MTG* (8.3MB)  
 [**DailyMTG.com Podcast #14**](https://media.ormos.uk/78/65/786538a7de0a25a1045d0160e03a103f1da416b12e546ed84a26ce3570864f28.mp3) *by Daily MTG* (11.5MB)  
 [**DailyMTG.com Podcast #13**](https://media.ormos.uk/8e/c4/8ec4462fce9c225ceebced9583fac99c864cfe45f61631ee79d34073f757f8db.mp3) *by Daily MTG* (9.8MB)  
-[**DailyMTG.com Podcast #12**](http://media.wizards.com/podcasts/magic/DailyMTGEp12VerheyAwesomPAX.mp3) *by Daily MTG* (0MB)  
+[**DailyMTG.com Podcast #12**](https://media.ormos.uk/0d/d8/0dd823e19f624e77a0de36da982e0f5b906bca36ae250268839776101e038ac6.mp3) *by Daily MTG* (0MB)\
 [**DailyMTG.com Podcast #11**](https://media.ormos.uk/30/99/309943d773acef3b24b79fedf606bfcb65eb092d179c77736101f979e1cedfba.mp3) *by Daily MTG* (7.2MB)
 
 ### The Hosts:

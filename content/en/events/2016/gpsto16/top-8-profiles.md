@@ -56,7 +56,7 @@ After 15 rounds, with a total of 1,236 others eliminated, only eight players rem
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_studer.jpg)  
+**![](https://i.ormos.uk/49/42/4942b147e48c0a52c5b9d9a93a5c015ccc0863ec1121ff207b949c87914047ed.jpg)\
  Name:** Yannick Studer
 
 **Age:** 22
@@ -83,7 +83,7 @@ I was playing green-white. Best card probably was the [Angelic Purge](https://we
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_moure.jpg)  
+**![](https://i.ormos.uk/c1/46/c1465a8008682ed302e1f48c6949ba7cb2606f54fc2a1a973618d7a5337294f4.jpg)\
  Name:** Matteo Moure
 
 **Age:** 26
@@ -110,7 +110,7 @@ Top 8 at Grand Prix London 2016.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_vaneeghen.jpg)**  
+**![](https://i.ormos.uk/85/97/8597ab99b923429f982d9e96ac518b6406b3d08086fd7bc05629877f67534fe4.jpg)**
   
   
 
@@ -142,7 +142,7 @@ Blue-red, not a very good deck, but had [Elder Deep-Fiend](https://web.archive.o
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_pritsch.jpg)Name:** Max Pritsch
+**![](https://i.ormos.uk/18/d5/18d5ae889ac247d356033ad9e07a5a90d0f34b62a429ccf16e44d80612f2750c.jpg)Name:** Max Pritsch
 
 **Age:** 31
 
@@ -168,7 +168,7 @@ The emerge gang of Lashwood Lurker and [Drownyard Behemoth](https://web.archive.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_wahlberg.jpg)Name:** Erik Wahlberg
+**![](https://i.ormos.uk/19/b9/19b93ac787be38e6725a19da169d8920d21540b1a4d92eb7b9b39dd7eac6fe32.jpg)Name:** Erik Wahlberg
 
 **Age:** 24
 
@@ -194,7 +194,7 @@ The emerge gang of Lashwood Lurker and [Drownyard Behemoth](https://web.archive.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_delbasso.jpg)Name:** Federico Del Basso
+**![](https://i.ormos.uk/86/6c/866c45cabe449331979b42f6fc50de480f0410dcb3cba5f1d4d9ee6299a474ca.jpg)Name:** Federico Del Basso
 
 **Age:** 29
 
@@ -220,7 +220,7 @@ Top 8 at Grand Prix Rimini 2013.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_prytz.jpg)Name:** Bjørnar Prytz
+**![](https://i.ormos.uk/66/3c/663c6f69d9c434e8d523b99da59ab585ebbb9625b590a5fc4bcada35f73e30da.jpg)Name:** Bjørnar Prytz
 
 **Age:** 27
 
@@ -246,7 +246,7 @@ Day 2 at Grand Prix Malmö.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpsto16/t8_reling.jpg)Name:** Andreas Reling
+**![](https://i.ormos.uk/43/2c/432c8693f2b354249279295b9f586ef3b80ff6157eff386431aa3bcc60c5ff03.jpg)Name:** Andreas Reling
 
 **Age:** 23
 

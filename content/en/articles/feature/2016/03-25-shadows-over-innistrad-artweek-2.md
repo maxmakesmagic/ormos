@@ -69,42 +69,42 @@ That's it! Enjoy!
 
 *Click any of the images below to enlarge them.*
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Avacyns-Judgment_Victor-Adame-Minguez.jpg)](https://i.ormos.uk/3d/c5/3dc5acae16c3c7235a7eabe6485f70a08b67c064d14e40922894abffae2bf420.jpg)
+[![](https://i.ormos.uk/3d/c5/3dc5acae16c3c7235a7eabe6485f70a08b67c064d14e40922894abffae2bf420.jpg)](https://i.ormos.uk/3d/c5/3dc5acae16c3c7235a7eabe6485f70a08b67c064d14e40922894abffae2bf420.jpg)
 
 Avacyn’s Judgment | Art by [Victor Adame Minguez](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Burn_from_Within_James-Ryman.jpg)](https://i.ormos.uk/90/6d/906d6d7ab5295538cd46f1c83f916a13928dd6b2dedcbd0fcec42cb82c71facb.jpg)
+[![](https://i.ormos.uk/90/6d/906d6d7ab5295538cd46f1c83f916a13928dd6b2dedcbd0fcec42cb82c71facb.jpg)](https://i.ormos.uk/90/6d/906d6d7ab5295538cd46f1c83f916a13928dd6b2dedcbd0fcec42cb82c71facb.jpg)
 
 Burn from Within | Art by [James Ryman](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_From_under_the_Floorboards_Steve-Belledin.jpg)](https://i.ormos.uk/b5/53/b553a4e3382dd754f150019475fcdf73434a4ba8385a52cf9e468fcdf47aee6e.jpg)
+[![](https://i.ormos.uk/b5/53/b553a4e3382dd754f150019475fcdf73434a4ba8385a52cf9e468fcdf47aee6e.jpg)](https://i.ormos.uk/b5/53/b553a4e3382dd754f150019475fcdf73434a4ba8385a52cf9e468fcdf47aee6e.jpg)
 
 From Under the Floorboards | Art by [Steven Belledin](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Inexorable_Blob_Nils-Hamm.jpg)](https://i.ormos.uk/2e/7c/2e7cfba1e8a0238aebdfbdc95a7693c31ad4846c62c85b18304ee95d08426f3c.jpg)
+[![](https://i.ormos.uk/2e/7c/2e7cfba1e8a0238aebdfbdc95a7693c31ad4846c62c85b18304ee95d08426f3c.jpg)](https://i.ormos.uk/2e/7c/2e7cfba1e8a0238aebdfbdc95a7693c31ad4846c62c85b18304ee95d08426f3c.jpg)
 
 Inexorable Blob | Art by [Nils Hamm](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Invocation_of_Saint_Traft_Igor-Kieryluk.jpg)](https://i.ormos.uk/0a/0c/0a0c4529bec70d25394774a409c72bc9d44117bfd02029e196eb5f5926de4cbf.jpg)
+[![](https://i.ormos.uk/0a/0c/0a0c4529bec70d25394774a409c72bc9d44117bfd02029e196eb5f5926de4cbf.jpg)](https://i.ormos.uk/0a/0c/0a0c4529bec70d25394774a409c72bc9d44117bfd02029e196eb5f5926de4cbf.jpg)
 
 Invocation of Saint Traft | Art by [Igor Kieryluk](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Macabre_Waltz_Willian-Murai.jpg)](https://i.ormos.uk/04/33/043348d41d6ed0abf488a398d05aac70d2b3fa356eee1f3fac5ae099ed548913.jpg)
+[![](https://i.ormos.uk/04/33/043348d41d6ed0abf488a398d05aac70d2b3fa356eee1f3fac5ae099ed548913.jpg)](https://i.ormos.uk/04/33/043348d41d6ed0abf488a398d05aac70d2b3fa356eee1f3fac5ae099ed548913.jpg)
 
 Macabre Waltz | Art by [Willian Murai](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Prized_Amalgam_Karl-Kopinski.jpg)](https://i.ormos.uk/14/88/148851e676fc0de96ec459ecf327f7690e27c8f6f56cafebe1cc9c24fbdb0efc.jpg)
+[![](https://i.ormos.uk/14/88/148851e676fc0de96ec459ecf327f7690e27c8f6f56cafebe1cc9c24fbdb0efc.jpg)](https://i.ormos.uk/14/88/148851e676fc0de96ec459ecf327f7690e27c8f6f56cafebe1cc9c24fbdb0efc.jpg)
 
 Prized Amalgam | Art by [Karl Kopinski](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Seasons_Past_Christine-Choi.jpg)](https://i.ormos.uk/a6/1a/a61aa5dd5a09bb689fa47e5214ae52243e178af4b0ab423a1b6b625ddae9528f.jpg)
+[![](https://i.ormos.uk/a6/1a/a61aa5dd5a09bb689fa47e5214ae52243e178af4b0ab423a1b6b625ddae9528f.jpg)](https://i.ormos.uk/a6/1a/a61aa5dd5a09bb689fa47e5214ae52243e178af4b0ab423a1b6b625ddae9528f.jpg)
 
 Seasons Past | Art [Christine Choi](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_The_Gitrog_Monster_Jason-Kang.jpg)](https://i.ormos.uk/a6/7e/a67e8fad3c0cae68be10b3255ecd1ef058387c79099f4ff57ee38f4cee3452a3.jpg)
+[![](https://i.ormos.uk/a6/7e/a67e8fad3c0cae68be10b3255ecd1ef058387c79099f4ff57ee38f4cee3452a3.jpg)](https://i.ormos.uk/a6/7e/a67e8fad3c0cae68be10b3255ecd1ef058387c79099f4ff57ee38f4cee3452a3.jpg)
 
 The Gitrog Monster | Art by [Jason Kang](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Kang%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Triskaidekaphobia_Willian-Murai.jpg)](https://i.ormos.uk/0f/4a/0f4a5e061c2569c3762f931160fa76524d9330b162bd794d90a3981b6aa03bb0.jpg)
+[![](https://i.ormos.uk/0f/4a/0f4a5e061c2569c3762f931160fa76524d9330b162bd794d90a3981b6aa03bb0.jpg)](https://i.ormos.uk/0f/4a/0f4a5e061c2569c3762f931160fa76524d9330b162bd794d90a3981b6aa03bb0.jpg)
 
 Triskaidekaphobia | Art by [Willian Murai](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)

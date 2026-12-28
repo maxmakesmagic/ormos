@@ -477,7 +477,7 @@ With so little red, Owen could no longer support Slagstorm, and he chose to go w
 
 What Owen got in return was the ability to break Dungrove Elder.
 
-![](http://media.wizards.com/images/magic/daily/td/td169_dungrove.jpg) 
+![](https://i.ormos.uk/f2/b9/f2b97291e6b0c73586b6688afb3b48b43f88f7407fdc00c8f522ac5cd279fac0.jpg)
 
   
 

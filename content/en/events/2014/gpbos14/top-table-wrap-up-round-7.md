@@ -102,7 +102,7 @@ Choked on mana, Wafo-Tapa managed to draw another basic Island. This enabled him
 
 Wafo-Tapa seemed to have pulled ahead. A [Sphinx's Revelation](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for nine on Neufeldt's upkeep seemed to confirm this. Tapping out for Revelation allowed Neufeldt to resolve a [Keranos, God of Storms](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keranos%2C+God+of+Storms), but Wafo-Tapa had abundant answers at the ready, including a [Celestial Purge](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge). Elspeth Knight-Errant hit the board for Wafo-Tapa and Neufeldt, scooped soon thereafter.
 
-![](http://media.wizards.com/2014/events/gpbos14/wafo-tapa.jpg)
+![](https://i.ormos.uk/45/c9/45c964977fd9e85cf2a1462a866f54b6527b3ec332974aa6ceb3766e2adc9511.jpg)
 
 *Guillaume Wafo-Tapa*
 

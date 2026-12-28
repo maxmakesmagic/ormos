@@ -84,7 +84,7 @@ Baloth died when it blocked [Tarmogoyf](https://web.archive.org/web/201411160000
 
 While Riffert mulliganed to five on the play, Gerschenson led with [Delver of Secrets](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) and attacked with [Insectile Aberration](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) on turn two. Riffert's five weren't half bad, however, and by the end of his fourth turn, he had already summoned two [Obstinate Baloth](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth)s to join the race. Soon enough he was leading 11 to 16 and Gerschenson was using [Young Pyromancer](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) tokens to chump.
 
-![](http://media.wizards.com/2014/events/gpmad14/f_gerschenson.jpg)
+![](https://i.ormos.uk/f7/57/f75797ee6f8840689a0570bc0902c64cc8eadbda968b01307cf5c483e3329b63.jpg)
 
 *Immanuel Gerschenson*
 

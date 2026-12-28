@@ -213,7 +213,7 @@ My preview card for today is one I designed in 1997, or around then. I thought I
 
  
 
-![Urza's Incubator](https://media.wizards.com/2022/dmr/en_0e1fbee9f8.png)
+![Urza's Incubator](https://i.ormos.uk/c6/fb/c6fbafae65ede26e3c121b373bada5ab8d9c5b81471b23b21e6b8e5d83f3d501.png)
 
 ![Borderless Urza's Incubator](https://media.wizards.com/2022/dmr/en_3c965a7665.png)
 

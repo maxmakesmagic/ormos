@@ -95,7 +95,7 @@ The second game was a slower affair thanks to mana issues on both sides: neither
 
 "Clean up, discarding." Rietzl had missed his land drop for the third turn, though finding his fourth a turn after that brought [Nessian Asp](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) then [Raised by Wolves](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raised+by+Wolves) to his aid, thanks to [Golden Hind](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r11_wafotapa.jpg)
+![](https://i.ormos.uk/69/d1/69d10092ab65b3f3aee43d4fc9ccf6b3e3444cd3f48f33be1d8e0e117212efd7.jpg)
 
  *Wafo-Tapa's deck couldn't keep up with Rietzl's first-game opening hand, but he had plenty of time to set up against his opponent's awkward draws in the second game.* 
 

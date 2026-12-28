@@ -116,7 +116,7 @@ render_recovery: []
 
 *Also, members of *Magic* R&D are on-site to duel against the public. Here, Director of R&D Aaron Forsythe expresses an unclassifiable emotion.* 
 
-![](http://media.wizards.com/2014/events/ptm15/PTM15pe-17.jpg)
+![](https://i.ormos.uk/7f/ca/7fcaca781632bffcc7fd68031ffa79b3ca7a086797e7034a280dd1014171c932.jpg)
 
 *Another of the weekend's spectacles was a live art collaboration between *Magic* artists Eric Deschamps ([Elspeth, Sun's Champion](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), [Courser of Kruphix](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)) and Cynthia Sheppard (Altac [Blood Seeker](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Seeker), [Shadowcloak Vampire](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowcloak+Vampire))* 
 

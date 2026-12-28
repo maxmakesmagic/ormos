@@ -87,7 +87,7 @@ Welcome to [*Streets of New Capenna*](https://web.archive.org/web/20220407000000
 
 # Set Boosters
 
-![SNC Set Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_set.png)
+![SNC Set Booster display](https://i.ormos.uk/22/be/22be853081d5b3e6c48c47870001e3165605742d5208c6754715f6a5be35eddc.png)
 
 Set Boosters are an exciting way to add to your collection. You're much more likely to open multiple rares in Set Boosters than in Draft Boosters. *Streets of New Capenna* Set Boosters always contain a card with the golden age or skyscraper treatment, a traditional foil card, and an art card. Four percent of Set Boosters contain a gilded card. The commons and uncommons in a specific Set Booster are connected, telling little stories about the families of New Capenna. Finally, there's always the chance of opening a card on *The List* (including *Magic*-themed versions of cards from *Stranger Things x Secret Lair*).
 
@@ -115,7 +115,7 @@ If you purchase a display, you may be eligible for this special foil Buy-a-Box p
 
 # Draft Boosters
 
-![SNC Draft Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_draft.png)
+![SNC Draft Booster display](https://i.ormos.uk/a0/6c/a06c92b2e722df00d89a7234f432fb54b5bcc975c6cdc997a6d961edd5c95f92.png)
 
 Draft Boosters are perfect for the classic Draft or Sealed *Magic* experience. These boosters are optimized for drafting, so they don't include those eighteen Commander cards found in Set Boosters, but they do contain golden age, skyscraper, art deco, and Phyrexian Booster Fun versions of cards you can open in Set Boosters, including foil versions.
 
@@ -135,7 +135,7 @@ Like Set Boosters, your display purchase may be eligible for the Buy-a-Box promo
 
 # Collector Boosters
 
-![SNC Collector Booster display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx11_collector.png)
+![SNC Collector Booster display](https://i.ormos.uk/8c/4c/8c4c0f9f3264907de77962d754359c2713c2f9561d57cfbdd359cda7fc9d8b19.png)
 
 Collector Boosters are the coolest way to collect the hottest cards in *Streets of New Capenna*. You'll find five rares and/or mythic rares, plus the most luxurious treatments New Capenna has to offer. Foil-etched cards and extended-art cards are exclusive to *Streets of New Capenna* Collector Boosters. You might also open one of the special new gilded foils. For more information on these treatments, [check out the Collecting *Streets of New Capenna* article](/en/articles/feature/2022/04-07-collecting-streets-of-new-capenna).
 
@@ -159,7 +159,7 @@ Collector Boosters are available individually and in displays containing twelve 
 
 # Commander Decks
 
-![SNC Five Commander Decks](https://media.wizards.com/2022/images/daily/en_hhyWY237se.png)
+![SNC Five Commander Decks](https://i.ormos.uk/c7/10/c710ab02a435423c36b4c926e4eb0045a100db4b4389e6ed646f2283a8e5c46c.png)
 
 Each of New Capenna's families gets their own *Streets of New Capenna* Commander deck. No matter if you're joining the Obscura, the Maestros, the Riveteers, the Cabaretti, or the Brokers, there's a Commander deck for you. Each deck contains two "face" legends, fifteen other new-to-*Magic* cards, and a foil-etched display commander.
 

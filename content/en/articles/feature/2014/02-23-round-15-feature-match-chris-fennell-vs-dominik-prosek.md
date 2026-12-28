@@ -90,7 +90,7 @@ Fennell won the die roll and went to 19 to find an Island with [Scalding Tarn](h
 
 The following turn presented a big decision point for Fennell. Prosek had cast a [Goblin Guide](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) which revealed a [Faithless Looting](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) upon attacking. Fennell wanted to untap with his board of three lands, Ascension, and Electromancer, but was only on 7 life. Could he go down to 5 by not blocking, activate one of his [Shivan Reef](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef)s and win the following turn? Or should he trade the 2/2s to play around two burn spells, losing the mana advantage?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r15_fennell.JPG)
+![](https://i.ormos.uk/6d/33/6d33900889a1a951d89f08a9005bac47d0d0e9019e909950f6395256e585ae6c.jpg)
 
 *With Fennell's lands damaging his life total, each [Shivan Reef](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef) activation was particularly tense in his fight against a burn deck.* 
 

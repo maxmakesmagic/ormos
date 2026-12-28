@@ -180,7 +180,7 @@ More than 800 players came to Omaha to compete in Standard, but after the dust s
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpoma17/t8-pardee.jpg)  
+**![](https://i.ormos.uk/08/4c/084c650268d7f875fb4203d84b33ac47dde5758cd3292acd2c7bfd9dc9f2a368.jpg)\
  Name:** Sam Pardee
 
 **Age:** 27

@@ -214,7 +214,7 @@ With several days of amazing food, one crappy basketball game, good times with p
 I only had three copies of Jace and had to borrow the fourth. Ben Hayes procured one for me through local player Josh Harris. Of course as soon as pairings for round one went up I was facing Josh, who jokingly asked for his Jace back. Josh was playing a Caw-Blade deck, and he got in some early beats but his life total went 20, 14, scoop as I hit him with a [Primeval Titan](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and followed up with enough of a [Genesis Wave](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) to lock down his white sources with [Frost Titan](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s and make sure he could not cast [Day of Judgment](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) the following turn. Josh mulliganed multiple times in Game 2 and I compounded that with turn three and four [Acidic Slime](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s on his mana.
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match1Footer.jpg)  
+![](https://i.ormos.uk/9f/7a/9f7a748b81c3fd26b0957abdbb55690e09f625d01748fcbdd956e3610d8a6bfe.jpg)\
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match2Header.jpg)  
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_knight.jpg)
 
@@ -222,7 +222,7 @@ In the second round I faced Matthew Bowes, who was playing a White Weenie deck w
 
 He took the next game on the back of multiple [Knight Exemplar](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+Exemplar)s and what seemed like a full week's worth of [Day of Judgment](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment), but I took the third game with sideboarded [Tumble Magnet](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet)s, [Frost Titan](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan), and an eventual [Genesis Wave](https://web.archive.org/web/20110311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) for thirteen cards.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match2Footer.jpg)  
+![](https://i.ormos.uk/73/49/73492f0846128c7f6fe29895e90bbaf139854789c36242dec1d5fbccd35e848e.jpg)\
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match3Header.jpg)  
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw133_inquisition.jpg)
 

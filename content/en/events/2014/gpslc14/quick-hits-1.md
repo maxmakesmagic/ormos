@@ -77,7 +77,7 @@ Even as we finish up our tour of *Magic 2015*, the next set looms on the horizon
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_4l58yvufl6.png)
 
-![](http://media.wizards.com/2014/events/gpslc14/wescoe_d1.jpg)
+![](https://i.ormos.uk/f5/38/f53844a6450bae4bf53a6385ea9581a6b603828d93e8fd30d98728d6e03ab9e9.jpg)
 
 "[Windswept Heath](https://web.archive.org/web/20140906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath). Without [Temple Garden](https://web.archive.org/web/20140906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) anymore it's the best way to play green-white, and those are my two favorite colors." 
 

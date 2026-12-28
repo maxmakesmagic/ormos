@@ -104,7 +104,7 @@ Season 1 winner
 
 ### Brandon M Burton / sandydogmtg
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_burton.jpg)
+![](https://i.ormos.uk/71/74/71748b3f3b15fc5ee05086bb3dc2554c4dbf7b19a333cd738ff47db999b3022a.jpg)
 
 Season 2 winner  
  Extended

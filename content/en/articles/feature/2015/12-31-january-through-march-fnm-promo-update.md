@@ -67,7 +67,7 @@ The month is nearly over, so once again it's time to take a trip in our Friday N
 
 It's a new year, which means it's time for a journey to find yourself...and maybe a few Forests. Nissa's certainly on such an introspective journey, and you can join her with your copy of Nissa's Pilgrimage with art by Christine Choi.
 
-![](http://media.wizards.com/2015/images/daily/DpA9wFU4aU.png)
+![](https://i.ormos.uk/71/69/7169017fead03d4a040e60d5d4031aeffbe6db5181981bc4f17cab539260e7fd.png)
 
 ![](http://media.wizards.com/2015/images/daily/c4rd4r7_DpA9wFU4aU.jpg)
 

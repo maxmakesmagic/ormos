@@ -158,7 +158,7 @@ Against aggressive decks, Ashiok, Nightmare Weaver is a risky proposition. Tappi
 
 Let's build some decks with Ashiok, Nightmare Weaver! 
 
-[![](http://media.wizards.com/images/magic/daily/pr/pr263_aytguvhbjnkdmfd.jpg)](https://i.ormos.uk/84/62/846220f02b50ed2d3ac81687e5582e39568a0a5c21649da28c75f73e64d0b2b6.jpg)
+[![](https://i.ormos.uk/b6/be/b6be2a91e336e0ebdf384e52cc2f4bcc06997d508be2e8159b90b16ca6dcad90.jpg)](https://i.ormos.uk/84/62/846220f02b50ed2d3ac81687e5582e39568a0a5c21649da28c75f73e64d0b2b6.jpg)
 
 [Ashiok, Nightmare Weaver – Detail (Click for full art.)](https://i.ormos.uk/84/62/846220f02b50ed2d3ac81687e5582e39568a0a5c21649da28c75f73e64d0b2b6.jpg) | Art by [Karla Ortiz](https://web.archive.org/web/20130905000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karla+ortiz%22])
 

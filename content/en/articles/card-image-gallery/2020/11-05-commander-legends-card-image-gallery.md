@@ -565,7 +565,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Sanitarium Skeleton](https://media.wizards.com/2020/cmr/en_lVe2Ibx1Y1.png)  
  Sanitarium Skeleton
 
-![Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_IR0pmQmKyj.png)  
+![Sengir, the Dark Baron](https://i.ormos.uk/6e/d4/6ed40f4937136ae7aec2a097b0a7a6493c8883630cf6ed8d889f95c22a1f0820.png)\
  Sengir, the Dark Baron
 
 ![Spark Harvest](https://media.wizards.com/2020/cmr/en_Se31TYoaOZ.png)  
@@ -678,7 +678,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Impulsive Pilferer](https://media.wizards.com/2020/cmr/en_0NwxRVo4Do.png)  
  Impulsive Pilferer
 
-![Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_H0eOxLWERK.png)  
+![Jeska, Thrice Reborn](https://i.ormos.uk/6f/b3/6fb32bab449b54450d971aed101ca5dae96ce08d35d70f78d9b280562bef06b6.png)\
  Jeska, Thrice Reborn
 
 ![Jeska's Will](https://media.wizards.com/2020/cmr/en_pIUud9ufoo.png)  
@@ -711,7 +711,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Ripscale Predator](https://media.wizards.com/2020/cmr/en_Vgb2sDLVaE.png)  
  Ripscale Predator
 
-![Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_P8P5rWqs8Y.png)  
+![Rograkh, Son of Rohgahh](https://i.ormos.uk/69/f1/69f114db5954dbac0656bbc939d6f1fc91fbbe1085f211cba724bcee82c13963.png)\
  Rograkh, Son of Rohgahh
 
 ![Rummaging Goblin](https://media.wizards.com/2020/cmr/en_Hiz3vz7VfM.png)  
@@ -958,7 +958,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Gnostro, Voice of the Crags](https://media.wizards.com/2020/cmr/en_rQzI7XU22s.png)  
  Gnostro, Voice of the Crags
 
-![Gor Muldrak, Amphinologist](https://media.wizards.com/2020/cmr/en_R4E8fErEvp.png)  
+![Gor Muldrak, Amphinologist](https://i.ormos.uk/82/5b/825bc6d91510badc82f17751651ee683f2882289d909871cff62214dd9bb3c7b.png)\
  Gor Muldrak, Amphinologist
 
 ![Hamza, Guardian of Arashin](https://media.wizards.com/2020/cmr/en_E38kvsY047.png)  
@@ -1006,7 +1006,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Tuya Bearclaw](https://media.wizards.com/2020/cmr/en_GTNjJOZEx4.png)  
  Tuya Bearclaw
 
-![Yurlok of Scorch Thrash](https://media.wizards.com/2020/cmr/en_5Yxoa7Aqm1.png)  
+![Yurlok of Scorch Thrash](https://i.ormos.uk/0c/85/0c8559464a98b83366460a43be2a73a5dc217651477429bb1b20bb5d2ebc1205.png)\
  Yurlok of Scorch Thrash
 
 ![Zara, Renegade Recruiter](https://media.wizards.com/2020/cmr/en_XxoEXGAOo9.png)  
@@ -1217,7 +1217,7 @@ You can follow along with all the latest preview dates and outlets for *Commande
 ![Perilous Myr](https://media.wizards.com/2020/cmr/en_laiwZUxRp2.png)  
  Perilous Myr
 
-![Phyrexian Triniform](https://media.wizards.com/2020/cmr/en_LxtBkp42hE.png)  
+![Phyrexian Triniform](https://i.ormos.uk/25/fb/25fbc3e552478520d0388c29d197667b7f9776319e2d6fde7eaebda90f399bc4.png)\
  Phyrexian Triniform
 
 ![Pilgrim's Eye](https://media.wizards.com/2020/cmr/en_byMjWUZYKU.png)  

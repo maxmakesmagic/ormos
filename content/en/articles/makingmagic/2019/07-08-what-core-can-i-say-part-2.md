@@ -154,7 +154,7 @@ The second "flying matters" component is Sephara's protective effect. Angels are
 
 # Sorin, Imperious Bloodlord
 
-![Sorin, Imperious Bloodlord](https://media.wizards.com/2019/m20/en_baVaf4kTYX.png)
+![Sorin, Imperious Bloodlord](https://i.ormos.uk/ba/bb/babb0d2e6a84a65b105938b1f7526920ecd0a0f69ffd8f8bb419b0ee93fa14aa.png)
 
 The black Planeswalker slot wasn't quite as pinched as white but had nowhere near as many options as blue. Here are the Planeswalkers that have appeared on a mono-black planeswalker card: Davriel, Liliana, Ob Nixilis, Sorin, and Vraska. Davriel has the issues of the other *War of the Spark* planeswalkers, and Vraska isn't base-black (her mono-black card was a push to make a Planeswalker Deck work), but the other three were all candidates. In addition, both Ashiok and Kaya are base-black and could probably be done as mono-black planeswalkers in a pinch. We decided that we wanted to give Liliana a break after all the events of *War of the Spark*, so that left Ob Nixilis and Sorin. From testing, we know that Sorin is pretty popular, so we opted to go with Sorin.
 
@@ -185,7 +185,7 @@ This encourages you to build a deck around paying life as a cost, something blac
 
 # Vivien, Arkbow Ranger
 
-![Vivien, Arkbow Ranger](https://media.wizards.com/2019/m20/en_BuGNGOwmKl.png)
+![Vivien, Arkbow Ranger](https://i.ormos.uk/50/f9/50f981afe89f9a85444d5fc6e6f3433df47fb3dbf43fcfba87c4fc399dc350a0.png)
 
 The green planeswalker slot was similar to the black slot. There were options, but not tons of them. There have been six Planeswalkers who've shown up on mono-green planeswalker cards: Arlinn, Freyalise, Garruk, Nissa, Vivien, and Yanggu. Freyalise was dead, and we had other plans for Garruk. Arlinn had some baggage, and we were leaning away from Yanggu as we were already doing Yanling. That left it down to Nissa or Vivien. Nissa had been in more core sets than Vivien, so we decided to go with Vivien. (When planeswalkers first starting showing up in core sets, we always tried to use the same ones but now believe that the diversity of the planeswalkers is part of the fun of the game and a way to help delineate core sets from one another.)
 

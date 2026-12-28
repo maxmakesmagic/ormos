@@ -58,7 +58,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Magnus Lantto
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_lantto.jpg)
+![](https://i.ormos.uk/80/f2/80f27b84ccb11119aa4da21aece5a7a9bc23c8aa32e9b4c200a9d3ccca799ad0.jpg)
 
 **Hometown:** Malmö, Sweden  
 **Age:** 34  
@@ -78,7 +78,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Simon Nielsen
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_nielsen.jpg)
+![](https://i.ormos.uk/ea/3f/ea3ff1c55011c55fcbedf297dd2dcf61085a67be47f348436a7ffd76e466f911.jpg)
 
 **Hometown:** Slagelse, Denmark  
 **Age:** 21  
@@ -98,7 +98,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Antonio Castellani
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_castellani.jpg)
+![](https://i.ormos.uk/ae/cd/aecd6bfabc2d5a5c000ab49f7459390e76827ee58b8d02cf1faffe968f1ba25c.jpg)
 
 **Hometown:** Ravenna, Italy  
 **Age:** 28  
@@ -118,7 +118,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Martin Müller
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_muller.jpg)
+![](https://i.ormos.uk/53/3b/533bed22227f827340ec4e3462fe1fe19e9e9f1b048438da2db60baf24c4e030.jpg)
 
 **Hometown:** Jyllinge, Denmark  
 **Age:** 18  
@@ -138,7 +138,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Grzegorz Kowalski
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_kowalski.jpg)
+![](https://i.ormos.uk/3b/48/3b48d8a123c3a73dc6c883994512cf0245ed99d2c650e4a9b75ee929cd081a03.jpg)
 
 **Hometown:** Wrocław, Poland  
 **Age:** 24  
@@ -158,7 +158,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Bart van Etten
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_vanetten.jpg)
+![](https://i.ormos.uk/17/2f/172fab7c93e3c3cbc50c33c74a6c785f0220390782dda4548c7b41f353ab3060.jpg)
 
 **Hometown:** Tillburg, Netherlands  
 **Age:** 20  
@@ -178,7 +178,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Ondřej Stráský
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_strasky.jpg)
+![](https://i.ormos.uk/2c/96/2c96cdc66028a830d96756654ebb921eb52b16faecee22080c7a62ebaeeaf479.jpg)
 
 **Hometown:** Hluboká nad Vltavou  
 **Age:** 20  
@@ -198,7 +198,7 @@ After 15 rounds of Standard, with a total of 1,930 others eliminated, only eight
 
 ### Lukas Blohon
 
-![](http://media.wizards.com/2015/events/gpbru15/t8_blohon.jpg)
+![](https://i.ormos.uk/30/ce/30cee65d3605c488c833b11b40807d702f996205300516c86cd9c9116a9ab6e2.jpg)
 
 **Hometown:** Prague, Czech Republic  
 **Age:** 26  

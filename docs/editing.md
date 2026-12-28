@@ -131,7 +131,9 @@ The builder indexes table rows directly from the articles in all three histories
 
 When a Wizards or Wayback link maps to one file on `media.ormos.uk`, use the full Ormos URL in the Markdown. Keep the link text and any fragment, such as `#page=4`. Use the same URL in clickable menus. Keep the original URLs in the media map and source citations. Leave the link in place if the map has no Ormos copy or several possible destinations.
 
-For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. Link to the full image on `i.ormos.uk` only when the map gives one download URL. Leave inline images and thumbnails alone.
+For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. Link to the full image on `i.ormos.uk` only when the map gives one download URL.
+
+For an inline image or thumbnail on `media.wizards.com`, [look up the image itself](building.md#find-an-ormos-copy-of-a-wizards-file). If it matches a single Ormos file, use that file's URL in Markdown. Record the original URL in the media map with `kind: image`. A thumbnail and the full image it links to can be different files.
 
 When you add a working destination, remove its original URL from `data/missing-media.jsonl`. Update any links to the file in the same change, including links in illustrated menus.
 

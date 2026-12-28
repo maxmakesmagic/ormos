@@ -161,13 +161,13 @@ The *Dragons of Tarkir* Prerelease and Release Events [article](/en/articles/mag
 
 The MOCS 2015 May Season runs from April 29, 2015, through May 27, 2015. The promo card is:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOCS_pernicious_deed.png)
+![](https://i.ormos.uk/38/06/380667386d7d866aa26dc9feab24d2ad99088a115561870438f62d0b14cd43e8.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p><a href="https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed">Pernicious Deed</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
 The May MOPR period runs from April 29, 2015, through May 27, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_repeal.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_abzan_beastmaster.png)
+![](https://i.ormos.uk/07/3a/073a629d1f54167bf3c3732902eee00d37cfd737522d52497d62ca3510bbff0a.png)![](https://i.ormos.uk/20/52/205229432e675eb50e734167bd827c8e2696cbd92b80a8f6bc900f5729276519.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal">Repeal</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20150414000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Beastmaster">Abzan Beastmaster</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

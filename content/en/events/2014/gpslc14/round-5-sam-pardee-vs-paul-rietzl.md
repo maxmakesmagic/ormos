@@ -106,7 +106,7 @@ It was shown that Pardee did have nothing and went all the way down to five. He 
 
 He extended his hand, and about ten minutes into the round, both players were headed for the showers.
 
-![](http://media.wizards.com/2014/events/gpslc14/R5%20Feature%20Rietzl.jpg)
+![](https://i.ormos.uk/83/e5/83e564d1d20856c6a838cbf0ed45254506ea7d6adcffdf5e57a7c1afbb4a4ea1.jpg)
 
 *The match was so quick, here's No. 13 Paul Rietzl walking on airs after his win...* 
 

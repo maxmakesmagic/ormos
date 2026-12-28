@@ -60,7 +60,7 @@ The end result was a unique piece of art, filled with mundane and nonsensical th
 
 Collaboration, let alone adapting to changes, was the first obstacle Sheppard and Deschamps had to overcome. "This is the first time and I was really excited about it," Deschamps said. "As an illustrator we're always doing stuff by ourselves so it was really nice to work collaboratively. If I was working on a portion of Garruk and got stuck I'd just stop instead of continuing. 'Oh, Cynthia can fix this!' That was real nice: We could take our strengths and weakness and combine them together."
 
-![](http://media.wizards.com/2014/events/ptm15/artists_ptm15.jpg)
+![](https://i.ormos.uk/7f/ca/7fcaca781632bffcc7fd68031ffa79b3ca7a086797e7034a280dd1014171c932.jpg)
 
 *Eric Deschamps and Cynthia Sheppard worked together all weekend on the spectator-loved Garruk Live Art Project.* 
 

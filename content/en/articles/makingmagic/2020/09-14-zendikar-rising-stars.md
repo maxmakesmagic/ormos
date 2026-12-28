@@ -80,7 +80,7 @@ The last two weeks, I walked you through the design of *Zendikar Rising* ([Part 
 
 **Acquisitions Expert**
 
-![Acquisitions Expert](https://media.wizards.com/2020/znr/en_GucK6u0sW4.png)
+![Acquisitions Expert](https://i.ormos.uk/ea/f4/eaf4e5eb25a234eb4b818cf7bfec28ba4fe6099b817ef4f0083b6c457e13fc6c.png)
 
 The party mechanic is what's known as a scaling mechanic. A scaling mechanic is any mechanic that can exist at different levels and thus must be designed to have its effects work at a variety of scale. Here are the issues you need to address when designing a scaling card. I'll be using Acquisitions Expert as my example.
 
@@ -124,7 +124,7 @@ And that, in so many words, is how you design a scaling effect.
 
 ![Needleverge Pathway](https://media.wizards.com/2020/znr/en_bEX3pwCEOA.png "Needleverge Pathway")
 
-![Pillarverge Pathway](https://media.wizards.com/2020/znr/en_5i0bnLGiOo.png "Pillarverge Pathway")
+![Pillarverge Pathway](https://i.ormos.uk/60/2b/602b766cac4668bdbb911a8eb6c607905208d48412faebfadde28c850d6daf61.png "Pillarverge Pathway")
 
 ![Riverglide Pathway](https://media.wizards.com/2020/znr/en_piHdkf3FZP.png "Riverglide Pathway")
 

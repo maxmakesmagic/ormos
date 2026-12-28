@@ -103,7 +103,7 @@ These rankings are based on the number of players identifying themselves as a me
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/gruul.jpg)
+![](https://i.ormos.uk/85/7f/857f5293c7f987f097f18c6ca89f5b7f0b4288c248e751ddd8eab6a46e23220a.jpg)
 
 7\. Gruul
 

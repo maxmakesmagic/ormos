@@ -58,7 +58,7 @@ OK, so, the best game I ever saw, or even The Best Game I Ever Saw, took place a
 
 It's no secret that Frank Karsten is someone I've always admired as a player, a writer, an analyst, and now as a colleague, so in a thoroughly professional and unbiased way, I was rooting for him to do well. Honestly, most people were wanting the Dutchie to do the business, since he had spent most of the weekend with an actual bucket beside his matches, periodically pausing to vomit copiously. (Simultaneously, 'awesome!' and 'Yuk!').
 
-![](http://media.wizards.com/2014/events/gpsan14/EN_EVENTS_TOPPLAYERS_PROFILE_FrankKarsten_Header_140220_02_0.png)
+![](https://i.ormos.uk/2d/ee/2dee6ef6b8947ff20c4c9417ab1b818d22f3bd5716b233f6e1f0fc6493eb7ae0.png)
 
 *Frank Karsten*
 

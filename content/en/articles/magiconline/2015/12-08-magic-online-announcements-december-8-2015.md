@@ -114,7 +114,7 @@ As part of the the [*Magic Online* Feedback Program](https://web.archive.org/web
 
 The January MOPR period runs from December 30, 2015, through January 27, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2015/images/daily/DpA9wFU4aU.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_mother_of_runes_temp.jpg)
+![](https://i.ormos.uk/71/69/7169017fead03d4a040e60d5d4031aeffbe6db5181981bc4f17cab539260e7fd.png)![](https://i.ormos.uk/49/50/49509778aac3cd38636fbf39e2a3bd2a59e6b9d2c710bbdf876791b1a7cd56e9.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage">Nissa's Pilgrimage</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes">Mother of Runes</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -124,7 +124,7 @@ Play in one or more events during the MOPR period, and you’ll get a non-premiu
 
 And remember, this means it's your last chance to get the December MOPR promos, like this [Anticipate](https://web.archive.org/web/20151208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate).
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_anticipate.png)
+![](https://i.ormos.uk/00/a3/00a3931cd89f59469824e9c215da53ee13062fb4febb9fa4ef9dd71294c25702.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20151208000000/http://magic.wizards.com/en/content/2015-magic-online-player-rewards).
 

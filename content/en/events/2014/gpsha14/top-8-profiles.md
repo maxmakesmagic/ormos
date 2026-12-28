@@ -59,7 +59,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Zhang Meng Qiu
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Zhang-Meng-Qiu.jpg)
+![](https://i.ormos.uk/d0/01/d0019bd55c85981c0331e6ba445809b15518cfb139a76b461104c967ac5832e8.jpg)
 
 **Age:** 28  
 **Hometown:** Hong Kong / Shanghai  
@@ -78,7 +78,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Liu Yuchen
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Liu-Yuchen.jpg)
+![](https://i.ormos.uk/b3/50/b3500f8281bc29296bcb0c1a9522eb75a76669eab7243da78aee744de9489374.jpg)
 
 **Age:** 23  
 **Hometown:** Beijing, China  
@@ -97,7 +97,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Han Bing
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Han-Bing.jpg)
+![](https://i.ormos.uk/8d/6a/8d6ae62e1015ff5c53407d61520647f0f13a1bf449670a4ab897bf47d959cdc8.jpg)
 
 **Age:** 28  
 **Hometown:** Long Fang, China  
@@ -116,7 +116,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Shuhei Nakamura
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Shuhei-Nakamura.jpg)**Age:** 29 + 47 months  
+![](https://i.ormos.uk/35/d9/35d92f62ffcef6b0f11e7f35688293746e3179ba5966f12bcc6622087b24fbc6.jpg)**Age:** 29 + 47 months\
 **Hometown:** Tokyo, Japan  
 **Occupation:** Retired Pro Magic Player
 
@@ -133,7 +133,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Tamada Ryoichi
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Tamada-Ryoichi.jpg)**Age:** 29  
+![](https://i.ormos.uk/c6/69/c6692f5cc667d8135d6b6894b07cf9a4a307e1ccfe4b4400c3692e38540991de.jpg)**Age:** 29\
 **Hometown:** Wakayama, Japan  
 **Occupation:** Software Engineer
 
@@ -150,7 +150,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Xu Su
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Xu-Su.jpg)**Age:** 43  
+![](https://i.ormos.uk/e7/fe/e7fe6a5ce7db1bcccf3fa4ca7acb39b2267db458f969a04f86641a4720adce05.jpg)**Age:** 43\
 **Hometown:** Beijing, China  
 **Occupation:** Businessman
 
@@ -167,7 +167,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Yu Yin
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Yu-Yin.jpg)**Age:** 30  
+![](https://i.ormos.uk/d8/37/d837ab4b7ab05367d653c6222f865fee5137785882be66b887f750fc05da9590.jpg)**Age:** 30\
 **Hometown:** Beijing, China  
 **Occupation:** Technician
 
@@ -184,7 +184,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Oh Joo Hyun
 
-![](http://media.wizards.com/2014/events/gpsha14/Profile-Oh-Joohyun.jpg)**Age:** 31  
+![](https://i.ormos.uk/0c/f9/0cf9bdb8532dc19c206ffb68526607b42b609f49c01c61f5293986aa7ff81848.jpg)**Age:** 31\
 **Hometown:** Seoul, Korea  
 **Occupation:** Student
 

@@ -58,7 +58,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Joel Larsson
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_JoelLarsson.jpg)
+![](https://i.ormos.uk/f0/71/f071dd68c6f2bccfc5bc69a307c001a82987aa35c829be61b5dfcc537034c2b4.jpg)
 
 **Age:** 25 
 
@@ -80,7 +80,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Noah Walker
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_NoahWalker.jpg)
+![](https://i.ormos.uk/37/15/371517a42b6c2243e2137b20b6d11a9457cad61a60c49cf2ccf967db5eba24a9.jpg)
 
 **Age:** 20 
 
@@ -102,7 +102,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Chris Pikula
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_ChrisPikula.jpg)
+![](https://i.ormos.uk/58/4f/584facdaa29b572b2d1c8a31f3b038f065fe1e8ea2e3a7e8980688c9c2481fe0.jpg)
 
 **Age:** 42 
 
@@ -124,7 +124,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Zile Yao
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_ZileYao.jpg)
+![](https://i.ormos.uk/1f/9b/1f9b97154a7378240617f82e8dd7f5006670f8c0eee10ee259a1afd80efb8163.jpg)
 
 **Age:** 16 
 
@@ -146,7 +146,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Jorge Mantilla
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_JorgeMantilla.jpg)
+![](https://i.ormos.uk/ba/c8/bac82096f08daaa8b2d97c0c87cad171ecbec5130ddacc266c8a1d8d7d5970d6.jpg)
 
 **Age:** 28 
 
@@ -168,7 +168,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Jack Dobbin
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_JackDobbin.jpg)
+![](https://i.ormos.uk/ec/09/ec0956637b5ce0f7ca123ef1cc5e1f03aa8646154200adb97a4bb5820716c330.jpg)
 
 **Age:** 30 
 
@@ -190,7 +190,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Patrick Tierney
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_PatrickTierney.jpg)
+![](https://i.ormos.uk/e3/21/e321947a4feefb191c02dd425a0ea0f17990d5554ae0406e7072f7c27371e9ee.jpg)
 
 **Age:** 23 
 
@@ -212,7 +212,7 @@ Eight competitors fought through a field of nearly 1,300 to reach the Top 8, and
 
 ### Alexander Hayne
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_AlexanderHayne.jpg)
+![](https://i.ormos.uk/0b/d7/0bd7f7632cc8fa8589626ce36ca47e68bbf3f5eb91a562f08b67fff2d704a9c0.jpg)
 
 **Age:** 28 
 

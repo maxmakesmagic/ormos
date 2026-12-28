@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The weekend's last match promised to be a grind. On one side, Andrew Boswell, Chris Pikula's bet to win the whole tournament, playing Old Reliable Jund. On the other, Robin Dolar, who might just be Europe's Next Big Thing, playing New Reliable Rock with White. Both decks feature the same core of disruption, removal, and advantage-generators [Dark Confidant](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and [Liliana of the Veil](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). Jund's red gives it access to [Lightning Bolt](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Terminate](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) to punch through and finish off the opponent. The white in Dolar's deck is mainly for [Lingering Souls](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), a powerhouse against sacrifice effects, discard, and spot removal. 
 
-![](http://media.wizards.com/2014/events/gpbos14/Boswell-Dolar.png)
+![](https://i.ormos.uk/33/c6/33c60d7328666be52c3b7c98d31cca7a254ae3e2ea163c284012c42aa01e9d6f.png)
 
   
 

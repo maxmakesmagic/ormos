@@ -56,7 +56,7 @@ Here's a brief look at how the four quarterfinal matches of Grand Prix Santiago 
 
 # Willy Edel (Sidisi-Whip) vs Daniel Gaete Quezada (Boss Red)
 
-![](http://media.wizards.com/2014/events/gpsan14/Edel-%28left%29-and-Quezada-%28right%29.jpg)
+![](https://i.ormos.uk/a4/ef/a4efe99c178daf13b051df143e0c9cd59cbbecf28947b2367e0c1302b614405e.jpg)
 
 *Edel (left) and Quezada (right)*
 

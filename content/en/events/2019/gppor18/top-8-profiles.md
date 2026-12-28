@@ -56,7 +56,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-riecken.jpg)
+![](https://i.ormos.uk/3a/13/3a131ff45c73247c3bc7f0e6b9cdccde4f260a4d566ad8ef463286cd7a2810e6.jpg)
 
 **Name:** Steven Riecken
 
@@ -84,7 +84,7 @@ First Grand Prix Top 8 wasn't entirely luck! And a sweet trip and competition to
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-geiter.jpg)
+![](https://i.ormos.uk/fa/47/fa47d19141cd7c36535f80fd61c95798fd7336a1acd894c4ec63cc33a481cf29.jpg)
 
 **Name:** Daniel Geiter
 
@@ -110,7 +110,7 @@ This TOp 8 validates the thousands of dollars and hours I have spent on this gam
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-putnam.jpg)
+![](https://i.ormos.uk/2a/8d/2a8d8d1c1b7913091f774b574ca202d1382079ded8482ec35436d87b9259f150.jpg)
 
 **Name:** Tyler Putnam
 
@@ -138,7 +138,7 @@ It means I have to catch an early flight in the morning.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-kasner.jpg)
+![](https://i.ormos.uk/10/5a/105ac1013a6535631aff3ba996f1ddbb252456cc0f300f153fa273a49700ec22.jpg)
 
 **Name:** Aren Kasner
 
@@ -166,7 +166,7 @@ It is great. I did not expect it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-courtney.jpg)
+![](https://i.ormos.uk/14/3c/143c85ff05f5a10261431e70b7b52aece597ff73df53c9312a3a545b01dd53bc.jpg)
 
 **Name:** Adam Courtney
 
@@ -194,7 +194,7 @@ This Top 8 means everything to me. I've been trying to do it for a long time, an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-tan.jpg)
+![](https://i.ormos.uk/f1/09/f1094b54773e4e38e23baba47b3a0d91652e4471088cca3b5c7b301e527c4f83.jpg)
 
 **Name:** Richard Tan
 
@@ -222,7 +222,7 @@ The opportunity to test and lay at the Pro Tour with my awesome friends.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-takahashi.jpg)
+![](https://i.ormos.uk/44/23/4423285c116d9d9c9bfdaaf504d351fa00431c230767093180a10a136f8275f6.jpg)
 
 **Name:** Yuta Takahashi
 
@@ -250,7 +250,7 @@ My third win with [Bitterblossom](https://web.archive.org/web/20181210000000/htt
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-corzo.jpg)
+![](https://i.ormos.uk/2c/9c/2c9cd5198c4a13dd71b30195358e624fdedfffd979025aebca6272c77eb58320.jpg)
 
 **Name:** Jonathan Corzo
 

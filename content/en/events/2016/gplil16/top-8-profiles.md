@@ -55,7 +55,7 @@ render_recovery: []
 After fifteen rounds of Modern, with a total of 1,810 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_obraz.jpg)Name:** Jiří Obraz
+**![](https://i.ormos.uk/f2/f7/f2f7d604adf24a0cc0f3c164896b98ee9bcb0efb3f735dd7b92176146ec0e3e9.jpg)Name:** Jiří Obraz
 
 **Age:** 21
 
@@ -82,7 +82,7 @@ It's Jund, so all the cards are important.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_hendriks.jpg)Name:** Thomas Hendriks
+**![](https://i.ormos.uk/11/2c/112c20ec831781a0736c9ef1bf1c63357d392644f44f98c7b2755bd1d3edb638.jpg)Name:** Thomas Hendriks
 
 **Age:** 24
 
@@ -109,7 +109,7 @@ Add one extra [Faith's Shield](https://web.archive.org/web/20160828000000/https:
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_ballestin.jpg)Name:** Daniel Ballestin
+**![](https://i.ormos.uk/8b/2a/8b2af58c1f7763ef71885d5e5d33cc72f17e0048953ca51d33f490d2bf468540.jpg)Name:** Daniel Ballestin
 
 **Age:** 22
 
@@ -136,7 +136,7 @@ None.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_berger.jpg)Name:** Meciek Berger
+**![](https://i.ormos.uk/9d/aa/9daaf1c0d9fd4ba47eb482759619f28789218dc6390d45bece3c7af867549ef3.jpg)Name:** Meciek Berger
 
 **Age:** 32
 
@@ -163,7 +163,7 @@ Maybe add [Relic of Progenitus](https://web.archive.org/web/20160828000000/https
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_boulinguiez.jpg)Name:** Mike Boulinguiez
+**![](https://i.ormos.uk/59/48/59482c574c1a317e7d17940cbe0d23fd88e345afa22d51844e7adac7a1384945.jpg)Name:** Mike Boulinguiez
 
 **Age:** 23
 
@@ -190,7 +190,7 @@ Nothing, it's awesome!
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_metzger.jpg)Name:** André Metzger
+**![](https://i.ormos.uk/c3/7c/c37c261cb080bade374cfc0ec8477d3a3012afcf53808b928620e1f1b84abcbc.jpg)Name:** André Metzger
 
 **Age:** 27
 
@@ -217,7 +217,7 @@ Add two more [Eldrazi Skyspawner](https://web.archive.org/web/20160828000000/htt
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_menges.jpg)Name:** Manuel Menges
+**![](https://i.ormos.uk/ab/81/ab813f0f4b2af6caedff6fda51de1a3166d948041506c2adbca7f25b619aed21.jpg)Name:** Manuel Menges
 
 **Age:** 24
 
@@ -244,7 +244,7 @@ The fairy godmother, [Arcbound Ravager](https://web.archive.org/web/201608280000
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gplil16/t8_wellinger.jpg)Name:** Serafin Wellinger
+**![](https://i.ormos.uk/99/3e/993e12dd4da26011d270ad9c127fe9a9b74c6012689d9fc618e640b06b86ebab.jpg)Name:** Serafin Wellinger
 
 **Age:** 23
 

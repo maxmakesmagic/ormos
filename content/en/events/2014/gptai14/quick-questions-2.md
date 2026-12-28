@@ -68,13 +68,13 @@ What bomb rare do you most want to open in *Magic 2015* sealed?
 
 ***Fabian Li:** – [Nissa, Worldwaker](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Kuo.jpg)
+![](https://i.ormos.uk/86/08/860876e8daadf538e0e66389bb9dbef8b1cd21ec4bbd92dc83778fbbccb56f60.jpg)
 
 ***Tzu-Ching Kuo:** – [Hornet Queen](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen).* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Takahashi.jpg)
+![](https://i.ormos.uk/2f/88/2f88ad50b47a9455d659da14132489862449a327c727ea18a42a4d364547787a.jpg)
 
 ***Yuta Takahashi:** – [Soul of Theros](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros).* 
 

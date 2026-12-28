@@ -118,7 +118,7 @@ DeTora extended her hand.
 
 **Eugene Hwang defeated Melissa DeTora, 2-1, to become the champion of Grand Prix Orlando.**
 
-![](http://media.wizards.com/2014/events/gporl14/Winner%20-%20Eugene%20-%20Trophy.jpg)
+![](https://i.ormos.uk/7f/89/7f8925f380d8e0a29a52c407445544059bd9a06701cc89a5a4bede3bd03cfede.jpg)
 
  
 

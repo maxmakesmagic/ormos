@@ -56,7 +56,7 @@ Learn more about Pro Tour *Eldritch Moon's* Top 8 competitors—including who th
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-blohon.jpg)
+![](https://i.ormos.uk/b6/d9/b6d90ceffbe22eac5044a96f9c4e4d7e3cae39849371236c5f62c729d92c92c9.jpg)
 
 ### Lukas Blohon
 
@@ -94,7 +94,7 @@ One step closer to the Hall of Fame
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-turtenwald.jpg)
+![](https://i.ormos.uk/69/26/692642eeeea0bcc6f6c7498bf3266450f3f1878c91ec42ebf5ee41fd54211fae.jpg)
 
 ### Owen Turtenwald
 
@@ -134,7 +134,7 @@ It would be my proudest accomplishment.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-pardee.jpg)
+![](https://i.ormos.uk/da/99/da993830190907fc1c1d4f971a994e4fa7b9dab61602c2668f04e15426299345.jpg)
 
 ### Samuel Pardee
 
@@ -174,7 +174,7 @@ The fulfillment of a dream I've had since I found out there was a Pro Tour.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-lsv.jpg)
+![](https://i.ormos.uk/55/92/559238867659b1e5d5954e2e44a5a72771ee8c401c0b0ec8105705f6098b71d0.jpg)
 
 ### Luis Scott-Vargas
 
@@ -214,7 +214,7 @@ That I would barely lose the Player of the Year race to Owen Turtenwald.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-yuta.jpg)
+![](https://i.ormos.uk/fe/a0/fea061791218a14176cf602480dfc4d4e4b97252fd0b972855039eb80cf9b416.jpg)
 
 ### Yuta Takahashi
 
@@ -256,7 +256,7 @@ I will get married in December. It will be the best present for my fiancée.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-ken.jpg)
+![](https://i.ormos.uk/ec/18/ec188b24c0d25f62b30c68c2ce561269d7965c68f6c357716478cc2f227b7b14.jpg)
 
 ### Ken Yukuhiro
 
@@ -300,7 +300,7 @@ Goal.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-duke.jpg)
+![](https://i.ormos.uk/64/b2/64b2e66aea7ce34ab3df8c5d355501e289f391502ae2a4b064c808995c2db8d0.jpg)
 
 ### Reid Duke
 
@@ -340,7 +340,7 @@ I've been playing *Magic* since I was five years old. Winning the Pro Tour is a 
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptemn/t8-brown.jpg)
+![](https://i.ormos.uk/bf/3d/bf3d5fab18ec665b90f7bd7314f854872d36309ddccdbf1ec1fe8969c05cd4da.jpg)
 
 ### Andrew Brown
 

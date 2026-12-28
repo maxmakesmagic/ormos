@@ -78,7 +78,7 @@ Both players were not pleased with their starting seven in the second game, but 
 
 Turtenwald used the opportunity to cast [Lifebane Zombie](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), exiling [Loxodon Smiter](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) from the game. [Banishing Light](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) and [Soldier of the Pantheon](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) came down for Juza and Turtenwald, still on three lands, suddenly seemed very behind on the board, but his hand size told a different story. 
 
-![](http://media.wizards.com/2014/events/ptm15/r5_juza.jpg)
+![](https://i.ormos.uk/86/f4/86f4797978588a58a3616ba80d52b8fd2bf385110f0ecea036d84bfa25866d50.jpg)
 
  *Juza's Green-White Aggro deck is capable of producing some sizable threats.* 
 

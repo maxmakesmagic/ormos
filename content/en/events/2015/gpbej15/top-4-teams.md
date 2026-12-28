@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpbej15/T8_WescoeHoaenHron.jpg)  
+![](https://i.ormos.uk/bd/0f/bd0fbeda09bb38dd01f9fe448f6ef5833eec406c2049520bd325f17a3b4ba55d.jpg)\
 *Craig Wescoe, Richard Hoaen and Mike Hron*
 
 **Name:** Craig Wescoe  
@@ -109,7 +109,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpbej15/T8_LiuHeZhang.jpg)  
+![](https://i.ormos.uk/f1/ea/f1ea870c40272d52c80ab86e590d0a758d2d8dcae431a20d8f14aa5c9d92811e.jpg)\
 *Liu Yuchen, He Yue and Zhang Zhiyang*
 
 **Name:** Liu Yuchen  
@@ -160,7 +160,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpbej15/T8_WatanabeMiharaIchikawa.jpg)  
+![](https://i.ormos.uk/6e/c7/6ec76f92c3c2ba7181f101c2b0dfcc39fed78749455befe0c77058c3b104a0ff.jpg)\
 *Yuuya Watanabe, Makihito Mihara and Yuuki Ichikawa*
 
 **Name:** Yuuya Watanabe  
@@ -211,7 +211,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpbej15/T8_IshimuraIkawaTakimura.jpg)  
+![](https://i.ormos.uk/6c/40/6c40eeb43ace1798a0ef700e9c2b7ae388ab0120d4b787bf2470acd3081e4132.jpg)\
 *Shintaro Ishimura, Yoshihiko Ikawa and Kazuyuki Takimura*
 
 **Name:** Shintaro Ishimura  

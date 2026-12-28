@@ -70,7 +70,7 @@ Participating Friday Night Magic stores receive a limited supply of exclusive pr
 
 Use the event and store locator to find a place to play this Friday. And don’t forget to share your stories with the FNM Community on Twitter with hashtag [#MTGFNM](https://twitter.com/search?q=%23mtgfnm)!
 
-![](http://media.wizards.com/2017/28_Inline_Store_Locator.png)
+![](https://i.ormos.uk/95/bc/95bc0bf22512d4fada8e6893b8c90b0a02bada0e1dc0381c7a73857e65fb5c22.png)
 
 ### Find a Store Near You
 

@@ -141,7 +141,7 @@ Watsfeldt never paid much attention to previous incarnations of the team event a
 
 One of the players from the United States who will be vying for one of the three open spots is David Ochoa, who was looking at his travel options while not completely discounting his ability to catch up and surpass current leader Brian Kibler.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw188_da.jpg)
+![](https://i.ormos.uk/b9/b1/b9b1497188fc0000481cb4b2f358d375c4b65e004c35c78a94c13d0af30d3d54.jpg)
 
 David Ochoa vs. Phillip Bau, GP Portland 2010
 

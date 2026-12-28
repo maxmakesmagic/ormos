@@ -63,7 +63,7 @@ In Part Deux of our Sealed Pool #2 adventure, we turn to perennial Grand Prix–
 
 The New York native, like Hayne, took a quick look and saw that white was clearly the first color, but also wasn't deep enough to stand alone. After that, Calcano reached straight for the green cards. "Green is definitely the best color in this set." This was a fairly audacious statement, seeing tournament after tournament decrying [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) & Company ruling the roost. Calcano qualified, "White has the strongest cards, but it's not as deep and consistent as Green." 
 
-![](http://media.wizards.com/2014/events/gpslc14/Calcano%20posing.jpg)
+![](https://i.ormos.uk/07/69/07698c6b1cccad4f5f61891599230e55d30a65b878cfbc29e5fe29a7f325ad62.jpg)
 
   
 

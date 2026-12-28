@@ -69,7 +69,7 @@ What were the journeys here? I caught up with each Top 8 competitor and their fr
 
 **Matt Sperling**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-sperling.jpg)
+![](https://i.ormos.uk/cc/01/cc01840d2b9da200dc536e7330d2f49c24364838b5763a092b5ed54d5c3fe772.jpg)
 
 "The first Pro Tour top 8 is a monkey off your back. Now the second one means something different." Team Ultra Pro member Matt Sperling has always found himself around players with results, but for a while, he was without the same accolades. When he broke the Top 8 meniscus last year at Pro Tour *Magic 2015*, people who weren't already aware of his bona fides started to get clued in.
 
@@ -87,7 +87,7 @@ His Grand Prix San Jose teammate and Pro Tour Tokyo Top 8 finisher Dave Williams
 
 **Kentaro Yamamoto**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-yamamoto.jpg)
+![](https://i.ormos.uk/97/72/9772f18ecd8de2868545d99e71ba85db0a13637b912cf48e953f86804aada0a6.jpg)
 
 I met up with Kentaro Yamamoto sitting and testing with other Japanese legends—Hall of Fame member Makihito Mihara and two-time Pro Tour Top 8 finisher Yuuki Ichikawa—to discuss Yamamoto's third individual Pro Tour Top 8.
 
@@ -103,7 +103,7 @@ For Yamamoto, he's in it for the whole enchilada. But he admitted that his match
 
 **Joel Larsson**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-larsson.jpg)
+![](https://i.ormos.uk/e5/24/e524429a345f66e854e9cd06a9105958cbaf5942d3b27b68dd46b9aabdf73ed7.jpg)
 
 For Sweden's Joel Larsson, this Top 8 might cause a little life rearranging. Though he'd been stepping away from the game a bit, here he is. "I started as a student about a year ago . . . I only went to five Grand Prix this year. Now, if I win the quarterfinals, I'll be Platinum." Though he wasn't exactly sure what he'd do if that happened, he'd certainly have to give it some thought. Team Thommo teammate Matej Zatlkaj said that Larsson still had a lot invested in the game before—and that's only increased now.
 
@@ -119,7 +119,7 @@ It reminds me of Gerrard Fabiano's exclamation after his long-overdue first Gran
 
 **Steven Neal**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-neal.jpg)
+![](https://i.ormos.uk/a8/af/a8af10d438ab60b71e0a5b9a3e212becddba7c16aa9a16216f1b0e6fbd60b9c6.jpg)
 
 Steven Neal realizes he's part of a wave. Everything's coming up Madisonian. Friend and fellow Wisconsinite Louis Kaplan noted, "In each of the last three Pro Tours, there has been a new person from Madison in the Top 8, who hadn't made the Top 8 before"—Justin Cohen, Adrian Sullivan, and now Steven Neal.
 
@@ -133,7 +133,7 @@ As for who's next, Neal said, "Maybe Brian Kowal or Matt Severa, or Jasper Johns
 
 **(20) Mike Sigrist**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-sigrist.jpg)
+![](https://i.ormos.uk/3a/cb/3acb3db56dad1663aaee77d36cef0d015f85829d685126b5ebd1b52b177064db.jpg)
 
 Unlike anyone else here, this Top 8 means something very specific for No. 20-ranked Mike Sigirst. And it means something that wasn't even a thought until basically now. He was focused on smaller goals. "I was sweating Gold a month ago," he said.
 
@@ -153,7 +153,7 @@ Hampton added, "Also, he's super lucky."
 
 **Stephen Berrios**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-berrios.jpg)
+![](https://i.ormos.uk/b7/25/b7258b6d960c20efd2a5e653c761276e17c9e2af1273a475d39058799beb115e.jpg)
 
 "I remember when I met Steve; it was at a PTQ in Louisville. He was loud and obnoxious—then he took the whole thing down; it was awesome." Thus began two-time Grand Prix Top 8 competitor and Chicagoan Steve Berrios's story.
 
@@ -171,7 +171,7 @@ He may be more regimented now, but that braggadocio is still in there somewhere,
 
 **Pat Cox**
 
-**![](http://media.wizards.com/2015/images/daily/ptori_t8-cox.jpg)**
+**![](https://i.ormos.uk/fd/26/fd2606c704c55fe05608d3c93d93aa886eac63e5e83a2146e5bf4c7ed557a695.jpg)**
 
 Team Ultra Pro's Pat Cox has had a journey of redemption getting here. As good friend Hall of Fame member Luis Scott-Vargas extolled, "The last two summer Pro Tours, Pat thought it was going to be his last." In each of the last two years, Cox has put up a Top 8 at the last possible Pro Tour to keep his status up.
 
@@ -185,7 +185,7 @@ He is getting married this month to the love of his life; so even if he had won 
 
 **Paul Jackson**
 
-![](http://media.wizards.com/2015/images/daily/ptori_t8-jackson.jpg)
+![](https://i.ormos.uk/64/a5/64a5201412fe2a5f9c7bc58b1c07af0a86f3d83836b1c068df8b543e7e333cf9.jpg)
 
 "Is that a real place?" is a question Paul Jackson says he hears after telling people he's from Perth. Nestled on the western edge of Australia, the city is secluded from the other metropolises in the country. The remoteness can be a bonus, but also has a cost. No. 24-ranked New Zealander and friend Jason Chung put it like this: "How many good *Magic* players are in Perth? One and a half."
 

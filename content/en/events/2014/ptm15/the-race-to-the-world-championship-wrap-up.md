@@ -64,25 +64,25 @@ Now let's look at how things stand for the World Championship.
 
 Jared Boettcher can finally breathe easy and claim the Rookie of the Year title that was still up for grabs this weekend. Even as late as Round 12 on Day 2 he was still sweating, as both Dimitriy Butakov and Raymond Perez, Jr were hanging around the top of the standings and on-pace for a Top 8 appearance. If either had made Top 4 Boettcher would have been undone. Their Top 64 and Top 32 finishes are nothing to sneeze at, but Boettcher's great season gives him the much-deserved title.
 
-![](http://media.wizards.com/2014/events/ptm15/lee_wc.jpg)
+![](https://i.ormos.uk/36/83/3683a79686e5224e4cfa4619d92758161a457ab9435253d63250a7d93d1888d0.jpg)
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_nam.jpg)
+![](https://i.ormos.uk/d6/bb/d6bb8d251e9dac91705266e0e7a70de3cc0f07ae4eb4d28c1ad175767628b5f4.jpg)
 
 The Top 2 APAC players going into this weekend managed to hold on to their invitations. Lee Shi Tian and Nam Sung Wook had a huge lead over their competitors, but Lee's MTGMintCard teammate Tzu-Ching Kuo made it interesting right down to the final rounds of Day 2. Sadly for him, those last three rounds ended in defeat at the hands of Top 8er's Yuuki Ichikawa, Matt Sperling, and then Pro Tour *Dragon's Maze* Champion Craig Wescoe.
 
-![](http://media.wizards.com/2014/events/ptm15/Willy_Edel.jpg)
+![](https://i.ormos.uk/a3/91/a391e5d170f5396cee9467dabed74205b9970c4a127c842837c3a8fdf468577b.jpg)
 
 ![](http://media.wizards.com/2014/events/ptm15/top8_paulo.jpg)
 
 A disappointing Day 1 left Willy Edel on the sidelines for Day 2, but his big lead in the Latin America race held firm. More interesting was the duel between Hall of Famer Paulo Vitor Damo da Rosa and Macelino Freeman from Mexico, separated by just five points. Da Rosa managed a strong end to what had been a disappointing season for him, finishing 27th to lock up his World Championships invite.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_cifka.jpg)
+![](https://i.ormos.uk/b9/7a/b97ae4520e4835c32f0e6349e10d926d7da8f6436c47e26eb6775b197a1e59c5.jpg)
 
-![](http://media.wizards.com/2014/events/ptm15/floch_feature.jpg)
+![](https://i.ormos.uk/ce/72/ce7258c7485d06eeb9a61a1b39f5b0920e6a16e533b4c990c8546c8e821c7c3d.jpg)
 
 Now, Player of the Year Jeremy Dezani had already guaranteed himself occupancy of one of the Top 2 European spots. That left one slot, and Stanislav Cifka had a ten-point lead on his closest rival, 2013 World Champ Shahar Shenhar. Ivan Floch was a full 21 points back. However, Floch's stellar performance at this event has put him into the mix. If he wins the event, he will take the #2 spot from Cifka. If not, Cifka remains the #2. There won't be any crying either way, though. Whoever isn't the #2 European will have enough points to mathematically guarantee an at-large slot. So both Cifka and Floch are in.
 
-![](http://media.wizards.com/2014/events/ptm15/ichikawa_feature.jpg)
+![](https://i.ormos.uk/12/c7/12c7aa5833708cba0f50f6b45ad68a0409ac837d8f90a9f0e14bbc7efc13ebbf.jpg)
 
 ![](http://media.wizards.com/2014/events/ptm15/watanabe_wc.jpg)
 
@@ -96,7 +96,7 @@ We knew Reid Duke would make it to the World Championship, either as one of the 
 
 Now add those names to the impressive roster of those who had already guaranteed invitations: Shahar Shenhar, Hall of Famer Raphael Levy, Jeremy Dezani, Shaun McLaren, Hall of Famer Patrick Chapin, Lars Dam and Reid Duke. That makes eighteen players. The remaining six invitations will go to the Top 6 uninvited players, based on Pro Points this season. Five of those spots are already locked up.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_utterleyton.jpg)
+![](https://i.ormos.uk/c2/e1/c2e1333a7204d6927e8617467b58d8c16de82096f3781309216660c194c5040d.jpg)
 
 ![](http://media.wizards.com/2014/events/ptm15/martell_draft.jpg)
 

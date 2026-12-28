@@ -47,7 +47,7 @@ render_recovery: []
 Below are the profiles of the eight players who rose to the top in a field of 3200. Congratulations to the GP Vegas Modern Top 8 players!
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_wu.jpg)Name:** Allen Wu
+**![](https://i.ormos.uk/a7/8a/a78a6c7b24a629c21f36852dff115382ae9fa0337404e077f2cac92dbe8d25d5.jpg)Name:** Allen Wu
 
 **Twitter Handle:** @lhefriel
 
@@ -80,7 +80,7 @@ Scoreboard rights over one Hunter Cochran.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_sorenson.jpg)Name:** Matt Sorensen
+**![](https://i.ormos.uk/ab/45/ab458b6ad66f8f74324b536ace6faaa3d3baff8689fee35b850c594d0f42b658.jpg)Name:** Matt Sorensen
 
 **Hometown:** San Jose, CA
 
@@ -109,7 +109,7 @@ It would mean that I could show my parents that this game isn't a waste of my mo
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_mery.jpg)Name:** Theau Mery
+**![](https://i.ormos.uk/28/a8/28a841e198caf1c68b752925449403bdabf82783b6052bd11b734d232629ec23.jpg)Name:** Theau Mery
 
 **Hometown:** Paris
 
@@ -138,7 +138,7 @@ It would allow me to go to other GPs, which seems nice. And maybe find a good te
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_peterson.jpg)Name:** Paul Peterson
+**![](https://i.ormos.uk/dc/42/dc42c1c2bc913127e9ce9dc69756dea738d4731a28504d10f707ec92cc61d566.jpg)Name:** Paul Peterson
 
 **Hometown:** Honolulu, HI
 
@@ -167,7 +167,7 @@ My wife could no longer tell me it’s a waste of time. Love you honey!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_wescoe.jpg)Name:** Craig Wescoe
+**![](https://i.ormos.uk/24/2d/242d9570519c1c6f4d44a1586a22d88a7551704f2b5c4569cb72cd9064f79113.jpg)Name:** Craig Wescoe
 
 **Twitter Handle:** @Brimaz4Life
 
@@ -200,7 +200,7 @@ That I was blessed.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_davoudi.jpg)Name:** Mani Davoudi
+**![](https://i.ormos.uk/57/27/57277d40147883d3a4719ac865d821bfd793edd5b5b5ac81a300cc01c44c8294.jpg)Name:** Mani Davoudi
 
 **Twitter Handle:** @zapgaze
 
@@ -231,7 +231,7 @@ It would be nice to have a trophy.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_coursey.jpg)Name:** Benjamin Coursey
+**![](https://i.ormos.uk/98/3f/983fc7bb236fe80ff6692c607c55701f8fb0f33b8779ec8576d347fd0e2b1d67.jpg)Name:** Benjamin Coursey
 
 **Twitter Handle:** @ben\_cenobi
 
@@ -262,7 +262,7 @@ Trying not to think about that right now.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_mod_wong.jpg)Name:** Daniel Wong
+**![](https://i.ormos.uk/ac/07/ac07f798b7f56507430cc17f0121add9bcd391bffe8d74d7468b1d0c2b0e0d90.jpg)Name:** Daniel Wong
 
 **Hometown:** Berkeley, CA
 

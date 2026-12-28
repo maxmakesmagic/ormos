@@ -88,7 +88,7 @@ Get your book covers and spell satchels ready: our full reveal and deep dive int
 
 ![STX Key Art](https://media.wizards.com/2021/images/daily/UysdehDi8d.jpg)
 
-![STX Set Logo](https://media.wizards.com/2021/images/daily/en_7shDsuudeD.png)
+![STX Set Logo](https://i.ormos.uk/10/0c/100cb214f9429a1607a59a135de55f456c48f1994634a1da0f787edb2ed911c1.png)
 
 ![STX Set Symbol](https://media.wizards.com/2021/images/daily/en_hhDh737DsS.png)
 
@@ -139,7 +139,7 @@ Now your wait is over.
 
 ![VOW Set Logo](https://media.wizards.com/2021/images/daily/EN_AuuDse92Ds.png)
 
-![VOW Set Symbol](https://media.wizards.com/2021/images/daily/en_UytDste86D.png)
+![VOW Set Symbol](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
 *Innistrad: Crimson Vow* releases November 19 and is a party unlike any you've seen before. This description is only a small bite—just a drop, really—of what to expect: *the biggest Vampire wedding in Innistrad history.*
 

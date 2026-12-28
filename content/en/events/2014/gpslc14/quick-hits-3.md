@@ -95,7 +95,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%20of%20Theros)
 
-![](http://media.wizards.com/2014/events/gpslc14/Jensen.jpg)
+![](https://i.ormos.uk/dd/92/dd92f05676de41e895e42263fab1f6d6b2ba292ccfebfaabcbc978d53c49edff.jpg)
 
 "[Soul of Theros](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros). It's the best card." 
 

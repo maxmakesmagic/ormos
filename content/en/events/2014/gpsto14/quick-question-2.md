@@ -56,19 +56,19 @@ We asked a couple of players what they believe to be the three best decks in Sta
 
 The Three Best Decks in Standard at the Moment?
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_severin.jpg)
+![](https://i.ormos.uk/41/cc/41cccd1620922f8ce8468274da963ee52cc72120b803a383f7a18b1178247021.jpg)
 
 ***Thoralf Severin:** I'd say Abzan Midrange, Abzan Aggro, and the Sultai deck with Sidisi and [Whip of Erebos](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos).* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_zatlkaj.jpg)
+![](https://i.ormos.uk/4e/65/4e65d1cc1967d46783fda609437fced33b750eff28c736b1909e8bd9c0ba3b4b.jpg)
 
 ***Matej Zatlkaj:** Abzan, Mono-Red. And Jeskai is still good too, despite all the bad press.* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_polak-rottmann.jpg)
+![](https://i.ormos.uk/a5/dc/a5dc592f1983e668a7bd210c6da84b7308261523eac53f73f1aa73fb7054658a.jpg)
 
 ***Oliver Polak-Rottmann:** Abzan Aggro, Jeskai Control, and Sultai (Sidisi/Whip).* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_rachid.jpg)
+![](https://i.ormos.uk/e4/25/e42507c4d06aa3e85be8615cd6e9edd1a3eb8995796dbbfb65fced7384a21dc2.jpg)
 
 ***Denniz Rachid:** Mardu, Abzan Aggro, and Jeskai Ascendancy Combo. That last one is greatly underrated.* 
 

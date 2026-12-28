@@ -84,7 +84,7 @@ For Scott-Vargas, the 2013-2014 Premier Play season could have gone better. Whil
 
 When asked about what this may do for LSV's rate of play, the answer was realistic. "My guess is I go to vastly less Grand Prix as a player," he said. "Maybe I'll go to more as a commentator. I'm planning on commentating Grand Prix Salt Lake City next month, but I haven't really thought much past that," he added. "I'm just going to be using my time a little differently. I do expect to go to all the Pro Tours though."
 
-![](http://media.wizards.com/2014/events/gppor14/froehlich_team.jpg)
+![](https://i.ormos.uk/8a/a5/8aa5359e663aeaef03c3a8fa273f6ce210ec9db29d0f3c9c4ad3be358458786a.jpg)
 
 *No. 23 Ranked Player Eric Froehlich*
 

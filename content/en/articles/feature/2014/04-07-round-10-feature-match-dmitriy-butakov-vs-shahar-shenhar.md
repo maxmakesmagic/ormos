@@ -79,7 +79,7 @@ Any action taking place early could be summarized as follows: scry lands, scryin
 
 With seven lands in play for each players, Butakov went for [Jace, Architect of Thought](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). Shenhar let it resolve, and Jace went down to two loyalty, netting Butakov a land and a [Supreme Verdict](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), the latter of which hit the graveyard due to Butakov having too many cards in hand. Jace was quickly put into a [Detention Sphere](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) by Shenhar on the next turn, and Shenhar passed with plenty of lands, but fewer cards than Butakov. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r10_shenhar.jpg)
+![](https://i.ormos.uk/40/5a/405ae1d1f1ccba6cdb483c8e5ccefb9a8d84ec47c10c5b0d31d4bfeede07531b.jpg)
 
 *No. 6 Ranked Player Shahar Shenhar* 
 

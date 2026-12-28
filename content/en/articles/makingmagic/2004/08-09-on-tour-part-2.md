@@ -92,7 +92,7 @@ When [last we left the Pro Tour](/en/articles/makingmagic/2004/07-26-on-tour-par
 **Pro Tour-New York (September 28 – October 1, 2000)  
  FORMAT: *Mercadian Masques* Block Team Sealed (*Mercadian Masques*, *Nemesis*, *Prophecy*) – first day, *Mercadian Masques* Block Team Rochester Draft (*Mercadian Masques,* *Nemesis*, *Prophecy*) – last two days**
 
-![](https://media.wizards.com/2024/images/daily/HpPmvcsDZBcF.jpg)1) Potato Nation \[Scott Johns (United States) – **5TH FINAL DAY**, Gary Wise (Canada) – **2nd FINAL DAY**, Michael Turian(United States)\]  
+![](https://i.ormos.uk/87/24/87249a6790c559d74fdae98b3530e2db85aa6222e22b44649a1525391645ae7f.jpg)1) Potato Nation \[Scott Johns (United States) – **5TH FINAL DAY**, Gary Wise (Canada) – **2nd FINAL DAY**, Michael Turian(United States)\]\
  2) Car Acrobatic Team \[Andrew Johnson (United States), Aaron Forsythe (United States), Andrew Cuneo (United States)\]  
  3) Rolled-up Aces \[Thomas Keller (United States), Shawn Keller (United States) – **2nd FINAL DAY**, Dan Clegg (United States)\]  
  4) Draften Und Spielen \[Patrick Mello (Germany), Christian Lührs (United States) – **3rd FINAL DAY**, Stephan Valkyser (United States)\]
@@ -103,7 +103,7 @@ Scott Johns would be the fourth player to join the Five Final Day club. The fina
 
 This is also the first Top Eight for another future R&D member, Aaron Forstyhe.
 
-![](https://media.wizards.com/2024/images/daily/XpqS01KYqfDw.jpg)**Pro Tour-Chicago (November 30 – December 3, 2000)  
+![](https://i.ormos.uk/05/70/057092a8cac8d0998c3dc4c88734e33fdc3914a07db07a6e3ee6a35f7fda526e.jpg)**Pro Tour-Chicago (November 30 – December 3, 2000)\
  FORMAT: Standard**
 
 1) Kai Budde (Germany) – **2nd FINAL DAY, 2nd PRO TOUR WIN**  
@@ -117,7 +117,7 @@ This is also the first Top Eight for another future R&D member, Aaron Forstyhe.
 
 And so begins one of the most amazing runs in Pro Tour history. Even with this win though, no one was yet willing to pass the crown from Finkel to Budde. After all, Finkel was now the first player to have eight Final Day appearances. Budde did become the third player to win two Pro Tours (after Hovi and Finkel). This Top Eight is another contender for one of the best Top Eights of all time (a current total of 38 Final Day appearances).
 
-![](https://media.wizards.com/2024/images/daily/dZ2mwav3JNFY.jpg)**Pro Tour-Los Angeles (February 2-4, 2001)  
+![](https://i.ormos.uk/70/e0/70e0713c77550b4208cee7aa7ec2b4d76cb691a5438ffd66f02493cb3a352a16.jpg)**Pro Tour-Los Angeles (February 2-4, 2001)\
  FORMAT: *Invasion* Block Rochester Draft (*Invasion*)**
 
 1) Michael Pustilnik (United States) – **3rd FINAL DAY**  
@@ -136,7 +136,7 @@ More than anything else, this Pro Tour was the last time “on the boat”. All 
 **Pro Tour-Tokyo (March 16-18, 2001)  
  FORMAT: *Invasion* Block Constructed (*Invasion*, *Planeshift*)**
 
-![](https://media.wizards.com/2024/images/daily/MXm8Ny0ix9Tk.jpg)1) Zvi Mowshowitz (United States) – **3rd FINAL DAY**  
+![](https://i.ormos.uk/17/f2/17f25f2cdbfbc1d240bcebff6998f97082fee44c22b28d800963aebd54ee60fc.jpg)1) Zvi Mowshowitz (United States) – **3rd FINAL DAY**\
  2) Tsuyoshi Fujita (Japan)  
  3) Lucas Hager (United States)  
  4) Chris Benafel (United States) – **2nd FINAL DAY**  
@@ -182,7 +182,7 @@ Alan Comer became the fifth person to reach the Five Final Day mark. Comer would
  1) United States (Trevor Blackwell, Brian Hegstad, Eugene Harvey)  
  2) Norway (Nicolai Herzog, Oyvind Odegaard, Jan Pieter Groenhof)
 
-![](https://media.wizards.com/2024/images/daily/ddR01TCikYe7.jpg)
+![](https://i.ormos.uk/d2/a8/d2a84c1f70ec663a7126668f10ed602ab351574fccee9b0baddbb5ece8373c5f.jpg)
 
 This top eight was noticeable for several things. First, while The Netherlands had proven to be a powerhouse, it had never before won a Pro Tour. Second, it showed that old time players could return to the game as Tommi Hovi posted his fourth Final Day appearance after a multi-year absence. And third, it showed the diversity on the Pro Tour as seven different countries showed up in the Top Eight.
 
@@ -201,7 +201,7 @@ Oh, and Kai Budde wins his second Pro Player of the Year title.
  3) Illuminati \[Justin Gary (United States) – **2nd FINAL DAY**, Alex Shvartsman (United States), Zvi Mowshowitz (United States) – **4th FINAL DAY**\]  
  4) Car Acrobatic Team \[Andrew Johnson (United States) – **2nd FINAL DAY**, Aaron Forsythe (United States) – **2nd FINAL DAY**, Andrew Cuneo (United States) – **2nd FINAL DAY**\] – **2nd FINAL DAY FOR TEAM**
 
-![](https://media.wizards.com/2024/images/daily/WCBIsOiE9OcK.jpg)
+![](https://i.ormos.uk/d6/4c/d64c9b841fdd6c0ef6f2fbca7949c9ef24f862e23267f9e685019a45dc084d56.jpg)
 
 And so continues the dominance of Kai Budde. Together with fellow countrymen Dirk Baberowski and Marco Blume, Budde created what is almost surely the most dominant team in Pro Tour history. Phoenix Foundation managed to win the tournament *without losing a match*. This made Budde the first person (and thus far only person) to win four Pro Tours and Dirk Baberowski the fourth to win two.
 
@@ -212,7 +212,7 @@ But even with four wins to Budde's record, there were still some that held out F
 **Pro Tour-New Orleans (November 2-4 2001)  
  FORMAT: Extended**
 
-![](https://media.wizards.com/2024/images/daily/axGoZMPU82dl.jpg)1) Kai Budde (Germany) – **5th FINAL DAY**  
+![](https://i.ormos.uk/63/0c/630cf5f31a5f6cb6cca031a87d50dbb3436827084471a551289fe26be9b06dfc.jpg)1) Kai Budde (Germany) – **5th FINAL DAY**\
  2) Tomi Walamies (Finland)  
  3) Jelger Wiegersma (The Netherlands)  
  4) David Humpherys (United States) – **3rd FINAL DAY**  
@@ -239,7 +239,7 @@ But not everyone had such faith in Budde. Before the tournament began, Eric Tayl
  7) Neil Reeves (United States)  
  8) Eric Froehlich (United States)
 
-![](https://media.wizards.com/2024/images/daily/hAjeyJdjrXZ2.jpg)
+![](https://i.ormos.uk/1e/0d/1e0dd896e2045310a6563c78213b545300c57843d212a96a0f8f44dff1a10b49.jpg)
 
 There was a long running joke on the Pro Tour that the French always came in second. The first three large **Magic** events (Worlds '94, Worlds '95 and the first Pro Tour in New York), for example, all had Frenchman coming in second. Over the years the second place finishes kept adding up. Until PT San Diego, where relative unknown Frenchman Fard Meraghni finally ended the curse.
 
@@ -259,7 +259,7 @@ And in the back of the room, with the aid of some ketchup, [Eric Taylor ate his 
  7) Osyp Lebedowicz (United States)  
  8) Christophe Haim (France)
 
-![](https://media.wizards.com/2024/images/daily/LDiqhdADLz8e.jpg)
+![](https://i.ormos.uk/19/78/1978a8ad86e938271b567f41b67f464bb8e8024896894d8fc1c9af7e1a1658eb.jpg)
 
 Speaking of curses, this tournament was the end of another favorite curse. Each year sixteen players are invited to play in the **Magic** Invitational, **Magic's** all-star game. For three years in a row, the player that finished last at the event, went on to win a Pro Tour the following year. (Steve O'Mahoney Schwart was last in Kuala Lumpur and then won LA; Gary Wise was last in Sydney and went on to win the team tournament in NY; and Zvi Mowshowitz turned his last place finish in Capetwon into a win in Tokyo.) This was known as the “Invitational Curse”.
 
@@ -298,11 +298,11 @@ The story of this tournament was what didn't happen. Budde made the final day an
  1) Germany (Kai Budde, Mark Ziegner, Felix Schneiders)  
  2) United States (Eugene Harvey, Andrew Ranks, Eric Franz)
 
-![](https://media.wizards.com/2024/images/daily/BSRinnOXwBV4.jpg)
+![](https://i.ormos.uk/f5/4e/f54e29457aad6604a4182510c28b0c210df1fbfde6dc037a906f24d21c8941eb.jpg)
 
 The 2002 Worlds was known for several things. First was the arrival of the South Americans as a force to be reckoned with. South America had been sending players to the Pro Tour for years, but this was the first time that a South American made it into a Top Eight. To have two in the Top Four (who played each other) one of which won Worlds was a major accomplishment. Also, reflecting **Magic's** growing international appeal, this was the first Pro Tour with four different continents represented in the Top Eight.
 
-![](https://media.wizards.com/2024/images/daily/D0aDOFQIhV8T.jpg)
+![](https://i.ormos.uk/75/04/7504d7ec205070221b678cb7946c48a1f9be092944e0389c9bb127341c76479e.jpg)
 
 The other big story of the tournament was the Team Event. Having won 80% of all the Worlds team events, the US Team found the world rooting against them. And things looked bad (well, for the Americans anyway) going into the team day. The US Team was almost eliminated. To make the final day, the team had to win every match and have several other matches go their way.
 
@@ -321,7 +321,7 @@ Oh, and Kai wins his third Pro Player of the Year title.
  3) Courtney's Boys \[Gary Wise (Canada) – **3rd FINAL DAY**, Bob Maher (United States) – **4th FINAL DAY**, Neil Reeves (United States) – **2nd FINAL DAY**\]  
  4) Slay Pillage Gerard \[Jonathan Sonne (United States), Gerard Fabiano (United States), Scott McCord (United States)\]
 
-![](https://media.wizards.com/2024/images/daily/ry2XhofI3VxU.jpg)
+![](https://i.ormos.uk/f9/98/f998c23ab7dc291e8f97ff12a94ec970e3a907dc13a494eb6979ca4a724da58a.jpg)
 
 Phoenix Foundation proves that they are king of the team format by winning the team event two years in a row. This makes Kai Budde the first player to win six Pro Tours, Dirk Baberowski the second to win three, and Marco Blume the fifth to win two (and become the only multiple winner to have never won an individual Pro Tour). Gary Wise became the first person to make the final day at the team event on two different teams.
 
@@ -330,7 +330,7 @@ Phoenix Foundation proves that they are king of the team format by winning the t
 **Pro Tour-Houston (November 8-10, 2002)  
  FORMAT: EXTENDED**
 
-![](https://media.wizards.com/2024/images/daily/t96semQDQBPs.jpg)1) Justin Gary (United States) – **3rd FINAL DAY**  
+![](https://i.ormos.uk/01/72/0172833b34cb4149ef927203d1667874e9fe97b45c1ee08c03c718dc4a3fec76.jpg)1) Justin Gary (United States) – **3rd FINAL DAY**\
  2) Robert Dougherty (United States) – **5th FINAL DAY**  
  3) Darwin Kastle (United States) – **7th FINAL DAY**  
  4) John Larkin (Ireland) – **3rd FINAL DAY**  
@@ -355,7 +355,7 @@ Two different players joined the Fifth Final Day club, Bob Maher and Rob Dougher
  7) Bram Snepvangers (The Netherlands)  
  8) William Jensen (United States) – **2nd FINAL DAY**
 
-![](https://media.wizards.com/2024/images/daily/sZPOtUDAaS5Z.jpg)
+![](https://i.ormos.uk/a7/4d/a74d59465b0777d30fa6b37da7b6ed02e0f48bd0e10e68e2f6d2430845695c32.jpg)
 
 This Pro Tour will be remembered for several things. Kai Budde won Pro Tour Chicago, again. Making him the first player to win seven Pro Tours. Even more impressive, this win was in yet another format, meaning Kai Budde has won a Pro Tour in every major format supported by the Pro Tour except Block Constructed (Booster Draft, Rochester Draft, Standard, Extended, and Team Rochester).
 
@@ -373,7 +373,7 @@ Jon Finkel became the first (and thus far only) player to reach the Ten Final Da
  7) Akihiro Kashima (Japan)  
  8) Mattias Jorstedt (Sweden) – **2nd FINAL DAY**
 
-![](https://media.wizards.com/2024/images/daily/YbOQJF2XsqXv.jpg)
+![](https://i.ormos.uk/12/d1/12d1929f28cf1ea834a5c85d322cde65585456083d4ec10947866c5353bdabf7.jpg)
 
 This event was all about big creatures. The Onslaught block was all about creatures and R&D had tried to allow some bigger creatures than normal to seep into tournament play. Mission accomplished! This top eight had the largest number of big creatures ever seen in a pro Tour final day. Osyp Lebedowicz was another fan favorite (he wrote a very popular humor column on the internet) to finally win a Pro Tour.
 
@@ -391,7 +391,7 @@ This event was all about big creatures. The Onslaught block was all about creatu
  7) Ben Seck (Australia)  
  8) Richard Hoaen (Canada)
 
-![](https://media.wizards.com/2024/images/daily/9xt9vy12Gq8o.gif)
+![](https://i.ormos.uk/23/e5/23e5f3df88eadb0c45f1b331842094c6ad849f6f34d68f914693d63237234366.gif)
 
 Due to a sick child, this was my second missed Pro Tour. And I missed quite a Top Eight. For the first time, two Japanese players made the final day. Jon Finkel made his eleventh final day. And fan favorite Australian Ben Seck, “TBS”, finally made a Top Eight.
 
@@ -414,7 +414,7 @@ In the end, it was Swede Mattias Jorstedt who was most determined to win. This w
  1) United States (Justin Gary, Gabe Walls, Josh Wagener)  
  2) Finland (Tomi Walamies, Tuomo Nieminen, Arho Toikka)
 
-![](https://media.wizards.com/2024/images/daily/6kLXlYEWCyX2.jpg)
+![](https://i.ormos.uk/e1/e7/e1e739febdf07daec88ea2b27677ec5f87d08d386c74b0f71eb254a68302a212.jpg)
 
 The Japanese had been in a finals before but never in a World Championships. Jin Okamoto tried hard to bring home the trophy for Japan, but he was defeated by local favorite Daniel Zink. Germany had a particularly good finish putting three countrymen in the Top Eight. (Maybe home field advantage is important.)
 
@@ -432,7 +432,7 @@ Oh, and Kai Budde won his fourth Pro Player of the Year title.
  3) Zabutan Nemonaut \[Michael Turian (United States) – **3rd FINAL DAY**, Gary Wise (Canada) – **4th FINAL DAY**, Eugene Harvey (United States) – **2nd FINAL DAY**\]  
  4) Phoenix Foundation \[Kai Budde (Germany) – **9th FINAL DAY**, Dirk Baberowski (Germany) – **5th FINAL DAY**, Marco Blume (Germany) – **3rd FINAL DAY**\]
 
-![](https://media.wizards.com/2024/images/daily/OaTaRaWoJFEF.jpg)
+![](https://i.ormos.uk/e3/39/e339fb89396572bea3e41de439619312f386254c64594987d28694b49e8a3b34.jpg)
 
 Phoenix Foundation proved it was vulnerable. First, the team had to struggle to make Day Two. And then, they lost in the first round of the finals. Kai Budde did manage to snag his ninth Final Day. (Final Day totals is the only major stat that Budde has not yet passed Finkel on.)
 
@@ -450,7 +450,7 @@ The tournament ended up being won by another collection of popular, old-time gra
  7) Tomohiro Yokosuka (Japan)  
  8) Nicolas Labarre (France) – **4th FINAL DAY**
 
-![](https://media.wizards.com/2024/images/daily/WUSVmFnCJmmB.jpg)
+![](https://i.ormos.uk/24/32/24320b364bad975d79901440d1992fbd3312f9652624e29f1cf8065356c1a7f9.jpg)
 
 The power level for this Pro Tour's format was eclipsed only by Rome. *Mirrodin* had just been released and it proved a little on the powerful side. One card in particular, Mindslaver, seemed to be defining games, thanks to the presence of Tinker and an abundance of speedy mana. So much so, that Mindslaver stories (what players did when they took over their opponent's turn) were flowing like water.
 
@@ -475,7 +475,7 @@ As my twins were born on the first day of the event, this was my third Pro Tour 
 **Pro Tour-Kobe (February 27-29, 2004)  
  FORMAT: *Mirrodin* Block Constructed (*Mirrodin*, *Darksteel*)**
 
-![](https://media.wizards.com/2024/images/daily/RuhrRif240Pt.jpg)1) Masashiro Kuroda (Japan)  
+![](https://i.ormos.uk/53/76/5376adf6f08f5e485527fd44d6d7312c4e1c41e9a595e89b7a95339f498ac78e.jpg)1) Masashiro Kuroda (Japan)\
  2) Gabriel Nassif (France) – **4th FINAL DAY**  
  3) Alexandre Peset (France)  
  4) Jelger Wiegersma (The Netherlands) – **2nd FINAL DAY**  
@@ -500,7 +500,7 @@ And not only did a Japanese player win the title, he won it in Japan.
  7) Angel Perez del Pozo (Spain)  
  8) Masashi Ooiso (Japan) – **3rd FINAL DAY**
 
-![](https://media.wizards.com/2024/images/daily/5ZNLlPT8PvXQ.jpg)
+![](https://i.ormos.uk/e3/42/e34210bb31228b601eeb8bc5c969f7bc48df9218dd98b8cea01ece95f5afed88.jpg)
 
 Nicolai Herzog wins his second Pro Tour of the season (winning the two different *Mirrodin* draft Pro Tours) taking home Norway's third Pro Tour of the Year. This is a feat that had only been accomplished by the United States and Budde, I mean Germany. Another sign that *Mirrodin* limited might be more skill testing than first thought is the fact that three and half people made the Final Day in *both Mirrodin* draft Pro Tours – Herzog, Swede Anton Jonsson and American Mike Turian (who also joined the Fifth Final Day club). The half is for Antoine Ruel whose brother Olivier Ruel had Top Eighted the previous Draft Pro Tour.
 
@@ -513,7 +513,7 @@ While Budde has had a good year, there are a number of players starting to make 
  3) S.A.I. \[Ichirou Shimura (Japan), Masami Ibamoto (Japan), Ryuuichi Arita (Japan)\]  
  4) Pocket Rockets \[Paul Russell (Canada), Joseph Derro (Canada), Matthew Wood (Canada)\]
 
-![](https://media.wizards.com/2024/images/daily/NLQ21aMNBMnK.jpg) And that brings us to the fiftieth Pro Tour. Whew, how time flies. This tournament summed up the recent shift in **Magic**. Two of the currently hottest countries, The Netherlands and Japan, faced off in the finals. The match came down to the third game of the third match but Kamiel Cornelissen finally put his streak of second places to an end, winning the tournament for Von Dutch.
+![](https://i.ormos.uk/4e/2b/4e2b7d2e9aa35431e10b30aea886a1bdc38b8087ba81b911b1bf22cdfc7335df.jpg) And that brings us to the fiftieth Pro Tour. Whew, how time flies. This tournament summed up the recent shift in **Magic**. Two of the currently hottest countries, The Netherlands and Japan, faced off in the finals. The match came down to the third game of the third match but Kamiel Cornelissen finally put his streak of second places to an end, winning the tournament for Von Dutch.
 
 The most interesting back story of the event was the almost Top Eight by Chris Pikula, an old, old fan favorite that decided to pop his head in for a visit. He had come to Seattle with his wife who expected him to not make the Day Two cut and go sightseeing with her. When his team somehow did well Day One, she was livid. And when it looked like his team might make Sunday, she stormed off. In the end, Chris Pikula had the win on the table but didn't see it until a moment too late.
 

@@ -184,7 +184,7 @@ Like, say, Sarkhan!
 
 Sarkhan, the Dragonspeaker is certainly one of the most powerful cards in *Khans of Tarkir*. With the ability to both swing in for 4 damage on turn five or also blast troublesome creatures into the ground, Sarkhan doesn't mess around. Threatening that ultimate is even pretty scary in a deck like this. Five is about I want to top out with a deck like this one, and Sarkhan is the card I want to do it with.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gmtnm402rn.png)
+![](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)
 
 **Narset, Enlightened Master**
 
@@ -204,7 +204,7 @@ Ah, the eternal question: which direct-damage spells to play?
 
 I can tell you that, before we even get to these cards, I definitely want 4 Jeskai Charm. It can go upstairs for 4 points of damage, be a gigantic tempo play on your opponent, or even pump your guys in a pinch. So what other burn spells might be getting moved around for this?
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_o8lrynaw2p.png)
+![](https://i.ormos.uk/d0/98/d0985e6bbe32916232d94b2181bc99893f7f4d6a12ca3420f6589a9cb518bd63.png)
 
 [Lightning Strike](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) is a stable fit to me, as 3 damage for two mana is the going rate these days, and Strike is both clean and efficient.
 

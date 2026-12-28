@@ -66,7 +66,7 @@ Froehlich was the first aggressor, assembling the correct mana for a [Kinsbaile 
 
 Holiday was able to develop into [Living Totem](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Totem), granting a +1/+1 to a token, and a [Netcaster Spider](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider) which was a target of [Hunt the Weak](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak), killing the most threatening card, [Dauntless River Marshal](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+River+Marshal)l. The board was crowded with white things when Froehlich landed a [Spectra Ward](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward) on an [Oreskos Swiftclaw](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Swiftclaw) (thanks to a Heliod's Pilgrim). It was 11-18 in EFro's favor after attacks and threatened to be much worse if Holiday didn't do something soon. 
 
-![](http://media.wizards.com/2014/events/gpslc14/QF%20-%20Froehlich.jpg)
+![](https://i.ormos.uk/b8/22/b8228a0b1e46152afff2f1fd71b952b28aecb667f84c5b6f367a7787061f1d05.jpg)
 
   
 

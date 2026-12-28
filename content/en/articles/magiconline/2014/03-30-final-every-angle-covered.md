@@ -72,7 +72,7 @@ For Lack, reaching here was an incredible accomplishment, overcoming a rough Day
 
 There was just one question: who would be crowned the winner? Would it be Dam, the native from Denmark living in Thailand, or Lack from the United States?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/finals_dam.jpg)  
+![](https://i.ormos.uk/de/bf/debf79ecafb7549947ae29f205ae483c2ac6c6f27fcd05a5f9c7e5f17ed04f61.jpg)\
 *A lot was on the line, the pressure wearing on even Lars Dam, who has been consistently sitting atop the standings all weekend.* 
 
   
@@ -84,7 +84,7 @@ Lack, however, was not out of the game. [Thassa, God of the Sea](https://web.arc
 
 With no one-mana creatures from Lack to start the second game, Dam was able to disrupt Lack's curve with a first-turn [Thoughtseize](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), robbing Lack of his [Frostburn Weird](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird). [Pack Rat](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) forced Lack's [Rapid Hybridization](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) on the second turn, upgrading the Rat to a 3/3 creature. While Lack had [Thassa, God of the Sea](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), his only threat following that, a [Nightveil Specter](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), was taken out by two [Devour Flesh](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh)es, eating through Lack's [Mutavault](https://web.archive.org/web/20140330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/finals_lack.jpg)  
+![](https://i.ormos.uk/a8/ff/a8ffdea04cef33e1400e4e3c7e727e5121111c7973d68cb512e35f98c563535a.jpg)\
 *Cory Lack attempts to fight through Dam's powerful opening hands.* 
 
  

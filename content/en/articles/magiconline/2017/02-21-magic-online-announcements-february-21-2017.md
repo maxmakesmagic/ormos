@@ -133,7 +133,7 @@ We look forward to seeing you on February 25 for the latest Monthly Event! Learn
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20170221000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, February 25 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 
@@ -193,7 +193,7 @@ Players who participate in at least one Constructed, Sealed Deck, or Draft Tourn
 
 Players who spend a full 20 USD in the *Magic Online* Store (excluding coupons, shipping, and taxes) will receive a regular version of the alternate-art [Incendiary Flow](https://web.archive.org/web/20170221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow). Players who spend a full 40 USD in the *Magic Online* Store (excluding coupons, shipping, and taxes) will receive a premium version of the card.
 
-![](http://media.wizards.com/2017/mtgo/mtgo_promo_heros-downfall.png)  ![](http://media.wizards.com/2017/mtgo/mtgo_promo_incendiary-flow.png)
+![](https://i.ormos.uk/7b/4a/7b4a3319d35a60ca7c0019dda9c936b9e355884b91421e32cf3473a027d0ede4.png)  ![](https://i.ormos.uk/e4/7b/e47bcbdbdc9e55321412b2fdd775366fdf1ae6478aa1b6d4a7b23fd04c119a70.png)
 
 [Top](#top)
 

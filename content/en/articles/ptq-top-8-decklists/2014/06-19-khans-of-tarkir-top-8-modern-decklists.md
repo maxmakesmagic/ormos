@@ -63,7 +63,7 @@ The Pro Tour Qualifier season for Pro Tour *Khans of Tarkir* is under way. This 
 
 Look through the events below for Top 8 Modern decklists.
 
-![](http://media.wizards.com/2014/events/ptq_400.jpg)
+![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)
 
 Decklists will be updated weekly during the PTQ season. The new season runs June 7, 2014 - August 24, 2014. For more information about the PTQ season, [click here](/en/articles/uncategorised/2014/06-10-qualifiers-for-pro-tour-khans-of-tarkir-in-honolulu).
 

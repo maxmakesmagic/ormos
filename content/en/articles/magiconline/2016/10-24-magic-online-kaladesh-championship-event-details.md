@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The *Kaladesh* Championships are coming soon to *Magic Online*, beginning with Limited Qualifiers on Wednesday, October 26!
 
-![](http://media.wizards.com/2016/mtgo/KLD_Logo.png)
+![](https://i.ormos.uk/e7/ce/e7ce92e28a2c9fa0a3ffef9ca766ec5404d0d267f8ba29604dbf8efd3b831edb.png)
 
 ***Kaladesh* Championship Qualifiers**
 

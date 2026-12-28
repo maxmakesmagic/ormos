@@ -585,7 +585,7 @@ Rancor is "always" good. It is the green Goblin Guide that doesn't give the oppo
 
 Thragtusk has so many useful elements built in on its face. It has a decent body for its cost; nothing to write home about for green, especially when it comes to toughness, but then again, you might not mind letting it die. Getting a Thragtusk killed via Incinerate, in fact, is kind of like the anti-Lash Out. You not only get paid back on the life side, but the removal your opponent just used didn't really remove-remove much of anything. Thragtusk's wording makes it especially useful against the hyper-efficient racer Vapor Snag, and it's appearance right after the printing of Cavern of Souls makes it both harder to preempt (despite its price tag) and difficult to answer after the fact. In unofficial polling against many of this Top 8's successful **Magic**ians, Thragtusk was considered quite impressive, and there is no reason to believe that should change anytime soon.
 
-![](http://media.wizards.com/images/magic/daily/td/td204_thragtusk.jpg) 
+![](https://i.ormos.uk/e4/46/e446289d87ed8046d99dec0fba7666e9af7d78322065aad2e7943f3246ee71cb.jpg)
 
 Thragtusk | Art by [Nils Hamm](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils+hamm%22])
 

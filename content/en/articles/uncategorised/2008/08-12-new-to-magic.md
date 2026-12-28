@@ -66,7 +66,7 @@ Download Now
 
   
 
-[**Magic 2014 Duels of the Planeswalkers Expansion On Sale Now** ![](http://media.wizards.com/images/magic/promotional/E14/DigitalCTA/black_arrow.png)](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/d14/faq#E14)
+[**Magic 2014 Duels of the Planeswalkers Expansion On Sale Now** ![](https://i.ormos.uk/18/1b/181bbd54db1fa29a9598272388179f1acfe11b4c3591d9aded79b9ec83111f7a.png)](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/d14/faq#E14)
 
   
 

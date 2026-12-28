@@ -166,7 +166,7 @@ Supply-Line Crane came down, growing the [Great Hart](https://web.archive.org/we
 
 Magnusson kept scrying, like he had been for close to 50 minutes. Sent his Cranes and passed the turn. Simonot who now looked to be out of gas, just passed back.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM11_Magnusson.jpg)
+![](https://i.ormos.uk/43/aa/43aaca604c87f87fe0dd1b72ca2526e8fdc9f5daa823f303b0944efd5b42ce9b.jpg)
 
 *Timothée Simonot*
 

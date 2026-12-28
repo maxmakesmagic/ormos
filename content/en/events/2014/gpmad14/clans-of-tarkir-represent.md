@@ -68,7 +68,7 @@ Looking over the photos, it appeared like the Jeskai Way turned out to be the mo
 
 It was hard to tell which clan was coming in second; both the Mardu Horde as well as the Abzan Houses have been represented quite often. Marijn Lybaert was probably the most famous banner-bearer of the Abzan Houses, so either family is very important to him or he simply prefers the controlish style of the cards that resemble the clan.
 
-![](http://media.wizards.com/2014/events/gpmad14/marijn-for-abzan-houses.jpg)
+![](https://i.ormos.uk/1c/c5/1cc59a15e9540c7bdec9f7e057f7a9e65290332e6cef90d56791b7893cdabb6b.jpg)
 
 *Marijn Lybaert was rooting for the family-friendly Abzan Houses!*
 

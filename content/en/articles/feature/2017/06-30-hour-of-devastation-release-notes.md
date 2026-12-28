@@ -153,7 +153,7 @@ The official rules for eternalize are as follows:
 
 The warriors of Bolas's horde are caustic in every way, especially the ones with the new afflict ability. Afflict puts your opponents in a no-win scenario: they stand to lose life whether they block or not.
 
-![](http://media.wizards.com/2017/hou/en_oG3JO3ErST.png)
+![](https://i.ormos.uk/2c/ae/2caebdfbfa030f378556a702c96a8fb3d0d8e554d5632dc2cb9b16538b265b3f.png)
 
 Khenra Eternal  
  1B  
@@ -500,7 +500,7 @@ Dauntless Aven
 
 * * *
 
-![](http://media.wizards.com/2017/hou/en_hv4QCuB2vq.png)
+![](https://i.ormos.uk/b6/da/b6dabf5ef08a119fd659aa1352cc3c446d26c5348eee4bcf3defc6b1045693ce.png)
 
 Desert's Hold  
  2W  
@@ -683,7 +683,7 @@ God-Pharaoh's Gift
 
 * * *
 
-![](http://media.wizards.com/2017/hou/en_NSWhEB66tt.png)
+![](https://i.ormos.uk/c2/35/c235b32f0084cc8a47f8e0c872df456d8fce7d373232e2c1be4cc0fb180574a0.png)
 
 Grind  
  1B  

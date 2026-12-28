@@ -140,7 +140,7 @@ He chose to leave the mana up and Thompson didn't have a trick when the double b
 
 The Hayne-Cho showdown settled for "the draw" when playing it our fun led to almost certain defeat for Cho. The rout, it appeared, was utter and complete.
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_lose_cho1.jpg)
+![](https://i.ormos.uk/0b/86/0b8603a251981152101d3f83734b5d5171c3ab29bc9358864ea775fdbece1ac7.jpg)
 
   
 

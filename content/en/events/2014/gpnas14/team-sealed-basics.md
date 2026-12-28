@@ -56,7 +56,7 @@ If you're new to the tournament *Magic* scene, or a sporadic spectator, you can 
 
 Team formats require a team of three players (registered at the beginning of the event, no changing your team halfway through the tournament) to construct three different decks to be played against three opponents simultaneously, in three separate two-out-of-three matches. Each internal match win earns the overall team 1 point. To win the round, the team's players must get at least 2 points of internal matches. 
 
-![](http://media.wizards.com/2014/events/gpnas14/Grand%20Prix%20Portland%20Finalists%20Luis%20Scott-Vargas,%20Eric%20Froehlich,%20Paul%20Cheon.jpg)
+![](https://i.ormos.uk/6b/72/6b7221ed0517cd6fc7388c1256346fc5ee886e44f33d2c12c737b888c52a255b.jpg)
 
 *Grand Prix Portland Finalists Luis Scott-Vargas, Eric Froehlich, Paul Cheon* 
 

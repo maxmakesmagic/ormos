@@ -630,7 +630,7 @@ Both decks run relatively high land counts (26-27 level), and have adopted Azure
 
 Both decks are Chandra's Phoenix variants. That means that they run a bit burn heavy relative to certain other red builds in order to have a higher chance of buying back a lost Chandra's Phoenix.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_phoenix.jpg) 
+![](https://i.ormos.uk/c1/b2/c1b22b855f1d48af50a7763e96ff26822cbaa7399bbebb02591ff0a2496e33c2.jpg)
 
   
 
@@ -720,7 +720,7 @@ Both decks went with the full four copies of Shrine of Burning Rage—maybe the 
 
 Kevin stripped down the creature count in Blue-Black Control relative to some recently discussed lists, culling the Solemn Simulacrums from Ali Aintrazi's main in favor of more control cards, including Praetor's Grasp, Spell Pierce, and Stoic Rebuttal.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_grasp.jpg) 
+![](https://i.ormos.uk/0e/49/0e4946a61313cb1801b72ff5c6cdc114e612127e9b8f52d9fc8fc20d57cb02ae.jpg)
 
   
 

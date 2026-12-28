@@ -57,7 +57,7 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Field Reports** 
 
-![](http://media.wizards.com/images/magic/daily/activity/da690_farris.jpg)
+![](https://i.ormos.uk/f9/92/f992854ec5d36f337aaac98e906483c0de58339501efdaf0835f57e6a3a38562.jpg)
 
 **Farris of the Anvil** 
 
@@ -71,7 +71,7 @@ Read more on the [Mirrodin Site](https://web.archive.org/web/20110903100758/http
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/activity/da690_ria.jpg)
+![](https://i.ormos.uk/cf/d4/cfd4e1910f84f7476aec8b8a7443f2dff87ff365abb410527080a88fc5ef971c.jpg)
 
 **Ria of Bladehold** 
 

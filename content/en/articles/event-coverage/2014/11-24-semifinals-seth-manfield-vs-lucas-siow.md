@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Lucas Siow is armed with a powerful midrange strategy that features a lot of board sweepers like [Death Frenzy](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Frenzy) and [Duneblast](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast). His opponent, Seth Manfield, has a brutal Mardu token strategy that has the ability to win out of nowhere.
 
-![](http://media.wizards.com/2014/events/gpott14/semissiow.JPG)
+![](https://i.ormos.uk/5b/e3/5be3066bc6ffa5d29c03f6de38b4f95854e3e72255742032d7e94c5e267bb5d5.jpg)
 
 *Lucas Siow*
 

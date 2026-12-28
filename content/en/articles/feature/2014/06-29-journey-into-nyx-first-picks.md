@@ -71,7 +71,7 @@ For example, take a look at this pack:
 
 When I laid these cards out in front of Player of the Year and 4th-ranked Jost Utter-Leyton, it didn't even take him a second to set aside [Golden Hind](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind). 
 
-![](http://media.wizards.com/2014/events/gpdc14/pickjosh.jpg)
+![](https://i.ormos.uk/9e/94/9e94715c5650ea21242eeef8bb977e878de64201c8707ba7f98c25ea41662dd2.jpg)
 
  *4th-ranked Josh Utter-Leyton put [Golden Hind](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind) hands above the rest.* 
 

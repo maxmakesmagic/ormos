@@ -65,7 +65,7 @@ When it comes to strategy in *Khans of Tarkir* draft the top players seem to be 
 
 Ivan Floch, and Czechs and Slovaks he's been testing with, have been known to be part of the latter. And his first draft in Strasbourg was a fine display of this preference.
 
-![](http://media.wizards.com/2014/events/gpstr14/draft_floch1.jpg)
+![](https://i.ormos.uk/cd/fb/cdfb9319f2eef913dd57d966b01fa41c04eb9d346fef3bcaff5acbec85223b0d.jpg)
 
 *Ivan Floch* 
 

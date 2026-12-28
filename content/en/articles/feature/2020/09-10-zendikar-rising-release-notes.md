@@ -310,7 +310,7 @@ When Kitesail Cleric enters the battlefield, if it was kicked, tap up to two tar
 
 # *ZENDIKAR RISING* CARD-SPECIFIC NOTES
 
-![Acquisitions Expert](https://media.wizards.com/2020/znr/en_GucK6u0sW4.png)
+![Acquisitions Expert](https://i.ormos.uk/ea/f4/eaf4e5eb25a234eb4b818cf7bfec28ba4fe6099b817ef4f0083b6c457e13fc6c.png)
 
 Acquisitions Expert  
 {1}{B}  
@@ -520,7 +520,7 @@ Base Camp enters the battlefield tapped.
 
 * * *
 
-![Bloodchief's Thirst](https://media.wizards.com/2020/znr/en_uEWOIgbaEY.png)
+![Bloodchief's Thirst](https://i.ormos.uk/87/f7/87f71cc61f5d38453bf6b3f5fadcad4941a9e5f160e95962d205ad53d9b56cb4.png)
 
 Bloodchief's Thirst  
 {B}  
@@ -1273,7 +1273,7 @@ When Leyline Tyrant dies, you may pay any amount of {R}. When you do, it deals t
 
 * * *
 
-![Linvala, Shield of Sea Gate](https://media.wizards.com/2020/znr/en_3SfNpcNBWj.png)
+![Linvala, Shield of Sea Gate](https://i.ormos.uk/02/c7/02c73570681822358a963197e60f298737ed5b298ee97694af39de7fb6734f61.png)
 
 Linvala, Shield of Sea Gate  
 {1}{W}{U}  
@@ -1333,7 +1333,7 @@ Legendary Artifact
 
 * * *
 
-![Lotus Cobra](https://media.wizards.com/2020/znr/en_94zyrBZ06t.png)
+![Lotus Cobra](https://i.ormos.uk/83/b6/83b662638e390b16d024469ef6ad3ccda67ea7f7442e04d4e66b82cbb0143c48.png)
 
 Lotus Cobra  
 {1}{G}  
@@ -2288,7 +2288,7 @@ When Taunting Arbormage enters the battlefield, if it was kicked, all creatures 
 
 * * *
 
-![Tazri, Beacon of Unity](https://media.wizards.com/2020/znr/en_AHTGw7Wb00.png)
+![Tazri, Beacon of Unity](https://i.ormos.uk/67/68/6768861c059ce66deaceb3d900b048c47fa4d2411153361c5fe64c217551e9df.png)
 
 Tazri, Beacon of Unity  
 {4}{W}  

@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### John Seaton
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Seaton.jpg)
+![](https://i.ormos.uk/0a/db/0adbb2ff0186cd9d4142aac3abcfded605ef43b1adc4cd61483a8612692468d1.jpg)
 
 **Hometown:** Christchurch, New Zealand  
 **Age:** 36  
@@ -83,7 +83,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Kelvin Chew
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Chew.jpg)
+![](https://i.ormos.uk/88/92/88927a54f4653d483c559b7f9983b8c0c43a1abfb197f1f16bfd38cf243148f9.jpg)
 
 **Hometown:** Singapore  
 **Age:** 29  
@@ -108,7 +108,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Hironobu Sugaya
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Sugaya.jpg)
+![](https://i.ormos.uk/d2/87/d2872a0909812857d00bdee1720cfada5e87bc8c2f36e82e92d01b173c716a86.jpg)
 
 **Hometown:** Chiba, Japan  
 **Age:** 36  
@@ -133,7 +133,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Alex Ball
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Ball.jpg)
+![](https://i.ormos.uk/b4/df/b4dfa18ae809ed5a83600a28816cdabbb0c4403ec2b3d8cf90f7f0415b8566a9.jpg)
 
 **Hometown:** Dublin, Ireland  
 **Age:** 22  
@@ -158,7 +158,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Zen Takahashi
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Takahashi.jpg)
+![](https://i.ormos.uk/3a/bc/3abcc5c365861dc80c5bf0eda6069a8bef31d86112be259b06efdcbdf43a51da.jpg)
 
 **Hometown:** William Poor’s Bach, Coromandel, New Zealand  
 **Age:** 18  
@@ -183,7 +183,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Prads Pathirana
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Pathirana.jpg)
+![](https://i.ormos.uk/be/72/be72aaec2628e69badeeec1c5f6b7eb4b56b8e56d82d8a99756ed8dab2d94d3e.jpg)
 
 **Hometown:** Sydney  
 **Age:** 27  
@@ -208,7 +208,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Paul Costentin
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Costentin.jpg)
+![](https://i.ormos.uk/4d/6e/4d6ee633ecb95ed6f4b3b0f076d14b3b1f7d336acc0360a60f5901035bdd31dc.jpg)
 
 **Hometown:** Rennes, France  
 **Age:** 29  
@@ -233,7 +233,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Chester Swords
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Profile_Swords.jpg)
+![](https://i.ormos.uk/ee/74/ee74d3badc5c7d54daa2d878eea7f50ef4352e7b62f93c0f2a08b622cd144eea.jpg)
 
 **Hometown:** Sydney  
 **Age:** 22  

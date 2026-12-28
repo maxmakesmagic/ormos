@@ -66,7 +66,7 @@ Wescoe went [Ruthless Ripper](https://web.archive.org/web/20141101000000/https:/
 
 In the second game, Davoudi was much better at getting his defense grid online. He had an Archers' [Parapet](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet), Tuskgard Captain, and [Longshot Squad](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad). But now his mana was tight. 
 
-![](http://media.wizards.com/2014/events/gpnas14/merriam-davoudi-nelson.jpg)
+![](https://i.ormos.uk/5a/5e/5a5e0be47b8dabeddab1e8c5cfa581746303ea7eb76cceab33462769d2aa12f2.jpg)
 
   
 

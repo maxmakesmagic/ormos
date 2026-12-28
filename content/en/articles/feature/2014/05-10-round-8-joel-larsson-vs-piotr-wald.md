@@ -69,7 +69,7 @@ Both had built green decks with small splashes. Wald used a green-black base wit
 
 After Forest and Swamp and [Satyr Grovedancer](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Grovedancer), Wald missed his next two land drops. With just [Vaporkin](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), Larsson couldn't really capitalize on that though. As soon as he cast his [Prescient Chimera](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera), Wald drew his third land and had [Asphyxiate](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphyxiate) at the ready. Still, Larsson redoubled his grip on the game with [Prophet of Kruphix](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) and [Pheres-Band Tromper](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm8_wald.jpg)
+![](https://i.ormos.uk/98/5c/985c5eb3be79e6ec3edd0be3cd145c84ad26642e5b1df88714975f7bb83f3688.jpg)
 
 *Piotr Wald* 
 
@@ -83,7 +83,7 @@ After Forest and Swamp and [Satyr Grovedancer](https://web.archive.org/web/20140
 
 Continuing his streak of bad luck, Wald mulliganed into a hand with [Opaline Unicorn](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) and [Sigiled Starfish](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) as his only spells and drew two more lands right off the top. Meanwhile, Larsson opened strong, on [Vaporkin](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), [Nessian Courser](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser), and [Satyr Grovedancer](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Grovedancer). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm8_larsson.jpg)
+![](https://i.ormos.uk/54/61/54618ae81164f67abe343082ab6e91ef16fa2620bbd19010eab5a96fb995b8a6.jpg)
 
 *Joel Larsson* 
 

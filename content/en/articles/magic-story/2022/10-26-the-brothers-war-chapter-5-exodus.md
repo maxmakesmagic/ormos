@@ -421,7 +421,7 @@ Jace announced that the time had come to leave, and everyone going to New Phyrex
 
 "For the life of every plane," she whispered, "We will all keep watch."
 
-![](https://media.wizards.com/2022/images/daily/UTbrWqLDyc.jpg)
+![](https://i.ormos.uk/e0/97/e097c1a028d07ad3607536d96c1994cbb01cb891f3a3d055f5360337d0cd2c39.jpg)
 
 Art by: [Rovina Cai](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Rovina%20Cai%22])
 

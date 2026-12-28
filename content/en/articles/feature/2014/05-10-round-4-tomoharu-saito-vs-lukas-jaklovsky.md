@@ -67,7 +67,7 @@ Saito's opponent, Lukas Jaklovsky of the Slovak Republic, was treating Grand Pri
 
 Saito felt his deck was 'so-so' at best, a blue white concoction light on true bombs. Meanwhile Jaklovsky was green black splashing red, with an aggressive suite of creatures, and the combat tricks to back them up. The match seemed likely to be a race between Saito's air force, and Jaklovsky's powerful creatures stuck on the ground. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r4saito.jpg)
+![](https://i.ormos.uk/da/10/da1096d493e8af80b40d2ff2deffcf9ed878c62d6116860c30ef649d5e8770f2.jpg)
 
 *Tomoharu Saito* 
 
@@ -91,7 +91,7 @@ For game three, there would be no mana worries for Jaklovsky, with a turn two [S
 
 Wary of tricks, Saito let the Courser through, only to see it joined by a newer centaur warrior in Phere-Band Thunderhoof. This new breed of warrior would be a tougher creature to get in a fight with, so Saito played [Fate Foretold](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) on his 3/1, hoping to at least get cards out of any future exchange. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r4jak.jpg)
+![](https://i.ormos.uk/e4/15/e4156d67cad49910b2ddf7a807b67ceb3defe37130114054ff216e29dc81c7c4.jpg)
 
 *Lukas Jaklovsky* 
 

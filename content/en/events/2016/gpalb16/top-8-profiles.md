@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Allen Wu
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_wu.jpg)
+![](https://i.ormos.uk/4f/51/4f5104d7aad8876311f465f551e2cb812bdf21f93743ebf4e14a692c761ad86a.jpg)
 
 **Age:** 22 
 
@@ -86,7 +86,7 @@ Black-Green-White. [Sage of Ancient Lore](https://web.archive.org/web/2016041800
 
 ### William Craddock
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_craddock.jpg)
+![](https://i.ormos.uk/7d/47/7d475f83801de8e466d995473f3e0832ae2761e36bd4bfc886cf1a0da535acc7.jpg)
 
 **Age:** 29 
 
@@ -117,7 +117,7 @@ Rare - Whatever one wins me games.
 
 ### Jacob Thiessen
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_thiessen.jpg)
+![](https://i.ormos.uk/e9/e3/e9e318595d186d01b7b9491fd1dd1fffeb4f72c010131fcad9e49f3ae4ba035e.jpg)
 
 **Age:** 29 
 
@@ -147,7 +147,7 @@ White-Black. [Angelic Purge](https://web.archive.org/web/20160418000000/http://g
 
 ### Seth Manfield
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_manfield.jpg)
+![](https://i.ormos.uk/b3/71/b3717f71683db16479127fef2c152b9e704193723c96a051f5ff05e618234ce1.jpg)
 
 **Age:** 25 
 
@@ -175,7 +175,7 @@ Black-Red Vampires - [Mad Prophet](https://web.archive.org/web/20160418000000/ht
 
 ### Michael Simon
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_simon.jpg)
+![](https://i.ormos.uk/a7/bf/a7bf7393ee14cff49d79550a686d150deebbf28f1935bd2851affbe766e915ff.jpg)
 
 **Age:** 35 
 
@@ -211,7 +211,7 @@ Rare: [Engulf the Shore](https://web.archive.org/web/20160418000000/http://gathe
 
 ### JC Tao
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_tao.jpg)
+![](https://i.ormos.uk/1a/da/1adab6d6022208d6d339a3d503072db4e2e1288af9d2cce68000b284a868e862.jpg)
 
 **Age:** 31 
 
@@ -239,7 +239,7 @@ Blue-Black. [Tamiyo's Journal](https://web.archive.org/web/20160418000000/http:/
 
 ### Christian Keeth
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_keeth.jpg)
+![](https://i.ormos.uk/3d/72/3d724f88cbdbe1f1bff5ae42d36eb50d17f999265a0fb2993439d60340aaea62.jpg)
 
 **Age:** 29 
 
@@ -267,7 +267,7 @@ Blue-Black-Green. Finally got to play with [Pack Guardian](https://web.archive.o
 
 ### Rick Chong
 
-![](http://media.wizards.com/2016/events/gpalb16/t8_chong.jpg)
+![](https://i.ormos.uk/19/eb/19ebd4dc22cffca9efc0e0044469d4043709c391c86bf6e4f509931195646112.jpg)
 
 **Age:** 40 
 

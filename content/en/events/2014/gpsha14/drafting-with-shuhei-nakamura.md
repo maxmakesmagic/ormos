@@ -65,7 +65,7 @@ render_recovery:
 
 The Hall-of-Famer jokingly proclaimed that he is a semi-retired player, referring to his lackluster season that ended with him achieving "only" Gold Level. Of course, we know that he isn't slowing down at all, since he did well enough yesterday to wind up in Pod 1. Today, we will take a peek at how he approaches the all-new draft format.
 
-![](http://media.wizards.com/2014/events/gpsha14/Shuhei-Drafting.jpg)
+![](https://i.ormos.uk/81/77/8177c87e2cdd67729947806cbc03f0803985e2f2c55a86ef5a16aa8f14b6ae09.jpg)
 
  *Shuhei Nakamura* 
 

@@ -58,7 +58,7 @@ render_recovery: []
 
 ***Jake Hart:** Play. It's a fast format and this allows the ability to convoke first.* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_HuangHaoShan.jpg)
+![](https://i.ormos.uk/b1/a1/b1a1d3d83bfeaf7c9b98f8cc0c7d4132a40dd95cbda5ba29e764c591729b410c.jpg)
 
 ***Huang Hao-Shan:** Draw, provided you have enough removal.* 
 
@@ -70,7 +70,7 @@ render_recovery: []
 
 ***Soh Weng Heng:** Play if your cards are fast, draw is you have 6 to 8 removal spells.* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_KelvinChew.jpg)
+![](https://i.ormos.uk/02/e1/02e12f876ce86eba9dd2929be2b72e9c3f1164b266deb14b0ce85c1b6f3f7485.jpg)
 
 ***Kelvin Chew:** Draw. It allows me to get my lands to play my bombs.* 
 

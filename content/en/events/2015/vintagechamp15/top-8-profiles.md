@@ -57,7 +57,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Greene-Top8_sml.jpg)Name:** Robert Greene
+**![](https://i.ormos.uk/a0/c9/a0c971fa9b9ae3f6fc62928a984e6358f997ecde1a9cf04061483afae83e9fc2.jpg)Name:** Robert Greene
 
 **Age:** 32
 
@@ -82,7 +82,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Mastriano-Top8_sml.jpg)Name:** Paul Mastriano
+**![](https://i.ormos.uk/ee/c7/eec74385d692ea0d50ace2bd0dc770afed9726835685c06f0698a7efbfff3f22.jpg)Name:** Paul Mastriano
 
 **Age:** 33
 
@@ -108,7 +108,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Brophy-Top8_sml.jpg)Name:** Sullivan Brophy
+**![](https://i.ormos.uk/88/95/88954d255e21fe8d64699492b1038940ba0b17199126081478b0f9dde580af7b.jpg)Name:** Sullivan Brophy
 
 **Age:** 19
 
@@ -134,7 +134,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15_Grudzina-Top8_sml.jpg)Name:** John Grudzina
+**![](https://i.ormos.uk/17/97/1797b9e81408d71a5a744fc5cd5d78f3e1cb1f8a55f926f2c31d5bb0e26d1cac.jpg)Name:** John Grudzina
 
 **Age:** 28
 
@@ -160,7 +160,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Eberhart-Top8_sml.jpg)Name:** Ryan Eberhart
+**![](https://i.ormos.uk/03/53/0353b9738f556adedb3810df1ff1eb11a11f412a039b9798a72f17b7bf261975.jpg)Name:** Ryan Eberhart
 
 **Age:** 29
 
@@ -186,7 +186,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Herbig-Top8_sml.jpg)Name:** Michael Herbig
+**![](https://i.ormos.uk/06/08/0608acea405950d921c3d7a0a0aec725bcbfffde987106f8562409dc8e4bea19.jpg)Name:** Michael Herbig
 
 **Age:** 31
 
@@ -212,7 +212,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15-Shay-Top8_sml.jpg)Name:** Rich Shay
+**![](https://i.ormos.uk/5a/39/5a3914543f54dd03a14e0e954d845e56804427bcbe8fe7cc2e1ff041c14f934a.jpg)Name:** Rich Shay
 
 **Age:** 34
 
@@ -238,7 +238,7 @@ Learn more about the Vintage Championship Top 8 competitors by taking a look thr
 
 * * *
 
-**![](http://media.wizards.com/2015/events/vintagechamp15/eternalweekend15_Kelly-Top8_sml.jpg)Name:** Brian Kelly
+**![](https://i.ormos.uk/5c/1c/5c1c70b8f340953b7716c336a870b2edf107edfb4a3d565d3902758e7c6b4ff7.jpg)Name:** Brian Kelly
 
 **Age:** 35
 

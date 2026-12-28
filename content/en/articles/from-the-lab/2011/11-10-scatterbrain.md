@@ -330,7 +330,7 @@ Just like the last time I announced one, I will present a choice between two con
 
 The other idea riffs off my *Inception* deck in a general sort of way: Build a theme or tribute deck. You can choose any film, book, album, game, story, person, or whatever to build around. However, I must stress: These decks ideally work when there's an ironclad resemblance to the source material within the deck's game play. *Translate* what the deck does and work backwards from there.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl168_theme.jpg) 
+![](https://i.ormos.uk/cf/73/cf73bb9c4fc4550f608b698322e25c12160f6bfd85a154efa4e793eacf2a9560.jpg)
 
   
 

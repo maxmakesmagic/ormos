@@ -86,7 +86,7 @@ By now, Tsai had revealed his second color had been switched to black, and while
 
 Pu again started aggressively with [Selfless Cathar](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar) and [Raise the Alarm](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), while Tsai [Ulcerate](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate)d the Cathar, and knocked a couple of Plains out of Pu's hand with [Mind Rot](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot). Tsai deployed a [Rotfeaster Maggot](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotfeaster+Maggot) on defence, and a [Shadowcloak Vampire](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowcloak+Vampire) on the attack, but Pu just came back over the top with a [Devouring Light](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light) on the Vampire, another [Raise the Alarm](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), and some [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).
 
-![](http://media.wizards.com/2014/events/gptai14/01_R8_Pu.jpg)
+![](https://i.ormos.uk/31/90/319098e47281d1beaf625ae4fe30d15e60a4c62a4c004bc29256674dcee9799c.jpg)
 
 *Sherwin Pu wisely keeps a handful of tokens handy.* 
 

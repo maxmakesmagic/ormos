@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_vanfleet.jpg)Name:** Adam Van Fleet
+**![](https://i.ormos.uk/32/cc/32cc8199f9fcbb942adc067564a1d651c8062382685079ebce3bf131a1cc208c.jpg)Name:** Adam Van Fleet
 
 **Age:** 30
 
@@ -76,7 +76,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_khare.jpg)Name:** Anand Khare
+**![](https://i.ormos.uk/38/24/3824cff934c137dc86b967ed727847c9f212c3898c55d1a66c6b5e0cdc22f3db.jpg)Name:** Anand Khare
 
 **Hometown:** New Jersey
 
@@ -95,7 +95,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_cochran.jpg)Name:** Hunter Cochran
+**![](https://i.ormos.uk/a2/7e/a27ecaeaaa1f99cb7f96b9855746d3b7f9473c92fc4e0bf247edd2e92123cb28.jpg)Name:** Hunter Cochran
 
 **Age:** 24
 
@@ -116,7 +116,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_beatty.jpg)Name:** Robert Beatty
+**![](https://i.ormos.uk/0b/c7/0bc7ba026e8398fb55ca039ddd08d07120efefa37b745bcf2f3985d93b459c75.jpg)Name:** Robert Beatty
 
 **Age:** 34
 
@@ -137,7 +137,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_gervasi.jpg)Name:** Bronson Gervasi
+**![](https://i.ormos.uk/68/14/6814df05990a70c491c279968103280f8c94a38a4c282efc13e7fa8cbe4333dd.jpg)Name:** Bronson Gervasi
 
 **Age:** 22
 
@@ -158,7 +158,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_hare.jpg)Name:** Ryan Hare
+**![](https://i.ormos.uk/4d/7f/4d7f9e69e5bc8d3be7b803d92fb7ecacfb5d53666c0d9b790b11b347ef209f56.jpg)Name:** Ryan Hare
 
 **Age:** 26
 
@@ -179,7 +179,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_fournier.jpg)Name:** Daniel Fournier
+**![](https://i.ormos.uk/36/42/3642544e3ea221eddf439a9cd7dc6fbc48acb46552b894d9b54c1e1f29b52bc2.jpg)Name:** Daniel Fournier
 
 **Age:** 24
 
@@ -200,7 +200,7 @@ Learn more about Grand Prix Pittsburgh's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppit17/t8_long.jpg)Name:** Matthew Long
+**![](https://i.ormos.uk/44/3b/443b5802f3e92714d300ef30a12c8ab7cd3106d7ff3b3ff5be32d9c1928c02a9.jpg)Name:** Matthew Long
 
 **Age:** 26
 

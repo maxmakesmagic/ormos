@@ -63,26 +63,26 @@ render_recovery: []
 ---
  **Which Color Suffered the Most from the Introduction of *Journey into Nyx* into the Limited Mix?** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqlevy.jpg)
+![](https://i.ormos.uk/35/84/35844cfbd7e0fa768b4a1dd323ed8fffd570e07a1bf29abbc82beca5eea25e91.jpg)
 
  ***(24) Raphaël Lévy**: White because Theros white was just too good.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqkrautmann.jpg)
+![](https://i.ormos.uk/ae/70/ae702cf693ca029068b93707252fca0224c8cc65f57db3a683b8ead482839bd9.jpg)
 
  ***Wenzel Krautmann**: Black. Less Gray Merchant of Asphodel.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqrachid.jpg)
+![](https://i.ormos.uk/08/4c/084ccce4c7816075f165e5b653e6f9c100c614214376732969b1b589805a349d.jpg)
 
  ***Denniz Rachid**: Green. I liked it better before.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqdezani.jpg)
+![](https://i.ormos.uk/3a/30/3a303781271fd80ff83814a66f1ab6da6a13d2b474f85e1c82b39129d7eeaa25.jpg)
 
  ***(1) Jérémy Dezani**: White.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqjuza.jpg)
+![](https://i.ormos.uk/3e/35/3e35f47ace6fae03f8737bdb1d29a4d8b7ecd5e54d0227ae0f15152f3b9bee2a.jpg)
 
  ***(25) Martin Jůza**: No comment.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqseverin.jpg)
+![](https://i.ormos.uk/e1/c7/e1c7d820f844ebdb8894a2ceeeed5ad8860264dc017c0fa89ac6c7eb5c7ab056.jpg)
 
  ***Thoralf Severin**: Red.*

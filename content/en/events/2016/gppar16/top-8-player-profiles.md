@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Standard, with a total of 1,502 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_magnani.jpg)Paolo Magnani
+### ![](https://i.ormos.uk/48/44/48444b9aba6a53d23ab0fca56757ea7280d22236b393b5916919897df02415c6.jpg)Paolo Magnani
 
 **Age:** 27
 
@@ -80,7 +80,7 @@ Probably put some [Cranial Extraction](https://web.archive.org/web/2016032000000
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_reale.jpg)Giuseppe Reale
+### ![](https://i.ormos.uk/b1/3b/b13b2e28d97f019300d7691b7a6b7b62eacda6326968820e99668eb1df9189ee.jpg)Giuseppe Reale
 
 **Age:** 31
 
@@ -106,7 +106,7 @@ Ask Owen Turtenwald.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_tamada.jpg)Ryoichi Tamada
+### ![](https://i.ormos.uk/9e/d6/9ed62c4a940710b9b953104ec5f1652993d9cc7f36fdb3c2ccc657fe794a19b8.jpg)Ryoichi Tamada
 
 **Age:** 31
 
@@ -132,7 +132,7 @@ None.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_juza.jpg)Martin Jůza
+### ![](https://i.ormos.uk/f5/e9/f5e9d7589e424dd4dfd0cf02652547b602422bdf73bc2c911fdd173ab0aa89b5.jpg)Martin Jůza
 
 **Age:** 28
 
@@ -158,7 +158,7 @@ I'd replace one [Arashin Cleric](https://web.archive.org/web/20160320000000/http
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_sochurek.jpg)Petr Sochůrek
+### ![](https://i.ormos.uk/8b/4d/8b4de49dcf311ad01c241a3842fdff47284a8032cb1af4f4924ed56154ac7342.jpg)Petr Sochůrek
 
 **Age:** 22
 
@@ -184,7 +184,7 @@ The deck is the best.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_stark.jpg)Ben Stark
+### ![](https://i.ormos.uk/7a/88/7a88791f41f30a7edb015a243fba6a8f5bed91da0befb52dac1e0f7897e46678.jpg)Ben Stark
 
 **Age:** 32
 
@@ -210,7 +210,7 @@ Take the [Arashin Cleric](https://web.archive.org/web/20160320000000/https://gat
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_huschenbeth.jpg)Arne Huschenbeth
+### ![](https://i.ormos.uk/32/ee/32ee79b9fe82027f86f6dfa10f565c136ed8aad4f7b4a93fb362a112e200a3cf.jpg)Arne Huschenbeth
 
 **Age:** 18
 
@@ -236,7 +236,7 @@ Island.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppar16/gppar16_t8_friedrich.jpg)Fabian Friedrich
+### ![](https://i.ormos.uk/88/22/882254aaf176ff164551d4a54cf40c4d6bdb05835f1c268eb0844142765b7808.jpg)Fabian Friedrich
 
 **Age:** 30
 

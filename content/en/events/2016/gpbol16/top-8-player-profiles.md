@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Modern, with a total of 2,173 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_patel.jpg)
+![](https://i.ormos.uk/f8/9f/f89f0108c059025304d9f7d5a8040ccb31bbcf89bef997962480ec6acbafd06e.jpg)
 
 ### Kayure Patel
 
@@ -82,7 +82,7 @@ The eight [Ancient Tomb](https://web.archive.org/web/20160306000000/https://gath
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_reale.jpg)
+![](https://i.ormos.uk/8e/72/8e729b41674541c4ef582ed1f2b0a4e6b688211feb4873dfe3a0206ffd74df66.jpg)
 
 ### Giuseppe Reale
 
@@ -110,7 +110,7 @@ Add one [Shriekmaw](https://web.archive.org/web/20160306000000/https://gatherer.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_lippi.jpg)
+![](https://i.ormos.uk/40/ab/40ab345c5e16fae456873db19bfa541611722fe1269759a2436eb979ed5fbbfb.jpg)
 
 ### Alessandro Lippi
 
@@ -138,7 +138,7 @@ Nothing. Or maybe add another [Vendilion Clique](https://web.archive.org/web/201
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_mattioli.jpg)
+![](https://i.ormos.uk/79/9e/799e75c331871ecbfe5b1bf1fc05a0b1c40de900361f9aba0091e234383a84ee.jpg)
 
 ### Alberto Mattioli
 
@@ -166,7 +166,7 @@ I would change nothing.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_boucek.jpg)
+![](https://i.ormos.uk/9f/63/9f63ba97fa6ea6b963e7518102aaa84e87d10c37196d6bfa94b7e7abdcc037c8.jpg)
 
 ### Jaroslav Boucek
 
@@ -194,7 +194,7 @@ Definitely add something to the sideboard. Probably Ulamog and maybe [Stubborn D
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_perez.jpg)
+![](https://i.ormos.uk/42/3c/423c3e186f48fdb9361e22c619bf28616421b112bf54d8e80aa5a1e99fb0ff67.jpg)
 
 ### Ruben Perez Rodriguez
 
@@ -222,7 +222,7 @@ All of them.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_rizzi.jpg)
+![](https://i.ormos.uk/dc/64/dc645ddb11571ead9d2f3ef46249e2b66dd15be6f6d288cd4624a3c51d180e5b.jpg)
 
 ### Mattia Rizzi
 
@@ -250,7 +250,7 @@ I don't like [Matter Reshaper](https://web.archive.org/web/20160306000000/https:
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_t8_anteri.jpg)
+![](https://i.ormos.uk/5b/12/5b12ae5fc206aafa646d471a1ae234d933bba9fbaff8fedd7e4ab451bc4a22b0.jpg)
 
 ### Fabrizio Anteri
 

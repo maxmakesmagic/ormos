@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-Angel%20Solache.jpg)
+![](https://i.ormos.uk/90/56/90564b28b288c45856580076d5d7cb90d0c9dbfae94747f2d6e586ec5f967b08.jpg)
 
 ### Angel Solache
 
@@ -84,7 +84,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-%20Orry%20Swift.jpg)
+![](https://i.ormos.uk/5e/52/5e52ed177efbcc3f389778822d75f03b71d034cb86747611e968a61f857cafd8.jpg)
 
 ### Orry Swift
 
@@ -112,7 +112,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-Larry%20Li.jpg)
+![](https://i.ormos.uk/28/c2/28c2e707a3f85b97851b99b9fea86ea9d326948053f131afbd6fb9879aa45309.jpg)
 
 ### Larry Li
 
@@ -140,7 +140,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-%20Albert%20Ake.jpg)
+![](https://i.ormos.uk/5b/e1/5be17764a7eec0409f55b04fe899837761d8a41ab8f9a0ccbe413e8ca8f67ac3.jpg)
 
 ### Albert Ake
 
@@ -168,7 +168,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-%20Randall%20Gay.jpg)
+![](https://i.ormos.uk/40/a2/40a21586fc98d30a8879f4cb1953b4f95fea94f3798a88fece59926f4561fb31.jpg)
 
 ### Randall Gay
 
@@ -196,7 +196,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-Jeremy%20Frye.jpg)
+![](https://i.ormos.uk/32/97/3297bbbf8607a2e4c071f0816bfe84804fbbb68a0c6d3fe9fdbe57f11ffe5b6c.jpg)
 
 ### Jeremy Frye
 
@@ -224,7 +224,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-%20Ryan%20Scullin.jpg)
+![](https://i.ormos.uk/8a/5b/8a5becaee1e4f6ef6d9ecb34c3b2e987ff1171a38aa64dd6b01114327ace2e06.jpg)
 
 ### Ryan Scullin
 
@@ -252,7 +252,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpsna14/GP%20SA%20Top%208%20Profile%20-%20Gareth%20Aye.jpg)
+![](https://i.ormos.uk/7e/42/7e425da5b09830c49776d0fa58ed82d00269b63dfe8f5553cdb81a4537f63030.jpg)
 
 ### Gareth Aye
 

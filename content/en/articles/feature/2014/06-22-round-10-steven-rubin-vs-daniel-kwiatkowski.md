@@ -107,7 +107,7 @@ The tides had shifted and Kwiatkowski was forced to [Lightning Strike](https://w
 
 **Kwiatkowski 1 - 1 Rubin** 
 
-![](http://media.wizards.com/2014/events/gpchi14/r10_kwiatkowski.jpg)
+![](https://i.ormos.uk/bf/0b/bf0be55efb007fa607ab9a9a92d707e6c57922ea9a05cb92fcb2968f28fbb318.jpg)
 
 *Daniel Kwiatkowski* 
 

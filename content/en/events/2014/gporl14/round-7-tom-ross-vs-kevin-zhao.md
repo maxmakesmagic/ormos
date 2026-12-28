@@ -74,7 +74,7 @@ Zhao, too, packed a copy of [High Sentinels of Arashin](https://web.archive.org/
 
 Zhao led with an early [Temur Charger](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charger), clocking Ross repeatedly as the Community Cup champion assembled a morph to pair with [Ghostfire Blade](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade). [Mystic of the Hidden Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) was Zhao's mystery revealed, putting Ross to just 10 life.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_ross.jpg)
+![](https://i.ormos.uk/36/e4/36e48790281d96c178e3a5386dbc1d6f6fbade195a73416cb33fc81bfc3a6561.jpg)
 
 *Tom Ross battled from behind to take the first game.* 
 

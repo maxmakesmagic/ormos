@@ -143,7 +143,7 @@ Combining two cards that have an unexpected element in common created some amusi
 
 ![](https://media.wizards.com/2019/images/daily/uDWWxEVs9v.png)
 
-![Serra the Benevolent](https://media.wizards.com/2019/mh1/en_BKuWVDcRZ1.png)
+![Serra the Benevolent](https://i.ormos.uk/da/3d/da3dd169d3160be268880207e54eebf9a0f7e5299f752bb59801e7798a943507.png)
 
 Other mash-ups, such as my second preview card, involve keywords or non-keyword mechanical themes. Splicer's Skill is a sort of pun in *Magic*-card form, playing off the fact that in *New Phyrexia* there are creatures called Splicers, all of which create a Golem token when they enter the battlefield. These cards share the word "splice" with the splice onto arcane mechanic from *Kamigawa* block.
 

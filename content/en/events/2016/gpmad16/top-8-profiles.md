@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Standard, with a total of 1,448 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_gobern.jpg)  
+**![](https://i.ormos.uk/ba/f9/baf9b802fdeebb7ac2ce2aef2adaf777c8e485aee17ae3310290eb7ff09818a4.jpg)\
  Name:** Luis Gobern
 
 **Age:** 23
@@ -81,7 +81,7 @@ I think the deck is really good right now.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_cammilluzzi.jpg)  
+**![](https://i.ormos.uk/ca/40/ca40808efb48080fde12b6f4241153a95648548f03bb4398105d3efa03e76a5c.jpg)\
  Name:** Marco Cammilluzzi
 
 **Age:** 30
@@ -108,7 +108,7 @@ If it were possible I would like to play five [Aetherworks Marvel](https://web.a
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_legendre.jpg)  
+**![](https://i.ormos.uk/34/cd/34cd42e27d34658056d70c358a7134cd74a9499e39efa9f097169c2e904ee1b1.jpg)\
  Name:** Nicolas Legendre
 
 **Age:** 23
@@ -135,7 +135,7 @@ I'm not sure about the number of [Galvanic Bombardment](https://web.archive.org/
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_ramirocano.jpg)  
+**![](https://i.ormos.uk/0c/9d/0c9dd33758386339d64b5091cc8908582b53e52696b9f756891a6a8d32f9afa6.jpg)\
  Name:** Adrian Ramiro Cano
 
 **Age:** 28
@@ -162,7 +162,7 @@ I would take out one [Blessed Alliance](https://web.archive.org/web/201612040000
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_hidalgo.jpg)  
+**![](https://i.ormos.uk/fb/28/fb2876ce7c11ced26094b9e163a7e2d01ef699714e0e362f9650374848d8cb9e.jpg)\
  Name:** Rafael Sarriegui Hidalgo
 
 **Age:** 24
@@ -189,7 +189,7 @@ Not one.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_hottmann.jpg)  
+**![](https://i.ormos.uk/5c/a7/5ca75ed23a8b1bcce66a11903d44c6459a512c3f8c54821359e0843330b208d3.jpg)\
  Name:** Alexander Hottmann
 
 **Age:** 26
@@ -216,7 +216,7 @@ Try out [Nahiri, the Harbinger](https://web.archive.org/web/20161204000000/https
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_daniello.jpg)  
+**![](https://i.ormos.uk/dd/9d/dd9d7411fdafece03938b89c44278bdd21d428ea71bed9c2fd9f281409108666.jpg)\
  Name:** Carmine D'Aniello
 
 **Age:** 22
@@ -243,7 +243,7 @@ Not one. I'm Top 8 at a Grand Prix!
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpmad16/t8_bousfield.jpg)  
+**![](https://i.ormos.uk/1e/a1/1ea1362dee5b453ba76620acefda3e8ac5cf7b8b92ad0e27fe4c45f55f124be8.jpg)\
  Name:** Callum Bousfield
 
 **Age:** 27

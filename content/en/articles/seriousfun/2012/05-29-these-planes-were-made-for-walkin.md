@@ -378,7 +378,7 @@ Why would anyone want to slow the game? There's one deck that should look pretty
 
 Our flickering deck stocked with goodies we get when we iterate creatures is just the kind of deck that likes a slightly slower game. Phenomena like Planewide Disaster and planes like Norn's Dominion provide creature suppression. As the game goes on, the flickering deck becomes stronger against Day of Judgment and friends, locking away creatures for a better day or saving them from peril through bounce spells.
 
-![](http://media.wizards.com/images/magic/tcg/products/pc2/lsrhf23ijc_en.jpg) 
+![](https://i.ormos.uk/d9/3d/d93d125f5c073c39cdfc2ae72b0acdc850f19f5894cb772f84981f3dec814596.jpg)
 
   
 

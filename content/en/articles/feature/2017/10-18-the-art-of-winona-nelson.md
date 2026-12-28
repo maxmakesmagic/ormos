@@ -81,7 +81,7 @@ We recently [caught up with Winona Nelson](/en/articles/feature/2017/10-17-the-a
 
 **Arlinn Kord**
 
-![Arlinn Kord](https://media.wizards.com/2017/images/daily/c4rd4r7_wgz8pvjHej.jpg)
+![Arlinn Kord](https://i.ormos.uk/58/47/584778a8b35e6d9cffb5477864bd0628f1afbb08cad938594200cdbbe5207b34.jpg)
 
 [Arlinn Kord](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn+Kord) | Art by [Winona Nelson](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 
@@ -94,7 +94,7 @@ We recently [caught up with Winona Nelson](/en/articles/feature/2017/10-17-the-a
 
 **Arlinn, Embraced by the Moon**
 
-![Arlinn, Embraced by the Moon](https://media.wizards.com/2017/images/daily/c4rd4r7_YFXvCkFXam.jpg)
+![Arlinn, Embraced by the Moon](https://i.ormos.uk/e2/dd/e2ddd36c1699dc5e584b63c07b267e287f81901437907f3be6ffd232ff2bd241.jpg)
 
 [Arlinn, Embraced by the Moon](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn%2C+Embraced+by+the+Moon) | Art by [Winona Nelson](https://web.archive.org/web/20171018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 

@@ -59,9 +59,9 @@ So here’s where we landed:
 1.  The Holiday Cube should run more than once per year! Two or maybe three times per year is better, but there should definitely be a second Cube as well (and that second Cube can and should change more dramatically over time).
 2.  That second Cube should not include any of the Vintage restricted cards that define the Holiday Cube. In fact, as of this article, the *Magic Online* Cube has a new name: the Legacy Cube, and every card that appears in it will be legal in Legacy.
 
-![](http://media.wizards.com/2015/mtgo/image_legacy_cube_booster.png)
+![](https://i.ormos.uk/29/c5/29c507cf5352349c23633b39d751100846875f3f0498fd5282556cd564a05d31.png)
 
-![](http://media.wizards.com/2015/mtgo/image_legacy_cube_jace.png)
+![](https://i.ormos.uk/3e/eb/3eebb56b3fcda2fc383eb6ad83ca26e258488fb0176879c6b429a0f6c1fe4f14.png)
 
 Powerful cards, like Jace, were not
 
@@ -75,7 +75,7 @@ In order to decide what made the cut, we started completely from scratch. This w
 
 One of the biggest changes from the previous Cube is the size. My first draft had 660 cards (down from the 720 cards in the *Magic Online* Cube) because I wanted to cut some of the “chaff” and also make sure the themes I was trying out would show up often enough to matter. The next draft had 630 cards and by the time development was over we were down to 600 cards. This should still be plenty of cards to give the Cube replayability, but it means the average quality of the spells in the Cube is higher. The last cut was driven primarily by conversations about land: we wanted to make sure the density of multi-lands was in the right place, but we did not want to have to include some of the less exciting land cycles that (in my opinion) junk up the old *Magic Online* Cube.
 
-![](http://media.wizards.com/2015/mtgo/image_legacy_cube_strix.png)
+![](https://i.ormos.uk/03/3a/033aa1c15533d436c88d7157e3a8f3a9a770f6ebbcb0bca9879696434dc2778a.png)
 
 Look forward to a higher ratio of
 

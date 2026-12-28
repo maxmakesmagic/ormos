@@ -108,7 +108,7 @@ Then, with our 2021 revisit for *Dominaria United* we [picked up where we left o
 
 This is the *Weatherlight* now.
 
-![Weatherlight Compleat](https://media.wizards.com/2022/images/daily/fe9uc8rn5fs.jpg)
+![Weatherlight Compleat](https://i.ormos.uk/a1/e8/a1e88db52213dddcf4a079f0c64c1bcb2544ad7249f11de06825286dce239c22.jpg)
 
 Weatherlight Compleated | Art by [Adam Paquette](https://web.archive.org/web/20220822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 

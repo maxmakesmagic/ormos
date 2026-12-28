@@ -167,19 +167,19 @@ Teferi, Master of Time
 ![Teferi, Master of Time 2](https://media.wizards.com/2020/m21/en_mzFc50Sa0z.png)  
 Teferi, Master of Time
 
-![Teferi, Master of Time 3](https://media.wizards.com/2020/m21/en_4H5eT21zkv.png)  
+![Teferi, Master of Time 3](https://i.ormos.uk/f6/85/f685274743b6417b2cbb80a4e638967849928d6f8ad379a78c8a50846db6e5b0.png)\
 Teferi, Master of Time
 
 ![Teferi, Master of Time 4](https://media.wizards.com/2020/m21/en_UbjjRL5BYx.png)  
 Teferi, Master of Time
 
-![Teferi's Ageless Insight](https://media.wizards.com/2020/m21/en_Ne7KRQnkYU.png)  
+![Teferi's Ageless Insight](https://i.ormos.uk/25/03/250366e37cea43c3242cc0e1724c9f449caa7a192170e5840d2256296d63da05.png)\
 Teferi's Ageless Insight
 
-![Teferi's Protege](https://media.wizards.com/2020/m21/en_bclvm3VgI4.png)  
+![Teferi's Protege](https://i.ormos.uk/ca/d9/cad92cd5f2160d4e50127310818740335fe7c3cf2a0ebefdcbd22e7e5243afa2.png)\
 Teferi's Protege
 
-![Teferi's Tutelage](https://media.wizards.com/2020/m21/en_u4UBCw2tt3.png)  
+![Teferi's Tutelage](https://i.ormos.uk/7a/2b/7a2b8301ffaa4a7e1c42d7cf70c83c6e8edfdb8d0002bc97f8d3bf2f966ec66a.png)\
 Teferi's Tutelage
 
 ![Teferi, Timeless Voyager](https://media.wizards.com/2020/m21/en_xcRBQywPnP.png)  
@@ -238,7 +238,7 @@ Liliana's Standard Bearer
 ![Liliana's Steward](https://media.wizards.com/2020/m21/en_PZkaTw5BkD.png)  
 Liliana's Steward
 
-![Grim Tutor](https://media.wizards.com/2020/m21/en_54KptLxJ1h.png)  
+![Grim Tutor](https://i.ormos.uk/49/99/499961761bf40605290b8829e4d32c79f8b05977fe706a7f4cdaabd8d17e3375.png)\
 Grim Tutor
 
 ![Massacre Wurm](https://media.wizards.com/2020/m21/en_85JrBCi7Zl.png)  
@@ -400,7 +400,7 @@ Llanowar Visionary
 
 ## MULTICOLORED
 
-![Rin and Seri, Inseparable](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)  
+![Rin and Seri, Inseparable](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)\
 Rin and Seri, Inseparable
 
 ![Niambi, Esteemed Speaker](https://media.wizards.com/2020/m21/en_0tKt37YLul.png)  
@@ -439,7 +439,7 @@ Sparkhunter Masticore
 ![Plains](https://media.wizards.com/2020/m21/en_bnEqpnLoOc.png)  
 Plains
 
-![Island](https://media.wizards.com/2020/m21/en_ztfyCQysLg.png)  
+![Island](https://i.ormos.uk/8f/6b/8f6b52670dfb553c7cf5f3974641334784ce46427704a4220ad9c7f246acfc60.png)\
 Island
 
 ![Swamp](https://media.wizards.com/2020/m21/en_RedSMgFACU.png)  

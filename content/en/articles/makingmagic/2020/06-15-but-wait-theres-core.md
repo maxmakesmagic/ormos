@@ -132,7 +132,7 @@ As well as three other white dogs and three red dogs. Note that the Art team pla
 
 Also, the Buy-a-Box is both a Cat and a Dog and will allow you to make a three-color Cat and Dog deck. (There are four green Cats and one white Cat in *Core Set 2021*.)
 
-![Rin and Seri, Inseparable](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)
+![Rin and Seri, Inseparable](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
 I also want to point out that Pack Leader is part of a loose cycle of rare tribal cards. The cards don't work similarly mechanically, but each encourages a specific tribal deck. In the cycle, blue helps Spirits, black helps Rogues, red helps Goblins, and green helps Cats. Here are the cards in the cycle that are known at this point.
 

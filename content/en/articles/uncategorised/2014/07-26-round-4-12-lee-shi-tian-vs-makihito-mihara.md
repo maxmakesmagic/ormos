@@ -82,7 +82,7 @@ When Mihara declined to block, Lee revealed [Titanic Growth](https://web.archive
 
 **Lee Shi Tian 1 – Makihito Mihara 0** 
 
-![](http://media.wizards.com/2014/events/gptai14/01_R4_Lee.jpg)
+![](https://i.ormos.uk/c2/b4/c2b42437a593cc9eb260c80da2b0e47dbaecdb96ef2faeddcd177ba97a7dc617.jpg)
 
  *Lee quickly ends the game with a lethal [Titanic Growth](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth).* 
 

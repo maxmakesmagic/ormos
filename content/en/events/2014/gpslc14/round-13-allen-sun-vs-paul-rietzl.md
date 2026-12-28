@@ -97,7 +97,7 @@ The second game put Rietzl onto a speedier start with [Frenzied Goblin](https://
 
 "[Wall of Essence](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Essence) could be a problem," Rietzl said when Sun played it for his turn. Things seemed to turn worse when Rietzl cast [Satyr Wayfinder](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder), only to put [Ancient Silverback](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Silverback) into the graveyard. Sun's [Triplicate Spirits](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) forced Rietzl to use both [Inferno Fist](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Fist) and [Plummet](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet) to stem the bleeding, which gave him time to [Restock](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restock) both the Silverback and [Plummet](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet). 
 
-![](http://media.wizards.com/2014/events/gpslc14/rietzl_rd13.jpg)
+![](https://i.ormos.uk/8d/06/8d06835dedfd5b03b88b760cfd18d7dfedab9703bbcf223b6337d313f45e81db.jpg)
 
 *13th-ranked Paul Rietzl summoned a very angry Ape to help carry him to victory.* 
 

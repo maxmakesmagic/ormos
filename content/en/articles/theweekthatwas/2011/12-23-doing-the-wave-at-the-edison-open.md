@@ -271,7 +271,7 @@ I only had three copies of Jace and had to borrow the fourth. Ben Hayes procured
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match1Footer.jpg) 
+![](https://i.ormos.uk/9f/7a/9f7a748b81c3fd26b0957abdbb55690e09f625d01748fcbdd956e3610d8a6bfe.jpg)
 
   
 
@@ -284,7 +284,7 @@ In the second round I faced Matthew Bowes, who was playing a White Weenie deck w
 
 He took the next game on the back of multiple Knight Exemplars and what seemed like a full week's worth of Day of Judgment, but I took the third game with sideboarded Tumble Magnets, Frost Titan, and an eventual Genesis Wave for thirteen cards.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw133_match2Footer.jpg) 
+![](https://i.ormos.uk/73/49/73492f0846128c7f6fe29895e90bbaf139854789c36242dec1d5fbccd35e848e.jpg)
 
   
 

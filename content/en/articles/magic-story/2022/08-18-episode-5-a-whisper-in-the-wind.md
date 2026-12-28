@@ -139,7 +139,7 @@ A shadow passed along the Mana Rig's decks. The *Weatherlight* soared above, and
 
 "Oh no," he muttered. Now, looking closer, he could see that the coils and tendrils that had previously served as camouflage were no longer dead and inert. Even its cockpit was crusted over, blood and gore dried into a leathery coating over what had once been shining glass. The Phyrexians had compleated the *Weatherlight*.
 
-![](https://media.wizards.com/2022/images/daily/fe9uc8rn5fs.jpg)
+![](https://i.ormos.uk/a1/e8/a1e88db52213dddcf4a079f0c64c1bcb2544ad7249f11de06825286dce239c22.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 

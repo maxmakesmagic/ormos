@@ -68,7 +68,7 @@ I made my way beyond the feature match area.
 
 "Surely these crowds won't persist." I thought to myself as I walked toward the back of the room.
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0329.JPG)
+![](https://i.ormos.uk/cd/93/cd93fea9a3ff3e3ab4dbf0e49fdd1fdfa42d843652e7a74300fcc0bc5240603a.jpg)
 
   
 

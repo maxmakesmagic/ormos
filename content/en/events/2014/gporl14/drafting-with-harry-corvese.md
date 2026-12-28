@@ -61,7 +61,7 @@ render_recovery:
 ---
 Harry Corvese is well-known on the Pro circuit. A familiar resident of the top tables late on day two, he has three Grand Prix Top 8s to his name, and a reputation as a very tough opponent to out-think. He came into draft 2 today well in contention to add to his Top 8 collection. Here's how the draft panned out:
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_corvese.jpg)
+![](https://i.ormos.uk/cb/c7/cbc721c39bcbafdbc2832ef8dc95a84dbe21d46c9a40dd060f3831a7e0b01a22.jpg)
 
   
 

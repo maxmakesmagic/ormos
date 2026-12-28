@@ -798,7 +798,7 @@ Tap two untapped creatures you control: Until end of turn, Dermotaxi becomes a c
 
 * * *
 
-![Diamond Lion](https://media.wizards.com/2021/mh2/en_xAmu3tsHJN.png)
+![Diamond Lion](https://i.ormos.uk/ab/a1/aba17f3f9b3b02fcd960988f24dba49f84d0ecc1c75b8919eaae4adc6439e544.png)
 
 Diamond Lion  
 {2}  

@@ -72,7 +72,7 @@ Dickmann bought some time with [Deceiver Exarch](https://web.archive.org/web/201
 
 The second game was even more miserable for Dickmann, with another mulligan and a missed land drop on turn three. Dickmann was able to delay it for a turn via [Remand](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), but the first nonland permanent to enter the battlefield was Dagen's [Choke](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choke).
 
-![](http://media.wizards.com/2014/events/gpmad14/fm13_dagen.jpg)
+![](https://i.ormos.uk/e7/14/e714dd9c37610dbd23a5a8b235c2499ae4af91dd6580f0cda7229fc5bc331108.jpg)
 
 *Pierre Dagen*
 

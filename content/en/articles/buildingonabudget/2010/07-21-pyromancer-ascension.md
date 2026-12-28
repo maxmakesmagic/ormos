@@ -226,7 +226,7 @@ I draw another Mana Leak, cast Time Warp, use the Pyromancer Ascension to copy i
 
 Jund used to be a very difficult match-up. The match still isn't easy, especially if they're on the play, but things have certainly gotten a lot better. Spreading Seas helps us buy enough time to combo off without getting our Ascension hit by a Maelstrom Pulse. Mana Leak also helps protect our combo. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -241,7 +241,7 @@ I draw a Foresee, cast Ponder, copy it, find a Mana Leak and a second Call to Mi
 
 Red is surprisingly good for this deck. The first game can get very scary, but after sideboarding we have access to Rest for the Weary. Game 1 may be slightly in their favor, but games two and three are very easy for the Pyromancer Ascension deck. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 
@@ -256,7 +256,7 @@ I draw an Evolving Wilds of my own, cast another Pyromancer Ascension, cast a Ti
 
 This match seems pretty easy, a one-of Qasali Pridemage and Oblivion Ring are their only ways to interact with our combo. Their deck isn't aggressive enough to put us on a reasonable clock.
 
-![](http://media.wizards.com/images/magic/daily/boab/3_0.jpg) 
+![](https://i.ormos.uk/c5/ff/c5ff2ac7f2072cec91b5522179c992294f965bb7fddd89dfc977e095292d8d46.jpg)
 
   
 

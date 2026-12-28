@@ -98,7 +98,7 @@ Cox had the mighty [Boros Reckoner](https://web.archive.org/web/20140803000000/h
 
 "It was all pretty good until that [Blood Baron of Vizkopa](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa). All gas even though he's killing these guys..." Cox said. Jensen just nodded as Cox trailed off in thought. 
 
-![](http://media.wizards.com/2014/events/ptm15/r14_jensen.jpg)
+![](https://i.ormos.uk/82/f1/82f10996d2f43b050fe8b1ab5240dd517520a1d4d427031788bf01d64c2a3be5.jpg)
 
  *Jensen's Blood Barons are an aggressive white deck's worst nightmare.* 
 

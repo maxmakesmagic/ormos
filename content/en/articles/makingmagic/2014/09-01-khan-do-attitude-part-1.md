@@ -290,7 +290,7 @@ But before I leave you for the day, I owe you a preview card. I have quite a sau
 
 Click here to meet a very ruthless khan.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)
+![](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
 
 That's all I have for today. As always, I would love any feedback through my email or any of my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249/posts), and [Instagram](http://instagram.com/mtgmaro#)).
 

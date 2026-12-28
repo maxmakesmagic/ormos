@@ -105,7 +105,7 @@ Ochoa tried again, tapping out for a second consecutive [Supreme Verdict](https:
 
 Ochoa seemed dazed by how ineffective his trump card was, rarely speaking during the match. It looked from the outside like there was very little he could do. He had somehow managed to cast [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) four times, only once clearing the board. Much of the credit for that goes to Wescoe, who had filled his deck with cards that were exceptional against [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), a phenomenal decision given the prevalence of the card in the field this weekend.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/wescoe_winner.jpg)  
+![](https://i.ormos.uk/02/fb/02fb13290200198a934f68dfe14eced55c1eb9d8f667be223fda0a2d2bdf8ea1.jpg)\
 ***Congratulations to Craig Wescoe, Pro Tour *Dragon's Maze* champion!*** 
 
 <section class="archive-deck" data-deck id="dustin_ochoa">

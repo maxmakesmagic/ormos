@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/articles/event-coverage/undated/grand-prix-indianapolis-2015) by taking a look through their profiles!  
   
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_mackl.jpg)Name:** Valentin Mackl  
+**![](https://i.ormos.uk/d3/b2/d3b2e4b0d8c94a0630262863e2332c364e69675bb2932cfcad43794a161a765c.jpg)Name:** Valentin Mackl
   
 **Age:** 23  
   
@@ -80,7 +80,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_phelps.jpg)Name:** David Phelps
+**![](https://i.ormos.uk/67/24/6724a63bc9d1672224254bb3c1e2d1dd0b3fa1dc1e251c350b2d5a36882550c1.jpg)Name:** David Phelps
 
 **Age:** 17
 
@@ -105,7 +105,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_chan.jpg)Name:** Daniel Chan
+**![](https://i.ormos.uk/a4/d8/a4d80bd9f88c9ff6d207887cb85e08cc73467bb156f7346aa2c746e44528f5a9.jpg)Name:** Daniel Chan
 
 **Age:** 31
 
@@ -130,7 +130,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_clawson.jpg)Name:** Brent Clawson
+**![](https://i.ormos.uk/a4/d7/a4d739e78ed8aea0298b4525c5316f2d00fd36ed66214859b8b7e544fc39a1d3.jpg)Name:** Brent Clawson
 
 **Age:** 27
 
@@ -150,7 +150,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_perez.jpg)Name:** Ray “FuturePro” Perez, Jr.
+**![](https://i.ormos.uk/73/b5/73b5a996fa49ddba6c3ac2c7fb0a4c91314550598b2f0fd53a9ce6850423147a.jpg)Name:** Ray “FuturePro” Perez, Jr.
 
 **Age:** 25
 
@@ -175,7 +175,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_kirkwood.jpg)Name:** Scott Kirkwood
+**![](https://i.ormos.uk/f8/e0/f8e09e67b196d2d9237459e22f6a940861b1768580d2389596455adfa9744062.jpg)Name:** Scott Kirkwood
 
 **Age:** 21
 
@@ -196,7 +196,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_chapin.jpg)Name:** Patrick Chapin
+**![](https://i.ormos.uk/d2/a7/d2a70bd167c0e79c5b30b42e008865af2b5d08422f78b4ac314956982e07a6ff.jpg)Name:** Patrick Chapin
 
 **Age:** 34
 
@@ -222,7 +222,7 @@ Learn more about the Top 8 competitors at [Grand Prix Indianapolis](/en/article
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpind15/t8_duan.jpg)Name:** Daniel Duan
+**![](https://i.ormos.uk/b1/f4/b1f4ce31529af3dc8d6f12c5d0a4b39584fca201835a613e103e4e8481974399.jpg)Name:** Daniel Duan
 
 **Age:** 24
 

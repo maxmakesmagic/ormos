@@ -429,11 +429,11 @@ My opponent cast a Primeval Titan and I countered it with a Flashfreeze, bringin
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_match1Footer.jpg) 
+![](https://i.ormos.uk/7a/fe/7afed995567d01de61e31949201e61781a0e342fdbb7e7f1650e1a6035aae7c2.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_match2Header.jpg) 
+![](https://i.ormos.uk/d0/76/d076712e026f15fc433259259c9f2842bc3d2ebd9021eed26a555561eb2f0fc2.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab133_lynx.jpg)
@@ -463,7 +463,7 @@ I drew a Necropede, cast it, played my land, and passed the turn. My opponent sh
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab133_match2Footer.jpg) 
+![](https://i.ormos.uk/0b/a2/0ba2963237228d0715ffbe6f96444a24d389b83997c1e350f546f1b1c38ca2d8.jpg)
 
   
 

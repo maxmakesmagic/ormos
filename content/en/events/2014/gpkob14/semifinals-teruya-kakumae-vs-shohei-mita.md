@@ -80,7 +80,7 @@ Kakumae drew and passed, still on just two land. Mita hit again, but [Skullcrack
 
 Mita had to send back his opening hand for the deciding game, but was greeted by an acceptable six. Kakumae's draw was a little sluggish, with only [Grim Lavamancer](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) on the first turn, followed by a suspended [Rift Bolt](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt). Still, Mita was fighting uphill, having to be careful with his lands to avoid piling up damage. He played a [Mutavault](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) on his second turn and [Negate](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)d the [Rift Bolt](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt).
 
-![](http://media.wizards.com/2014/events/gpkob14/SF_kakumae.jpg)
+![](https://i.ormos.uk/ac/6f/ac6f6727353d1c7a4539efb4849791b84e524730cbc8cb903b953afcd0554b45.jpg)
 
 *Teruya Kakumae*
 

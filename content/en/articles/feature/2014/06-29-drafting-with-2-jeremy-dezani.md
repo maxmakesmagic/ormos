@@ -65,7 +65,7 @@ The No. 2-ranked player in the world Jérémy Dezani certainly didn't need to pr
 
 Nothing less than winning this Grand Prix would allow him to dethrone current leader Reid Duke, but that was beginning to look like a real possibility. All Dezani needed to do to enter the Top 8 was to win two more matches. And the first step on that way was, of course, to construct a strong deck now, in the second draft of the weekend.
 
-![](http://media.wizards.com/2014/events/gpmil14/draftdezani1.jpg)
+![](https://i.ormos.uk/ea/32/ea32b7aceaa00308589e81b7f4273b7dc2a0cb8fdcf18546589b91fa7a39c586.jpg)
 
  
 

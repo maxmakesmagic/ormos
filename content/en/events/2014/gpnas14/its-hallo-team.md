@@ -74,7 +74,7 @@ These friends have known each other for a long while. Bishop and Honeycutt met i
 
 They met Honeycutt in a fifth state at Northside Nerd Night, a charity board- and card-game tournament that Honeycutt used to organize in Chicago, and now organizes in Dallas/Fort Worth (see, I split the difference). "We've raised over $50,000 for charities over the years," Honeycutt said. They've been close ever since then.
 
-![](http://media.wizards.com/2014/events/gpnas14/Bishop%20and%20Stark%20discuss%20how%20to%20best%20to%20keep%20Honeycutt%27s%20cellophane%20on.jpg)
+![](https://i.ormos.uk/29/db/29db86aea2ab6553332a4eff3fe3f186b8366fbdb9ea280bc8c4524458130b5f.jpg)
 
 *Bishop and Stark discuss how to best to keep Honeycutt's cellophane on*
 

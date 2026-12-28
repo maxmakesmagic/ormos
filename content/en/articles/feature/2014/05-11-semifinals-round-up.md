@@ -65,7 +65,7 @@ render_recovery: []
 
 Bernhard Lehner's turn three [Siren of the Silent Song](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+of+the+Silent+Song) met a little sigh and a Voyage's End from Javier Dominguez. He used the time to cast Caller of the Tides, which traded with it only to see a [Sealock Monster](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) come along next. Against a board with plenty of Islands, the monster represented quite the clock, and a follow up [Sigiled Starfish](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) was a neat bit of filtering action.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/sf_lehner.jpg)  
+![](https://i.ormos.uk/53/e2/53e20585e927b3a67afcfcf18f301f349a0dd079327a7e0c10bdd440851f9745.jpg)\
 *Bernhard Lehner*
 
  
@@ -82,7 +82,7 @@ Game two saw a lack of early lands for Dominguez, who cast a desperation [Crysta
 
 Dominguez got up to four lands, and plopped a [Chorus of the Tides](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides) into play. By this point Lehner's only real threat was [Forlorn Pseudamma](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma). The life totals were actually marginally in Dominguez' favour, though his board was not likely to fill as quickly as his opponent's.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/sf_dominguez.jpg)  
+![](https://i.ormos.uk/7c/aa/7caa5112e71c866293e3ec1696bba95127b3740e6f1f56678f82ae5709f8da67.jpg)\
 *Javier Dominguez*
 
  
@@ -107,7 +107,7 @@ Ben Yu's black white deck had nickel and dimed its way through the quarterfinals
 
 Yu had to lean on something a little bigger, and found it in [Doomwake Giant](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), who soon got enchanted with [Cavern Lampad](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Lampad)s.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/sf_yu.jpg)  
+![](https://i.ormos.uk/82/67/8267bf6d541ee907752556e087fb659f3ba259c2a25a48e58c59439f7b2dbb50.jpg)\
 *Ben Yu*
 
  
@@ -132,7 +132,7 @@ The third game saw an early [Swordwise Centaur](https://web.archive.org/web/2014
 
 The Lampad got one hit in before being dealt with by [Unravel the Æther](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unravel+the+%C3%86ther). This left Yu with a lackluster board of just lands and a scholar, while Anteri was gradually gaining traction casting ever more threats, including the flyer [Chorus of the Tides](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides), who would be unperturbed by scholarly blockers.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/sf_anteri.jpg)  
+![](https://i.ormos.uk/dc/67/dc6783cd4819218b21eee48ac16c5092fdd53bcabe17df23288eecce70edd6e8.jpg)\
 *Fabrizio Anteri*
 
  

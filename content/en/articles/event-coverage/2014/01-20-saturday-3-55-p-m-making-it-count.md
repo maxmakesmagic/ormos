@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The 2013–2014 Pro Points season is nearing its halfway point. For most of the European players, this Grand Prix and the one in Barcelona next month are the last remaining events before Pro Tour Born of the Gods which concludes the first half of the season. I talked to two players who have already made some news on the Grand Prix scene and are now on the hunt for additional pro points to reach the Gold and possibly even the Platinum level.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/blog_count_mackl.jpg)
+![](https://i.ormos.uk/61/dd/61dd24d7c7d9732a2c4b07a49462b9bff56ae2c09b133f47a6eeb9d12018387a.jpg)
 
   
 *Valentin Mackl* 

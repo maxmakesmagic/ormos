@@ -44,7 +44,7 @@ archive_source:
   sha256: 2f345cc30adf501a3f143c86d3e41ea9efbf7f9b02e89a18393c37db470e67ed
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_bernat.jpg)
+![](https://i.ormos.uk/87/6c/876ce68c377cf7cfd2bc9cd2892ee519de49adc76f6e5e561e8a30fc0735f9a5.jpg)
 
 **Name:** Michael Bernat
 
@@ -71,7 +71,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_jacobson.jpg)
+![](https://i.ormos.uk/ea/3f/ea3fd7f25a5242c0e1bd57e86724e03451029a857a514076c7d24f9218d6d29c.jpg)
 
 **Name:** Mark Jacobson
 
@@ -98,7 +98,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_fox.jpg)
+![](https://i.ormos.uk/c2/fb/c2fbcb8bdcedfa254e96e78ab64927899909c38657c35371f3aefc02f4a3a648.jpg)
 
 **Name:** Adam Fox
 
@@ -134,7 +134,7 @@ I'm legitimately happy to be here, despite mediocre play Day 2.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_mowrey.jpg)
+![](https://i.ormos.uk/f6/cd/f6cd0c62403b4d0a15b5b5ce134693de4e97557541a9608de951cd80bb1c7fb8.jpg)
 
 **Name:** Austin Mowrey
 
@@ -170,7 +170,7 @@ Worth missing my flight tonight and work tomorrow
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_rosas.jpg)
+![](https://i.ormos.uk/07/2e/072ea49bd66bbf0b1c3b15708296cdc1c6eb3fe1e7b6baa229ea16ed845adca6.jpg)
 
 **Name:** Daniel Garcia
 
@@ -206,7 +206,7 @@ Silver, and qualifying for the Pro Tour
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_rubin.jpg)
+![](https://i.ormos.uk/94/b8/94b8b67b5c73a0449b2ac4a0b99e2bf6e90cb77555a147e965fd85cfd72c1d21.jpg)
 
 **Name:** Steve Rubin
 
@@ -242,7 +242,7 @@ GP Winner!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_cuneo.jpg)
+![](https://i.ormos.uk/1c/c6/1cc61c069d8696c6b6f4501698fa3d09e0ed33888911506f9b883b0275bb39f5.jpg)
 
 **Name:** Andrew Cuneo
 
@@ -274,7 +274,7 @@ Getting to see lots of people who don't go to many events.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-limited/t8_gower.jpg)
+![](https://i.ormos.uk/4e/87/4e8763930579d453ed949f96e2b4dbe1c05ebb19e45638aef3ac821b656f3930.jpg)
 
 **Name:** Trevor Gower
 

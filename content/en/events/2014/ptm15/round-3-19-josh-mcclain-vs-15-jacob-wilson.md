@@ -72,7 +72,7 @@ Game one started slowly with a [Satyr Wayfinder](https://web.archive.org/web/201
 
 Wilson had no option but to replay his Primadox. McClain sailed over for two and passed on five lands. Wilson hit his sixth land drop to get out [Ancient Silverback](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Silverback). This was all according to play for McClain, however, who had [Frost Lynx](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Lynx) at the ready, getting in for 3 and building his board. Wilson played out Primadox and [Necrogen Scudder](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Scudder) falling to 1. [Peel from Reality](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) sent the Scudder home and let the Lynx come back for an encore. He also had [Amphin Pathmage](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage) and for a moment it looked like it would all be over, but Wilson had [Covenant of Blood](https://web.archive.org/web/20140801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covenant+of+Blood) to steady his defenses. 
 
-![](http://media.wizards.com/2014/events/ptm15/r3_mcclain.jpg)
+![](https://i.ormos.uk/63/0c/630c0378846f40faaa8f4d5451fe99248ce4d84bb8ecf5209d793ca0aac23abf.jpg)
 
 *McClain's creatures threatened to put the first game away, but Wilson's removal kept the game even.* 
 

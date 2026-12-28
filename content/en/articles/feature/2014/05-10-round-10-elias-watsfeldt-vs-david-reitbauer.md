@@ -69,7 +69,7 @@ Would it be Reitbauer who had drafted red and blue cards? Or Watsfeldt piloting 
 
 It began with both players lining up some creatures: [Sigiled Skink](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Skink), [Vaporkin](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), [Flurry of Horns](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flurry+of+Horns) for Reitbauer, [Oreskos Sun Guide](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide), [Daring Thief](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Thief), and [Elite Skirmisher](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Skirmisher) for Watsfeldt. At one point, Watsfeldt managed to trade away his [Oreskos Sun Guide](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) for Reitbauer's [Stormchaser Chimera](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Chimera) via [Daring Thief](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Thief), and together with [Skyspear Cavalry](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyspear+Cavalry) he achieved complete dominion over the skies. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm10_reitbauer.jpg)
+![](https://i.ormos.uk/99/65/99653f079d6297d8ef9275f9363eead6e0dffdca8587d4f07a16656b2ecc4a03.jpg)
 
 *David Reitbauer* 
 
@@ -97,7 +97,7 @@ Next, Reitbauer's [Shipbreaker Kraken](https://web.archive.org/web/2014051000000
 
 The all-deciding final of the match began somewhat anticlimactic. Reitbauer had kept two lands and only drew his third after discarding twice. By then, Watsfeldt was already attacking with an [Akroan Skyguard](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) that was [Chosen by Heliod](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod) and [Nyxborn Triton](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Triton). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/fm10_watsfeldt.jpg)
+![](https://i.ormos.uk/64/46/6446e047ab299e9884a90f7c8abcec567d82ba3da885349500361b4208136cd0.jpg)
 
 *Elias Watsfeldt* 
 

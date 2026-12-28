@@ -64,7 +64,7 @@ Felipe Tapia Becerra's incredible performance in 2013 earned him the [Rookie of 
 
 Where Becerra represents the new generation of Chilean players, Jose Luis Echeverria Paredes is the voice of experience. His professional career spans over a decade, bookended by a Top 4 at the first Grand Prix Santiago in 2001, and another at Grand Prix Buenos Aires earlier this year. At the dead center of that span, Echeverria Paredes came within a hair's breadth of the spotlight at Pro Tour Yokohama. Going into the final round he needed one more win to make the Top 8. All he needed to do was defeat future Hall of Famer Frank Karsten. The match was a grind. They split the first two games, and as time wore down neither player could secure victory. The unintentional draw left Ecceverria Paredes in a heartbreaking ninth place.
 
-![](http://media.wizards.com/2014/events/gpsan14/Jose-Luis-Echeverria-Parredes.jpg)
+![](https://i.ormos.uk/0a/2b/0a2bb4c31220354ef8c433721cbb99e115dde61c2b7b92282c2f880105bced0e.jpg)
 
 *Jose Luis Echeverria Parredes*
 

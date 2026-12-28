@@ -48,7 +48,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_jasper.jpg)**  
+### **![](https://i.ormos.uk/1c/2a/1c2a0f27ae0704995ba6827026dbdb12dd586fb629b4d7232ec43f22fd8f174b.jpg)**
  Jasper Johnson-Epstein
 
 **Age:** 25
@@ -69,7 +69,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_reiter.jpg)**  
+### **![](https://i.ormos.uk/7c/34/7c34ee1aa5d0f8e7877f2b182e9765adc4df3f1a2850136d705761927b1f8d28.jpg)**
  Joseph Reiter
 
 **Age:** 23
@@ -90,7 +90,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_duin.jpg)**  
+### **![](https://i.ormos.uk/31/6f/316fbf90f476907dcf1b5a1d1aca7999259c14c8203a6710af0e15e92194087a.jpg)**
  Brian Braun-Duin
 
 **Age:** 29
@@ -111,7 +111,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_rietzl.jpg)**  
+### **![](https://i.ormos.uk/28/39/28390296699f15f00d47276c62763bdfde96a9fd06926b00abc4110311c1d3bb.jpg)**
  Paul Rietzl
 
 **Age:** 30
@@ -132,7 +132,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_sullano.jpg)**  
+### **![](https://i.ormos.uk/9b/c5/9bc5875b6b2479fa81796dcc8af55629b46bef3d40db3006ec5c08c2c8025a5b.jpg)**
  Andrew Sullano
 
 **Age:** 23
@@ -153,7 +153,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_elsik.jpg)**  
+### **![](https://i.ormos.uk/d5/5c/d55c16ee52ada9d9becf83970df5bbf803d9c0c3e1cdda33cb8986199bb5a244.jpg)**
  Zac Elsik
 
 **Age:** 28
@@ -174,7 +174,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_duggan.jpg)**  
+### **![](https://i.ormos.uk/51/88/51883c813135d0e1bf86377082a025126998001497a0ee47784c6d1102ee55b8.jpg)**
  Matthew Duggan
 
 **Age:** 28
@@ -195,7 +195,7 @@ Learn more about Grand Prix Oklahoma City's Top 8 competitors by taking a look t
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gpokc15/t8_miller.jpg)**  
+### **![](https://i.ormos.uk/74/ad/74adf57d03c31aec3edf71c5345cbbf2c8634b6bbe49a29a0820ec44b54c79d3.jpg)**
  Benjamin Thomas Miller
 
 **Age:** 18

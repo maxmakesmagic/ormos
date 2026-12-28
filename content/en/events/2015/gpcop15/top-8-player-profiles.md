@@ -56,7 +56,7 @@ After fifteen rounds of Modern, with 1,337 others eliminated, just eight players
 
 ### Hans Christian Ljungquist
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_ljungquist.jpg)
+![](https://i.ormos.uk/77/8f/778fa6eb75fd3557cc46bd9b094858dba33befee069636018a0954fa02dad156.jpg)
 
 **Age:** 32
 
@@ -90,7 +90,7 @@ Baiting a [Griselbrand](https://web.archive.org/web/20150621000000/https://gathe
 
 ### Marcio Carvalho
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_carvalho.jpg)
+![](https://i.ormos.uk/55/5f/555fe6a1eeeb064ff662ba025716f7ad37536068f156f00cae4d85cc221794a3.jpg)
 
 **Age:** 29
 
@@ -124,7 +124,7 @@ Nothing, to be honest.
 
 ### Branco Neirynck
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_neirynck.jpg)
+![](https://i.ormos.uk/dc/30/dc308efaacbf68c1b44d0a449bce288574af093619704ece3be081263feb2206.jpg)
 
 **Age:** 25 since yesterday
 
@@ -158,7 +158,7 @@ Casting [Thought Scour](https://web.archive.org/web/20150621000000/https://gathe
 
 ### Christoffer Larsen
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_larsen.jpg)
+![](https://i.ormos.uk/51/cc/51cc9b9b0247836be07a08a7a54e4e6fd2157dd2915e2c49956961ff4d47df08.jpg)
 
 **Age:** 26
 
@@ -192,7 +192,7 @@ Activated [Mutavault](https://web.archive.org/web/20150621000000/https://gathere
 
 ### Przemek Knocinski
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_knocinski2.jpg)
+![](https://i.ormos.uk/ff/c4/ffc48526793b7218fe9dbd8ac6d605743fdeb4fbeb886c02330510e3e182f902.jpg)
 
 **Age:** 30
 
@@ -226,7 +226,7 @@ Playing [Hibernation](https://web.archive.org/web/20150621000000/https://gathere
 
 ### Thiago Rodrigues
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_rodrigues.jpg)
+![](https://i.ormos.uk/e5/44/e5446ac0424657a60a7e93dc6b8005e2b7500d047572d22f0f13bfe57df0efd8.jpg)
 
 **Age:** 30
 
@@ -260,7 +260,7 @@ At the end of my opponent's turn, who was playing Amulet/Bloom, I flashed in thr
 
 ### Arnaud Hocquemiller
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_hocquemiller2.jpg)
+![](https://i.ormos.uk/a9/9d/a99d84bd712b81f749d7b8f11e8ff24602bfe7058d98f6d09881ee07c5c0f63e.jpg)
 
 **Age:** 24
 
@@ -294,7 +294,7 @@ Played [Magus of the Moon](https://web.archive.org/web/20150621000000/https://ga
 
 ### Steve Hatto
 
-![](http://media.wizards.com/2015/events/gpcop15/t8_hatto.jpg)
+![](https://i.ormos.uk/8d/95/8d95ec0117e9e1eb1e763840023af3740be422449639d7a69891ac04c0b598b6.jpg)
 
 **Age:** 31
 

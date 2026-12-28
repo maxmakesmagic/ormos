@@ -83,7 +83,7 @@ Thus the hashtag was born. Since then, it's been a back-and-forth race between t
 
 Hayne took the lead after Atlantic City, and it was Maynard's turn to worry. That is, until a memorable Top 8 finish at Grand Prix Las Vegas brought him a little closer. Still in search of points to reach Platinum (he's six short entering this weekend), Maynard decided last month to take more risks with his travel. That meant a trip to Buenos Aires and a brilliant run to the title that tied the race with two events to go. Not to be outdone, Hayne then picked up three points in Montreal to take a narrow lead into the final Grand Prix of the season this weekend.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-maynard.jpg)
+![](https://i.ormos.uk/6b/ca/6bca25d9207615f56e1ce8f04548962216d8a3f6ebe307a35cfd77c9eb1343ce.jpg)
 
 "Three or four months ago I would never have said this would happen," Maynard admitted. "After a few GPs I was giving up; I thought they were too far ahead. I was going to keep going to GPs because I'm chasing Platinum, but then I won GP Buenos Aires to tie, so it was like 'I guess I'm back in it.'"
 

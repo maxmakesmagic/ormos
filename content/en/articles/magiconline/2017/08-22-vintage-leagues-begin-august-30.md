@@ -71,7 +71,7 @@ render_recovery:
 It’s time! With evening Vintage Daily Swiss events firing regularly and the growth with the Vintage Challenge, we wanted to help grow Vintage and open it up to players who may need to spread out their play over time. Say, in a league!
 
   
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
  
 

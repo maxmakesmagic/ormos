@@ -79,13 +79,13 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ## Click to reveal
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, *Eldritch Moon* lead designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, *Eldritch Moon* lead designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 
 **SPS**—Sam Stoddard, that's-a me!
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL**—Erik Lauer, head developer
+![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL**—Erik Lauer, head developer
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
@@ -95,13 +95,13 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK**—Matt Tabak, rules manager
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, rules manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV**—Gavin Verhey, Beyond the Basics columnist and designer
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, Beyond the Basics columnist and designer
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, design intern
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA**—Tim Aten, *Shadows* lead editor
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, *Shadows* lead editor
 
 The original idea behind the *Shadows over Innistrad* block came from an off-site where different people within *Magic* R&D pitched ideas for formats, products, design principles, and worlds. Adam Lee pitched the idea of an Innistrad where Emrakul had corrupted things. A sort of cosmic-horror version of the world. It was a huge hit, and one that quickly made its way into our lineup of future world plans.
 

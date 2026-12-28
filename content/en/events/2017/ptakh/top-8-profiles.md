@@ -57,7 +57,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-fennell.jpg)Name** : Chris Fennell
+**![](https://i.ormos.uk/07/2d/072d7d97a4f035ed805ab6e7a6a4202b045995dd8566034bb14989c32875d8a7.jpg)Name** : Chris Fennell
 
 **Age**: 31
 
@@ -84,7 +84,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-yukuhiro.jpg)Name** : Ken Yukuhiro
+**![](https://i.ormos.uk/5e/37/5e37e959efd034deb40359a85308d80b05c78b3eeadacc2bdad9cc1f41b45e70.jpg)Name** : Ken Yukuhiro
 
 **Age**: 28
 
@@ -111,7 +111,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-tobiasch.jpg)Name** : Marc Tobiasch
+**![](https://i.ormos.uk/d7/68/d768d0220270b59056a4e70540405805468ec25f6a6284143b58b1f4009f6ed8.jpg)Name** : Marc Tobiasch
 
 **Age**: 29
 
@@ -138,7 +138,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-calcano.jpg)Name** : Christian Calcano
+**![](https://i.ormos.uk/4c/d2/4cd25aa7868d70392d479a838e0aa89cde503c652001ed37d3774b380f188680.jpg)Name** : Christian Calcano
 
 **Age**: 28
 
@@ -165,7 +165,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-muller.jpg)Name** : Martin Müller
+**![](https://i.ormos.uk/ac/94/ac940e7ad96cb88753856919f3f1cc8a7f0c1b6b512d6a74a742bc827bb0114d.jpg)Name** : Martin Müller
 
 **Age**: 19
 
@@ -190,7 +190,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-thompson.jpg)Name** : Gerry Thompson
+**![](https://i.ormos.uk/c3/6d/c36dde2ebc1b83422d97dd43176a9349b3f8a09f6abb0f45f62f99d977882ff7.jpg)Name** : Gerry Thompson
 
 **Age**: 32
 
@@ -217,7 +217,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-froehlich.jpg)Name** : Eric Froehlich
+**![](https://i.ormos.uk/66/c9/66c98ef2afb1d5b702d15e06eef8d55b96aeb3ea13a72bdc4f2d3884a8854c2a.jpg)Name** : Eric Froehlich
 
 **Age**: 33
 
@@ -244,7 +244,7 @@ Learn more about Pro Tour *Amonkhet*'s Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptakh/t8-watanabe.jpg)Name** : Yuuya Watanabe
+**![](https://i.ormos.uk/5e/c1/5ec167484bf666c11885c1df591ba0e03149a626e77e80a584923a218a4b62bc.jpg)Name** : Yuuya Watanabe
 
 **Age**: 28
 

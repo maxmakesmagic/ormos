@@ -211,7 +211,7 @@ Last weekend showcased three events across three continents that were not direct
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MTGO_Championship_logo.png)
+![](https://i.ormos.uk/88/eb/88ebc40d6d8a58169150dced3cc842627acd3c5a541412437fb639c498c81935.png)
 
 Last weekend was the 2014 *Magic Online* Championship, a flagship invitation-only event from *Magic Online* where the sixteen winners from last year's *Magic Online* Championship Series events flew to Seattle, Washing, to compete for a $25,000 first prize, Gold status in the Pro Tour Players Club, and a spot in this year's World Championship.
 

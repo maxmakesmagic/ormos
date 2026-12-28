@@ -392,7 +392,7 @@ I drew another Firebolt on my turn and decided it was time to go on the offensiv
  +3 Shutter  
  +4 Hydroblast
 
-![](http://media.wizards.com/images/magic/daily/boab/game2.jpg) 
+![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab127_sledder.jpg)
@@ -401,7 +401,7 @@ I kept Mountain, Forest, Gruul Turf, Wild Mongrel, Firebolt, Basking Rootwalla, 
 
 My opponent led with a Goblin Sledder and passed the turn. I played a Mountain, cast my Firebolt targeting the Sledder, and passed the turn back. My opponent cast a Dragon Fodder and passed the turn back. I drew another Gruul Turf, cast Wild Mongrel, and passed the turn. My opponent cast a Flame Slash on the Wild Mongrel and made me ask myself how much I needed it on the 'field. I thought for a bit and decided to let it go. My opponent cast a Mogg War Marshal and passed the turn back to me. I drew a Looter *il*-Kor, played my land, and passed the turn. My opponent bashed me again and tried to cast a Goblin Sledder. I responded with Hydroblast—but it wasn't good enough as my opponent had a Goblin Cohort to follow it up, then passed the turn back. I drew a land and things looked pretty bad. I passed the turn after casting the Basking Rootwalla. My opponent played a pair of kicked Goblin Bushwhackers and I scooped immediately. 
 
-![](http://media.wizards.com/images/magic/daily/boab/game3.jpg) 
+![](https://i.ormos.uk/f7/57/f757a6f8c45d14275f33ea9884f94e8a6389b88f07f935193cec9c81f6e037cc.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab127_bushwhacker.jpg)
@@ -410,7 +410,7 @@ I kept Mountain, Gruul Turf, Lightning Bolt, Burst Lightning, Wild Mongrel, Bask
 
 I discarded a pair of Basking Rootwallas and the Mongrel scurries off to safety as a 4/4. My opponent cast Goblin Sledder and Jackal Familiar before passing the turn back. I drew a Simic Growth Chamber. I cast Lightning Bolt targeting the Mogg Flunkies, played my Simic Growth Chamber, returning the tapped Mountain back to my hand. I attacked with a Rootwalla and my opponent took the 1 damage. I passed the turn back. My opponent cast another Goblin Cohort and passed the turn. I drew a Negate, then attacked with my Wild Mongrel and both Rootwallas—getting in for 4. I played my Mountain, payed the full amount for a Mulldrifter, and passed the turn. My opponent played a Goblin Bushwhacker and attacked with the whole team. I blocked one of the Cohorts with my Mulldrifter. On my turn, I drew a Hydroblast, then attacked with the Mongrel and one Rootwalla. The damage got through again, so I pumped the Rootwalla. My opponent attempted to cast another Bushwhacker, but I had the Hydroblast and a pump on my untapped Rootwalla. My opponent passed the turn. I drew Mulldrifter, cast it, and then played my last *Ravnica* bounce land. I attacked with Wild Mongrel, which got chumped. My opponent played a land and passed the turn. I attacked with my team and my opponent conceded when I show intent to pump the Mongrel up to lethal range. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab127_match1Footer.jpg) 
+![](https://i.ormos.uk/a2/48/a2487e7bf0d1fa55d14006837e0d792e0e20c60ebcfc7c8a80bd54b176bd450a.jpg)
 
   
 

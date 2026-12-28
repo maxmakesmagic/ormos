@@ -82,7 +82,7 @@ In the second game Larsson had the early pressure. He opened with [Sungrace Pega
 
 Larsson tapped five and dropped [Thundering Giant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Giant) into play, swinging with his team. Yukuhiro had a plan, but it meant he had to take all the damage, falling to eight. Next turn he played [Triplicate Spirits](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits), an outrageous beating provided that his Paragon could stick around. Larsson untapped and thought hard. He surveyed the board, and then with a frown just sent his intimidating Enforcer and passed the turn. 
 
-![](http://media.wizards.com/2014/events/ptm15/r10_yukuhiro.jpg)
+![](https://i.ormos.uk/cf/67/cf674d02080426c510481d5eac702324a7fbda356b600190e91085853b227246.jpg)
 
   
 

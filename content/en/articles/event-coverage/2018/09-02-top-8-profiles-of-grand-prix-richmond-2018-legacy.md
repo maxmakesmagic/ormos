@@ -48,7 +48,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_JoeLossett.JPG)
+![](https://i.ormos.uk/9e/e9/9ee9cbccabbe7d459f28794ba9b8e303457b14f29c7275809912278061dc97fb.jpg)
 
 **Name:** Joe Lossett
 
@@ -100,7 +100,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_Brad.JPG)
+![](https://i.ormos.uk/ab/c0/abc069c05ac9a8004af76df208a90cb6e0091343641d5949ad668dbbe287fc88.jpg)
 
 **Name:** Brad Bonin
 
@@ -126,7 +126,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_Ethan.JPG)
+![](https://i.ormos.uk/c7/a9/c7a9f782facd1b8cbe22fb3330dcbaa0287fd8a748ec467f7f56e1636b135c6f.jpg)
 
 **Name:** Ethan Weber
 
@@ -152,7 +152,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_NoahWalker.JPG)
+![](https://i.ormos.uk/08/37/0837b244cc030195a035a21344bca5e5b0f8594b82c90042028537f851bdd3aa.jpg)
 
 **Name:** Noah Walker
 
@@ -178,7 +178,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_AndrewCuneo.JPG)
+![](https://i.ormos.uk/c2/e0/c2e04e9919b7411ab3c48f5ce0f6bac8b9b69f096422188c0ded4eeec69cd997.jpg)
 
 **Name:** Andrew Cuneo
 
@@ -230,7 +230,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_Lucien.JPG)
+![](https://i.ormos.uk/1c/3f/1c3fe526117629cb06034785819cb7b37f131419d5868c0322392f427c1ed224.jpg)
 
 **Name:** Lucien Longlais
 

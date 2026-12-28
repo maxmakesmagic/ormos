@@ -58,7 +58,7 @@ Over the next year and a half, the team has ebbed and flowed, both in size and r
 
 The current lineup is 10 players, a number that may vary slightly over Pro Tour events to come due to the variance in who is qualified for the event, but Levy was clear he is happy where the team is. "We were too small in Montreal, and too large in Valencia. 10 is perfect." Membership is managed as a group by Levy, DeTora, Dezani, and Dagen, while for other purposes, Levy serves as "team captain," a role that is less about telling other players what to do and more about leading in simple (or not so simple) logistics.  For each Pro Tour, the team must coordinate to meet in a common location for a week or more to brew, play-test, discuss results, and share opinions. There's food and lodging to procure, Booster Draft and Constructed testing to balance, and even a degree of recreational time to slip in.
 
-![](http://media.wizards.com/2014/events/ptm15/teamrevolution.jpg)
+![](https://i.ormos.uk/47/65/476523271c149f7e6e94f4ab967b7ee4ef1ae44ce14be0a000302ae6443735c9.jpg)
 
 *Team Revolution members (from left to right): Brad Nelson, Timothee Simonot, Joel Larsson, Daniel Antoniou, Raphael Levy, Pierre Dagen, Melissa DeTora, Jeremy Dezani. Special guest: Frank Lepore. Not present: Vidianto Wijaya, Samuelle Estratti*
 

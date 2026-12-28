@@ -132,7 +132,7 @@ My third color was blue at first ([Mulldrifter](https://web.archive.org/web/2011
 
 Add a bed of lands and some [Swiftfoot Boots](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots), and the deck is complete.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl169_splinter.jpg)
+![](https://i.ormos.uk/c3/80/c380b1ced4a54c666334c6844324b102a73660dd61181af3c6d375bcbb31bd41.jpg)
 
 [Splinterfright](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinterfright) | Art by [Eric Deschamps](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric+Deschamps%22%5D)
 

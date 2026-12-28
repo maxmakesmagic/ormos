@@ -82,7 +82,7 @@ Blue has other talents. Blue *is* the color of illusion, so blue mages could add
 
 Rumors are spreading that in *Shadows over Innistrad*, blue mages are changing their ways. They open their arms to the world. There's a new club and everyone's invited!
 
-![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_UTUODTqXuh.png)
+![](https://i.ormos.uk/48/0b/480b8dd311c7579cdcc636be0240f43f48ab27c702f24e1bc0ba741e0e865645.png)
 
 The club they opened seems a *wee* bit like a cult. It appears inviting, but you can tell it's the type of place you enter, but never leave. Well...the blue mages tried, at least. Old habits die hard.
 

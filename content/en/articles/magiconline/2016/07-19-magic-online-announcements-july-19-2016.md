@@ -102,7 +102,7 @@ The Legacy Festival is approaching its conclusion: The [Legacy Festival Champion
 
 The August MOPR period runs from July 27, 2016, through August 31, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_crumbling_vestige.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_honor_of_the_pure.png)
+![](https://i.ormos.uk/04/c0/04c0e6ba3b2211b401ee1b345bbe1831f22ec24816cfce97ebb45132c7d4aa5c.png)![](https://i.ormos.uk/a4/68/a46844abd9c141dcf0f0d2094038692bd968745fb57ef6f47cfde6932e1c5741.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Vestige">Crumbling Vestige</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure">Honor of the Pure</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

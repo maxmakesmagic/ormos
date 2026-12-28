@@ -86,7 +86,7 @@ Cox and Ochoa are teammates and, as such, knew sitting down what each other was 
 
 Cox led the way early casting creatures like [Fleecemane Lion](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and [Dryad Militant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant), but Ochoa had an early pair of [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s to match. While the game looked like a race, Cox had been stuck on two lands. That let Ochoa run wild with his growing pack, and it wasn't long before the gnawing was more than Cox could take. 
 
-![](http://media.wizards.com/2014/events/ptm15/r4_ochoa.jpg)
+![](https://i.ormos.uk/46/f7/46f70c9b9b899b07978d5413d7bb6d41f39ae5803700bf1771b4fd8461bdcd53.jpg)
 
 *Ochoa's devotion to black mana has been strong all season in Standard.* 
 

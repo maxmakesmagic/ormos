@@ -71,7 +71,7 @@ Those were the words of No. 19 Ranked Player Paul Rietzl, who was back in the fe
 
 On the other side sat No. 14 Ranked Player and Pro Tour *Return to Ravnica* champion Stanislav Cifka, who could have afforded to tie, but he too wanted every win in his remaining matches to lock down the best chance for Top 8. Playing a powerful, aggressive white-red deck built for speed meant Cifka's best chances were Rietzl's worst fears: deploy an unanswerable army in the first few turns. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r14_cifka_rietzl.jpg)
+![](https://i.ormos.uk/7d/e9/7de9c230c6825c53bacbfb2fff9d7395edbce94eb1f0edca3f3c9cdb46258173.jpg)
 
 *No. 14 Ranked Player Stanislav Cifka and No. 19 Ranked Player Paul Rietzl were both looking for wins in this match to remain in contention for the Top 8.* 
 

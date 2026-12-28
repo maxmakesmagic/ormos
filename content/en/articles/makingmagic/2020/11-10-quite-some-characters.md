@@ -167,7 +167,7 @@ Flash forward to the next return to Innistrad in *Shadows over Innistrad*. Kimbe
 
 # Akroma, Jeska, and Kamahl
 
-![Akroma, Vision of Ixidor](https://media.wizards.com/2020/cmr/en_otOjvFXVEi.png)![Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_H0eOxLWERK.png)![Kamahl, Heart of Krosa](https://media.wizards.com/2020/cmr/en_FTHpK6Bfvs.png)
+![Akroma, Vision of Ixidor](https://media.wizards.com/2020/cmr/en_otOjvFXVEi.png)![Jeska, Thrice Reborn](https://i.ormos.uk/6f/b3/6fb32bab449b54450d971aed101ca5dae96ce08d35d70f78d9b280562bef06b6.png)![Kamahl, Heart of Krosa](https://media.wizards.com/2020/cmr/en_FTHpK6Bfvs.png)
 
 (**Note**: To all the Vorthoses out there, I'm greatly condensing this story.)
 

@@ -68,7 +68,7 @@ Without another land or any answers to Wilson's army, Boswell went to shuffle up
 
 **Jacob Wilson 1 - 0 Andrew Boswell**
 
-![](http://media.wizards.com/2014/events/gpbos14/r14_wilson.jpg)
+![](https://i.ormos.uk/9c/88/9c885bd9fffba34ae0e90a55020b788670504e61f2d678337cf0402368a4b500.jpg)
 
 *Jacob Wilson*
 

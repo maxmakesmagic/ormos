@@ -648,7 +648,7 @@ Floodgate
 
 * * *
 
-![](https://media.wizards.com/2022/dmr/en_b807143438.png)
+![](https://i.ormos.uk/07/d5/07d5d3cf49f5eece7b2d3ede93966ed70950d9a8571404e52df89cb4b8ee74bc.png)
 
 Force of Will  
  {3}{U}{U}  
@@ -1567,7 +1567,7 @@ Swords to Plowshares
 
 * * *
 
-![](https://media.wizards.com/2022/dmr/en_0a4b807927.png)
+![](https://i.ormos.uk/81/c1/81c1d0f2168ff76db66ce3df56f0bf67c2245836e90268698cc2939b455c3895.png)
 
 Sylvan Library  
  {1}{G}  

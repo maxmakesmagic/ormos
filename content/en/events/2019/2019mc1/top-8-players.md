@@ -56,7 +56,7 @@ After sixteen rounds, eight players remain in the running for the glory, fortune
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Luis-Scott-Vargas.jpg)
+![](https://i.ormos.uk/dd/1f/dd1faf7d0de37e1085b4c9f59387fcf6dc5be88c26fa96606381fa82286cffb8.jpg)
 
 **Name**: Luis Scott-Vargas  
 **Age**: 36  
@@ -73,7 +73,7 @@ After sixteen rounds, eight players remain in the running for the glory, fortune
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Marcio-Carvalho.jpg)
+![](https://i.ormos.uk/0b/e5/0be52deaa81c19adaee0aec4ce4d43b8638dc14f171f1ee3c006ac01fad0c9b1.jpg)
 
 **Name:** Márcio Carvalho  
 **Age:** 33  
@@ -92,7 +92,7 @@ After sixteen rounds, eight players remain in the running for the glory, fortune
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Reid-Duke.jpg)
+![](https://i.ormos.uk/9e/29/9e29f40ee957f431e5d667e2e4d63b4b950fe2e874a43585744951e04937a448.jpg)
 
 **Name:** Reid Duke  
 **Age:** 29  
@@ -114,7 +114,7 @@ After sixteen rounds, eight players remain in the running for the glory, fortune
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Alex-Majlaton.jpg)
+![](https://i.ormos.uk/57/c8/57c8c57e8562a7e06a2243a4531040fd784395180ebd27da6888df64de37cc91.jpg)
 
 **Name:** Alex Majlaton  
 **Age:** 34  
@@ -133,7 +133,7 @@ Karn—shout out to my robots.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Autumn-Burchett.jpg)
+![](https://i.ormos.uk/48/aa/48aa4563aad0c0670eb479a37a76a65404cb8977487ff4032f27f18cfa9782bc.jpg)
 
 **Name:** Autumn Burchett  
 **Age:** 27  
@@ -150,7 +150,7 @@ Karn—shout out to my robots.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Julien-Berteaux.jpg)
+![](https://i.ormos.uk/4b/63/4b634cce5bbe0302c336806ce250aaf48e69d266e3d4528ac0ca1aed8a4b611b.jpg)
 
 **Name:** Julien Berteaux  
 **Age:** 35  
@@ -170,7 +170,7 @@ Karn—shout out to my robots.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Yoshihiko-Ikawa.jpg)
+![](https://i.ormos.uk/1f/6e/1f6eabbb55ac36e5e48bdc1d2ef29625d23ede6b1e87b5f43a18d12671a45a3b.jpg)
 
 **Name:** Yoshihiko Ikawa  
 **Age:** 33  
@@ -186,7 +186,7 @@ Karn—shout out to my robots.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-8-Michael-Bonde.jpg)
+![](https://i.ormos.uk/37/5e/375eace119ed8a02aeb342e2015825162d262df9739931f99dc336469dbf54c5.jpg)
 
 **Name:** Michael Bonde Pilgaard  
 **Age:** 31  

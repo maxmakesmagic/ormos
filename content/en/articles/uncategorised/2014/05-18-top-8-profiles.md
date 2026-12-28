@@ -65,7 +65,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
 ![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/Top8.jpg)
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_chapin.jpg)
+![](https://i.ormos.uk/26/6f/266f964f74493fceff47bf40b6f9aa04bb9bbd1e27dcd5424ca224332914ed0a.jpg)
 
 ### Patrick Chapin
 
@@ -102,7 +102,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  ChannelFireball Pantheon – Reid Duke, Jamie Parke, Tom Martell, Jon Finkel, Kai Budde, Sam Black, Owen Turtenwald, Andrew Cuneo, William Jensen, Jelger Wiegersma, Gabriel Nassif, Matt Sperling, Gaudenis Vidugiris, Zvi Mowshowitz
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_cifka.jpg)
+![](https://i.ormos.uk/b9/7a/b97ae4520e4835c32f0e6349e10d926d7da8f6436c47e26eb6775b197a1e59c5.jpg)
 
 ### Stanislav Cifka
 
@@ -139,7 +139,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  Czech guys + Ivan Floch. They were great teammates.
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_duke.jpg)
+![](https://i.ormos.uk/9b/a1/9ba127d0b36a9a9cba681fa820f0539736e4d9e09878f085e7dc75c81a26cf43.jpg)
 
 ### Reid Duke
 
@@ -176,7 +176,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  CFB: Pantheon
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_ichikawa.jpg)
+![](https://i.ormos.uk/2a/76/2a76ec0677064613fae679fb29f90539fa3ae5a307a21ac9727163e76b78ae9f.jpg)
 
 ### Yuuki Ichikawa
 
@@ -213,7 +213,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  Yuya Watanabe, Makihito Mihara, Kenji Tsumura, Kentaro Yamamoto, and Junya Iyanaga
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_mengucci.jpg)
+![](https://i.ormos.uk/ce/0a/ce0a068e88a898f5bcd8a6c5305b7c850006055d13e513fe53854a07beea540b.jpg)
 
 ### Andrea Mengucci
 
@@ -250,7 +250,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  It was split between Italians and Americans. With Giusti and the other Italians in Warsaw and the team Through the Gate, with captain Mike Sigrist here in Atlanta
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_nam.jpg)
+![](https://i.ormos.uk/d6/bb/d6bb8d251e9dac91705266e0e7a70de3cc0f07ae4eb4d28c1ad175767628b5f4.jpg)
 
 ### Nam Sung Wook
 
@@ -287,7 +287,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  Team MTG Mint Card (Kuo Tzu Ching, Chapman Sim, Lee Shi Tian, Park Jun Young, Yam Wing Chun, Kevin Chew, Ryan Young, Goa Tam, Han Bing). Good friends and good team. Thank you to my team!
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_parke.jpg)
+![](https://i.ormos.uk/4b/e3/4be37c7cd89e91823390ac22ddafdf450fa1039ccff9a8ad0e8dea24cfcf58a8.jpg)
 
 ### Jamie Parke
 
@@ -324,7 +324,7 @@ The Top 8 for Pro Tour *Journey into Nyx* has been decided. Read on to learn mo
  Pantheon.
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/top8_utterleyton.jpg)
+![](https://i.ormos.uk/c2/e1/c2e1333a7204d6927e8617467b58d8c16de82096f3781309216660c194c5040d.jpg)
 
 ### Josh Utter-Leyton
 

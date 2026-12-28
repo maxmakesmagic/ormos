@@ -101,7 +101,7 @@ The uncommon planeswalkers have only two abilities, and neither of them increase
 
 In fact, every planeswalker in this set has an ability that doesn't involve loyalty at all. It could be a static ability. These abilities are always "on," functioning no matter whose turn it is and no matter if you've activated any of that planeswalker's loyalty abilities. Tibalt shuts down life gain as long as he's on the battlefield.
 
-![Liliana, Dreadhorde General](https://media.wizards.com/2019/war/en_uXS7JuW8DE.png)
+![Liliana, Dreadhorde General](https://i.ormos.uk/a1/85/a1854b24bc9e48fcd1caf7c4cafb3169cce98bafbbb3a0d3d8091814a400eaac.png)
 
 It could also be a triggered ability. These abilities trigger whenever their condition is met, again no matter whose turn it is and no matter if you've activated any of that planeswalker's loyalty abilities. Liliana is happy to convert your dead into new cards, day or night.
 

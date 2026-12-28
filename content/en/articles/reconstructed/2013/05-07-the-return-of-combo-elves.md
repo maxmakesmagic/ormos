@@ -351,7 +351,7 @@ It turns out there were a *lot more*.
 
 In what Patrick Chapin would call "the deck everyone thought only they knew about," Elves appeared in force, with various versions taking a whopping six of the Top 8 spots. The rest, as they say, [is history](/en/events/2008/ptber08/lsv-elves-equals-champion). 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc246_luis.jpg) 
+![](https://i.ormos.uk/a5/f9/a5f97cf5d2ba26692249dc3e8da155af5fc56ae4b3c1e91bc545646e7765e822.jpg)
 
 *Luis Scott-Vargas winning the 2008 Pro Tour in Berlin* 
 

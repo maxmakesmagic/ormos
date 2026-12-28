@@ -94,7 +94,7 @@ And in the event that you can't make it to Stockholm this weekend, you can catch
 
 And all players who registered prior to October 1 for this event (along with all VIPs) will be receiving this event-exclusive playmat.
 
-![](http://media.wizards.com/2014/images/daily/Santiago_playmat.png)
+![](https://i.ormos.uk/86/f5/86f58d5a98dd0da955119351902c551a99ff8dbc90aaa79fefa0df2b9445267a.png)
 
 Meanwhile, in North America…
 
@@ -106,11 +106,11 @@ Aside from this showing off the power of some incredibly honed Team Sealed decks
 
 The teams of three will also receive one each of three playmats offered in Nashville. Who gets which one is up to the team to decide!
 
-![](http://media.wizards.com/2014/images/daily/nashville_1.png)
+![](https://i.ormos.uk/f2/31/f2315e59a7b5d41a1965a57c3f19ffdb688dbc8d641c47864fd55390f9927aca.png)
 
-![](http://media.wizards.com/2014/images/daily/nashville_2.png)
+![](https://i.ormos.uk/09/13/0913f6711ae6c5aec3df33385e786b49f0421cddadbfaf3662c5348005d00e7d.png)
 
-![](http://media.wizards.com/2014/images/daily/nashville_3.png)
+![](https://i.ormos.uk/bd/e1/bde1a6689670b34696794ae79796dc8e734002c642e0f3d5222353edbf8ffd86.png)
 
 Coverage for this one will be both text and video. While Adam Styborski and Marc Calderaro will be bringing you the articles, Rashad Miller, Randy Buehler, Marshall Sutcliffe, Brian David-Marshall, and Richard Castle will be bringing you live video coverage.
 
@@ -128,7 +128,7 @@ Full coverage of the event can be found [here](/en/articles/event-coverage/undat
 
 [The "Other" Clans](/en/events/2014/gpla14/the-other-clans)—Marc Calderaro was in pursuit of players who were raising the banners of clans that weren't of the Jeskai Way or the Abzan Houses. And in his pursuit of people piloting decks belonging to Temur, Mardu, and Sultai, he found a Hall of Famer and some Grand Prix champions along the way.
 
-![](http://media.wizards.com/2014/events/ptm15/floch_winner.jpg)
+![](https://i.ormos.uk/e9/04/e904dc1fa977236033bc0d67dfc229e3d9432af6dc7de8fbe48491cb79970d88.jpg)
 
 *Pro Tour Magic 2015 Champion [Ivan Floch](https://web.archive.org/web/20141022000000/http://magic.wizards.com/en/search/site/ivan%20floch?f[0]=ss_language%3Aen)* 
 

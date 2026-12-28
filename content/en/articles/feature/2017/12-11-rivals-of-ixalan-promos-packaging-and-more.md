@@ -83,7 +83,7 @@ Next up, you might have already seen these, but [Polygon](https://www.polygon.co
 
 ![](https://media.wizards.com/2017/images/daily/56mL211GBN.png)![](https://media.wizards.com/2017/images/daily/8xPGwRsnAh.png)
 
-![](https://media.wizards.com/2017/images/daily/en_8rP9a4JUtG.png)![](https://media.wizards.com/2017/images/daily/en_JZGdbMbeJh.png)![](https://media.wizards.com/2017/images/daily/en_mHI83N0dy9.png)
+![](https://media.wizards.com/2017/images/daily/en_8rP9a4JUtG.png)![](https://i.ormos.uk/79/d4/79d49886fb1101ec6d7066c65b5f5010e0996280ed7f74217df7328fede13fa8.png)![](https://media.wizards.com/2017/images/daily/en_mHI83N0dy9.png)
 
 ![](https://media.wizards.com/2017/images/daily/en_fJTTSzb3Gs.png)![](https://media.wizards.com/2017/images/daily/en_bIe2ufwDQv.png)
 

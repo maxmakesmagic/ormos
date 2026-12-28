@@ -122,7 +122,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ### Platinum Emperion
 
-![](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131485b.jpg)[iPhone](https://i.ormos.uk/fc/11/fc1193c23a90d9e8c6bf4b7e950d472c283702b1d0594f11db99a0f5ee221f68.jpg) | [1024x768](https://i.ormos.uk/d6/f2/d6f2dec6bd1ffe9f64db0107f844ef48e507d98ac790b6477c5f0a6f31c6dff6.jpg) | [1280x1024](https://i.ormos.uk/d5/f3/d5f3a16fff475a3653cc97032337b5f46116e599da141dbba390af830841ca54.jpg) | [1600x1200](https://i.ormos.uk/df/6b/df6bb9e5870abfc604ac561b32bf0ef96713fd03e2dbd0cc6abfa61ad3132515.jpg)
+![](https://i.ormos.uk/d6/f2/d6f2dec6bd1ffe9f64db0107f844ef48e507d98ac790b6477c5f0a6f31c6dff6.jpg)[iPhone](https://i.ormos.uk/fc/11/fc1193c23a90d9e8c6bf4b7e950d472c283702b1d0594f11db99a0f5ee221f68.jpg) | [1024x768](https://i.ormos.uk/d6/f2/d6f2dec6bd1ffe9f64db0107f844ef48e507d98ac790b6477c5f0a6f31c6dff6.jpg) | [1280x1024](https://i.ormos.uk/d5/f3/d5f3a16fff475a3653cc97032337b5f46116e599da141dbba390af830841ca54.jpg) | [1600x1200](https://i.ormos.uk/df/6b/df6bb9e5870abfc604ac561b32bf0ef96713fd03e2dbd0cc6abfa61ad3132515.jpg)
 
   
 
@@ -134,7 +134,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ### Scars of Mirrodin Fat Pack
 
-![](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477b.jpg)[iPhone](https://i.ormos.uk/97/29/9729bee6ba3db8d06b949b0bef774bc059f3b5bc9986751b4c690fc078731193.jpg) | [1024x768](https://i.ormos.uk/90/e5/90e5ab5f007eeb6e597fb36f0b69cbeb2e22871916ad5f392a20e4e32a4ddc39.jpg) | [1280x1024](https://i.ormos.uk/cd/40/cd400326139e899ea390820f50812680ab7edaba37650f0b0c4388e5a4c6f034.jpg) | [1600x1200](https://i.ormos.uk/36/62/36621b429f133e81456344963689a3a2c0c7644e60bc2f0dbbecda50c092eefc.jpg)
+![](https://i.ormos.uk/90/e5/90e5ab5f007eeb6e597fb36f0b69cbeb2e22871916ad5f392a20e4e32a4ddc39.jpg)[iPhone](https://i.ormos.uk/97/29/9729bee6ba3db8d06b949b0bef774bc059f3b5bc9986751b4c690fc078731193.jpg) | [1024x768](https://i.ormos.uk/90/e5/90e5ab5f007eeb6e597fb36f0b69cbeb2e22871916ad5f392a20e4e32a4ddc39.jpg) | [1280x1024](https://i.ormos.uk/cd/40/cd400326139e899ea390820f50812680ab7edaba37650f0b0c4388e5a4c6f034.jpg) | [1600x1200](https://i.ormos.uk/36/62/36621b429f133e81456344963689a3a2c0c7644e60bc2f0dbbecda50c092eefc.jpg)
 
   
 

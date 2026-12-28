@@ -69,7 +69,7 @@ Anteri had drafted a blue-green deck with a tiny splash of white, whereas Doming
 
 Though Anteri missed a land drop, [Font of Fertility](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Fertility) and [Sylvan Caryatid](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) meant he still was able to cast [Snake of the Golden Grove](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove) on turn four. Meanwhile, Dominguez combined [Deepwater Hypnotist](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) with [Mortal Obstinacy](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Obstinacy)—a lot of effort to create a power-3 attacker, though it managed to kill the 2/4 [Snake of the Golden Grove](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove) with the help of [Battlewise Valor](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Valor). And Dominguez added yet more pressure in [Supply-Line Cranes](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supply-Line+Cranes) and [Akroan Skyguard](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) enchanted with another [Fate Foretold](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/f_dominguez.jpg)  
+![](https://i.ormos.uk/f5/d8/f5d80b5d917161a8c70441781ebc2a4814f142447345b5a9ba65166dfa39e69d.jpg)\
 *Javier Dominguez*
 
  
@@ -92,7 +92,7 @@ Actually, though, with all his mana, Anteri could also do something else. Like, 
 
 It had also been a long game, though the second would make up for it. To make it short: After a mulligan, Dominguez had a total of nine lands among his first 12 cards and his three spells were [Crystalline Nautilus](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Nautilus) (which died to [Sylvan Caryatid](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) wielding [Siren Song Lyre](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Song+Lyre)), [Akroan Mastiff](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Mastiff) (which was subsequently always tapped via [Siren Song Lyre](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Song+Lyre)), and [Oppressive Rays](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oppressive+Rays) (which didn't do a lot since both players had rather more than enough lands).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/f_anteri.jpg)  
+![](https://i.ormos.uk/c5/84/c5841a2fb99e83e2218f4897591a83127fe6fbe66f3a919521084c134beb8993.jpg)\
 *Fabrizio Anteri*
 
  

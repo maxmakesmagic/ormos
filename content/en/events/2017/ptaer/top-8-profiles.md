@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Pro Tour *Aether Revolt*'s Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles! 
 
   
-**![](http://media.wizards.com/2017/events/ptaer/t8_carvalho.jpg)Name:** Marcio Carvalho 
+**![](https://i.ormos.uk/e1/76/e1769f172feab6b79e6d48ba7684dc70ed6ec6402b54599d7785b690970df77e.jpg)Name:** Marcio Carvalho
 
 **Age:** 31 
 
@@ -89,7 +89,7 @@ A dream come true!
 
 * * *
 
- **![](http://media.wizards.com/2017/events/ptaer/t8_berthoud.jpg)Name:** Lucas Esper Berthoud 
+ **![](https://i.ormos.uk/97/ec/97ec5e764d75b60fe8accad14d4827ca2c618c8b1ada92651559cc4d77a6f8ae.jpg)Name:** Lucas Esper Berthoud
 
 **Age:** 37 
 
@@ -160,7 +160,7 @@ Happy?
 
 * * *
 
- **![](http://media.wizards.com/2017/events/ptaer/t8_smith.jpg)Name:** Donald Smith 
+ **![](https://i.ormos.uk/1c/1d/1c1d701e8ddaacc489ca59c1cc1cf3787e1f8914193b51997634c7139f5e011e.jpg)Name:** Donald Smith
 
 **Age:** 21 
 
@@ -200,7 +200,7 @@ I would be able to start a career playing *Magic*—my dream.
 
 * * *
 
- **![](http://media.wizards.com/2017/events/ptaer/t8_ksandr.jpg)Name:** Jan Ksandr 
+ **![](https://i.ormos.uk/9e/d7/9ed72a2ba803e1f66ae24626248a4c06d3779324e7ea64121cf6fac9c290a78e.jpg)Name:** Jan Ksandr
 
 **Age:** 24 
 
@@ -236,7 +236,7 @@ It would mean a lot to me. I think I would focus on *Magic* even more, travel ar
 
 * * *
 
- **![](http://media.wizards.com/2017/events/ptaer/t8_juza.jpg)Name:** Martin Jůza 
+ **![](https://i.ormos.uk/86/80/86801bb6068bebea7319780bd3c4c95a405a06513dbfca5b3889dfc7455a8e42.jpg)Name:** Martin Jůza
 
 **Age:** 29 
 
@@ -276,7 +276,7 @@ Jund Energy Vehicles Aggro, or "Jundicles." It has a good Vehicle matchup, is ev
 
 * * *
 
- **![](http://media.wizards.com/2017/events/ptaer/t8_sagalik2.jpg)Name:** Eduardo Sajgalik 
+ **![](https://i.ormos.uk/9a/8c/9a8cb0d668d24bcf41bb88a2f5e723bc98aca70b2a7e1187f86dbdb990d6e09c.jpg)Name:** Eduardo Sajgalik
 
 **Age:** 29 
 
@@ -317,7 +317,7 @@ No idea. It sounds insane to me! I'm just very happy at the moment.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/ptaer/t8_damo.jpg)Name:** Paulo Vitor Damo da Rosa 
+**![](https://i.ormos.uk/c9/9c/c99c016fe15ec2c3d7a4ce17e752e7a828972a9edd83ce31233386b37420bc24.jpg)Name:** Paulo Vitor Damo da Rosa
 
 **Age:** 29 
 

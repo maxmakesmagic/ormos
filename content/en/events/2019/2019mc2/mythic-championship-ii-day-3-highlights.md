@@ -84,7 +84,7 @@ But this tournament wasn't the first time Thien Nguyen has found success at the 
 
 The experience weighed on Nguyen, but given an opportunity to play his beloved TitanShift - he estimates he's played more than 10,000 games with the deck - at the Mythic Championship, this weekend he overcame those bad memories and dominated the tournament en route to the Top 8.
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Nguyen.jpg)
+![](https://i.ormos.uk/0b/a2/0ba2a01bd90c571fb670f43b0021fd67772a42d324ba50ff8651ece9fb220ef8.jpg)
 
 # Tough-Fought Quarterfinals
 

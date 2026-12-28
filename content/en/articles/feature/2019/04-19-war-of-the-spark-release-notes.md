@@ -233,7 +233,7 @@ Jace's Triumph
 
 # CARD-SPECIFIC NOTES
 
-![Ajani, the Greathearted](https://media.wizards.com/2019/war/en_XGbUZxpEtT.png)
+![Ajani, the Greathearted](https://i.ormos.uk/ef/04/ef04cf547a177ebf6ea150fa0fabf18d57d9815dd932c9823865db3d5685282a.png)
 
 Ajani, the Greathearted  
  2GW  
@@ -277,7 +277,7 @@ Arboreal Grazer
 
 * * *
 
-![Arlinn, Voice of the Pack](https://media.wizards.com/2019/war/en_bs9pdVJN9t.png)
+![Arlinn, Voice of the Pack](https://i.ormos.uk/60/61/6061d2b4ef3fabd3fa51f23957c7967599d32d3e8813464389ec355cc1e05059.png)
 
 Arlinn, Voice of the Pack  
  4GG  
@@ -1331,7 +1331,7 @@ Jace, Arcane Strategist *(Planeswalker Deck only)*
 
 * * *
 
-![Jace, Wielder of Mysteries](https://media.wizards.com/2019/war/en_JBJPZbqS8F.png)
+![Jace, Wielder of Mysteries](https://i.ormos.uk/72/ff/72ff363f36c92a817b029a66e3ceab9d976288ac7f1a1d92c1b0c650e21d807b.png)
 
 Jace, Wielder of Mysteries  
  1UUU  
@@ -1548,7 +1548,7 @@ Lazotep Plating
 
 * * *
 
-![Liliana, Dreadhorde General](https://media.wizards.com/2019/war/en_uXS7JuW8DE.png)
+![Liliana, Dreadhorde General](https://i.ormos.uk/a1/85/a1854b24bc9e48fcd1caf7c4cafb3169cce98bafbbb3a0d3d8091814a400eaac.png)
 
 Liliana, Dreadhorde General  
  4BB  

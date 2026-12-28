@@ -95,7 +95,7 @@ Now, if you're thinking that the sleep-in special is what the Platinum players r
 
 With so many events on the calendar, remembering who finished, say, 3rd at GP Verona 2013 can be tricky. (It was Jérémy Dezani, of France. [I looked it up](/en/events/2013/gpver13/krasnitski-crushes-in-verona).) For many of us, it's the grand canvas that we see, the names writ large across the history of the game. That means Player of the Year, and on Sunday, someone will be added to a roll of honor that includes true giants of the game like Jon Finkel, Kai Budde, Bob Maher, and Gabriel Nassif, together with the Japanese standard-bearers: Kenji Tsumura, Shouta Yasooka, Tomoharu Saito, Shuhei Nakamura... and Yuuya Watanabe. Yuuya has the chance to become a three-time Player of the Year in San Diego, and although there are some great players jostling for position, few would outright bet against him, especially after his [*Magic* Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) win last September.
 
-![](http://media.wizards.com/images/magic/daily/features/feat247a_watanabe.jpg)
+![](https://i.ormos.uk/cf/07/cf072e7b4ac9e50a72e8f3e5851f590712015cad4f739212f3c1cc14f58e8340.jpg)
 
 *Watanabe, Champion 2012*
 

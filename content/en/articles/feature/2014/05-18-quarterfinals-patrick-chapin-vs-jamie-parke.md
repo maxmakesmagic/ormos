@@ -69,7 +69,7 @@ The winner of the Pro Tour gets an automatic invite to the World Championship in
 
 His opponent is Jamie Parke, a longtime East Coast **Magic** player from the NYC crew that spawned players like the legendary Jon Finkel. Parke has two Worlds Top 8s, including a finals appearance in Memphis 2008. Parke is also one of only a handful of players to have a Pro Tour Top 8 in each of the past three decades. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_chapin_parke.jpg)
+![](https://i.ormos.uk/61/44/61445840d12583faedab87918f9cdeb6e0e08f5cc6617c011353270df098a22a.jpg)
 
 *Hall of Famer Patrick Chapin's goal from this Top 8 was a win to qualify for the World Championship. Jamie Park, on the other hand, was looking to cement his stay once again on the Pro Tour.* 
 

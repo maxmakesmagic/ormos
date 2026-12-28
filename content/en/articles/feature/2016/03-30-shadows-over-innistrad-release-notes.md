@@ -2246,7 +2246,7 @@ At the beginning of your upkeep, you may discard all the cards in your hand. If 
 
 * * *
 
-![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_UTUODTqXuh.png)
+![](https://i.ormos.uk/48/0b/480b8dd311c7579cdcc636be0240f43f48ab27c702f24e1bc0ba741e0e865645.png)
 
 > Welcome to the Fold  
 >  2UU  

@@ -56,7 +56,7 @@ After two grueling days, after 15 rounds of play, only eight players remained, t
 
 ### Robin Dolar
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_dolar.jpg)
+![](https://i.ormos.uk/f4/75/f475577adfd49b05a1ad7f8e647d1b1e14a5007d68be6d93252d1640bfe2955c.jpg)
 
 **Age:** 22
 
@@ -84,7 +84,7 @@ None.
 
 ### Bartłomie Lewandowski
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_lewandowski.jpg)
+![](https://i.ormos.uk/ca/01/ca01e2a4a6a73a55528f6d04109a0ca3b58714a89840995aff409e429a460604.jpg)
 
 **Age:** 26
 
@@ -112,7 +112,7 @@ Island.
 
 ### Samuel Pardee
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_pardee.jpg)
+![](https://i.ormos.uk/7d/a6/7da6306c87dcb2969e2f6ca9336d85720e142d245792070b7c3e5f93d5a5be65.jpg)
 
 **Age:** 25
 
@@ -140,7 +140,7 @@ Three [Encase in Ice](https://web.archive.org/web/20150419000000/http://gatherer
 
 ### Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_damodarosa.jpg)
+![](https://i.ormos.uk/de/dc/dedc6d4371762adb4a288b0936d50bc4311914deda20ed53105323711495d973.jpg)
 
 **Age:** 27
 
@@ -168,7 +168,7 @@ Right now I wouldn't make any changes.
 
 ### Alexander Hayne
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_hayne.jpg)
+![](https://i.ormos.uk/78/d2/78d2ca4767a013839d92f36b5d3b34680e5de8ebc5952e11bd92ec6beaeb8982.jpg)
 
 **Age:** 26
 
@@ -196,7 +196,7 @@ Maybe play some more anti-mirror cards main deck. I like all the other matchups.
 
 ### Martin Müller
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_muller.jpg)
+![](https://i.ormos.uk/f4/54/f4547460a1cd2d9aab75f803cb77235eb0d5aa3228861b73663392f3f0d61313.jpg)
 
 **Age:** 17
 
@@ -224,7 +224,7 @@ Not sure if I would change any thing at all.
 
 ### Leo Schulhof
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_schulhof.jpg)
+![](https://i.ormos.uk/b4/d9/b4d95007dddd399ac21b4e526379633e1f39146143dabd47cc42fc8be18377f3.jpg)
 
 **Age:** 19
 
@@ -252,7 +252,7 @@ No changes for now. I really liked the decklist.
 
 ### Alex Hottmann
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_t8_hottmann.jpg)
+![](https://i.ormos.uk/ec/86/ec86739f7bda3e9c5149952a53c36f7fcbf63e9dae0b93d26340212c9ff562b9.jpg)
 
 **Age:** 25
 

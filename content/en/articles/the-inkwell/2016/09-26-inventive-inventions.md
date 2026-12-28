@@ -60,4 +60,4 @@ archive_source:
   sha256: c34201ffeb72923a0a1a72b8a2296c2ede7c139ea77263aae1c677b76a882e21
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/IW20160926.png)](https://i.ormos.uk/05/88/0588a2636d79d1c24bd56060f15f38a323d3a0cc01c267e74cb565de0295de71.png)
+[![](https://i.ormos.uk/05/88/0588a2636d79d1c24bd56060f15f38a323d3a0cc01c267e74cb565de0295de71.png)](https://i.ormos.uk/05/88/0588a2636d79d1c24bd56060f15f38a323d3a0cc01c267e74cb565de0295de71.png)

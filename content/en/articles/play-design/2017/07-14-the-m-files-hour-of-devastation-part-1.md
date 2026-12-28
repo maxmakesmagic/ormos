@@ -70,13 +70,13 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM** – Shawn Main, *Hour of Devastation* lead designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, developer
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)**SPS** – Sam Stoddard, developer
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK** – Matt Tabak, editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA** – Tim Aten, editor (former)
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA** – Tim Aten, editor (former)
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
 
@@ -84,13 +84,13 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, playtester
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF** – Aaron Forsythe, senior director of R&D
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL** – Jackie Lee, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, editor
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, editor
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH** – Ben Hayes, developer
 
@@ -100,7 +100,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL** – Erik Lauer, head developer
+![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL** – Erik Lauer, head developer
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH** – Bryan Hawley, developer
 

@@ -99,7 +99,7 @@ Check in weekly for the latest updates!
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20170124000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, January 28 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 
@@ -125,7 +125,7 @@ We're heading into the fourth week of Season 6 of Vintage Super League tonight! 
 
 The February MOPR period runs from January 25, 2017, through February 22, 2017. Here are the promo cards:
 
-<table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo</p>&#10;&#10;			<p><img src="http://media.wizards.com/2017/mtgo/mtgo_promo_mind-stone.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone">Mind Stone</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo</p>&#10;&#10;			<p><img src="http://media.wizards.com/2017/mtgo/mtgo_promo_fortunes-favor.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune%27s+Favor">Fortune's Favor</a></p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo</p>&#10;&#10;			<p><img src="https://i.ormos.uk/e2/92/e2924c0747c9da9c826e29b2a21c825a1011250741ecdb5efdad0b37ba764f7c.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone">Mind Stone</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo</p>&#10;&#10;			<p><img src="https://i.ormos.uk/46/71/46715205a2b1cacd11b6c5d9f7d9d7453a30758995bad22302a9d06cc550bbd9.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune%27s+Favor">Fortune's Favor</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
 Play in one or more events during the February MOPR period and you'll get a non-premium [Mind Stone](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone). Five or more and you'll get an additional premium [Mind Stone](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone). Spend at least $20 total in the *Magic Online* Store during this MOPR period and you'll get a non-premium [Fortune's Favor](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune%27s+Favor). By spending $40 or more, you'll get an additional premium [Fortune's Favor](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune%27s+Favor).
 

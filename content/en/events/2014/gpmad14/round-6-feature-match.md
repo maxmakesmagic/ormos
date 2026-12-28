@@ -82,7 +82,7 @@ Tobiasch tried to dig for help with [Dig Through Time](https://web.archive.org/w
 
 Zatlkaj kept a creatureless hand, not counting the [Dryad Arbor](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) which he searched up on his first turn. He did have a [Slippery Bogle](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) on turn two which met [Remand](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) but was forced through via [Guttural Response](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guttural+Response). At the end of this exchange, Zatlkaj controlled three 1/1 creatures, one of them [Dryad Arbor](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor), plus one more land.
 
-![](http://media.wizards.com/2014/events/gpmad14/fm6_zatlkaj.jpg)
+![](https://i.ormos.uk/52/69/5269d6677f4860595c8dc8fa016a082435f16e74d1f15b0760f56c7b25fb88a7.jpg)
 
 *Matej Zatlkaj*
 

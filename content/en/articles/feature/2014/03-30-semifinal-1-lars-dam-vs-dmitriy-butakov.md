@@ -73,7 +73,7 @@ And he would need the practice. His opponent in this second Semifinal match is t
 
 Lars Dam is a Danish **Magic** player who has had a long tenure in the **Magic** community. Playing in his first Pro Tour early into the millennium, Dam has been playing the game for about fifteen years now, and has the largest amount of Pro Tour experience of any player in the field. After moving to Thailand, his ability to play live has shrunk to match the now-smaller size of his local community, and **Magic Online** has provided him a way to keep playing and stay on top of his game. He was effectively the front-to-back leader for this tournament, clinching his Top 4 seat early into play on Day 2.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/sf_dam.jpg)  
+![](https://i.ormos.uk/34/5e/345e74a2f6ebc0d98b976991c67eb57443b21525ccae3df10a3c2836e5003fcf.jpg)\
 *Lars Dam* 
 
  
@@ -90,7 +90,7 @@ Dam has chosen to run the recently popular Br Devotion deck as his Standard deck
 
 The first game of this Semifinal match was all about proper timing. The indefatigable Dam kept going as strong as he had in the closing rounds of Day 1, opening with a second-turn [Pack Rat](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). The ever-patient Butakov waited until Dam had made a second Rat token before hitting them both with a [Detention Sphere](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), netting himself a nice two-for-one. This severely restricted Dam's development, putting the game into Butakov's hands. [Jace, Architect of Thought](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), drew him into his other superfriend, [Elspeth, Sun's Champion](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/sf_butakov.jpg)  
+![](https://i.ormos.uk/c3/7a/c37abc0c18c9f52d5748928e3742666d4213b59c2b0b32b6ff3d2f47d02809d0.jpg)\
 *Dmitriy Butakov* 
 
  

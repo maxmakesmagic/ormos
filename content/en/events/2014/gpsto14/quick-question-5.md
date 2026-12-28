@@ -56,19 +56,19 @@ We asked a couple of players how to beat Abzan, arguably the biggest deck in the
 
 # How do You Beat Abzan?
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_severin.jpg)
+![](https://i.ormos.uk/41/cc/41cccd1620922f8ce8468274da963ee52cc72120b803a383f7a18b1178247021.jpg)
 
 ***Thoralf Severin:** With [Hornet Queen](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen)! Trading five to one is pretty good and returning it with [Whip of Erebos](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) is absoluetly insane.* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_zatlkaj.jpg)
+![](https://i.ormos.uk/4e/65/4e65d1cc1967d46783fda609437fced33b750eff28c736b1909e8bd9c0ba3b4b.jpg)
 
 ***Matej Zatlkaj:** By being aggressive and exploiting their lack of consistency, punish their bad draws, ignore [Siege Rhino](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Either that or go over the top with control or delve strategies.* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_polak-rottmann.jpg)
+![](https://i.ormos.uk/a5/dc/a5dc592f1983e668a7bd210c6da84b7308261523eac53f73f1aa73fb7054658a.jpg)
 
 ***Oliver Polak-Rottmann:** Grind out the game with better late-game options. [Siege Rhino](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) doesn't affect the Sultai deck.* 
 
-![](http://media.wizards.com/2014/events/gpsto14/qq_rachid.jpg)
+![](https://i.ormos.uk/e4/25/e42507c4d06aa3e85be8615cd6e9edd1a3eb8995796dbbfb65fced7384a21dc2.jpg)
 
 ***Denniz Rachid:** My plan is to play better; my deck probably has a 50-50 match-up against Abzan—like most decks really.* 
 

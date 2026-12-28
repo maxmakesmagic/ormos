@@ -65,7 +65,7 @@ If you didn't check out the decklist yet, you should do so now. What you might r
 
 But let's not get ahead of ourselves and start with the main reasons why van den Bogaard decided to pilot this deck this weekend: [Anger of the Gods](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) and [Chalice of the Void](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). Both cards work incredibly well against Delver builds, which was the supposedly most popular deck going into the weekend. With a positive match-up against it, van den Bogaard felt like he was making the right choice. 
 
-![](http://media.wizards.com/2014/events/gpmad14/ricardo-van-den-Bogaard.jpg)
+![](https://i.ormos.uk/8b/28/8b28b452b9eef147e2fa71a59ba1d022cbb2f27907aa3b13d82a4c60be23733f.jpg)
 
 *Ricardo van den Bogaard is doing well this weekend with a very unique build!* 
 

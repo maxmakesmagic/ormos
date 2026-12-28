@@ -79,7 +79,7 @@ render_recovery: []
 ---
 I'm Gerritt Turner, senior narrative designer for *Magic*: *The Gathering*, and today, I have the incredible privilege of introducing you to one of the *two* new Planeswalkers debuting in *Kaldheim*: Niko Aris! Joining me are several members of the Creative team responsible for conceiving and designing Niko: Katie Allison (game designer), Chris Mooney (game designer), Allison Steele (digital product manager), and Lake Hurwitz (principal concept artist). Together, we're going to talk about who Niko is as a character and what we were thinking about during the process of creating them. So, without further ado, let's get started!
 
-![Niko Aris](https://media.wizards.com/2020/images/daily/0PzR2yKqll.jpg)
+![Niko Aris](https://i.ormos.uk/bc/53/bc53c4f636bd072d6bf357ecd06244f29b76274921d1e10a7963582fa3225034.jpg)
 
 Niko Aris | Art by: [Winona Nelson](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Winona%20Nelson%22%5D)
 

@@ -246,7 +246,7 @@ Gideon knew it would take many of his kind to thwart this menace. He'd heard of 
 
  
 
-![](https://media.wizards.com/2024/images/daily/roePWGuideFooter.jpg)
+![](https://i.ormos.uk/14/2c/142c761601655f21d1d3d3d9c781f9e83719eb54122f7c59bed1d751cdaf2082.jpg)
 
 * * *
 

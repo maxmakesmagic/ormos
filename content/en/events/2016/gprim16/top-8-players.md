@@ -57,7 +57,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_dolazza.jpg)Name:** Marco Dolazza  
+ **![](https://i.ormos.uk/88/18/8818243a628e0ff496fad6e0f4c908f61bc9fcc2868f9eb528daeb2f4656dfdc.jpg)Name:** Marco Dolazza\
 **Age:** 32  
 **Occupation:** Playtime Bergamo owner  
 **Hometown:** Bergamo, Italy 
@@ -77,7 +77,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_enckels.jpg)Name:** Simon Enckels  
+ **![](https://i.ormos.uk/e5/1d/e51d2d9d7ff5cb98c72fe0b94c96b48fd7bbffa41088da04f906bf59debe69fc.jpg)Name:** Simon Enckels\
 **Age:** 24  
 **Occupation:** Teacher  
 **Hometown:** Hasselt, Belgium 
@@ -97,7 +97,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_yasooka.jpg)Name:** Shota Yasooka  
+ **![](https://i.ormos.uk/0f/e4/0fe4312c12386fe9921ae67c04d947d6ef06d1c8d4ea0ca1dc306f81a9107563.jpg)Name:** Shota Yasooka\
 **Age:** about 30  
 **Occupation:** Pro player  
 **Hometown:** Tokyo, Japan 
@@ -117,7 +117,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_huschenbeth.jpg)Name:** Arne Huschenbeth  
+ **![](https://i.ormos.uk/a2/68/a26851825528caca41cad65ae917685987f441a5293fc309611c24b341267893.jpg)Name:** Arne Huschenbeth\
 **Age:** 19  
 **Occupation:** *Magic* grinder  
 **Hometown:** Hamburg, Germany 
@@ -137,7 +137,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_holzinger.jpg)Name:** Thomas Holzinger  
+ **![](https://i.ormos.uk/dd/96/dd969e9708d0f725977bc3454cec7b79950824c4ddd20668a8794b7b0f84cfeb.jpg)Name:** Thomas Holzinger\
 **Age:** 24  
 **Occupation:** Playing green and white creatures  
 **Hometown:** Salzburg, Austria 
@@ -157,7 +157,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_boucek.jpg)Name:** Jaroslav Boucek  
+ **![](https://i.ormos.uk/ba/0a/ba0abc3fc901e344c1f8ba8bcb4ff0068cac018f160fe7ce559446812378d7c0.jpg)Name:** Jaroslav Boucek\
 **Age:** 29  
 **Occupation:** Card player, opening a store in Olomouc  
 **Hometown:** Samotišky, Czech Republic 
@@ -177,7 +177,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_sochurek.jpg)Name:** Petr Sochůrek  
+ **![](https://i.ormos.uk/68/5b/685b07454a60a3c0f0e82c24cdde4263e22fa8eba492c43eee983b1f127007ec.jpg)Name:** Petr Sochůrek\
 **Age:** 22  
 **Occupation:** Pro player  
 **Hometown:** Prague, Czech Republic 
@@ -197,7 +197,7 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 * * *
 
   
- **![](http://media.wizards.com/2016/events/gprim16/gprim_t8_blohon.jpg)Name:** Lukas Blohon  
+ **![](https://i.ormos.uk/ff/ad/ffada55e685c91b0e4a319212833d35d7c495bfb2780a67e19e0cbb8a9e4b6c0.jpg)Name:** Lukas Blohon\
 **Age:** 26  
 **Occupation:** *Magic* player  
 **Hometown:** Prague, Czech Republic 

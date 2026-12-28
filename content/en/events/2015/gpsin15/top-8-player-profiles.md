@@ -58,7 +58,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Reid Duke
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Duke.jpg)
+![](https://i.ormos.uk/4a/57/4a574bfd1ae5f534c618cfd2f8047c1ac35b4219fa998111cfde56566ee36c42.jpg)
 
 **Hometown:** Sugar Loaf, New York, USA  
 **Age:** 25  
@@ -77,7 +77,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Kawasaki Keita
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Kawasaki.jpg)
+![](https://i.ormos.uk/10/23/102382c92693783f2e3c15df1fef969c8e836b8a29b0a96ca1ec82168728562b.jpg)
 
 **Hometown:** Osaka, Japan  
 **Age:** 29  
@@ -95,7 +95,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Masaaki Hitomi
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Masaaki.jpg)
+![](https://i.ormos.uk/fc/04/fc041d4370f1602de94fdd1e32c6823f920b618f15eb26189570fc7d11508cd7.jpg)
 
 **Hometown:** Tokyo, Japan  
 **Age:** 27  
@@ -114,7 +114,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Yuta Takahashi
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Takahashi.jpg)
+![](https://i.ormos.uk/41/ab/41abcda66cc11f30b41ddca0a2038bf09dabe27a4c80d0738f0e6221834a7b1e.jpg)
 
 **Hometown:** Tokyo, Japan  
 **Age:** 29  
@@ -133,7 +133,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Ray Wee Wei Song
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Wee.jpg)
+![](https://i.ormos.uk/6b/3a/6b3aae0d3b4f3f2355dea6c3624caaee76044c7e3bd1d2e16ea18b1ed6cfbd66.jpg)
 
 **Hometown:** Singapore  
 **Age:** 24  
@@ -152,7 +152,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Joshua Yang Zhijian
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Yang.jpg)
+![](https://i.ormos.uk/35/b7/35b7ca74c96966c9541b346eef8189040e851719c2ea16b5697d86cd71245ee8.jpg)
 
 **Hometown:** Singapore  
 **Age:** 31  
@@ -171,7 +171,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Steven Tan
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Tan.jpg)
+![](https://i.ormos.uk/39/49/394932d1a27a78755f1649164a12352c0cfe175576bdcb11a15311b1f05ff808.jpg)
 
 **Hometown:** Singapore  
 **Age:** 29  
@@ -190,7 +190,7 @@ Learn more about Grand Prix Singapore's Top 8 competitors by taking a look throu
 
 # Tay Junhao
 
-![](http://media.wizards.com/2015/events/gpsin15/T8Profile_Jun-Hao.jpg)
+![](https://i.ormos.uk/65/37/653790a254e3abc9dca280ce0216d80698f71e67063409092b9fa8b4b90c0335.jpg)
 
 **Hometown:** Singapore  
 **Age:** 26  

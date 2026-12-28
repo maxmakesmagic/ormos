@@ -80,7 +80,7 @@ Just when it appeared like Giotta could stabilize, thanks to a [Courser of Kruph
 
 Thomas Enevoldsen takes the lead!
 
-![](http://media.wizards.com/2014/events/gputr14/thomas-enevoldsen.jpg)
+![](https://i.ormos.uk/02/4e/024e6dddf5fb8e55a3530b5d2f4d2cc23498eda0f16d8d20747de822c7d1a86e.jpg)
 
 *Thomas Enevoldsen now had to win only one more game to remain in competition!* 
 

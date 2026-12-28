@@ -82,7 +82,7 @@ When Park used every trick he could to survive Gotou's final attack, Gotou revea
 
 Yuya Sugiyama vs. Lai Pak Yin 
 
-![](http://media.wizards.com/2014/events/gpkob14/r9_sugiyama_lai.jpg)
+![](https://i.ormos.uk/66/d2/66d2327d7c257d350df1bbaca6d5f0fe53f34cea39e4ceaa722bec4ea7dbbc68.jpg)
 
 *L-R Sugiyama, Lai* 
 

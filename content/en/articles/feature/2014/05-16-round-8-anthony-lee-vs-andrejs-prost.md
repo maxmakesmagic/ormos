@@ -69,7 +69,7 @@ He was also ahead of the pace set by his opponent this round, Pro Tour veteran A
 
 "You're doing better than I did. I did not win a match in my first two," Prost said of his first Pro Tours. This one happens to be his twelfth. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r8_lee_prost.jpg)
+![](https://i.ormos.uk/be/91/be919a3b693d1639185fe45080b38a8405cae647f09eac83090d795b4c954a9c.jpg)
 
 *Anthony Lee's second Pro Tour saw him in a good position going into the Day Two. His opponent, Andrejs Prost, emphasized that before they began their match.* 
 

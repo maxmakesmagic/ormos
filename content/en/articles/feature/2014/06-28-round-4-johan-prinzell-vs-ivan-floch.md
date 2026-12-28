@@ -131,7 +131,7 @@ Flock again attacked with his Dictated team. Prinzell quickly double blocked [Ny
 
 Prinzell could only muster a [Centaur Battlemaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Battlemaster). Succumbing to Floch's fliers on the next turn.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM4Floch.jpg)
+![](https://i.ormos.uk/df/94/df9463c8db82955b350e3fd7936dc710430fb77059b705f06a6147f9a153b667.jpg)
 
 "I almost got to cast this guy," Floch said with a smile, pointing to the [Benthic Giant](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthic+Giant) in his hand, signaling that although his deck has some really strong cards, it also has some not as strong.
 

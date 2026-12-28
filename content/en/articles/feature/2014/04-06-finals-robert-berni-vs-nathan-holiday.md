@@ -73,7 +73,7 @@ Holiday spent his second and third turn deploying [Cloudfin Raptor](https://web.
 
 While Berni had spot-removal to answer most of Holiday's creatures, including for his own stolen [Nightveil Specter](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), it was too slow and not enough, as Holiday continued to fuel his hand with cards courtesy of his [Bident of Thassa](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). A [Master of Waves](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) made things elementary, and Berni was more than willing to move to a second game. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/finals_berni.jpg)
+![](https://i.ormos.uk/3b/79/3b79866a20eb2b0fff5816e7f03533861c52148141d0862daf3814fe8b52b7ac.jpg)
 
 *Robert Berni* 
 
@@ -83,7 +83,7 @@ When Berni's Thoughseize on the second turn of Game 2 revealed [Bident of Thassa
 
 [Domestication](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domestication), however, cleared the frog lizard path and allowed Holiday to get an attack in with his [Tidebinder Mage](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) and [Mutavault](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). Berni's rats began to increase in number. One traded with an attacking [Frostburn Weird](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) on the next turn, and another Rat traded with the domesticated frog lizard a turn after that. When Holiday was out of threats, Berni took the opportunity to start attacking with his [Pack Rat](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/finals_holiday.jpg)
+![](https://i.ormos.uk/b4/16/b416b6e7f53c11f73c7c4ec2cbe646afa14ad68814e501c98fd8009e18531e57.jpg)
 
 *Nathan Holiday* 
 

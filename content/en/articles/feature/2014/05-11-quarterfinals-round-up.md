@@ -63,7 +63,7 @@ render_recovery: []
 ---
 In the first game, Sushalskyy, playing red-white, brought the beats with, amongst other, heavy-hitting Minotaurs [Kragma Butcher](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kragma+Butcher) and [Fanatic of Mogis](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis). Lehner's blue-black deck was more about small incremental advantages achieved through [Sigiled Starfish](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) and [Siren of the Silent Song](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+of+the+Silent+Song). He tried to race, but despite [Sudden Storm](https://web.archive.org/web/20140511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm) to buy more time was not succesful.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qf_lehner_v_sushalskyy.jpg)
+![](https://i.ormos.uk/e4/34/e43433a62a33cde6a5422bc52b420ccee95036285a97a7889f47aea2bd370715.jpg)
 
 *Bernhard Lehner vs. Sergiy Sushalskyy*
 
@@ -77,7 +77,7 @@ Unfortunately the final game was largely decided by Sushalskyy's mulligan to fou
 
 **Bernhard Lehner 2-1 Sergiy Sushalskyy**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qf_dominguez_v_floch.jpg)
+![](https://i.ormos.uk/7c/10/7c107bef545d699ff0e6f40d3c4106d71e29b9e6b09181f6a725cd362e2bfd00.jpg)
 
 *Javier Dominguez vs. Ivan Floch* 
 
@@ -93,7 +93,7 @@ For the second game, Dominguez was stuck on four Islands, even after [Divination
 
 **Javier Dominguez 2-1 Ivan Floch**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qf_anteri_v_vanderhallen.jpg)
+![](https://i.ormos.uk/90/c6/90c66d1867c9caec299836b44eac22ee172e2fcef6db31090c999a3e257e9824.jpg)
 
 *Fabrizio Anteri vs. Nicolas Vanderhallen*
 
@@ -109,7 +109,7 @@ Time for game three, and here it again was Anteri who set the pace, with [Golden
 
 **Fabrizio Anteri 2-1 Nicolas Vanderhallen**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qf_yu_v_fior.jpg)
+![](https://i.ormos.uk/18/28/1828ff5264cbdd32749cbbb84f49596c725769c72604b8028209b1648b4a4e48.jpg)
 
 *Ben Yu vs. Daniel Fior* 
 

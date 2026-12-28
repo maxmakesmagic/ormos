@@ -73,7 +73,7 @@ Starting with the release of *Amonkhet*, we're streamlining split cards a bit. T
 
 Previously, we played a delicate dance when asking about the converted mana cost of split cards.
 
-![Destined to Lead](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)
+![Destined to Lead](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)
 
 *   Sometimes Destined to Lead's converted mana cost was most like two: [Goblin Dark-Dwellers](https://web.archive.org/web/20170404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) could target it.
 *   Sometimes it was more like four: [Transgress the Mind](https://web.archive.org/web/20170404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) could exile it.

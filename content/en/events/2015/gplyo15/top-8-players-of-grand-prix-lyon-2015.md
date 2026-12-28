@@ -56,7 +56,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_neirynck.jpg)
+![](https://i.ormos.uk/b9/ea/b9eaaf80e4a523d05882e798d75e391f3b9d720dd0df7d88d5a545b8e1082a41.jpg)
 
 ### Branco Neirynck
 
@@ -76,7 +76,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_seibold.jpg)
+![](https://i.ormos.uk/fd/9a/fd9ab0f6bf8bfbc80c3588d148682152facdd421afc73b61bc1613cb1d89648d.jpg)
 
 ### Christian Seibold
 
@@ -96,7 +96,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_saito.jpg)
+![](https://i.ormos.uk/80/1c/801c6739fd412724cb2483b06c37350c703f10450cc601ac514e6757d8fec308.jpg)
 
 ### Tomoharu Saito
 
@@ -116,7 +116,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_reiter.jpg)
+![](https://i.ormos.uk/42/67/4267e54a846b1c83026d7c448877948a09eac322c3ef30b25454f4ef7243c192.jpg)
 
 ### Florian Reiter
 
@@ -136,7 +136,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_lemoine.jpg)
+![](https://i.ormos.uk/4c/98/4c98b878c373f0f2e7b3c33d1052399b1fa7ee3fd2b8e4427faced08fac8a2c1.jpg)
 
 ### Vincent Lemoine
 
@@ -156,7 +156,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_litvak.jpg)
+![](https://i.ormos.uk/25/97/2597a69c4bc99863b38e3b1e0822f4db662b504ae6ae4613b83f3cdb7804acf3.jpg)
 
 ### Mark Litvak
 
@@ -176,7 +176,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_weidemann.jpg)
+![](https://i.ormos.uk/f1/a3/f1a3442e7cc4fabd0d9b9b51f26ec7115db1627f9d296d33d51a19d5b759a056.jpg)
 
 ### Felix Weidemann
 
@@ -196,7 +196,7 @@ After 15 rounds, with a total of 1,944 others eliminated, only eight players rem
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/t8_bouillot.jpg)
+![](https://i.ormos.uk/62/61/626153054402f41ec08537679bdea680bc2a1c45ea47df98ddecf6c58d58fdf8.jpg)
 
 ### Damien Bouillot
 

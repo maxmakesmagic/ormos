@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Nine years ago, Roland Chang showed up to The Vintage Championship with a Mishra's Workshop deck that caught everyone unprepared and steamrolled its way to victory. Today, the latest Vintage craze seems to be [Treasure Cruise](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), especially in [Delver of Secrets](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) style strategies. It seems the format has unwittingly moved to a place where Mishra's Workshop could, once again, be a force to be reckoned with. Chang is undefeated going into the eighth round here today, and his chances for Top 8 are looking very good. 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/ChangComeback.jpg)
+![](https://i.ormos.uk/f8/36/f836706a997d151a03608daf5ffd0e708c5aea94fbd4c04558322e60e6d84d75.jpg)
 
   
 

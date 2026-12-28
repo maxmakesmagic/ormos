@@ -86,7 +86,7 @@ Enjoying all [the new *Innistrad: Crimson Vow* cards](https://web.archive.org/we
 
 Here's all the dates to mark on your calendars as we wrap up an incredible 2021 and look ahead to an exciting 2022 for *Magic!*
 
-![VOW Set logo](https://media.wizards.com/2021/images/daily/en_UytDste86D.png)
+![VOW Set logo](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
 ![Vow teaser artwork](https://media.wizards.com/2021/images/daily/kokKXZC5j1.jpg)
 

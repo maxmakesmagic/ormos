@@ -58,7 +58,7 @@ The Top 4 players in the *Magic Online* Championship have a varied level of expe
 
 ### Lukas Blohon
 
-![](http://media.wizards.com/2017/events/mtgochamp16/top4_blohon.jpg)
+![](https://i.ormos.uk/b8/cf/b8cf970fddc812f2005da48e5b7efae5aac7c72f133b37d602955b8fa19d7ded.jpg)
 
 **MTGO Name:** buky
 
@@ -86,7 +86,7 @@ The Top 4 players in the *Magic Online* Championship have a varied level of expe
 
 ### Ryosuke Urase
 
-![](http://media.wizards.com/2017/events/mtgochamp16/top4_urase.jpg)
+![](https://i.ormos.uk/3f/70/3f7083b7603e3cb844694916d4c913f2e1bebf34e3f54f11c6d8614019ea66b2.jpg)
 
 **MTGO Name:** lighdar
 
@@ -114,7 +114,7 @@ The Top 4 players in the *Magic Online* Championship have a varied level of expe
 
 ### Josh Utter-Leyton
 
-![](http://media.wizards.com/2017/events/mtgochamp16/top4_utterleyton.jpg)
+![](https://i.ormos.uk/f4/c4/f4c4e2b1cadb4aaf04e833d8205631e4fdc59ca624c69189709bd9bdc0a0f303.jpg)
 
 **MTGO Name:** wrapter
 
@@ -142,7 +142,7 @@ The Top 4 players in the *Magic Online* Championship have a varied level of expe
 
 ### Márcio Carvalho
 
-![](http://media.wizards.com/2017/events/mtgochamp16/top4_carvalho.jpg)
+![](https://i.ormos.uk/80/02/80022a356987babfecf4b915970cf24ff45ce4ab4d38541bb41bc76186ada398.jpg)
 
 **MTGO Name:** Kbol\_
 

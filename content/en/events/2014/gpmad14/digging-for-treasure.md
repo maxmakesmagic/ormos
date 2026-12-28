@@ -64,7 +64,7 @@ He added, "Though, in a way, it didn't make the deck better than others, because
 
 Talking about combo, I asked Platinum pro and long-time [Splinter Twin](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) advocate Patrick Dickmann about his new version of the deck featuring [Dig Through Time](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). "The card is good enough to run the full four. Good enough even to make some adjustments to the deck to better accommodate the delve. For example, I now have a couple of [Thought Scour](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour)s in my list," said Dickmann. "Which actually isn't half bad these days anyway because of all the [Serum Visions](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). When your opponent scries two cards to the top, putting those into the graveyard is often worth it, even if it helps with the opponent's delve."
 
-![](http://media.wizards.com/2014/events/gpmad14/dig_dickmann.jpg)
+![](https://i.ormos.uk/40/df/40df3d65985637c2daa36f1539407eddf4e73b916b34e37ef89da133e038bac9.jpg)
 
 *Patrick Dickmann*
 

@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2015/events/gpmia15/t8_baumeister.jpg)**Name:** Corey Baumeister
+![](https://i.ormos.uk/d3/e3/d3e3c410343c78bc71e7690f0aedda6a2f4f2ea684b9cbfa7a12bf9deab0b8fe.jpg)**Name:** Corey Baumeister
 
 **Age**: 23
 
@@ -75,7 +75,7 @@ render_recovery: []
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpmia15/t8_grodzinski.jpg)**
+**![](https://i.ormos.uk/e1/6c/e16c93ad4be585ff6b906e88698d86a5edf53cdea2c5ef260a7635e33e6a3521.jpg)**
 
 **Name:** Ryan Grodzinski
 
@@ -98,7 +98,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpmia15/t8_lee.jpg)  
+![](https://i.ormos.uk/ae/6b/ae6bc480018ca40cc622356f63f33d653820807d887e89bd73b8f3d8c3ff0491.jpg)\
 **Name:** Brian Lee
 
 **Age**: 26
@@ -120,7 +120,7 @@ render_recovery: []
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpmia15/t8_boswell.jpg)
+![](https://i.ormos.uk/60/8e/608e7d002ff8ffb55d5deebcdecc88c4cbf7887b41da10c23b114a0a5f79d26c.jpg)
 
 **Name:** Andy Boswell
 
@@ -145,7 +145,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/2015/events/gpmia15/t8_kastel.jpg)
+![](https://i.ormos.uk/3a/f1/3af11017ba21ea16bed4d126194915e18707dfd7bd49a6f2d9301b4dfb21e7c3.jpg)
 
 **Name:** Chad Kastel
 
@@ -167,7 +167,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmia15/t8_cecchetti.jpg)
+![](https://i.ormos.uk/20/61/20615fff9aed7b6c181c53e8202cbea2980c3752af690b347b2fba9821248c07.jpg)
 
 **Name:** Daniel Cecchetti
 
@@ -189,7 +189,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmia15/t8_betesh.jpg)
+![](https://i.ormos.uk/f2/54/f254ea397ba2da6f617470eebba4ebe99a673f402e9e49ac209f4644c51b5c76.jpg)
 
 **Name:** Ralph Betesh
 
@@ -211,7 +211,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmia15/t8_syed.jpg)
+![](https://i.ormos.uk/62/57/62577ce0a1405e28464c7cf4f8190e157f20578e3a8fe6143c6d9bed3812d589.jpg)
 
 **Name:** Zan Syed
 

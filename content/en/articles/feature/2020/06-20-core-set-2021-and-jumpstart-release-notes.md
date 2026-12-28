@@ -2311,7 +2311,7 @@ Whenever one or more +1/+1 counters are put on another non-Hydra creature you co
 
 # BUY-A-BOX PROMO CARD-SPECIFIC NOTES
 
-![Rin and Seri, Inseparable](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)
+![Rin and Seri, Inseparable](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
 Rin and Seri, Inseparable  
 {1}{R}{G}{W}  

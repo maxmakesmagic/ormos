@@ -96,7 +96,7 @@ However, he wouldn't have a lot of time. [Copper Carapace](https://web.archive.o
 
 Matsumoto pressed on, dropping Iyanaga to 3 with his spirit army. [Blinding Souleater](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Souleater) did its thing. Iyanaga dropped Matsumoto to 2, and then extended the hand when Matsumoto's army came in for the lethal attack.
 
-![](http://media.wizards.com/2015/events/gpchi15/Trophy-Shot.jpg)  
+![](https://i.ormos.uk/5e/e0/5ee09f29cb4f1e7300082c44572f1cf2c66fa807e98182d328fedf194bc7a5a1.jpg)\
 *Congratulations to Yuki Matsumoto, modern master and Grand Prix Chiba champion!* 
 
 *   [Complete coverage of Grand Prix Chiba](https://web.archive.org/web/20150531000000/http://magic.wizards.com/node/390451)

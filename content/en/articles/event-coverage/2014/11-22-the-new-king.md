@@ -56,7 +56,7 @@ Owen Turtenwald has been playing high-profile *Magic* events for the better part
 
 I sat down with Turtenwald to discuss his relationship with *Magic*, his ability to progress, and his plans for the future.
 
-![](http://media.wizards.com/2014/events/gpott14/MeetTurtenwald.JPG)
+![](https://i.ormos.uk/c1/dd/c1ddbdb4be80441a13bd5a03bf72309f6210db5951a7b0e9278d011e00d5f23b.jpg)
 
 *Owen Turtenwald*
 

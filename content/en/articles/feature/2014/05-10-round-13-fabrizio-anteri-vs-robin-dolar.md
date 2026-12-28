@@ -67,7 +67,7 @@ Stepping into the feature match area, both Fabrizio Anteri of Italy and Robin Do
 
 Anteri was particularly happy with his deck, an aggressive red white deck which he felt was a little ahead of the curve power-wise, and had the removal to punish bad draws. The concern though was that the overall power level of the packs at the draft had appeared strong - he would have to hope that Dolar's blue green build was not similarly powerful.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r13_dolar.jpg)
+![](https://i.ormos.uk/e9/7c/e97c3575019198f3dfc18654fc3e44c7d8051919d0cd8231c556eb11331cb42c.jpg)
 
 *Robin Dolar* 
 
@@ -81,7 +81,7 @@ Dolar was short on green mana and passed on turn four with just his scorpion ali
 
 Dolar had a workable seven and the initiative in game two, leading with a [Swordwise Centaur](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur), and soon buffing it with an [Ordeal of Thassa](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa), to swing for four. [Bolt of Keranos](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bolt+of+Keranos) was enough to put a stop to those shenanigans, but Dolar had a follow up in [Coastline Chimera](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera), who matched up nicely against Anteri's [Eagle of the Watch](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eagle+of+the+Watch). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r13_anteri.jpg)
+![](https://i.ormos.uk/2b/78/2b7897cd2592e3e9a33587550cb2b9f90e9794f355fba6dd6bec2d894c76e95e.jpg)
 
 *Fabrizio Anteri* 
 

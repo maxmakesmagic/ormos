@@ -100,19 +100,19 @@ Along the way, they'll encounter strange new sights—but also much that's famil
 
 Kicker is returning, as Jace shows above, and as you can also see here with Bloodchief's Thirst:
 
-![Bloodchief's Thirst](https://media.wizards.com/2020/znr/en_uEWOIgbaEY.png)![Bloodchief's Thirst Promo](https://media.wizards.com/2020/znr/en_KBvvjY0w6Z.png)
+![Bloodchief's Thirst](https://i.ormos.uk/87/f7/87f71cc61f5d38453bf6b3f5fadcad4941a9e5f160e95962d205ad53d9b56cb4.png)![Bloodchief's Thirst Promo](https://media.wizards.com/2020/znr/en_KBvvjY0w6Z.png)
 
 Landfall is also making its return, with two *very* familiar faces. Landfall cards also get the showcase treatment for *Zendikar Rising*, so watch for these hedronized versions of landfall cards:
 
-![Lotus Cobra](https://media.wizards.com/2020/znr/en_94zyrBZ06t.png)![Lotus Cobra Alt](https://media.wizards.com/2020/znr/en_oBldofpmBQ.png)
+![Lotus Cobra](https://i.ormos.uk/83/b6/83b662638e390b16d024469ef6ad3ccda67ea7f7442e04d4e66b82cbb0143c48.png)![Lotus Cobra Alt](https://media.wizards.com/2020/znr/en_oBldofpmBQ.png)
 
 ![Omnath, Locus of Creation](https://media.wizards.com/2020/znr/en_CZ8e0cFucX.png)![Omnath, Locus of Creation Alt](https://media.wizards.com/2020/znr/en_ASkN2qKbD1.png)
 
 Though this may feel familiar, Zendikar is still a very dangerous place to travel alone. You'll need—your party!
 
-![Shepherd of Heroes](https://media.wizards.com/2020/znr/en_qCVjS9Sip3.png)![Acquisitions Expert](https://media.wizards.com/2020/znr/en_GucK6u0sW4.png)![Tazri Beacon of Unity](https://media.wizards.com/2020/znr/en_AHTGw7Wb00.png)
+![Shepherd of Heroes](https://i.ormos.uk/2c/bf/2cbffb20a569ee09781f74806bca4bf6a0d76ba702665c80ed47b97eed7694a6.png)![Acquisitions Expert](https://i.ormos.uk/ea/f4/eaf4e5eb25a234eb4b818cf7bfec28ba4fe6099b817ef4f0083b6c457e13fc6c.png)![Tazri Beacon of Unity](https://i.ormos.uk/67/68/6768861c059ce66deaceb3d900b048c47fa4d2411153361c5fe64c217551e9df.png)
 
-![Linvala Shield of Sea Gate](https://media.wizards.com/2020/znr/en_3SfNpcNBWj.png)![Spoils of Adventure](https://media.wizards.com/2020/znr/en_drnXVx8izb.png)
+![Linvala Shield of Sea Gate](https://i.ormos.uk/02/c7/02c73570681822358a963197e60f298737ed5b298ee97694af39de7fb6734f61.png)![Spoils of Adventure](https://i.ormos.uk/25/9a/259acec7eaa0434144af5bc0a08bc3188dd67338c7097594dfcfe98ce61a2540.png)
 
 ![Alt Linvala Shield of Sea Gate](https://media.wizards.com/2020/znr/en_0Gng1j7OD0.png)![Alt Tazri Beacon of Unity](https://media.wizards.com/2020/znr/en_IDuIvJxx2s.png)
 
@@ -140,7 +140,7 @@ Also found on Zendikar is a new twist on double-faced cards we're calling modal 
 
 ![Needleverge Pathway](https://media.wizards.com/2020/znr/en_bEX3pwCEOA.png "Needleverge Pathway")
 
-![Pillarverge Pathway](https://media.wizards.com/2020/znr/en_5i0bnLGiOo.png "Pillarverge Pathway")
+![Pillarverge Pathway](https://i.ormos.uk/60/2b/602b766cac4668bdbb911a8eb6c607905208d48412faebfadde28c850d6daf61.png "Pillarverge Pathway")
 
 ![Riverglide Pathway](https://media.wizards.com/2020/znr/en_piHdkf3FZP.png "Riverglide Pathway")
 
@@ -201,7 +201,7 @@ Coming in Q1 of 2021, we're heading to Kaldheim, *Magic*'s take on what a world 
 
 Next up is Strixhaven, the most elite University in the multiverse!
 
-![Strixhaven logo](https://media.wizards.com/2021/images/daily/en_7shDsuudeD.png)
+![Strixhaven logo](https://i.ormos.uk/10/0c/100cb214f9429a1607a59a135de55f456c48f1994634a1da0f787edb2ed911c1.png)
 
 Then, in the most exciting mix since peanut butter and jelly—*Adventures in the Forgotten Realms* is the first *Dungeons & Dragons*-themed *Magic* set. Releasing in place of what would be a Core Set, *Adventures in the Forgotten Realms* is going to excite fans of both *Magic* and *Dungeons & Dragons*!
 

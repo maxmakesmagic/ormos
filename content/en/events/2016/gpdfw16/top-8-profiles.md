@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After more than 2,000 players competed in Grand Prix Dallas, only eight remained to play for the trophy. Congratulations to these players for advancing to the Top 8!
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-napoli.jpg)Name:** Phillip Napoli
+**![](https://i.ormos.uk/8c/42/8c42e987b50930e225d8397832d919e9ded7bb3635b9a8a822e8245fc907f9d9.jpg)Name:** Phillip Napoli
 
 **Age:** 36 + counting
 
@@ -78,7 +78,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-bbd.jpg)Name:** Brian Braun-Duin
+**![](https://i.ormos.uk/a0/64/a0641aed8ecfa10dfbb95358b7b6cbdaef1a8e1cb575215a44df320233f86c97.jpg)Name:** Brian Braun-Duin
 
 **Age:** 30
 
@@ -108,7 +108,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-burkhart.jpg)Name:** Corey Burkhart
+**![](https://i.ormos.uk/4c/f4/4cf4c36d703a2a88547348716bf6881a53999eab2679e506bf39158054dab6cd.jpg)Name:** Corey Burkhart
 
 **Age:** 24
 
@@ -133,7 +133,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-mei.jpg)Name:** Michael Mei
+**![](https://i.ormos.uk/91/24/91248bc423d74b662eadffc6142ac9a5f146c5b0a0a60adf8bad6d1c227456ef.jpg)Name:** Michael Mei
 
 **Age:** 24
 
@@ -157,7 +157,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-d%27ambrose.jpg)Name:** Nicolas D'Ambrose
+**![](https://i.ormos.uk/3a/8f/3a8fcf7a75676dfb4c2c857f6f6b788f992ae716d0635015d1cb2bf2538d109f.jpg)Name:** Nicolas D'Ambrose
 
 **Age:** 22
 
@@ -181,7 +181,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-voss.jpg)Name:** Zach Voss
+**![](https://i.ormos.uk/e4/93/e4937425056d564ecdc3275de276cc12e764df32a7d9ba4addc4bb7e9c3c2836.jpg)Name:** Zach Voss
 
 **Age:** 23
 
@@ -205,7 +205,7 @@ After more than 2,000 players competed in Grand Prix Dallas, only eight remained
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-mitas.jpg)Name:** Alex Mitas
+**![](https://i.ormos.uk/40/38/403873a49b6f85cd410b94ecf4e582f37857eaa496f752ac24b32a1f9651b2e1.jpg)Name:** Alex Mitas
 
 **Age:** 21
 
@@ -231,7 +231,7 @@ Played on the Pro Tour once...
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpdfw16/t8-mackie.jpg)Name:** Kevin Mackie
+**![](https://i.ormos.uk/6b/1b/6b1bf8e36758174839ba6b7e5f2ebc2a62f109fda35c444e42fbc1966ca35bdb.jpg)Name:** Kevin Mackie
 
 **Age:** 22
 

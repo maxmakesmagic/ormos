@@ -329,7 +329,7 @@ Those who have earned knighthood take great pride in their strength and deploy i
 
 **The Great Henge**
 
-![Gnomon Portal concept art](https://media.wizards.com/2019/images/daily/XLkSw6dcyN.png)
+![Gnomon Portal concept art](https://i.ormos.uk/c4/46/c446a978bbc231908b3a28da7a224f06c0b39d4636b46d5f6c4d98e4f1a96601.png)
 
 The Great Henge is a large circle of enormous stone monoliths arranged in a variety of shapes and patterns, depending on when you visit it. A singular mountainous stone slab dominates the center of the Henge and acts as the gnomon of a massive sundial. At sunrise and sunset on certain dates, the shadows of the surrounding monoliths fall in such a way that the central stone becomes a magical gate to the depths of the wilds. The surrounding calendar stones can be lifted and moved to align with the desired time and location of the journey. Moving a monolith even slightly is a great feat of strength; moving several of them to the right positions to open the portal is enough to virtually guarantee a Garenbrig knighthood. Someone who goes through at sunrise and fails to return at sunset might return in a year and a day; if they do not return then, they are likely lost forever.
 

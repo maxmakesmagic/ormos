@@ -74,7 +74,7 @@ The summary? Both players did lots of not much. Then Villela had his face burned
 
 Hwang had commented how much damage the [Kin-Tree Warden](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Warden) had saved Villela during the first game, so [Debilitating Injury](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) was an insta-kill when Villela spent turn two laying the regenerator. 
 
-![](http://media.wizards.com/2014/events/gporl14/Top%204%20-%20Eugene.jpg)
+![](https://i.ormos.uk/e4/21/e42153341104fc47cd4e9bc55505768b4ae5a7033abc2a3706a7f646656c6525.jpg)
 
   
 

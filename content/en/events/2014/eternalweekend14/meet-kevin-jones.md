@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Kevin Jones, known Jeskai apologist, has been a staple of the Northeastern United States *Magic* scene for a number of years. Over the last few months, Jones has quickly established himself as one of the better up-and-coming players in the area. Jones has been dominating StarCityGames Open Series events as of late, and with his current undefeated record, things are looking pretty good for him at the Legacy Championship.
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQJones.jpg)
+![](https://i.ormos.uk/1d/40/1d40539e6bb3c3a018ead11deb8e3fffa140e68f20f0e45eacdee5a41761422a.jpg)
 
 *Kevin Jones*
 

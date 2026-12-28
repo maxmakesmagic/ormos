@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix San Jose's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_hausman.jpg)Name:** Ari Hausman-Cohen
+**![](https://i.ormos.uk/b7/df/b7df36ebdf087ac85ac3051a7e985c06f6683652f79ce9d586d180db33b1950f.jpg)Name:** Ari Hausman-Cohen
 
 **Age:** 23
 
@@ -127,7 +127,7 @@ A good way to close out a great weekend.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_berni.jpg)Name:** Roberto Berni
+**![](https://i.ormos.uk/b1/e1/b1e163dd7265eb8937d51f0c81a8e539543d8143f38d8c820f727f19a17e0027.jpg)Name:** Roberto Berni
 
 **Age:** 31
 
@@ -215,7 +215,7 @@ It means I’m obligated to play Constructed.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_tao.jpg)Name:** JC Tao
+**![](https://i.ormos.uk/16/a2/16a24b1188f587df667f86a31ea5c1e7421097c048a06a2827e1ffe0b146c73f.jpg)Name:** JC Tao
 
 **Age:** 31
 
@@ -250,7 +250,7 @@ Get to draft even more!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_tan.jpg)Name:** Richard Tan
+**![](https://i.ormos.uk/6f/3b/6f3b57c355a9363f5285073a1c978cd2c73d8107f74406a003211918c4944c05.jpg)Name:** Richard Tan
 
 **Age:** 28
 
@@ -287,7 +287,7 @@ I get to play at the Pro Tour again!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_asbach.jpg)Name:** John Asbach
+**![](https://i.ormos.uk/eb/66/eb66765d0aee1b6d7eed70ad432538f9880aafc1833d751b950a2f0e23adf485.jpg)Name:** John Asbach
 
 **Age:** 25
 
@@ -326,7 +326,7 @@ My first Pro Tour qualification, money to help lay for grad school.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_ragsdale.jpg)Name:** Adam Ragsdale
+**![](https://i.ormos.uk/3f/27/3f2777f03790fb839805cde009c986f187b579a8133e8dc0b5db61303ba26e3c.jpg)Name:** Adam Ragsdale
 
 **Age:** 28
 

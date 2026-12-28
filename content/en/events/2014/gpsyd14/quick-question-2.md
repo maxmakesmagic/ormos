@@ -65,7 +65,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_HuangHaoShan.jpg)
+![](https://i.ormos.uk/b1/a1/b1a1d3d83bfeaf7c9b98f8cc0c7d4132a40dd95cbda5ba29e764c591729b410c.jpg)
 
  ***Huang Hao-Shan:** "[Heliod's Pilgrim](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Pilgrim)."* 
 
@@ -76,7 +76,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_KelvinChew.jpg)
+![](https://i.ormos.uk/02/e1/02e12f876ce86eba9dd2929be2b72e9c3f1164b266deb14b0ce85c1b6f3f7485.jpg)
 
  ***Kelvin Chew:** "[Festergloom](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festergloom), there's a lot of X/1's in the format."* 
 

@@ -58,7 +58,7 @@ After 15 rounds, with a total of 2,076 others eliminated, only eight players rem
 
 ### Fabrizio Anteri
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_anteri.jpg)
+![](https://i.ormos.uk/fe/bc/febc2961147ba09617f513f3966c75f8277b206b4f7cd70b678e4019dc30b51e.jpg)
 
 **Age:** 26 
 
@@ -86,7 +86,7 @@ Nine Grand Prix Top 8s, four wins.
 
 ### Mehdi Saadi
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_saadi.jpg)
+![](https://i.ormos.uk/4d/1a/4d1a390e2b1e3ab3804b5b0a6f214259a170af24bf1e1228aa667ccfb9e5d58e.jpg)
 
 **Age:** 24 
 
@@ -114,7 +114,7 @@ Went 10-4-1 at Grand Prix Madrid in September.
 
 ### William Jensen
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_jensen.jpg)
+![](https://i.ormos.uk/00/19/001922bd9c90413f3ae9f76a0f177e391517d4575f642b3c3cd5a79e5afba7c1.jpg)
 
 **Age:** 33 
 
@@ -142,7 +142,7 @@ Hall of Fame 2013.
 
 ### Viktors Kazanskis
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_kazanskis.jpg)
+![](https://i.ormos.uk/c3/5f/c35fe70264d5b702405da70ce8c94cf59f9af7e1880d1bf63f3fd81b2acc2f45.jpg)
 
 **Age:** 26 
 
@@ -170,7 +170,7 @@ White-red. [Fiery Temper](https://web.archive.org/web/20160417000000/https://gat
 
 ### Brian Braun-Duin
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_bbd.jpg)
+![](https://i.ormos.uk/77/41/7741c20bd1e6e591ac37e31ce6085138797634a0b514145a76357c4cefc38ee5.jpg)
 
 **Age:** 29 
 
@@ -198,7 +198,7 @@ Three copies of [Topplegeist](https://web.archive.org/web/20160417000000/https:/
 
 ### Shaun McLaren
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_mclaren.jpg)
+![](https://i.ormos.uk/47/36/473679d95c3b545f107216f3e86afa86d4b4f33441509d165e5d59bbd1921a81.jpg)
 
 **Age:** 28 
 
@@ -226,7 +226,7 @@ Green-Blue Clues with [Jace, Unraveler of Secrets](https://web.archive.org/web/2
 
 ### Reid Duke
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_duke.jpg)
+![](https://i.ormos.uk/b3/0b/b30bed5589e8c58b50e71635581dd1d5c1ce520899b8ca1bb23736489efd1fae.jpg)
 
 **Age:** 26 
 
@@ -254,7 +254,7 @@ Green-Blue Clues with [Jace, Unraveler of Secrets](https://web.archive.org/web/2
 
 ### Ferran Vila
 
-![](http://media.wizards.com/2016/events/gpbar16/t8_vila.jpg)
+![](https://i.ormos.uk/cc/d7/ccd7618adbcd53462f835cd5f155df5a61240d0cc6189e92a6586b0cc246a8b9.jpg)
 
 **Age:** 40 
 

@@ -83,7 +83,7 @@ The first game of this match was an exercise in how much damage this deck is cap
 
 "It's possible that I should have just taken both [Lifebane Zombie](https://web.archive.org/web/20140622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie)s," Rietzl admitted to Friedman, "But the [Desecration Demon](https://web.archive.org/web/20140622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) in my hand made me want to take [Ultimate Price](https://web.archive.org/web/20140622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price). Then you had to go and draw [Hero's Downfall](https://web.archive.org/web/20140622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and [Devour Flesh](https://web.archive.org/web/20140622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) in the next two turns and completely wreck my plan." 
 
-![](http://media.wizards.com/2014/events/gpchi14/r5_rietzl.jpg)
+![](https://i.ormos.uk/ac/0c/ac0caf83a0860168e36852e4a5b3c1d91f10235a50a76279b0b2c9c3b4ebcda6.jpg)
 
 *Paul Rietzl* 
 

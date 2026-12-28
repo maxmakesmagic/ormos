@@ -123,7 +123,7 @@ Due to unforeseen circumstances, we've had some switches to the lineup for this 
 
 The April MOPR period runs from March 30, 2016, through April 27, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_blighted_fen.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_arcanis_the_omnipotent.png)
+![](https://i.ormos.uk/2a/d3/2ad3f895936436e56b8db9e4fb9eb8ac5e7c1966051f54ddde05b9a5b5f292af.png)![](https://i.ormos.uk/e4/37/e4379091c71b511f8f4a3800cf4c97cf392045f4e5073b867b1bc626adf1091b.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen">Blighted Fen</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent">Arcanis the Omnipotent</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -133,7 +133,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the March MOPR promos, like this [Burst Lightning](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_burst_lightning.png)
+![](https://i.ormos.uk/cb/13/cb1301d5551b50df099cb92c489a8dc75a9bc760ab034646451ca8853134b99b.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160315000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 

@@ -223,7 +223,7 @@ Use whatever characters that language uses.
 
 * * *
 
-![](https://media.wizards.com/2020/und/en_APxa8BPet2.png)
+![](https://i.ormos.uk/e5/8d/e58de6d3bb659e04fe3df1f17a2b07b58af96179e58123b5dd6738186c4f5480.png)
 
 Acornelia, Fashionable Filcher  
 3B  
@@ -244,7 +244,7 @@ No. You, the player, get the counters, and you can keep them in your stash wheth
 
 * * *
 
-![](https://media.wizards.com/2020/und/en_dXF3dJodQ8.png)
+![](https://i.ormos.uk/51/d1/51d18ebfea50c4263e02707f707d4a8d224ac0564f33b92ab765cab275d2df41.png)
 
 Alexander Clamilton  
 2U  

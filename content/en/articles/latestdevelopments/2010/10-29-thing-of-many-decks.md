@@ -562,7 +562,7 @@ Let's go to one last deck for today.
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ld/ld114_venser.jpg)  
+![](https://i.ormos.uk/6e/56/6e56c24e569aae9a35756c2e372cd20dac785601011ca41803a696df8c71469f.jpg)
 
 One of the cards I had the most fun with in the Future Future League while we developed *Scars of Mirrodin* was [Venser, the Sojourner](https://web.archive.org/web/20101029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner). For quite a long time, I didn't see any results that included decks with Venser, which had me worried. I'm not usually attached to one particular card or deck being powerful, but I knew from playing Venser that he was really fun. We err on the side of making things that we identify as being extra fun a little stronger, and Venser was something that I thought was totally sweet. As it turns out, finding the right deck for Venser just might have been tricky. On the surface, he seems to want to be in a base white-blue deck. Perhaps it could look something like this deck, which I played in the Future Future League at the time of *Scars of Mirrodin* development:
 

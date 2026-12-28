@@ -77,14 +77,14 @@ Quick Questions starts off with a look at awkward or retrospectively rough first
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/detora_draft.jpg)
+![](https://i.ormos.uk/a1/77/a17791eaf88aec62b7b7b5e8a87f2682a9892f57cb0b01a373f8209eab3fb737.jpg)
 
  ***Melissa de Tora, 6-2 on Day 1** - [Liliana Vess](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess). She's good, but it's a risky pick. You'd much rather take her later once you know what your deck looks like.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/froehlich_draft.jpg)
+![](https://i.ormos.uk/31/77/3177f338720f7610898dd7c327349e3c2de8284984d5b7b54597ef582af688d6.jpg)
 
  ***Eric Froehlich (21), 5-3 on Day 1** - I've first-picked [Midnight Guard](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard) at least three times.* 
 

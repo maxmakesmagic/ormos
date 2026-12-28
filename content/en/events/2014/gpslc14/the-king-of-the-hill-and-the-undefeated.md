@@ -112,7 +112,7 @@ Nicholas LeBlanc's [Goblin Rabblemaster](https://web.archive.org/web/20140907000
 
 And in a match that went right up into extra turns in Game 2, Allen Sun used a powerful control deck with [Stormtide Leviathan](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan), [Cruel Sadist](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Sadist), [Chasm Skulker](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Skulker), and [Jace, the Living Guildpact](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) to slowly grind away at Neil Anderson's [Genesis Hydra](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) and Garruk, Apex Hunter machinations. Despite deathtouch beasts and Hydra summonings, Sun stayed true to his plans with bounce and flying cutting the path to victory. 
 
-![](http://media.wizards.com/2014/events/gpslc14/undef.jpg)
+![](https://i.ormos.uk/69/ae/69aef83a46bc75d575ed623a5b1314d2eee3a9906744d8730a00cf2eadfa7629.jpg)
 
 *(Left to Right) Nathan Holiday, Ian Robertson, (11) Shaun McLaren, and Allen Sun are your undefeated players from Day 1 at Grand Prix Salt Lake City.* 
 

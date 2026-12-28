@@ -73,7 +73,7 @@ Going undefeated in any portion of the Pro Tour is something rare and special. T
 
 So it can't be some kind of coincidence that the Team One Percent fielded three players who buzzed through Modern with pristine 5-0 records, especially considering one of the three isn't even playing the same deck as the other two.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/onepercent.jpg)
+![](https://i.ormos.uk/08/d5/08d5d24b2b30f76b1fb53cd93ae0a4e4bced18c3de46e5a61609265aa319f35c.jpg)
 
 *You may or may not have heard of (left to right) Kai Burnett, Sam Tharmaratnam, and Maksym Grym of The One Percent just yet, but give it time. This Canadian contingent is poised to break out in a big, big way.* 
 

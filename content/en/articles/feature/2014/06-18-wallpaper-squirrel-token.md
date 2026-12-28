@@ -69,7 +69,7 @@ SQUIRREL!!!
 
 That's better, but it still doesn't match the internet's collective reaction to the art on the long awaited Squirrel Token from *Conspiracy*.
 
-![](http://media.wizards.com/images/magic/daily/wallpapers/0006_MTGCNS_TOK_EN_LR.jpg)
+![](https://i.ormos.uk/d6/95/d695eb878bc84f3a58888325b4a271f2f110e22f66e2e3d9385145329dffa576.jpg)
 
 While this isn't the first time we've seen a Squirrel token (or the first time we've seen the [Squirrel's Nest](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel%27s+Nest) enchantment that produces Squirrels), the art by Daniel Ljunggren has quickly become a fan favorite. So, for all of the Squirrel fans out there (SQUIRREL!!!), we've created wallpapers for your amusement.
 

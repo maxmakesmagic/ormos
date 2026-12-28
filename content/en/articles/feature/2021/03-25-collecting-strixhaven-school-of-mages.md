@@ -109,7 +109,7 @@ Tom Jenkot, principal art director and lead art director for both versions of th
 
 Both frames accentuate the art to make these Mystical Archive cards bring an illuminated manuscript feel onto a *Magic* card in a stunning way.
 
-![Swords to Plowshares](https://media.wizards.com/2021/stx/en_GvGcna4vRF.png)![Swords to Plowshares JP variant](https://media.wizards.com/2021/stx/jp_wrxgPxYWTm.png)
+![Swords to Plowshares](https://i.ormos.uk/d1/f9/d1f9a18e62f9bb46d0aef9053a6341f0d7c66e08e58622bea657fe64ee30c1d6.png)![Swords to Plowshares JP variant](https://media.wizards.com/2021/stx/jp_wrxgPxYWTm.png)
 
 # Mystical Archive in Boosters
 

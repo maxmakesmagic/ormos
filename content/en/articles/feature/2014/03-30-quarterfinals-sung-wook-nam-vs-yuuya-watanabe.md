@@ -65,7 +65,7 @@ Nam began with a [Thoughtseize](https://web.archive.org/web/20140330000000/https
 
 Nam pushed on with the disruption with a [Thoughtseize](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), then both players summoned [Desecration Demon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s, who dutifully glared at each other through the skies. Watanabe started using Rat Pack tokens to tap down Nam's [Desecration Demon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), knocking the GP:Melbourne champion down to dangerously low life. Nam pondered his options. With a [Mutavault](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and 3 other lands on the board, he could stave off the Demon for a turn if necessary. He attacked, knocking Watanabe to 13, then summoned a second Demon and passed. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_nam.jpg)
+![](https://i.ormos.uk/fe/f7/fef7a50a309f4b4c724dfb6f90b798e49f6a3cc42458d1b3cf4cc6a84400e305.jpg)
 
 *Nam considers some triggers* 
 
@@ -83,7 +83,7 @@ Nam attacked through the air for 7, then summoned a [Gray Merchant of Asphodel](
 
 A [Thoughtseize](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Watanabe stripped Nam of an underworld connections, and a follow-up [Duress](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) on the second turn took another one, but Watanabe failed to play a second land. Intrigued, Nam tried a [Thoughtseize](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) of his own and Watanabe spread a hand full of [Underworld Connections](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), a [Bile Blight](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), and another pair of [Thoughtseize](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_watanabe.jpg)
+![](https://i.ormos.uk/9f/42/9f429332cbe2eee351547d77caf1f416022fcd694f32e2d2a9affe5b72a22d7a.jpg)
 
 *Packing Rats like there's no tomorrow.* 
 

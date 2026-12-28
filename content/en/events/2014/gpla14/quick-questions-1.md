@@ -86,7 +86,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20EFro.jpg)
+![](https://i.ormos.uk/11/cc/11cc77869e7862a5f86a593abb8130158bdb6e42c428a01924d2e09686e388fd.jpg)
 
 ***(11) Eric Froehlich** – [Nullify](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify). Can I say that? People need to play more of that.* 
 

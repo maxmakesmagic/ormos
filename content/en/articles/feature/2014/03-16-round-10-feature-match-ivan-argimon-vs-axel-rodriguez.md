@@ -93,7 +93,7 @@ Brimaz was hit with another [Doom Blade](https://web.archive.org/web/20140316000
 
 Rodriguez had the advantage in the third game, attacking for 2 with [Precinct Captain](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) before Argimon had mana for his [Hero's Downfall](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)s. However, that advantage quickly dissipated when it Rodriguez passed without a land or any color of mana other than white. He did have an [Imposing Sovereign](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign) on the third turn, as well as a replacement [Precinct Captain](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain), but he lost both Captains to [Hero's Downfall](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)s on sequential turns. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r10_argimon.jpg)
+![](https://i.ormos.uk/58/9e/589e55a821a3d319c0545d5071ccc8cad9b434c2d77da113ec7863430d80605a.jpg)
 
 *Ivan Argimon* 
 

@@ -61,14 +61,14 @@ Black, Cohen and Severa had coasted through Grand Prix Louisville, starting off 
 
 Now they found themselves in the finals, trying to go wire-to-wire to become the Grand Prix Louisville champions.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_SamBlackTeam.jpg)**  
+**![](https://i.ormos.uk/89/8a/898a17b3a125675e296a1aacc70805ea2eb5287b3bfe3014d5660b0afd8fc3b4.jpg)**\
 *(20) Sam Black, Matt Severa and Justin Cohen.*
 
 The only thing standing between them and victory — the second team event win in a row for Severa and Cohen, who teamed with Mike Hron to win Washington D.C. earlier in the year — was another Hall of Famer and his talented teammates.
 
 Ben Rubin had been happily living in *Magic* “retirement” until friends Matt Boccio and Tillman Bragg pulled him back in for Grand Prix San Jose last year, where they finished fifth. That run relit the fire for four-time Pro Tour Top 8 competitor Rubin, who said he had been hooked ever since that event. The team was back together for Louisville, and they dispatched two Pro Tour winners and a former Player of the Year in Alexander Hayne, Steve Rubin and Mike Sigrist in the semifinals.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_BenRubinTeam.jpg)**  
+**![](https://i.ormos.uk/5a/f0/5af0ae105e6f8e8509ea7dad568e673c3e4368cf77d74dbd7ad33512c4128323.jpg)**\
 *Matthew Boccio, Ben Rubin and Tillman Bragg*
 
 A spectacular matchup in the finals of the tournament, and three matches would decide the winner.

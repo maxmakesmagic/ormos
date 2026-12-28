@@ -85,7 +85,7 @@ So, game one happened like this. Both W/U/R players played some lands. Zheng tap
 
 Yup, it was just that easy.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r14_rivera.jpg)
+![](https://i.ormos.uk/9e/8c/9e8cfd5f4e8e2167834e842421c9a24e929216742857ad0c959254d612e732d9.jpg)
 
 *In Game 1, Rivera defeats Flash in a flash.* 
 

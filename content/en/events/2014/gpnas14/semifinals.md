@@ -72,7 +72,7 @@ But with honor, the men lined up, like Napoleonic wars, and readied for battle. 
 
 Jesse Hampton, the man who started driving here in a snowstorm from Charlotte at 3 am Saturday morning, was on Mardu; so was Pat Cox. Cox had hits like [Ankle Shanker](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker) and [Mardu Charm](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm), but had to skew high for two [Rite of the Serpent](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+the+Serpent) for more removal. This was because Hampton had taken up anything he could. He had a [Crackling Doom](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom), [Arc Lightning](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and three [Arrow Storm](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm). 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semis_cox_team.jpg)
+![](https://i.ormos.uk/2b/75/2b75953e5dc0c58606547714ee120650eb751684ee819d5255c015cbaf2e70b6.jpg)
 
   
 

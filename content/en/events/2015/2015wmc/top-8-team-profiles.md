@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Austria
 
-![](http://media.wizards.com/2015/events/2015wmc/austria_team.jpg)
+![](https://i.ormos.uk/df/d7/dfd7b36fd2be216e53dd85e5c5d06293a8c76ee9718484aa54d8c603be3e4d18.jpg)
 
 The players on this year's Team Austria have had their taste of success before, but mostly at the Grand Prix level. Team captain Valentin Mackl made it into the Top 8 on six separate occasions, while Nikolaus Eigner and Christoph Aukenthaler both have a Grand Prix title to their name. The Austrians had been near the top of the standings all weekend long and they were looking to keep it that way.
 
@@ -140,7 +140,7 @@ A lot. I was working really hard this year to be qualified for anything. Having 
 
 # Denmark
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_denamark_team.jpg)
+![](https://i.ormos.uk/c3/70/c3706046bc00d2749f1c550f03184b0f4ffdc6f474cfb74bbd7b84bb3b1552a4.jpg)
 
 The Danes were an easy pick as one of the favorites this year. Not only did they go into the weekend as the reigning World *Magic* Cup champions, several members of their team had been doing extremely well on the Pro Tour over the course of the past year. Team captain Martin Dang had won Pro Tour *Dragons of Tarkir* and No. 17 Martin Müller had placed in the Top 8 at Pro Tour *Battle for Zendikar*. Now they only needed to win three more rounds to become the first repeat champions.
 
@@ -226,7 +226,7 @@ The perfect ending for a great personal *Magic* year, and also much closer to th
 
 # France
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_france_team.jpg)
+![](https://i.ormos.uk/ed/ef/edefdfef93c9d7344a7ebe651a0fe5e436d36d9b102af3183a92c4a824f0ebb0.jpg)
 
 France won the World *Magic* Cup in 2013, so this year the country is fighting for the trophy once more, but with a different squad. Although most of the players on the French team are relatively unknown, Pro Tour Theros finalist Pierre Dagen is a household name, and the country has a rich *Magic* history.
 
@@ -312,7 +312,7 @@ A crazy dream come true and a great pleasure! Thanks to all our supporters!
 
 # Guatemala
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_guatemala_team.jpg)
+![](https://i.ormos.uk/47/46/47468214a0d8b12ab01c080f708fe415388f2c4c56bf1d9bcb88c6f64eea5edd.jpg)
 
 Here's one of the famous wild cards we so often see at the World *Magic* Cup. Guatemala made it to the Top 8 largely on the back of their strong Limited game, going 4-1-1 across the two Team Sealed portions, compared to a meager 3-2-2 in Standard. They would clearly need to do better if they wanted to make it past the quarterfinals.
 
@@ -392,7 +392,7 @@ To become a professional *Magic* player. For Guatemala, it would bring together 
 
 # Italy
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_italy_team.jpg)
+![](https://i.ormos.uk/c6/fb/c6fb4d4cd40e6d9f8cd051f2e1edbf63e818297c1e0fa15ed40e1b50362b9cff.jpg)
 
 Italy's captain is headlined by team captain Marco Cammilluzzi and WMCQ winner Andrea Mengucci, who both have a Pro Tour Top 8 to their name. This tournament marks Italy's best performance as this event to date, and all four players were feeling confident in Unified Standard.
 
@@ -478,7 +478,7 @@ Reliving 2006, when Italy won the World Cup in Football but this time living it 
 
 # Japan
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_japan_team.jpg)
+![](https://i.ormos.uk/de/7e/de7e5effc9795cc894e2c75994db19407b7988ddc25c96aff729172b88902262.jpg)
 
 Going by previous accomplishments, Japan clearly had one of the strongest teams in attendance this year, with No. 16 Yuuya Watanabe, Hall of Famer Kenji Tsumura, and Pro Tour *Battle for Zendikar* finalist Ryoichi Tamada. However, it looked quite different if one concentrated on previous results specifically at the WMC. Although the Japanese often had had strong teams in the past, they never even made it to Day Two before. This year's team already proved different and made it further than ever. So really there was no reason for them to stop winning now.
 
@@ -564,7 +564,7 @@ A dream comes true for Japan.
 
 # Scotland
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_scotland_team.jpg)
+![](https://i.ormos.uk/f1/fb/f1fb5fdc98909956628b5ef392baa7b1746bac589f57239c50f612a548cf12dc.jpg)
 
 Scotland always does well at the World *Magic* Cup, having never missed Day Two at this event. Wearing traditional Scottish kilts and under the leadership of the experienced captain Stephen Murray, who is playing his third World *Magic* Cup and has competed in 13 Pro Tours, the spirited Scots defeated Greece in the final match of Saturday to make it to the Top 8.
 
@@ -650,7 +650,7 @@ After starting 1-3 and being 0-2 in the last stage of Day Two, to complete the c
 
 # Thailand
 
-![](http://media.wizards.com/2015/events/2015wmc/t8_thailand_team.jpg)
+![](https://i.ormos.uk/e3/53/e3537c09c525b637cd739e348a4822926330b870d30fd2a3e4be0857dc34445b.jpg)
 
 The squad from Thailand may not hold as much premier event experience as some of the other teams in the Top 8, but they made up for that with a desire to put up a good performance at this event. Led by captain Veerapat Sirilertvorakul, who has played at 11 Pro Tours, this tournament marks the first Top 8 success for the Thai team.
 

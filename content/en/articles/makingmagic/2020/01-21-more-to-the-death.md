@@ -152,7 +152,7 @@ During my preview columns, I talked about how we examined all the mechanics in *
 
 **Kroxa, Titan of Death's Hunger and Uro, Titan of Nature's Wrath**
 
-![Kroxa, Titan of Death's Hunger](https://media.wizards.com/2019/thb/en_RqAUxIdUU0.png)![Uro, Titan of Nature's Wrath](https://media.wizards.com/2019/thb/en_sE0KSSyd9K.png)
+![Kroxa, Titan of Death's Hunger](https://media.wizards.com/2019/thb/en_RqAUxIdUU0.png)![Uro, Titan of Nature's Wrath](https://i.ormos.uk/2b/f1/2bf12f001c2a036b19313a2a414ec2410f6f62da64567cd85b4e517a42da2c64.png)
 
 Part of visiting the Underworld was our ability to bring up stories of the past. One of those stories was about the Elder Giants. I think in the beginning our plan was to have five Elder Giants, but they really felt like mythic rare creatures and we didn't end up having enough slots for all five, so we settled on the two we liked the most. As the creatures were modelled after the titans from Greek Mythology, we felt it would be fun to model them after the titans from *Magic 2011* (which I believe were modeled after the titans from Greek mythology).
 

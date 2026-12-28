@@ -58,7 +58,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_Juza.JPG)
+![](https://i.ormos.uk/57/b5/57b5ae6d97c6d9bdaeb09d58027557fa3b0d79aef80c3bc48f8f6b89f8148e4b.jpg)
 
 **Martin Jůza**
 
@@ -80,7 +80,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_PeiyuanZheng.JPG)
+![](https://i.ormos.uk/47/35/47350b944764bba6c1187acff7aa1e0fa75ef8dd38d8f5dd4c5df90f1abf7d7a.jpg)
 
 **Peiyuan Zheng**
 
@@ -102,7 +102,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_Larsen.JPG)
+![](https://i.ormos.uk/ca/17/ca17075f0eb8624e88517670b048ee5b53372c7a7ff8d4d7517de4b4b447de13.jpg)
 
 **Christoffer Larsen**
 
@@ -124,7 +124,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_Atl18_Negri.JPG)
+![](https://i.ormos.uk/97/8a/978ac0fb45fde098c154c7811d798d04abe49232a340737c9a5073e37bf68f3d.jpg)
 
 **Kazu Negri**
 
@@ -144,7 +144,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_JoaoChoca.JPG)
+![](https://i.ormos.uk/b7/17/b7177d249e86465b3b8ba647f5a0649c2fdfbab382ef7c7ec9057c18864394c1.jpg)
 
 **Joao Choca**
 
@@ -166,7 +166,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_TakumiUtsunomiya.JPG)
+![](https://i.ormos.uk/03/f1/03f1fb7aafe2f9ed71c51e97d83176442cd4e1bc3c200f5789d1e40cd4709e74.jpg)
 
 **Takumi Utsunomiya** 
 
@@ -188,7 +188,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_Utsunomiya.JPG)
+![](https://i.ormos.uk/87/d2/87d2cbd13e98f5502019d5e2eafa95e10618391427d1a33254f1497f6a05d688.jpg)
 
 **Yoshihiko Ikawa** 
 
@@ -210,7 +210,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_Glogowski.JPG)
+![](https://i.ormos.uk/1d/98/1d98bfc124d8aa1fa4ade4bb1512472e62c5a983d8c4f32806fa2f8f72a1fb94.jpg)
 
 **Piotr Głogowski**
 

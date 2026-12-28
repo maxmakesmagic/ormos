@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Montreal's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_gareau.jpg)Name:** Philippe Gareau
+**![](https://i.ormos.uk/48/c0/48c0ded74cf4ba67e1d744446e6e23178fec9fc84703226c9a958acf5df78fc2.jpg)Name:** Philippe Gareau
 
 **Age:** 28
 
@@ -80,7 +80,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_madill.jpg)Name:** Jamie Madill
+**![](https://i.ormos.uk/82/3d/823d7f4fcaa51b325785c786852ec8f3cee2d5fec896a1d69620b071732c89ec.jpg)Name:** Jamie Madill
 
 **Age:** 37
 
@@ -105,7 +105,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_felix.jpg)Name:** Felix Tse
+**![](https://i.ormos.uk/76/5e/765e744bf0ab64e46343811abb56d27121bad0c8f1d361ca0268e547ea14fe50.jpg)Name:** Felix Tse
 
 **Age:** 31
 
@@ -130,7 +130,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_mclaughlin.jpg)Name:** Morgan McLaughlin
+**![](https://i.ormos.uk/43/36/43361429231ec2a5346da9f3a487607d1fc20906933e5030432840c33dbdd30e.jpg)Name:** Morgan McLaughlin
 
 **Age:** 27
 
@@ -155,7 +155,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_ferneyhough.jpg)Name:** Michael Ferneyhough
+**![](https://i.ormos.uk/e7/be/e7be0b91ca02ce59e0ebf7e88dfdcdd0553d834d02b94a81dbee2e4f64a5394d.jpg)Name:** Michael Ferneyhough
 
 **Age:** 34
 
@@ -180,7 +180,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_cochran.jpg)Name:** Hunter Cochran
+**![](https://i.ormos.uk/71/ec/71ec0603607fa820ac21791c62119707260a2038d409abc839e12f0571e371c6.jpg)Name:** Hunter Cochran
 
 **Age:** 24
 
@@ -206,7 +206,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_lombardi.jpg)Name:** Robert Lombardi
+**![](https://i.ormos.uk/8b/e5/8be55adbaeab0232c08a992de123326d1194a5216ea514bee30ccd03810d1f0e.jpg)Name:** Robert Lombardi
 
 **Age:** 32
 
@@ -229,7 +229,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors—including who they ar
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpmon16/t8_demers.jpg)Name:** Hugo Demers
+**![](https://i.ormos.uk/e2/0e/e20e649694203eb9b27b8ecea3aaf01320a85e4afbb9b4b806bdb9479705423e.jpg)Name:** Hugo Demers
 
 **Age:** 23
 

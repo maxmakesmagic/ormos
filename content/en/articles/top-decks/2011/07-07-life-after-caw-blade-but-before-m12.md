@@ -471,7 +471,7 @@ Gao played arguably the more conventional [Valakut](https://web.archive.org/web/
 
 [Chancellor of the Tangle](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chancellor+of+the+Tangle) is the definition of high-risk / high-reward in card selection. It is almost unprecedented in how awesome it can be... but only on the first turn. You can play a [Llanowar Elves](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) / [Birds of Paradise](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) / [Arbor Elf](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) / whatever on the second turn (say after a turn-one [Terramorphic Expanse](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse)), but [Chancellor of the Tangle](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chancellor+of+the+Tangle) does what it does best only on the first.
 
-![](http://media.wizards.com/images/magic/daily/td/td150_chancellorArt.jpg)  
+![](https://i.ormos.uk/4d/b6/4db6b216b0b61ab65a2750afbc0b0ebaa2d1a472ec4ff45c852610563dac1636.jpg)
 
 That said, what it does is quite powerful.
 

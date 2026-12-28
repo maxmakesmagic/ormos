@@ -55,7 +55,7 @@ render_recovery: []
 After fifteen grueling rounds of *Khans of Tarkir* Limited play, only eight players remained to fight for title of Grand Prix champion. Let's get to know them a little better, shall we? 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_nagy.jpg)
+![](https://i.ormos.uk/f6/d2/f6d29cedee8e5c2d794445db668f8def1314a95ba04227cc46f8ae0868c9b203.jpg)
 
 ### Tamás Nagy
 
@@ -77,7 +77,7 @@ Temur. 3-0. [Icefeather Aven](https://web.archive.org/web/20141130000000/http://
 Temur. 2-1. [Savage Punch](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch). 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_juza.jpg)
+![](https://i.ormos.uk/15/19/15194189086e341bf7301b26c1d767e907f4537f07241d73b2f8a6415c9c3c91.jpg)
 
 ### Martin Jůza
 
@@ -99,7 +99,7 @@ Temur 19 Land Special, 2-1, [Crippling Chill](https://web.archive.org/web/201411
 Red-Green, 3-0, [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert). 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_dagen.jpg)
+![](https://i.ormos.uk/f1/1f/f11f9a8e8687563aac61b0d29f821bacfa0b53dfca2310e44b18699fa2ed8934.jpg)
 
 ### Pierre Dagen
 
@@ -121,7 +121,7 @@ Two copies of [Armament Corps](https://web.archive.org/web/20141130000000/http:/
 [Butcher of the Horde](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde). I Red-White splashing everything, and went 2-1 again. 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_pruijt.jpg)
+![](https://i.ormos.uk/65/4f/654fec7c4c67ead5fa61ea983953e02f5c77b25d2e5cae0b546400c25740259b.jpg)
 
 ### Diederik Daan Pruijt
 
@@ -142,7 +142,7 @@ Mardu. [Ashcloud Phoenix](https://web.archive.org/web/20141130000000/http://gath
 [Sage of the Inward Eye](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) and two [Jeskai Charm](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm)s. 3-0. 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_vanMontfoort.jpg)
+![](https://i.ormos.uk/3f/a7/3fa7413d4f9dc0adf4fe57d6ab534283959431d95608e190b515cf403491bb1a.jpg)
 
 ### Kees van Montfoort
 
@@ -164,7 +164,7 @@ Jeskai. 3-0. Triple [Jeskai Charm](https://web.archive.org/web/20141130000000/ht
 Four-Color Monsters. 3-0. [Death Frenzy](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Frenzy) was what kept the deck alive. 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_yamamoto.jpg)
+![](https://i.ormos.uk/36/e8/36e8fc5938770b5440ccc9a8d140ea1dc7dae1db036022eda32843e45a91348e.jpg)
 
 ### Kentaro Yamamoto
 
@@ -186,7 +186,7 @@ Two Pro Tour Top 8s, three Grand Prix Top 8s.
 [Sultai Scavenger](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger), Sultai, 3-0. 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_plisov.jpg)
+![](https://i.ormos.uk/f5/ef/f5ef1eb9222e44d411e9bb1b59718efe4b3ed2d3658afd5a245abb5333849c40.jpg)
 
 ### Oleg Plisov
 
@@ -208,7 +208,7 @@ Sultai. Two Sultai Soothsayers, two Scout the Borders, and Sidisi, Brood Tyrant.
 Jeskai. Ashcloud Phoenix, Icy Blast. 
 
   
-![](http://media.wizards.com/2014/events/gpstr14/t8_pritsch.jpg)
+![](https://i.ormos.uk/60/30/60302ba9d7b49d0a5a2e926c7a8561748485f0ae7d14cb860dc9801ac5d661d0.jpg)
 
 ### Max Pritsch
 

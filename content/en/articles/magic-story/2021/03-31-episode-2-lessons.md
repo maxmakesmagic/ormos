@@ -310,7 +310,7 @@ Behind his mask, Extus smiled.
 
 Liliana set down the tome she had been studying and rubbed her eyes. Another day of fruitless research. She had done all that she could think of, and none of it would work. There wasn't a book or scroll or spell in Strixhaven that could bring Gideon back. Besides, with the Oriq on the move, there were more pressing matters at hand. Nobody else seemed to be taking them seriously.
 
-![Confront the Past](https://media.wizards.com/2021/images/daily/c4rd4r7_Yusyd7736S.jpg)
+![Confront the Past](https://i.ormos.uk/d2/e8/d2e86dabdd8ac082091485e71003c6043ee6d71a9f1224c0272e296dbad3f2ff.jpg)
 
 Confront the Past | Art by: [Kieran Yanner](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

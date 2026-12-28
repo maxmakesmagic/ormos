@@ -91,7 +91,7 @@ So many of the decks in this format are powerful, even if they don't necessarily
 
 The final player I wanted to check in with was the tenth-ranked player in the world, Brazilian superstar Willy Edel.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cyw_Edel.jpg)
+![](https://i.ormos.uk/e6/9b/e69bc35b8b9021d722e89c34ba71d8fab09c1ef9cf01b99169e1bea4991457e9.jpg)
 
 *Willy Edel chose to play with fire, but he might get burned...* 
 

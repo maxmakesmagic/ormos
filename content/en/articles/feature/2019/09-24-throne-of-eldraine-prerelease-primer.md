@@ -215,7 +215,7 @@ You might see something a little new and different staring you down in *Throne o
 
 Several cards in *Throne of Eldraine* have special or alternative versions. For example, check out the normal and showcase versions of an Adventure card:
 
-![Flaxen Intruder Alt](https://media.wizards.com/2019/eld/en_oSL3ssptHT.png)
+![Flaxen Intruder Alt](https://i.ormos.uk/a1/ab/a1abcdf08a2a5d95fa0f1926cca116d2679310d58d88aef42b52c292c432f060.png)
 
 Additionally, the planeswalkers in the set can also be opened in special borderless versions:
 

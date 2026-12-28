@@ -87,7 +87,7 @@ Now, not every card is available in every treatment, so I'll start with a look a
 
 # Set Boosters
 
-![Set Booster packaging](https://media.wizards.com/2021/images/daily/en_237Dnweysd.png)
+![Set Booster packaging](https://i.ormos.uk/98/e1/98e182e961bdfe6001a21691f40dd8de8e889c34523b9325e252a3a60b94de7a.png)
 
 Here is a complete look at the contents of a Set Booster.
 
@@ -105,7 +105,7 @@ Of note, the best *Modern Horizons 2* Set Booster will have any combination of f
 
 # Draft Boosters
 
-![Draft Booster packaging](https://media.wizards.com/2021/images/daily/en_2DwydEudnf.png)
+![Draft Booster packaging](https://i.ormos.uk/d4/08/d4089b789f1797364b6e438e55ede54e928131eedea816c42ce4663a736738be.png)
 
 Next up, let's look at the Draft Booster. We build the structure of the Draft Booster around the best possible Draft experience and include chances to find the exciting Booster Fun cards. The *Modern Horizons 2* Draft Booster, on average, will have more than one Booster Fun variant per pack.
 
@@ -122,7 +122,7 @@ Of note, while each Draft Booster will have at least one rare or mythic rare, th
 
 # Collector Boosters
 
-![Collector Booster packaging](https://media.wizards.com/2021/images/daily/en_7uywe3eDs1.png)
+![Collector Booster packaging](https://i.ormos.uk/3b/5c/3b5c4cbef5a845436b250bf65209a88b7217b62ad5402805889d93ac82a01ef0.png)
 
 Now, let's look at the Collector Booster! The Collector Booster for *Modern Horizons 2* comes with a guaranteed combination of four rare or mythic rares and is filled with all the coolest treatments! The Collector Booster is the only place that you can find foil-etched cards in *Modern Horizons 2* products as well as the only place that extended-art cards are offered.
 

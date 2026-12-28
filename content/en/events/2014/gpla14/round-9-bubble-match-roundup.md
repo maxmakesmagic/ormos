@@ -60,7 +60,7 @@ The first match-up finished was Jacob Wilson and William Jensen. Wilson was on A
 
 Wilson had early discard and early removal to take both starting creatures from Jensen out of play, and it was elementary after that.
 
-![](http://media.wizards.com/2014/events/gpla14/Josh%20Utter-Leyton%20against%20Shaun%20McLaren.jpg)
+![](https://i.ormos.uk/21/24/2124896c7956f2ca5204b91d775303e67f45fd5100ab99c39d3bbf70d6d7bae1.jpg)
 
   
 

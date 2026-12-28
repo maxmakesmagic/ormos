@@ -58,7 +58,7 @@ render_recovery: []
 
 # Yuki Matsumoto
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Yuki-Matsumoto.jpg)
+![](https://i.ormos.uk/e1/dd/e1ddf4870ee2e703ded297a7802833b980db09f0cbfe976dfe09537038b41890.jpg)
 
 **Hometown:** Tokyo  
 **Occupation:** Office Worker  
@@ -76,7 +76,7 @@ render_recovery: []
 
 # Ichiro Matsubara
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Ichiro-Matsubara.jpg)
+![](https://i.ormos.uk/0f/b9/0fb9838023eed51229508ce07d17539d47351133ea5b7a53fc9504c1d8948abe.jpg)
 
 **Hometown:** Tokyo  
 **Occupation:** Actor  
@@ -94,7 +94,7 @@ render_recovery: []
 
 # Shougo Sunada
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Shougo-Sunada.jpg)
+![](https://i.ormos.uk/7a/9c/7a9cb64801a43b0ae2567c662a3acaf92d5cf51db94736feba82ef95b4ca230e.jpg)
 
 **Hometown:** Kanagawa  
 **Occupation:** Engineer  
@@ -116,7 +116,7 @@ render_recovery: []
 
 # Kim Minsu
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Kim-Minsu.jpg)
+![](https://i.ormos.uk/c4/ec/c4ec99ed5ea3866818a85b08df96288e29b19ccdc9a94e72568515716a5c6a04.jpg)
 
 **Hometown:** Kanagawa  
 **Occupation:** Office worker  
@@ -134,7 +134,7 @@ render_recovery: []
 
 # Albert Budisanjaya
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Albert-Budisanjaya.jpg)
+![](https://i.ormos.uk/13/c3/13c321e762d3d0a459ed80ef44370ce37466fbc4e576463360a0beb9f1789497.jpg)
 
 **Hometown:** Surabaya  
 **Occupation:** Businessman  
@@ -152,7 +152,7 @@ render_recovery: []
 
 # Ryouta Shimizu
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Ryouta-Shimizu.jpg)
+![](https://i.ormos.uk/b1/4c/b14cf9cda097e0f90fc863754a68961494ec5111f219d4cb82529e0aec2ace02.jpg)
 
 **Hometown:** Tokyo  
 **Occupation:** Office worker  
@@ -170,7 +170,7 @@ render_recovery: []
 
 # Junya Iyanaga
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Junya-Iyanaga.jpg)
+![](https://i.ormos.uk/74/e4/74e4009ccac348e05d9e2bdcd91a2ffbc1ce2a9d4276ad86284dee84bbd20a4e.jpg)
 
 **Hometown:** Tokyo  
 **Occupation:** (N/A)  
@@ -188,7 +188,7 @@ render_recovery: []
 
 # Katsuhiro Mori
 
-![](http://media.wizards.com/2015/events/gpchi15/Top8-Katsuhiro-Mori.jpg)
+![](https://i.ormos.uk/ec/ae/ecae27252286951709bf470f3e9cd5fb1a1dbb21097b56283b9c45b43937740e.jpg)
 
 **Hometown:** Tokyo  
 **Occupation:** Business owner  

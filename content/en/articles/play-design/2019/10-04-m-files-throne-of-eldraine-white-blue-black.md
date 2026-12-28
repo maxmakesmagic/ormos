@@ -70,31 +70,31 @@ If you'd like to put a face to each name, click below to meet our commentators.
 
 ## Cast of Characters
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg) ERIK** – Erik Lauer, *Throne of Eldraine* lead designer (second half)  
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg) MaGo** – Mark Gottlieb, *Throne of Eldraine* lead designer (first half)  
+**![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg) ERIK** – Erik Lauer, *Throne of Eldraine* lead designer (second half)\
+**![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg) MaGo** – Mark Gottlieb, *Throne of Eldraine* lead designer (first half)\
 **![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS** – Yoni Skolnik, set designer  
 **![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
 **![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BRYAN** – Bryan Hawley, Play Design manager  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg) SPS** – Sam Stoddard, former set designer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg) ID** – Ian Duke, technical lead of Play Design  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF** – Aaron Forsythe, director of R&D  
+**![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg) SPS** – Sam Stoddard, former set designer\
+**![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, technical lead of Play Design\
+**![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, director of R&D\
 **![](http://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) TOMR** – Tom Ross, former play designer  
-**![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, principal editor  
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, principal editor\
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
 **![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, digital liaison  
-**![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg) GSV** – Gavin Verhey, product designer  
+**![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) GSV** – Gavin Verhey, product designer\
 **![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
 **![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
 **![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, former play designer (now esports manager)  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg) DGH** – Dave Humpherys, game design architect  
+**![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humpherys, game design architect\
 **![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg) NKM** – Nat Moes, editor  
 **![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
 **![](https://media.wizards.com/2018/images/daily/authorpic_markheggen.jpg) MH** – Mark Heggen, product architect  
-**![](http://media.wizards.com/2019/images/daily/authorpic_kennagle.jpg) KEN** – Ken Nagle, senior game designer  
-**![](http://media.wizards.com/2019/images/daily/authorpic_miketurian.jpg) MT** – Mike Turian, product architect  
+**![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, senior game designer\
+**![](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg) MT** – Mike Turian, product architect\
 **![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg) ROSEJ** – James Rose, *MTG Arena* game designer & member of the ELD Set Design team  
 **![](http://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) PTL** – Peter Lee, former game designer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg) TABAK** – Matt Tabak, *Throne of Eldraine* lead editor
+**![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK** – Matt Tabak, *Throne of Eldraine* lead editor
 
 And now, on to the cards!
 

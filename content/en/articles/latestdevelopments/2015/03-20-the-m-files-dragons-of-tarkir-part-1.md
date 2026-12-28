@@ -67,39 +67,39 @@ It's time once again to return to the M Files! Frequent readers of this column w
 
 But first, our cast of characters.
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)AF:** Aaron Forsythe—senior director of *Magic* R&D
+**![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)AF:** Aaron Forsythe—senior director of *Magic* R&D
 
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)AP:** Adam Prosak—*Magic* developer
 
 **![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)BrH:** Bryan Hawley—*Magic* developer
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danemmons.jpg)DE:** Dan Emmons—former *Magic* designer and member of the *Dragons of Tarkir* design team
+**![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)DE:** Dan Emmons—former *Magic* designer and member of the *Dragons of Tarkir* design team
 
 **![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)DEL:** Del Laugel—*Magic* editor manager
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)DH:** David Humpherys—*Magic* development manager, lead developer of *Fate Reforged*, and co-lead of *Dragons of Tarkir*
+**![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)DH:** David Humpherys—*Magic* development manager, lead developer of *Fate Reforged*, and co-lead of *Dragons of Tarkir*
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)EVL:** Erik Lauer—head developer and lead developer of *Khans of Tarkir*
+**![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)EVL:** Erik Lauer—head developer and lead developer of *Khans of Tarkir*
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)GSV:** Gavin Verhey—*Magic* designer
+**![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)GSV:** Gavin Verhey—*Magic* designer
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)ID:** Ian Duke—*Magic* developer
+**![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)ID:** Ian Duke—*Magic* developer
 
 **![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)KD:** Kelly Digges—*Magic* creative designer
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)Ken:** Ken Nagle—designer, lead designer of *Fate Reforged*, and lover of fatties.
+**![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)Ken:** Ken Nagle—designer, lead designer of *Fate Reforged*, and lover of fatties.
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg)MAGO:** Mark Gottlieb—design manager and lead designer of *Dragons of Tarkir*
+**![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)MAGO:** Mark Gottlieb—design manager and lead designer of *Dragons of Tarkir*
 
 **![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)MJG:** Mark Globus—principle designer for *Magic*
 
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)MJJ:** Mons Johnson—*Duel Masters* developer and *Magic* playtester
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)SPS:** Sam Stoddard—that's a-me!
+**![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)SPS:** Sam Stoddard—that's a-me!
 
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)TJA:** Tim Aten—*Magic* editor and *Dragons of Tarkir* development member
+**![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)TJA:** Tim Aten—*Magic* editor and *Dragons of Tarkir* development member
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg)TML:** Tom LaPille—former developer and co-lead of *Dragons of Tarkir*
+**![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)TML:** Tom LaPille—former developer and co-lead of *Dragons of Tarkir*
 
 And with that, on to the file:
 

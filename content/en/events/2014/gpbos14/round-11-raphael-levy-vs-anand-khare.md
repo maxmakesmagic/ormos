@@ -80,7 +80,7 @@ On turn 4 Khare laid a [Fire-Lit Thicket](https://web.archive.org/web/2014072700
 
 "Ah, you have nothing, that's what you have," Levy said. He cast a [Flames of the Blood Hand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) and sacrificed another fetch land to resupply his [Grim Lavamancer](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) and kill off the persisted Finks before the Township trigger resolved.
 
-![](http://media.wizards.com/2014/events/gpbos14/r11_levy.jpg)
+![](https://i.ormos.uk/74/09/7409f7aa141487b0a905b1ad93f8cf3f465079c54d34447fc491470b4e8242c4.jpg)
 
 *Raphael Levy*
 

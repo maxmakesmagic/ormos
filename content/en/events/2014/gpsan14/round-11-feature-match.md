@@ -54,7 +54,7 @@ render_recovery: []
 ---
 9-1 is a very good record. 9-2 is pretty decent too, but 10-1? That's the kind of record where a player can see the Top 8 coming into view. At the start of Round 11, Chile's Agustin Aldunate and Nicolas de Nicola of Argentina sit on that 9-1 record. Which of them will hit double figure victories this round? Judging by past form, the Argentinian may have the edge. Twice a team member at the World *Magic* Cup, de Nicola also made it as far as the semifinals at this very Grand Prix twelve months ago, and a win here would take him a good distance towards a repeat in the elimination rounds.
 
-![](http://media.wizards.com/2014/events/gpsan14/Nicolas-de-Nicola.jpg)
+![](https://i.ormos.uk/76/39/7639e7998b8dd7fbe32b5ac2b042d7d730f5448c1ff71cb87ad62f520385cc45.jpg)
 
 *Nicolas de Nicola*
 

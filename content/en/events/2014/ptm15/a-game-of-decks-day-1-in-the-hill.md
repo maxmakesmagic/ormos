@@ -56,7 +56,7 @@ Not all roads lead to the top. The path that the King of the Kill walks always d
 
 Coming off his first Pro Tour victory at Pro Tour *Journey into Nyx*, No. 9 Ranked Player Patrick Chapin returned to the stage. Seeding the King of the Hill with the winner of the last Pro Tour is only fair, after all. The obvious question is whether he'd be able to hold out against a new crowd of challengers.
 
-![](http://media.wizards.com/2014/events/ptm15/chapin_koth.jpg)
+![](https://i.ormos.uk/68/af/68afd988bc0aa620f3a00fc2e91eb010880c676e0430208aa5ed94a2ebb269b9.jpg)
 
 *As the Pro Tour *Journey into Nyx* Champion, Patrick Chapin began the event as the King of the Hill.* 
 

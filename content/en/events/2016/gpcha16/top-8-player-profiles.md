@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_graves.jpg)Robert Graves
+### ![](https://i.ormos.uk/b3/94/b394506ef4183d877ddbb79994a67b20907fbacaec8099535edc21536bba6656.jpg)Robert Graves
 
 **Hometown:** Louisville, KY
 
@@ -75,7 +75,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_wang.jpg)Jack Wang
+### ![](https://i.ormos.uk/b1/18/b118e34ddc1eb4cd3025ad9cc19ba172c76d671f9115e19e1a6d9c146f558128.jpg)Jack Wang
 
 **Hometown:** Philiadelphia, PA
 
@@ -94,7 +94,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_medrano.jpg)Adonnys Medrano
+### ![](https://i.ormos.uk/45/8e/458e5f51f9287834b0254899fbca0605d54c248a03a27abcdddb58e27bc2c799.jpg)Adonnys Medrano
 
 **Hometown:** Burke, Virginia
 
@@ -113,7 +113,7 @@ In your opinion, what’s the most underrated card in Modern? Your Favorite? Why
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_ganz.jpg)Andreas Ganz
+### ![](https://i.ormos.uk/fe/0c/fe0cedd6fa40960b2598d7bf1d146f04cc013e5bc53b40030937bc28c83504ec.jpg)Andreas Ganz
 
 **Hometown:** Zurich, Switzerland
 
@@ -132,7 +132,7 @@ In your opinion, what’s the most underrated card in Modern? Your Favorite? Why
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_black.jpg)Sam Black
+### ![](https://i.ormos.uk/7c/51/7c5176625f9bbeffeaf0d1c89c233f5ab2895dd41f0a4d064f5fd57883e0a39c.jpg)Sam Black
 
 **Hometown:** Madison, WI
 
@@ -152,7 +152,7 @@ In your opinion, what’s the most underrated card in Modern? Your Favorite? Why
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_kassis.jpg)Eli Kassis
+### ![](https://i.ormos.uk/04/9b/049bc8bee37b94f3ba32615bfa4904d7a7d570a6f06e1b64975a2cb0b61557f9.jpg)Eli Kassis
 
 **Hometown:** Vestal, NY
 
@@ -171,7 +171,7 @@ In your opinion, what’s the most underrated card in Modern? Your Favorite? Why
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_sigrist.jpg)Mike Sigrist
+### ![](https://i.ormos.uk/0a/d0/0ad0b317f7748c41566acc71bd560d2d4ad357c6d89161bea37b6a7c7bbc98a7.jpg)Mike Sigrist
 
 **Hometown:** Foxboro, MA
 
@@ -191,7 +191,7 @@ In your opinion, what’s the most underrated card in Modern? Your Favorite? Why
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcha16/t8_bolding.jpg)Jon Bolding
+### ![](https://i.ormos.uk/66/63/6663c1cfcc0ffea4583b1f0e11b867c38b61fe1fddb8b407a90270799013cbcf.jpg)Jon Bolding
 
 **Hometown:** Raleigh, N.C.
 

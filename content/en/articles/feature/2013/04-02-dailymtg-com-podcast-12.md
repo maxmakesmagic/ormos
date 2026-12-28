@@ -77,7 +77,7 @@ The Daily MTG Podcast is on iTunes! You can visit its page [right here](https://
 **[Episode 12 - A Verhey Awesome PAX](https://media.ormos.uk/0d/d8/0dd823e19f624e77a0de36da982e0f5b906bca36ae250268839776101e038ac6.mp3):** Trick, Tifa, and... Gavin! The team talk about how awesome PAX East was, what news there is from the event, and also their thoughts on You Make The Card! *(17:05)*  
  (6.1 MB)
 
-[**DailyMTG.com Podcast #12**](http://media.wizards.com/podcasts/magic/DailyMTGEp12VerheyAwesomPAX.mp3) *by Daily MTG* (0MB)  
+[**DailyMTG.com Podcast #12**](https://media.ormos.uk/0d/d8/0dd823e19f624e77a0de36da982e0f5b906bca36ae250268839776101e038ac6.mp3) *by Daily MTG* (0MB)\
 [**DailyMTG.com Podcast #11**](https://media.ormos.uk/30/99/309943d773acef3b24b79fedf606bfcb65eb092d179c77736101f979e1cedfba.mp3) *by Daily MTG* (7.2MB)  
 [**DailyMTG.com Podcast #10**](https://media.ormos.uk/95/16/95168bf7cb252b498eb916cd34c6b5735f19af83f169dded4c1b3c03b5fb5363.mp3) *by Daily MTG* (4.6MB)  
 [**DailyMTG.com Podcast #9**](https://media.ormos.uk/38/c9/38c90e23ca67b04cb07f2b203a83c9a83e57af5a18558119cfae90c18179dc63.mp3) *by Daily MTG* (10.1MB)  

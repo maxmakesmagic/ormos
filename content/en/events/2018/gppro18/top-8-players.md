@@ -56,7 +56,7 @@ After fifteen rounds of Standard, only eight players remained in the running for
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-edgar-magalhaes.jpg)
+![](https://i.ormos.uk/47/f1/47f1737851aaaf88160fc235e75ee7bb4ce8002f5ad9b7933042e5269844cdc5.jpg)
 
 **Name:** Edgar Magalhaes  
 **Hometown:** Burlington, Ohio  
@@ -81,7 +81,7 @@ Winning would make me Gold, so a lot of Pro Tour apparences in the next year.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-cain-rianhard.jpg)
+![](https://i.ormos.uk/ae/6c/ae6ced0b30dc4eb6027749b20a02c4e2e57c929e58f2ff3cf2e8bf24a974218a.jpg)
 
 **Name:** Cain Rianhard  
 **Hometown:** East Lyme, Connecticut  
@@ -106,7 +106,7 @@ An *excellent* birthday weekend!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-bolun-zhang.jpg)
+![](https://i.ormos.uk/13/b0/13b0ede1fde3cef4aa7e0bf11557c596038400b74cb38d56f76f92df9c4383cb.jpg)
 
 **Name:** Bolun Zhang  
 **Hometown:** China  
@@ -131,7 +131,7 @@ Top 4 means I earn Gold for next year. Being champion means some pro points and 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-benjamin-reilly.jpg)
+![](https://i.ormos.uk/55/fa/55fabcf16c5d4804cae0d41c667f5dba5c5b734870ecec51bf68c5d68f03ea29.jpg)
 
 **Name:** Benjamin Reilly  
 **Hometown:** Marlborough, Massachusetts  
@@ -156,7 +156,7 @@ A life-long *Magic* goal accomplished.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-daniel-duffee.jpg)
+![](https://i.ormos.uk/d8/f1/d8f18973d86c0c78722473e6305f9ff7eb8db25dc502308198f58acd35f07244.jpg)
 
 **Name:** Daniel Duffee  
 **Hometown:** Stafford Springs, Connecticut  
@@ -181,7 +181,7 @@ More savings for a new car.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-christopher-stitson.jpg)
+![](https://i.ormos.uk/7b/75/7b751fa2db8757d2a34e3bf41880ea485d8ee8ead0ba2757bec4b38964508f87.jpg)
 
 **Name:** Christopher Stitson  
 **Hometown:** Falmouth, Maine  
@@ -206,7 +206,7 @@ It would be my biggest *Magic* accomplishment, so quite a lot.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-oliver-tiu.jpg)
+![](https://i.ormos.uk/bf/39/bf3958ee667e60b3dbea209a057108caf7de7fc4a2bfea27ee75ac9caea931a4.jpg)
 
 **Name:** Oliver Tiu  
 **Hometown:** Cambridge, Massachusetts  
@@ -227,7 +227,7 @@ Teferi +1, Teferi -3, and Teferi -8.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppvd18/gp-pvd-2018-day2-top8-andrew-cuneo.jpg)
+![](https://i.ormos.uk/f8/ff/f8ffa43a18f94fa4ed69f024a5f2e3bbd144cca3eee1d1880078949e9a5f624e.jpg)
 
 **Name:** Andrew Cuneo  
 **Hometown:** Philadelphia, Pennsylvania  

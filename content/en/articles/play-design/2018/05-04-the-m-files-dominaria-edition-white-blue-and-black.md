@@ -72,7 +72,7 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
 ## Click to Reveal
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)
 
  **DGH** – Dave Humpherys, lead set designer.
 
@@ -80,17 +80,17 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
 ![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) **KD** – Kelly Digges, lead writer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) **AF** – Aaron Forsythe, senior director of R&D
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) **AF** – Aaron Forsythe, senior director of R&D
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**Bryan** – Bryan Hawley, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, set designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, set designer
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**Eli** – Eli Shiffrin, set designer and rules manager
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg)**Alli** – Alli Medwin, *Magic Online* editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**Tabak** – Matt Tabak, senior editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**Tabak** – Matt Tabak, senior editor
 
 ![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
 
@@ -98,17 +98,17 @@ For brevity, names have been initialed. Click below to meet the commenters.
 
 ![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABro** – Andrew Brown, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)**DougB** – Doug Beyer, creative lead
+![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DougB** – Doug Beyer, creative lead
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, Play Design lead
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL** – Erik Lauer, co–lead set designer
+![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL** – Erik Lauer, co–lead set designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS** – Yoni Skolnik, set designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg)**MJG** – Mark Globus, product architect
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, product architect
 
 ![](http://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg)**DMus** – Dan Musser, play designer
 

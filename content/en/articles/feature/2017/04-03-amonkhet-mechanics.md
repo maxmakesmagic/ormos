@@ -126,7 +126,7 @@ You don't have to exert the creature as it attacks. If you don't, no ability wil
 
 We've hit up the living and the dead. Let's see how amorphous manifestations of mana are doing! The new *aftermath* ability lets instants and sorceries in on the graveyard party with a new twist on split cards.
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)
+![](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)
 
 If you've never seen split cards before, here's a quick refresher. They're two cards in one. As you cast a split card, you choose which half you're casting. While the spell is on the stack, the half you're not casting is just ignored. Aftermath takes the concept of choice and turns it on its side. It's other side. Never mind.
 
@@ -138,7 +138,7 @@ You can cast both halves of an aftermath card in the same turn, or you can space
 
 The popular *cycling* ability returns in this set because nothing is more important than finding the right card for the situation and oh, by the way, filling up that graveyard.
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_rfNJ2n6FAZ.png)![](http://media.wizards.com/2017/dw466ytu5_akh/en_4QfElPL21m.png)
+![](http://media.wizards.com/2017/dw466ytu5_akh/en_rfNJ2n6FAZ.png)![](https://i.ormos.uk/7f/e1/7fe1e4ef431b2b51be7912f8ece88aca4261547bda4f9cf9b866137054db05bc.png)
 
 Cycling lets you trade a card in hand for a new card. Maybe your opponent doesn't have any good targets for Limits of Solidarity, or maybe you're just good on life for now and need to find a threat. Whatever the reason, cycling a card gives you another shot and finding what you need.
 
@@ -152,7 +152,7 @@ Cycling a card will cause Flameblade Adept's ability to trigger only once. The "
 
 Would it surprise you to learn that a world obsessed with death has mastered several tools that cause death? Didn't think so. -1/-1 counters are fairly straightforward. Hardly worth including in an article like this unless I had a cool preview card to show you with pleasing art to look at—OH SWEET MOTHER OF . . .
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_fz9045jzQI.png)
+![](https://i.ormos.uk/68/e2/68e2d46af774de9240221338e5c4954c5d985da18b365eb7ae765d65d59850af.png)
 
 Because *Amonkhet* has -1/-1 counters running around, you won't see any cards in the set feature +1/+1 counters. But there are plenty of cards in Standard and other formats that do include +1/+1 counters, so you should know what happens when -1/-1 counters and +1/+1 counters meet. In short: total annihilation! If a creature (or any permanent, technically) ever has +1/+1 counters and -1/-1 counters on it, they cancel each other out and are removed in pairs. For example, if a creature has four +1/+1 counters on it receives two -1/-1 counters, the end result is a creature with two +1/+1 counters.
 

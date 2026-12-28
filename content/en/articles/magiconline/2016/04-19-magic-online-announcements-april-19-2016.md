@@ -156,7 +156,7 @@ The promo for the second MOCS Playoff event of 2016 is [Gaea's Cradle](https://w
 
 The May MOPR period runs from April 27, 2016, through May 25, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_goblin_warchief_v2.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_ravenous_bloodseeker.png)
+![](https://i.ormos.uk/16/e6/16e6b8726596af4208ed20325313c1eaae995c1bcf3d9611ad0a207deb096804.png)![](https://i.ormos.uk/54/a8/54a84dbbb4ecb0447ec7ddce8854a950ffa756520d0fb4e5f8bc576344cd5c2d.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief">Goblin Warchief</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Bloodseeker">Ravenous Bloodseeker</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -166,7 +166,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the April MOPR promos, like this [Arcanis the Omnipotent](https://web.archive.org/web/20160419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_arcanis_the_omnipotent.png)
+![](https://i.ormos.uk/e4/37/e4379091c71b511f8f4a3800cf4c97cf392045f4e5073b867b1bc626adf1091b.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160419000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 

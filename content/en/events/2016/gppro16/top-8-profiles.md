@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Providence's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-lebedowicz.jpg)Name:** Osyp Lebedowicz  
+**![](https://i.ormos.uk/c3/da/c3daf9c1a2d3e12149b36166b8cc31f7833a7f81be2447b61f2dbff2d316563c.jpg)Name:** Osyp Lebedowicz
   
 **Age:** 36 (old)  
   
@@ -76,7 +76,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-shiels.jpg)Name:** Dave Shiels  
+**![](https://i.ormos.uk/e0/3c/e03c6815c64b75d65757469a250d85fbd380a7d37ac9d75807a8cd37df31e08d.jpg)Name:** Dave Shiels
   
 **Age:** 28  
   
@@ -98,7 +98,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 
   
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-maxim.jpg)Name:** Maxim Belanger
+**![](https://i.ormos.uk/db/5f/db5f3bd280cc43cc9edcb913686ad89502763eb68a92642627c6211f88fff285.jpg)Name:** Maxim Belanger
 
 **Age:** 26  
   
@@ -119,7 +119,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-kiihne.jpg)Name:** Zachary Kiihne  
+**![](https://i.ormos.uk/6c/a1/6ca12b643d3d8f8c0067b54ef225d8d21234e49b39b41a6ae70220cf1961f643.jpg)Name:** Zachary Kiihne
   
 **Age:** 19  
   
@@ -140,7 +140,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-jacky.jpg)Name:** Jacky Wang  
+**![](https://i.ormos.uk/42/a6/42a6c36466dd0cb15ee7dff1362c90a3d5fa3e015538226a7d0f495ac332a58a.jpg)Name:** Jacky Wang
   
 **Age:** 25  
   
@@ -161,7 +161,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-yichen.jpg)Name:** Yichen Wang  
+**![](https://i.ormos.uk/62/77/6277eea6b33d18e6fdef8a8060b2d14e45dca9c19317d05a2201db5fc1d023a9.jpg)Name:** Yichen Wang
   
 **Age:** 26  
   
@@ -182,7 +182,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-manfield.jpg)Name:** Seth Manfield  
+**![](https://i.ormos.uk/f6/ee/f6eeb4e55b0e602961cf499bb5b7768858fdbad00a550c1a127c30daa68b4f17.jpg)Name:** Seth Manfield
   
 **Age:** 26  
   
@@ -204,7 +204,7 @@ Learn more about Grand Prix Providence's Top 8 competitors—including who they 
 
   
   
-**![](http://media.wizards.com/2016/events/gppro16/t8-bosley.jpg)Name:** Ian Bosley  
+**![](https://i.ormos.uk/74/f6/74f6ae02375eaf606dac626c4d08270a9961bb01faad39d24958584e91909219.jpg)Name:** Ian Bosley
   
 **Age:** 26  
   

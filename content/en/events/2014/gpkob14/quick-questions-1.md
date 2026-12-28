@@ -78,7 +78,7 @@ Which player do you want to round out the Japanese World *Magic* Cup Team?
 
 ***Kenji Tsumura:** – Myself and Tomoharu Saito. If that happens Yuuya and us will team for GP Nashville.* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_ichikawa2.jpg)
+![](https://i.ormos.uk/3e/ba/3eba93beb7939f304f0f7b35ced2e5976217f186ef6a0c52ecfce17a77339a2c.jpg)
 
 ***Yuuki Ichickawa:** – Any strong Japanese player.* 
 

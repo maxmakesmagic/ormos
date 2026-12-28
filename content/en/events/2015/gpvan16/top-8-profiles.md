@@ -58,7 +58,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Gabe Carleton-Barnes
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_barnes.jpg)
+![](https://i.ormos.uk/21/5b/215b77567f22b7ba260f40076daabe82152883ce2448054f3263391b0eac7a8e.jpg)
 
 **Hometown:** Portland, Oregon  
 **Age:** 36  
@@ -84,7 +84,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Allen Sun
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_sun.jpg)
+![](https://i.ormos.uk/93/6e/936ed958df35ac2cbabc8924e3d7348c0517bfefc40585cc504e8faa98480089.jpg)
 
 **Hometown:** Alexandria, Virginia  
 **Age:** 37  
@@ -111,7 +111,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Adam Jansen
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_jansen.jpg)
+![](https://i.ormos.uk/58/fc/58fc61f18f535f14c6ed770a3a6e534e91f791202f86c0a9e511e2c01d93d527.jpg)
 
 **Hometown:** Zion, Illinois  
 **Age:** 35  
@@ -142,7 +142,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Nick Slind
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_slind.jpg)
+![](https://i.ormos.uk/42/36/42367eacf86762cfac3ec1cca75bb7cea38040b2e99717e07686e4d868617c2c.jpg)
 
 **Hometown:** Spokane, Washington  
 **Age:** 35  
@@ -170,7 +170,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Chris Hewitt
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_hewitt.jpg)
+![](https://i.ormos.uk/31/c2/31c2559bce8413b5fda9c8a4a42e107bf6219df24ada84c569b2a383985e5244.jpg)
 
 **Hometown:** Calgary, Alberta  
 **Age:** 34  
@@ -198,7 +198,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Jérémy Dezani
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_dezani.jpg)
+![](https://i.ormos.uk/9c/e3/9ce37bf744af3124c8d3ee86ec7a30778029db7808b6562af993cbbbfebc2235.jpg)
 
 **Hometown:** Paris, France  
 **Age:** 25  
@@ -229,7 +229,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Aeo Paquette
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_paquette.jpg)
+![](https://i.ormos.uk/ab/25/ab25f5b5103ddc0013edf0c12988e640fea30afb9d96682d4f04b8459ebc0cb0.jpg)
 
 **Hometown:** Vancouver, British Columbia  
 **Age:** 30  
@@ -256,7 +256,7 @@ Learn more about Grand Prix Vancouver's Top 8 competitors by taking a look throu
 
 ### Eric Severson
 
-![](http://media.wizards.com/2016/events/gpvan16/t8_severson.jpg)
+![](https://i.ormos.uk/f7/0e/f70ed8363deebd96371c16a6b73c62ac7c49f58c66236ce30c28f4ca356b4e2d.jpg)
 
 **Hometown:** Berkeley, California  
 **Age:** 23  

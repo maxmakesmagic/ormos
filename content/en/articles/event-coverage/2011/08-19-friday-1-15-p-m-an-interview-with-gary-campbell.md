@@ -56,7 +56,7 @@ First things first, why isn't Gary playing at Nationals?
 
 Gary started playing back when Legends was the latest set. And yes, that's a long time ago.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/campbell02.jpg)
+![](https://i.ormos.uk/20/2a/202a097a9ee1e525ca4edbd68702eaca1fbcceba69d4b03b2e27c438c5f4c3fd.jpg)
 
 "A friend had a deck, and wanted someone to play against. I'm a builder by trade, and let me tell you that a Scottish builder doesn't go out in the evening to play cards with Elves and Goblins. It used to be a secret, and I'd never tell any of my building friends about my hobby. "
 
@@ -78,7 +78,7 @@ In 2000, Gary left the building profession behind and began a new career buildin
 
 "Commander has really taken off in the store. It's specifically because of the new Commander decks. I've always had access to all the cards I want to play with, but newer players struggle with that. Now, they can buy one of the five Commander decks, and they're on an even footing with even the best players. That's another thing that's great about the community - all the top players play Commander too, and they leave their super-powerful decks at home, and play with the new Commander decks instead, to help make sure that everybody has a good time."
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/campbell01.jpg)  
+![](https://i.ormos.uk/0e/15/0e158d8c819c10108bd1a41636fddbf54d799ec0462fb67ad287f0995edf77a7.jpg)\
 *Making sure that everybody has a good time is high on Campbell's list.*
 
 It's almost impossible to quantify the debt that dozens of high level Scottish *Magic* players owe to Campbell, who is a tireless organizer behind the scenes, providing just the right amount of motivation to get players out of bed and on the road in time to get to their nearest PTQ.

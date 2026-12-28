@@ -56,7 +56,7 @@ Richmond Tan is one of the veterans of the Philippines *Magic* Community. He is 
 
 When questioned about how Richmond got involved with *Magic*, he earnestly explained to me that he had been a card collector all his life. "I used to collect basketball cards. And as you know, you can't play with basketball cards. They sit in the albums, looking pretty. Then I found out about *Magic* and sold all my basketball cards and made the switch. I now collect *Magic* cards instead. Haha!"
 
-![](http://media.wizards.com/2014/events/gpman15/The-Tan-Family-Icon.jpg)  
+![](https://i.ormos.uk/7a/de/7ade03fb57e6bfabf280a6da8539d6ab86bbd6d6a769dc79e7b032fa5ff1a29c.jpg)\
 *The Tan Family*
 
 Richmond explains that the lifelong attachment to the game started when he and Rowena were just dating. "We started at around the same time, the time when Fifth Edition and Urza's Saga was released. Of course, at that time we didn't have our boy yet, but we did have a lot of fun playing *Magic* together." Now that they do have a little boy, I asked Rowena whether there a stigma when it comes to introducing children to this game.

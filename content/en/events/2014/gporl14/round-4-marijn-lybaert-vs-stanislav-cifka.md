@@ -64,7 +64,7 @@ Speaking of decks, neither player seemed especially happy with their weapons of 
 
 Lybaert's early game involved developing a board of flyers, with both [Highspire Mantis](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Mantis) and [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) coming in unopposed, plus the fabled Mystery Morph, hanging out ready for a starring role later. [Alpine Grizzly](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly) did the bulk of the early work for Cifka, with [Crippling Chill](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) also allowing him to maintain at least some semblance of parity in what looked to be a race. The unexceptional [Whirlwind Adept](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirlwind+Adept) meant a pair of 4/2s on the Czech side. It wasn't surprising that Cifka was struggling, though – he had opened on just five cards.
 
-![](http://media.wizards.com/2014/events/gporl14/Stanislav%20Cifka.JPG)
+![](https://i.ormos.uk/60/c2/60c293bc28bccdbd53fd96f15377a6b89debe1576e3e0f92584f43b5c192abbf.jpg)
 
   
 

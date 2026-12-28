@@ -56,7 +56,7 @@ The *Magic* bazaar is an awesome sight to behold. Anyone who attends Grand Prix 
 
 Because of this close connection with the competitors, the dealers are great people to talk to about what to expect from the day. We're less than a week since Pro Tour *Khans of Tarkir* helped shaped the high-level metagame; how has it changed the Grand Prix landscape? There are over 1,700 players here which is too many to truly grapple with; in the early rounds it's often the dealers who have the best read on the room. What are the rumors and whispers coming from the dealers?
 
-![](http://media.wizards.com/2014/events/gpla14/Endless%20Dealers%20Alley.jpg)
+![](https://i.ormos.uk/1c/a6/1ca69a864578ce45d62ae533a26754d908f8ef5ff785e1cc132a34d245aabfe0.jpg)
 
  
 

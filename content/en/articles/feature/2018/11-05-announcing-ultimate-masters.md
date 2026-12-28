@@ -91,11 +91,11 @@ Every box will come with a sealed pack containing a single box topper, sealed in
 
 Open it up, and you'll get one of 40 different cards (you can check out the list below) with extended art, like this:
 
-![Liliana of the Veil](https://media.wizards.com/2018/uma/en_M19CU6Uoed.png)
+![Liliana of the Veil](https://i.ormos.uk/92/6f/926fdc4d70e1a990790c426cf34f8996c32754e8aac89d9f164f8f221c6f8f99.png)
 
 This set of 40 box topper cards includes extended art versions of some of *Magic*'s most popular cards, including every mythic rare in the set, many of the rare cards, and two uncommons—[Kitchen Finks](https://web.archive.org/web/20181105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Eternal Witness](https://web.archive.org/web/20181105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)—that are among the most beloved in *Magic*'s history. Every box topper also has a main set counterpart, just with a normal frame treatment. So in the same box, you could pull both of these:
 
-![Snapcaster Mage box topper](https://media.wizards.com/2018/uma/en_kuHMqSYMVf.png)![UMA Snapcaster Mage](https://media.wizards.com/2018/uma/en_XNW4NijwCV.png)
+![Snapcaster Mage box topper](https://i.ormos.uk/fe/8d/fe8d12549b41fc80dca4b779f80e5a5aa65f2dbe79884ccac7f5d7e6b6f25bd7.png)![UMA Snapcaster Mage](https://media.wizards.com/2018/uma/en_XNW4NijwCV.png)
 
 Because we're releasing this product *in just one month*, we're showing you every box topper right here! You can see all of them at the bottom of the page, along with their regular-set counterpart.
 
@@ -117,7 +117,7 @@ And if it is for you, here are what the box toppers will look like, along with t
 
 ![Ulamog, the Infinite Gyre Box Topper](https://media.wizards.com/2018/uma/en_pttvSoT5hm.png)![Ulamog, the Infinite Gyre](https://media.wizards.com/2018/uma/en_wfA0ZiLMCH.png)
 
-![Snapcaster Mage Box Topper](https://media.wizards.com/2018/uma/en_kuHMqSYMVf.png)![Snapcaster Mage](https://media.wizards.com/2018/uma/en_XNW4NijwCV.png)
+![Snapcaster Mage Box Topper](https://i.ormos.uk/fe/8d/fe8d12549b41fc80dca4b779f80e5a5aa65f2dbe79884ccac7f5d7e6b6f25bd7.png)![Snapcaster Mage](https://media.wizards.com/2018/uma/en_XNW4NijwCV.png)
 
 ![Temporal Manipulation Box Topper](https://media.wizards.com/2018/uma/en_D8KL683V5l.png)![Temporal Manipulation](https://media.wizards.com/2018/uma/en_eregwbKagx.png)
 
@@ -127,7 +127,7 @@ And if it is for you, here are what the box toppers will look like, along with t
 
 ![Goryo's Vengeance Box Topper](https://media.wizards.com/2018/uma/en_rSLkdPYChn.png)![Goryo's Vengeance](https://media.wizards.com/2018/uma/en_QE41IZsbaI.png)
 
-![Liliana of the Veil Box Topper](https://media.wizards.com/2018/uma/en_M19CU6Uoed.png)![Liliana of the Veil](https://media.wizards.com/2018/uma/en_JHZCAfnt3R.png)
+![Liliana of the Veil Box Topper](https://i.ormos.uk/92/6f/926fdc4d70e1a990790c426cf34f8996c32754e8aac89d9f164f8f221c6f8f99.png)![Liliana of the Veil](https://media.wizards.com/2018/uma/en_JHZCAfnt3R.png)
 
 ![Mikaeus, the Unhallowed Box Topper](https://media.wizards.com/2018/uma/en_0Aii2QN5ok.png)![Mikaeus, the Unhallowed](https://media.wizards.com/2018/uma/en_44woglvSrV.png)
 
@@ -137,7 +137,7 @@ And if it is for you, here are what the box toppers will look like, along with t
 
 ![Balefire Dragon Box Topper](https://media.wizards.com/2018/uma/en_X619Z8tAH9.png)![Balefire Dragon](https://media.wizards.com/2018/uma/en_iKCUM16JL7.png)
 
-![Through the Breach Box Topper](https://media.wizards.com/2018/uma/en_hoFTyfjNxS.png)![Through the Breach](https://media.wizards.com/2018/uma/en_d4FPFqv4KR.png)
+![Through the Breach Box Topper](https://i.ormos.uk/25/5e/255e3a49588fd02889478ae60c791e08c6d6907ae5180b7e4aa31740af404ed8.png)![Through the Breach](https://media.wizards.com/2018/uma/en_d4FPFqv4KR.png)
 
 ![Eternal Witness Box Topper](https://media.wizards.com/2018/uma/en_TRxgqVCLKA.png)![Eternal Witness](https://media.wizards.com/2018/uma/en_jSUtqn9cFm.png)
 
@@ -145,7 +145,7 @@ And if it is for you, here are what the box toppers will look like, along with t
 
 ![Noble Hierarch Box Topper](https://media.wizards.com/2018/uma/en_4zz2Vz3dyd.png)![Noble Hierarch](https://media.wizards.com/2018/uma/en_t2GRK4qkmY.png)
 
-![Tarmogoyf Box Topper](https://media.wizards.com/2018/uma/en_2G92JblwhT.png)![Tarmogoyf](https://media.wizards.com/2018/uma/en_HUH57diUq4.png)
+![Tarmogoyf Box Topper](https://i.ormos.uk/48/25/4825db3d8204392870a0d2ab6f77c63c71a15066110a3db458f1c5e9d74d4124.png)![Tarmogoyf](https://media.wizards.com/2018/uma/en_HUH57diUq4.png)
 
 ![Vengevine Box Topper](https://media.wizards.com/2018/uma/en_urrVm39DFD.png)![Vengevine](https://media.wizards.com/2018/uma/en_duLAlNupaz.png)
 
@@ -179,7 +179,7 @@ And if it is for you, here are what the box toppers will look like, along with t
 
 ![Dark Depths Box Topper](https://media.wizards.com/2018/uma/en_Otu5de0XRg.png)![Dark Depths](https://media.wizards.com/2018/uma/en_3abydzDmab.png)
 
-![Karakas Box Topper](https://media.wizards.com/2018/uma/en_tcxte7vHjB.png)![Karakas](https://media.wizards.com/2018/uma/en_s9MnI89l6K.png)
+![Karakas Box Topper](https://i.ormos.uk/b5/80/b58065ac5dab33d4c3087b1f9294f6cd832fb691dfb2f472263c8122b7591346.png)![Karakas](https://media.wizards.com/2018/uma/en_s9MnI89l6K.png)
 
 ![Lavaclaw Reaches Box Topper](https://media.wizards.com/2018/uma/en_kLuP2OQbvU.png)![Lavaclaw Reaches](https://media.wizards.com/2018/uma/en_0lJC2vRRpa.png)
 

@@ -90,7 +90,7 @@ It was a glorious mess of things, as most Commander games are want to do. (Carlo
 
 Even without games, there's always something to do. Playing *Magic* at all isn't even required for a few. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_stewart1.jpg)
+![](https://i.ormos.uk/e3/60/e3605cee13f05c11aa1ff21b656b8cce17030dbe493ea4b516746aa18f91dd9d.jpg)
 
 *Matt Stewart was one of the several artists that made the journey to Edison this weekend.* 
 

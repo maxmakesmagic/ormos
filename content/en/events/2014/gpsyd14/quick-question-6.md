@@ -93,7 +93,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_JacobWilson.jpg)
+![](https://i.ormos.uk/2b/94/2b94ba3b15de23f2986c78396cc132c1aaced0aa7ee46a50811d85fcc5031f97.jpg)
 
  ***Jacob Wilson:** "[Satyr Wayfinder](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)."* 
 

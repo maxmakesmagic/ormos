@@ -70,7 +70,7 @@ The game began with several trades. The first creatures to actually survive were
 
 Baldvinsson led with [Boon Satyr](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), while Zatlkaj had [Brimaz, King of Oreskos](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos). Around them other creatures died but those two stuck around. Later, they were joined by [Polukranos, World Eater](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) and [Mantis Rider](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), respectively.
 
-![](http://media.wizards.com/2014/events/gpsto14/f_zatlkaj.jpg)
+![](https://i.ormos.uk/68/b1/68b19af4485d9d15d5cd490667aa97d0d6ecaaca5452482909ec270e71abdcbf.jpg)
 
 *Matej Zatlkaj*
 

@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Nelson.jpg)
+![](https://i.ormos.uk/b7/ed/b7ed5452d22a9e183c2d16af3c98eab9769e1a0826e430d5338ae65297aee625.jpg)
 
 ### Brad Nelson
 
@@ -87,7 +87,7 @@ Arcanis, the Omnipotent.
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Falcis.jpg)
+![](https://i.ormos.uk/96/a0/96a0d7ee95c9ddc43257d265baddd80748b3409cbf070d06ea8f6d4164f36356.jpg)
 
 ### Carlo Falcis
 
@@ -121,7 +121,7 @@ Dolphy
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Tamada.jpg)
+![](https://i.ormos.uk/0b/64/0b6413f2048bb62535920df4043fb2db31cc84bebc16430298cc0eb2f700dbbe.jpg)
 
 ### Tamada Ryiochi
 
@@ -155,7 +155,7 @@ George Washington
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Goldsmith.jpg)
+![](https://i.ormos.uk/f8/e3/f8e3c3ab82194c63cd4fe6726a38658fc4ccf0ec4d347187ec24a519e37c3dc1.jpg)
 
 ### Chris Goldsmith
 
@@ -189,7 +189,7 @@ George Washington
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Scheid.jpg)
+![](https://i.ormos.uk/b3/e3/b3e32a4a1fdaaa0dd2739670c9fc0fcae66846e8ba04a1566e4d14dfc0fd6524.jpg)
 
 ### Daniel Scheid
 
@@ -223,7 +223,7 @@ George Washington, what a badass.
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Sears.jpg)
+![](https://i.ormos.uk/e5/4e/e54eea5ee2ecaf0c6f3706858ca1f39b83e03e6d851a70d92d55317ff1211bf6.jpg)
 
 ### Isaac Sears
 
@@ -257,7 +257,7 @@ Harpo Marx, seem like he had a lot to say.
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Pei.jpg)
+![](https://i.ormos.uk/ef/84/ef841d350d3a70bb709eb943073ff94b5bac251c808ce79a06e46e57549e11a1.jpg)
 
 ### Eric Pei
 
@@ -284,7 +284,7 @@ Best: Jeskai and control decks, Worst: [Drown in Sorrow](https://web.archive.org
   
 
   
-![](http://media.wizards.com/2014/events/gpla14/Profile%20-%20Ulanov.jpg)
+![](https://i.ormos.uk/fb/79/fb79fbd33c45853dbec38e845baf135868eb180d730d0fd2b778127d4df71882.jpg)
 
 ### Denis Ulanov
 

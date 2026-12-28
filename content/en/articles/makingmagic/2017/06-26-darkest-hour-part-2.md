@@ -173,7 +173,7 @@ Both cycling and aftermath show you get to keep some things the same between the
 
 # #4—Continue the Tropes
 
-![](http://media.wizards.com/2017/hou/en_hv4QCuB2vq.png)
+![](https://i.ormos.uk/b6/da/b6dabf5ef08a119fd659aa1352cc3c446d26c5348eee4bcf3defc6b1045693ce.png)
 
 When I introduced *Amonkhet*, I said it was mostly top-down Egypt with a little top-down Bolas and that *Hour of Devastation* was going to be the reverse. That did mean, though, that we still got to spread some Egyptian influence around *Hour of Devastation*. There are monuments and camels and cats and scarabs. True, many of these tropes are put inside a disaster movie framework, but they still allow us to create yet another point of continuity to tie the two sets together.
 

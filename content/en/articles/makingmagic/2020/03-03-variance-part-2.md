@@ -91,7 +91,7 @@ Part of what makes *Magic* so much fun is that games don't always play out the s
 
 It's very easy to look at what I laid out last week and conclude that players who care about skill don't want variance. That's not true, though. Some of the Pro Tour's greatest moments came about because of a high-variance situation. For example, there's a very famous match between Pat Chapin and Gabriel Nassif in the semi-finals of the 2007 World Championships.
 
-![Pat Chapin versus Gabriel Nassif](https://media.wizards.com/2020/images/daily/Pxk3ybUUQB.jpg)
+![Pat Chapin versus Gabriel Nassif](https://i.ormos.uk/14/68/14680c2219f7925c1dc8cab511cb7ddd9968b3fd7ec4f497c8318482e50202b6.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ignite+Memories)](https://web.archive.org/web/20200303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignite+Memories)
 

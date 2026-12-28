@@ -56,7 +56,7 @@ render_recovery: []
 
 "I just played what \[Brad and Patrick\] told me too," Mackl said. The deck was constructed between Pro Tour *Khans of Tarkir* and last Friday. All three players were staying at a house together. Dickmann and Mackl were happy to spend time in LA with Brad and were expecting to have some fun adventures. "But all Brad did was sit on MTGO," Mackl said.
 
-![](http://media.wizards.com/2014/events/gpla14/Mackl,%20Nelson,%20and%20Dickmann.jpg)
+![](https://i.ormos.uk/17/29/172924a428ea9fc379b4330730694cccd8b23b7f31ceaac1b6f99e59d379e818.jpg)
 
  
 

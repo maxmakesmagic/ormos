@@ -68,7 +68,7 @@ But you can never count Froehlich out, and after the nightmare start he rattled 
 
 In the end, it was just Mike Sigrist who had a shot to upend Froehlich, and it would take a win in the final round to advance to the Top 8, where he would then need to string together several more wins to steal away the title. A long shot, yes, but not an impossible one if Sigrist could start with a win in Round 16.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-sigrist.jpg)  
+![](https://i.ormos.uk/3a/cb/3acb3db56dad1663aaee77d36cef0d015f85829d685126b5ebd1b52b177064db.jpg)\
 *That's exactly what he did, going the full three games but defeating Bryan Gottlieb to earn his spot in Sunday's Top 8, where it won't be just a title on the line, but history.* 
 
 # The World Championship

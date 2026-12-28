@@ -79,7 +79,7 @@ Our feature match this week spotlights a couple of guys who haven’t been full-
 
 ![](http://media.wizards.com/2015/mtgo/img2_VSL_3-10.jpg)
 
-![](http://media.wizards.com/2015/mtgo/img3_VSL_3-10.jpg)
+![](https://i.ormos.uk/3a/3c/3a3c59cd798bea5fa81dc3bd71c973ab77e69b486a198890dfcaba509916fe14.jpg)
 
 ![](http://media.wizards.com/2015/mtgo/img4_VSL_3-10.jpg)
 

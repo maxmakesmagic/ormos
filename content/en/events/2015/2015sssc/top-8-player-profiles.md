@@ -56,7 +56,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Chas Hinkle
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-hinkle.jpg)
+ ![](https://i.ormos.uk/6e/d3/6ed3873074afe9a816146594ab9a7ff6c098fa6a92814f45536d2ac8cc351ba7.jpg)
 
 **Hometown:** Philadelphia, PA 
 
@@ -79,7 +79,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Jérémie Ross-Latour
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-rosslatour.jpg)
+ ![](https://i.ormos.uk/63/6d/636d92c87b91f11eeeca5e9c3e43cab4bbd9b1a22a1091302581705b81136299.jpg)
 
 **Hometown:** Montréal 
 
@@ -102,7 +102,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Oscar Christensen
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-christensen.jpg)
+ ![](https://i.ormos.uk/8c/c3/8cc3f24766438b66be92d3daf0203de6dff0b715a47061efde0c644b0f7b46f4.jpg)
 
 **Hometown:** Bagsvard, Denmark 
 
@@ -125,7 +125,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Gautier Lam
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-lam.jpg)
+ ![](https://i.ormos.uk/a7/f8/a7f813153ee00ce1345dac42416a976b3b9f3b0f668eaaa35a5852f1a939f002.jpg)
 
 **Hometown:** Australia 
 
@@ -148,7 +148,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Dominik Prosek
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-prosek.jpg)
+ ![](https://i.ormos.uk/4b/a0/4ba04833fdcfda5cd1c91b45134403b538a419d9faada5394c604d94b9a7a81b.jpg)
 
 **Hometown:** Prague 
 
@@ -171,7 +171,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Kamui Kaye
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-kaye.jpg)
+ ![](https://i.ormos.uk/c8/0a/c80a9e0b20225e0f70d8ba63ecb115b4344af71d17446bc57757a0641b91798e.jpg)
 
 **Hometown:** San Jose, CA 
 
@@ -194,7 +194,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Matthew Costa
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-costa.jpg)
+ ![](https://i.ormos.uk/0c/fb/0cfba28c62ddf13d1625a9d1c7485ddfc2290f10c6426e1cf031f72f20c5482b.jpg)
 
 **Hometown:** Eastham, MA 
 
@@ -217,7 +217,7 @@ Learn more about the 2015 Super Sunday Series Championship competitors!
 
 # Luis Salvatto
 
- ![](http://media.wizards.com/2015/events/2015SSSC/top8-salvatto.jpg)
+ ![](https://i.ormos.uk/b1/80/b180ce73809c09b9d760bb5bfc34d9b1f183dec137afb9605725e51153e4bfdd.jpg)
 
 **Hometown:** Luján, Buenos Aires, Argentina 
 

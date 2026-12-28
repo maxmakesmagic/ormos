@@ -58,7 +58,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Hironobu Sugaya
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_sugaya.jpg)
+![](https://i.ormos.uk/83/9f/839f11185f24f91b733431773a9a75bebe1f9729c6cb97f86edd79513913371f.jpg)
 
 **Hometown:** Chiba, Japan  
 **Age:** 36  
@@ -79,7 +79,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Xu Su
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_xu.jpg)
+![](https://i.ormos.uk/41/93/41937492277447126244b45177a679d4bae26c1b161a70ff908ea2c929c0dc10.jpg)
 
 **Hometown:** Beijing  
 **Age:** 45  
@@ -99,7 +99,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Kazuaki Fujimura
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_fujimura.jpg)
+![](https://i.ormos.uk/ce/0a/ce0a982034f67487534f11f55e55d6bc174fdd8e23444d0c8d15ef0eaca6fa06.jpg)
 
 **Hometown:** Osaka, Japan  
 **Age:** 25  
@@ -120,7 +120,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Gao Zhen Xing
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_gao.jpg)
+![](https://i.ormos.uk/82/3c/823c1fd3ada463884b5582095bf233d5f0581dc722dc22a0efa97421349bdd46.jpg)
 
 **Hometown:** Beijing  
 **Age:** 33  
@@ -141,7 +141,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Makihito Mihara
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_mihara.jpg)
+![](https://i.ormos.uk/15/51/15515c7fe460f6448087538347c1202e185712240b5362ad9e4c0ca44a296220.jpg)
 
 **Hometown:** Chiba, Japan  
 **Age:** 33  
@@ -162,7 +162,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Kenataro Yamamoto
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_yamamoto.jpg)
+![](https://i.ormos.uk/92/08/9208272f37e5b067d97fcc658594e0cbcf5bb5b96c9f542f6cb8a0c1a90705be.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 31  
@@ -183,7 +183,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Toru Inoue
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_inoue.jpg)
+![](https://i.ormos.uk/b7/cc/b7ccb52d5215de76277785af53f03133e60c8480c37ea2ea950b6339b8fc0ca6.jpg)
 
 **Hometown:** Fukuoka  
 **Age:** 27  
@@ -204,7 +204,7 @@ After 15 rounds, only eight players remained in the running for the fame and the
 
 ### Mak Wai Hou
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_top8_mak.jpg)
+![](https://i.ormos.uk/cb/b5/cbb5b4d9c39e758c2c873e247258b24605f4191a141fdd8ab079f900f6bb3760.jpg)
 
 **Hometown:** Macau  
 **Age:** 22  

@@ -124,7 +124,7 @@ Koch attacked with both copies of [Mutavault](https://web.archive.org/web/201408
 
 Thoralf Severin remains undefeated!
 
-![](http://media.wizards.com/2014/events/gputr14/thoralf-severin.jpg)
+![](https://i.ormos.uk/3f/1a/3f1abd2d3740bc184dcbfdf57be5ee444d464c0cd1b87f5f14f338c8893b5762.jpg)
 
  *Thoralf Severin is the only remaining undefeated player in competition!* 
 

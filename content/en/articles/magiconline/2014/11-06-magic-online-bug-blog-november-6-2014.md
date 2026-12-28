@@ -55,7 +55,7 @@ render_recovery: []
 ---
 What Is the *Magic Online* Bug Blog?
 
-![](http://media.wizards.com/2015/mtgo/icon_bugblog.jpg)
+![](https://i.ormos.uk/b4/b2/b4b2d2f7684fd9e2b79517519e78a1e8d5d040c4234128a8f954857e20241b6d.jpg)
 
 In a recent [user study](/en/articles/magiconline/2014/10-29-magic-online-survey-says), we interviewed players to try to get a feel for how people use *Magic Online*, to help us hone in on the proper priority for issues we were already aware of, and to give us the opportunity to hear the thoughts and suggestions of these selected players in the hopes we might learn something new. One suggestion we saw time and again, alongside those about the client and gameplay, was for increased communication. Players told us that they want more transparency—they want to know what we're working on currently and what's coming up in the future.
 

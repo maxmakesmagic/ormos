@@ -56,7 +56,7 @@ Learn more about Pro Tour *Oath of the Gatewatch's* Top 8 competitors by taking 
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_brown.jpg)
+![](https://i.ormos.uk/40/54/405493feb86fd155a8dd5b21c39909112351e2572f0c96e1a7c33fe850a44bb4.jpg)
 
 ### Andrew Brown
 
@@ -100,7 +100,7 @@ Dream come true, and validation for countless hours of play.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_dickmann.jpg)
+![](https://i.ormos.uk/c3/4f/c34fc8c8ef4fe5f86bab12acf3e65746e1546070737315be66eb46929bb337d2.jpg)
 
 ### Patrick Dickmann
 
@@ -138,7 +138,7 @@ It'd be my greatest *Magic* achievement and probably lock me for Team Captain of
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_lepore.jpg)
+![](https://i.ormos.uk/b2/03/b203f62b76b1037f463a2ba93032b60375688ee4b4129cad15b3e37b284543f2.jpg)
 
 ### Frank Lepore
 
@@ -174,7 +174,7 @@ Validation for my future *Magic* career.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_floch.jpg)
+![](https://i.ormos.uk/1e/4d/1e4d8976fcc2e5413347f46164296306cc3e0fee885f7334139561f0d42e38c6.jpg)
 
 ### Ivan Floch
 
@@ -210,7 +210,7 @@ A lot! It's not an easy thing to do.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_lsv.jpg)
+![](https://i.ormos.uk/7b/88/7b8805b7ec4809f97a01c0cbef1d1beac9cf6de9946f53cb4bbcedd89c686b91.jpg)
 
 ### Luis Scott-Vargas
 
@@ -246,7 +246,7 @@ That I still got it. ("It"= Being lucky)
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_tao.jpg)
+![](https://i.ormos.uk/c2/06/c206d7c32481507b5826930bc3510f7610a3064ff00dd1d7d670552298f024ff.jpg)
 
 ### JC Tao
 
@@ -282,7 +282,7 @@ A chance to improve and grow as a *Magic* player.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_maynard.jpg)
+![](https://i.ormos.uk/33/2a/332a3c15a696d9b00866e26e361c7aed0869393a1967b20b9b6777384b8d3f99.jpg)
 
 ### Pascal Maynard
 
@@ -316,7 +316,7 @@ I've dedicated half my life to this game for a purpose.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_t8_nakamura.jpg)
+![](https://i.ormos.uk/b8/93/b893f44e82aac7e613a825e277aa3fb8b1691838b908681336ecb93797e4b48a.jpg)
 
 ### Shuhei Nakamura
 

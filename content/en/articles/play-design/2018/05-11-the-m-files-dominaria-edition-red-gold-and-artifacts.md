@@ -75,27 +75,27 @@ Making *Magic: The Gathering* cards is an extraordinarily collaborative process.
 
 ## Click to Reveal
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg) **DGH** – Dave Humphries, lead set designer
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) **DGH** – Dave Humphries, lead set designer
 
 **![](https://media.wizards.com/2018/images/daily/authorpic_markheggen.jpg) MH** – Mark Heggen, product architect  
 **![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg) GJ** – Glenn Jones, set designer and editor  
 **![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
 **![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI**– Eli Shiffrin, set designer and rules manager  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg) MJG** – Mark Globus, product architect  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg) DOUGB** – Doug Beyer, creative lead  
+**![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg) MJG** – Mark Globus, product architect\
+**![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg) DOUGB** – Doug Beyer, creative lead\
 **![](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, *Magic Online* editor  
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
 **![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg) KD** – Kelly Digges, lead writer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) KEN** – Ken Nagle, set designer  
+**![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
 **![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg) EVL** – Erik Lauer, co-lead set designer  
+**![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg) EVL** – Erik Lauer, co-lead set designer\
 **![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS** – Yoni Skolnik, set designer  
 **![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg) JDR** – Jules Robins, designer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg) ID** – Ian Duke, Play Design lead  
+**![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, Play Design lead\
 **![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BRYAN** – Bryan Hawley, play designer  
 **![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, lead exploratory designer  
-**![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, editor  
-**![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg) GSV** – Gavin Verhey, designer  
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, editor\
+**![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) GSV** – Gavin Verhey, designer\
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer
 
 * * *

@@ -214,7 +214,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Moon-Blessed Cleric](https://media.wizards.com/2021/afr/en_inUBVlaAoz.png)  
  Moon-Blessed Cleric
 
-![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_GCvMA3GTcE.png)  
+![Nadaar, Selfless Paladin](https://i.ormos.uk/93/a5/93a5d2035d7be22f1190c3c3ada8e2c46f08a1d81adf0cca284ddc540e51c385.png)\
  Nadaar, Selfless Paladin
 
 ![Oswald Fiddlebender](https://media.wizards.com/2021/afr/en_P95BupW7c6.png)  
@@ -848,7 +848,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Targ Nar, Demon-Fang Gnoll](https://media.wizards.com/2021/afr/en_AiG4ZjuZ71.png)  
  Targ Nar, Demon-Fang Gnoll
 
-![Tiamat](https://media.wizards.com/2021/afr/en_imcrTx7vhb.png)  
+![Tiamat](https://i.ormos.uk/d6/e8/d6e8022f98bf1b0d7ff31988177389468de0c30aeb97d39f777a6e70033ad498.png)\
  Tiamat
 
 ![Trelasarra, Moon Dancer](https://media.wizards.com/2021/afr/en_wM0fNiAeu3.png)  

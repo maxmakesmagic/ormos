@@ -300,7 +300,7 @@ Regal Force is the top end here. The deck can cast Regal Force as early as turn 
 
 Genesis Wave is a new addition from Scars of Mirrodin. I've had games where I cast it for twenty-five. Let me tell you, there's not much in the world as fun as casting a Genesis Wave for twenty-five. I wanted a mana dump that essentially won the game and this looked like the best option. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_theCardsFooter.jpg) 
+![](https://i.ormos.uk/fb/fd/fbfdb785c653ab5b64494acd5085246f7c13f746c4ae5ddfc3fb6933f96f43c2.jpg)
 
   
 
@@ -315,7 +315,7 @@ My opponent won the roll and I kept Forest, Forest, Llanowar Elves, Arbor Elf, D
 
 I drew a forest, cast Primal Command, putting Savage Lands on top of my opponent's library and searching for another copy of Elvish Archdruid. My opponent replayed Savage Lands, attacked, pumped Putrid Leech, and passed the turn. I drew another land, played it, tapped my three elves for mana, cast another Primal Command putting the Savage Lands on top of my opponent's library and searching for a Regal Force. I cast Devoted Druid and passed the turn. My opponent replayed the Savage Lands again and attacked with the Leech. He or she pumped and passed the turn. I hard-cast the Regal Force and cast three one-cost creatures after playing a land, I tapped all three and cast Elvish Archdruid. I then passed the turn. My opponent conceded after drawing.
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -330,7 +330,7 @@ I won the roll and kept Forest, Llanowar Elves, Devoted Druid, Elvish Archdruid,
 
 I drew another Primal Command, cast both Devoted Druids, tapped Elvish Archdruid, and cast Primal Command, putting a land on top of my opponent's library and finding another Devoted Druid. My opponent cast another Smokebraider, replayed the land, and passed the turn. On my turn I cast Ezuri, Renegade Leader, produced infinite mana with the Devoted Druids, and cast a billion Overruns for free via Ezuri. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 

@@ -64,7 +64,7 @@ The question wasn't ever would he play it, but how many would he need.
 
 Wescoe nudged in with his troops a little more, but Fabiano calculated the different options of removal that might take down his defenders. Arc Lighting was the way Wescoe cleared out the blockers, adding a morph to his remaining Goblin token. Fabiano went on a [Dig Through Time](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) to find what he needed, but it left him open to an attack from Wescoe: The unmorphed [Efreet Weaponmaster](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Efreet+Weaponmaster) put Fabiano down to 8 life. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-wescoe.jpg)
+![](https://i.ormos.uk/b1/c6/b1c61ec4ab72e577adc96e602a3ca3dc2403e26b8234ee2749142acb38479e27.jpg)
 
   
 

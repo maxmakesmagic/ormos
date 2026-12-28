@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_stark.jpg)
+![](https://i.ormos.uk/78/35/783585babe10fe69c97535c41c21b4f318415aa090dbcd7838be1b7fcb305ae0.jpg)
 
 **Name:** Ben Stark  
   
@@ -91,7 +91,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_depaoli.jpg)
+![](https://i.ormos.uk/62/6a/626a7f2a8bae814af56550d1f3375db4534a63821d13b20eaf554890487df95a.jpg)
 
 **Name:** Santiago De Paoli  
   
@@ -121,7 +121,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_takahashi.jpg)
+![](https://i.ormos.uk/66/2b/662b7c725b09a26965c14f41c3c875ec4c37fd70af7c5304237077f5797b1d85.jpg)
 
 **Name:** Zen Takahashi  
   
@@ -154,7 +154,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_ramboa.jpg)
+![](https://i.ormos.uk/03/97/0397e000c1b54b54425b48dbed35c8b23b29a2fd175b1e4137f362e73c25dc7b.jpg)
 
 **Name:** Thierry Ramboa  
   
@@ -186,7 +186,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_seck.jpg)
+![](https://i.ormos.uk/68/a3/68a36e1c0873839a1a3f054b58563a824383a0a153bc9367a392f5d4ef2cb621.jpg)
 
 **Name:** Ben Seck  
   
@@ -219,7 +219,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_ksandr.jpg)
+![](https://i.ormos.uk/47/12/47120e7dd1eea523eb2433ea03ab4abb47c4c051a334eb52cc5a1b2032b92889.jpg)
 
 **Name:** Jan Ksandr  
   
@@ -250,7 +250,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_manfield.jpg)
+![](https://i.ormos.uk/d9/c2/d9c2cdab1217b0e2d0d344e2b2622284f69ceeb1d2169d2bbbab08f89cccf6bc.jpg)
 
 **Name:** Seth Manfield  
   
@@ -281,7 +281,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd_top8_lipp.jpg)
+![](https://i.ormos.uk/71/d2/71d2cc7251831054b81b5a25cfff5452407e0483c1cdf79a5838dcd1159f0c22.jpg)
 
 **Name:** Scott Lipp  
   

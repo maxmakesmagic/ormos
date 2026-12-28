@@ -82,7 +82,7 @@ Duke was on the play for the second game and kept a hand of [Dragon's Eye Savant
 
 Both players led off with early morphs, and Duke chipped in for damage with two-face down creatures, while Foster's unblockable [Mystic of the Hidden Way](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) returned the favor. By turn six, Duke had still failed to find a black source to cast any of the four black cards in his hand, and instead landed a face-up [Sagu Archer](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Archer) to hold off Foster's [Bellowing Saddlebrute](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Saddlebrute). 
 
-![](http://media.wizards.com/2014/events/gpbal15/round-11-duke.jpg)
+![](https://i.ormos.uk/eb/4d/eb4d96c6793388bf68e3350b82c1cafc12cef0418fe31517f25cba2f2a782f77.jpg)
 
 *After missing black mana for most of Game 2, Duke scrambled to mount a defense against Foster's multicolored threats.* 
 

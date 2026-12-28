@@ -136,7 +136,7 @@ Damo da Rosa shared similar thoughts.
 
 Nass summed the lack of success up in a succinct way: "I think being overconfident is a big risk. If you ever think you don't have to work hard to be the best, you can fall behind. As other teams started forming, our edge got smaller."
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Pick-the-Brain.jpg)
+![](https://i.ormos.uk/bb/3d/bb3d291303c3a3d7d8d9a41b675a0fb506ff440121bcaf3a2d99e555e73fa5ad.jpg)
 
 [Pick the Brain](https://web.archive.org/web/20160421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pick+the+Brain) | Art by [Mathias Kollros](https://web.archive.org/web/20160421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bMathias%5d+%5bKollros%5d)
 

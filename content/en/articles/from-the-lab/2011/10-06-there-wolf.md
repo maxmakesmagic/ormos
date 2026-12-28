@@ -261,7 +261,7 @@ As for those wacky singletons, I thought Quicksilver Amulet might be a fun way t
 
 Mayor of Avabruck is a masterful card in both flavor and ability. The aesthetic value of two different tribal "lord" abilities on the two sides of one card is conceptually equaled by the cursed town mayor. On Howlpack Alpha's art he's apparently busted through the window near the back of his office. You'd think he would have planned ahead on that one. How are his correspondents not suspicious of this guy? Busted windows, mounted antlers, creepy wolf statues... all signs of either anger or political paranoia. I bet he stays elected by going after his opponents at nightfall.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl163_mayor.jpg) 
+![](https://i.ormos.uk/59/3e/593ed57e2814a49a047779c0edfb8b252c23e17c76e5c6dfe3bc516acce39737.jpg)
 
 Mayor of Avabruck | Art by [Svetlin Velinov](https://web.archive.org/web/20111006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Svetlin+Velinov%22])
 

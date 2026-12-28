@@ -73,7 +73,7 @@ It's over halfway through Day 1 of Grand Prix Phoenix, and the press to make Day
 
 Again, as percentages of the field:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Rd7%20Meta%20Pie.png)
+![](https://i.ormos.uk/56/ad/56adae6242402ff713ff752f2ed653455966b41f70f5004f1e4c6b880a69e6cf.png)
 
  
 

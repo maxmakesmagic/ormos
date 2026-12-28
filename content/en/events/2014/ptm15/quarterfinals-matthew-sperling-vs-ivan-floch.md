@@ -70,7 +70,7 @@ Floch's [Supreme Verdict](https://web.archive.org/web/20140803000000/https://gat
 
 The next turn, Floch tried to turn the tables with [Sphinx's Revelation](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for four extra cards, but Sperling's [Skullcrack](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack) prevented him from gaining any life. Sperling started firing off burn spells, but Floch had a seemingly endless stream of countermagic. [Last Breath](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) permanently dealt with Chandra's Phoenix when Sperling tried to replay it.
 
-![](http://media.wizards.com/2014/events/ptm15/Sperlingquart.jpg)
+![](https://i.ormos.uk/6d/fa/6dfad547159845404cf1dc761f37de709dc4d63c6faecf42f18e21fcc4bce3b9.jpg)
 
 *Sperling sits on a grip of burn spells, hoping to find a window of opportunity.*
 

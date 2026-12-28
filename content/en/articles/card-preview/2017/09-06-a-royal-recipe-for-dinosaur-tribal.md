@@ -68,7 +68,7 @@ So, under that context, let's dive straight into what you're all actually here t
 
 ## Click to reveal Regisaur Alpha
 
-![](http://media.wizards.com/2017/xln/en_lhJCu0xjCy.png)
+![](https://i.ormos.uk/d6/01/d6015f9b9a0f5ec542d3423e9cfe72afffc3dbb43a1da50ccdbc8140f1cb0371.png)
 
  
 

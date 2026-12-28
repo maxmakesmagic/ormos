@@ -63,7 +63,7 @@ It would be fair to call this weekend Yuusei Gotou's debut. Known locally as a p
 
 Naturally, he's playing a personal concoction. Laid out, it looks like some kind of haute cuisine reimagining of Affinity, and indeed the stock Affinity list was where it started. Gotou had seen the raw power of Affinity, the speed with which it overwhelms opponents in game one. The problem came in the sideboarded games. As the format's premier beatdown deck, Affinity has a big target on its back. Players come prepared, and it's hard to survive fifteen rounds of hate. So Gotou started looking for non-artifact threats that could shore things up.
 
-![](http://media.wizards.com/2014/events/gpkob14/gotou_decktech.jpg)
+![](https://i.ormos.uk/5c/51/5c51d93176bcfe75bf5130a8ca671abc9006d232df4e74c5b94c98e76e4ce853.jpg)
 
  
 

@@ -104,7 +104,7 @@ Rigby passed back before Reeves continued. "Playing the beats now!" [Satyr Wayfi
 
 "We like to call this one 'First pick in my second pack.' Reeves said as he laid [Gargoyle Sentinel](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel) on the table. He had opened two different enemy-colored lands in his draft. 
 
-![](http://media.wizards.com/2014/events/ptm15/r11_rigby.jpg)
+![](https://i.ormos.uk/8a/46/8a46bfb1da4cf3db289e74a942ee1764eaa66c867af52203ce5a95caec655bb1.jpg)
 
 *Rigby partakes in the all-Neil banter.* 
 

@@ -78,4 +78,4 @@ The perfect finish means that Cohen and Severa — winners of the last North Ame
 
 If Saturday is any indication, they're the favorites to do just that.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_SamBlackTeam.jpg)**
+**![](https://i.ormos.uk/89/8a/898a17b3a125675e296a1aacc70805ea2eb5287b3bfe3014d5660b0afd8fc3b4.jpg)**

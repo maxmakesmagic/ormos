@@ -79,7 +79,7 @@ Berni paused for a long time. "Sorry, just... thinking."
 
 "Seems like an important match. Take your time." Levin offered.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/sf_berni.jpg)
+![](https://i.ormos.uk/99/e4/99e499c290ab40c70b85726955d2197922238a325a8bae78abaaac5b0843d667.jpg)
 
 *Robert Berni was in his second Grand Prix Top 8, and his composure reflected the previous experience.* 
 
@@ -93,7 +93,7 @@ After scrying away the top and trying a peek at his library with [Domri Rade](ht
 
 "Going to game two I guess," he said.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/sf_levin.jpg)
+![](https://i.ormos.uk/43/0a/430af5c2c036f046c8f5e15b39d5b40eb25e0e182912295fc2350abfbd8b56f2.jpg)
 
 *Will Levin was as ecstatic to play in his semifinal match.* 
 

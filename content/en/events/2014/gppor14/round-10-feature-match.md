@@ -80,7 +80,7 @@ Game 2 went much more how Costa's controlling blue-black deck preferred, and his
 
 But Demestrio fought back. A steady stream of goblins powered by the [Obelisk of Urd](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd) gave him a chance to take an unlikely victory even as Costa continued to draw cards with [Divination](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) and [Jace's Ingenuity](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) while growing the Skulker. An end-of-turn [Stoke the Flames](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) brought Costa down to 5 life and gave Demestrio an opportunity to find a winning card on top of his deck, but Costa revealed his greatest trick last: Using [Flesh to Dust](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+to+Dust) on his own Chasm Skullker to create 15 1/1 squids and take down the game.
 
-![](http://media.wizards.com/2014/events/gppor14/r10_pantheon.jpg)
+![](https://i.ormos.uk/14/14/1414b9bdb193f9e5da7bc40dae95cc2c9c506aee770c4282338f18219c955259.jpg)
 
 *From left to right, Matt Costa, Jelger Wiegersma and Jamie Parke.*
 

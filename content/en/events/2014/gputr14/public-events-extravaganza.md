@@ -64,7 +64,7 @@ The latter prize can be won in the Super Sunday Series, an event that has attrac
 
 The last time this event was held, we saw the runner-up in last year's Player of the Year race Owen Turtenwald going up against the newly elected Hall of Famer Makihito Mihara in the finals where both traded blows until a timely [Take Possession](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Take+Possession) finally turned the game around and secured Turtenwald's win. Chances are, the second iteration of this tournament will once again go down in *Magic* history as an event to be remembered with even more Pros having tried to secure their ticket for the event after they have seen how much fun it is to play in it. In fact, a third of the participants of last year's event would prefer to qualify once again for this tournament rather than the Pro Tour!
 
-![](http://media.wizards.com/2014/events/gputr14/public-event-prizes.jpg)
+![](https://i.ormos.uk/16/54/1654a0d321bfdc322105acdf9c587aae659ba12f8b8c93cfa6db05f66233416f.jpg)
 
 *These are just some of the prizes you can win in the Public Events!* 
 

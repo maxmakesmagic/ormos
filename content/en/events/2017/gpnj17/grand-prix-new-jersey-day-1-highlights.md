@@ -130,7 +130,7 @@ That’s when things go well. “When things don’t go well you’re trying to 
 
 **The Dominican Republic Makes a Big Showing**
 
-![](http://media.wizards.com/2017/events/gpnj17/DominicanRepublic.jpg)  
+![](https://i.ormos.uk/0b/51/0b51820d849b16ab483c03a7ecc3474a1066fa11747f76a35d50e5faab3c7f14.jpg)\
 *Eleven players from the Dominican Republic came to New Jersey to show their love for Standard competition.*
 
 Eleven players from the Dominican Republic traveled to compete in New Jersey, driven by their love of Standard and their determination to prove that their community is full of talented and dedicated players.

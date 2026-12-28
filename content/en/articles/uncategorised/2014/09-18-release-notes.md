@@ -649,7 +649,7 @@ Duneblast
 
 * * *
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mjpwadzslx.png)
+![](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)
 
 End Hostilities  
 ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)  
@@ -1090,7 +1090,7 @@ Mystic of the Hidden Way
 
 * * *
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gmtnm402rn.png)
+![](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)
 
 Narset, Enlightened Master  
 ![3 generic mana](/assets/mana/colorless3.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![White mana](/assets/mana/white.svg)  
@@ -1318,7 +1318,7 @@ Seeker of the Way ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/a
 
 * * *
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)
+![](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
 
 Sidisi, Brood Tyrant  
 ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg)  
@@ -1416,7 +1416,7 @@ Surrak Dragonclaw
 
 * * *
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_53inbo57vc.png)
+![](https://i.ormos.uk/56/67/5667fddbc66efe8ce6214b09fe2de2540bf7c72afc4d8ad28e467915f2d395b4.png)
 
 Suspension Field  
 ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg)  

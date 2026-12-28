@@ -56,7 +56,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Kakumae.jpg)
+![](https://i.ormos.uk/be/87/be87654265192889d11c4db0e8dcbd8166f086292f4a8f8f5943e62e0e35fa1d.jpg)
 
 **Name:** Teruya Kakumae
 
@@ -134,7 +134,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Puszet.jpg)
+![](https://i.ormos.uk/a8/fd/a8fde590e34cfe1e64d9ef4cc1f39a7588bec5b1947a2412dbeb96eaf444c6e9.jpg)
 
 **Name:** Jarron Puszet
 
@@ -238,7 +238,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Marcotti.jpg)
+![](https://i.ormos.uk/18/f4/18f47ae021fdcde6cfd87bf9b53a7439884802e676bc288323de1314b484f952.jpg)
 
 **Name:** Davide Marcotti
 

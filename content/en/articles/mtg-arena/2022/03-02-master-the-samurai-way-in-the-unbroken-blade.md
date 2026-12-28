@@ -79,7 +79,7 @@ render_recovery: []
 ---
 A samurai may be only one person, but when attacking alone, they are at their most dangerous. Underestimate them at your own risk. Or better yet, strike first with your own solitary Samurai, and push your opponent onto the back foot. Mastery of the blade may not be the *only* thing to decide the game, but it sure won't hurt.
 
-![Asari Captain card art depicting a samurai in armor slicing an arc](https://media.wizards.com/2022/images/daily/yhqoola7d84.jpg)
+![Asari Captain card art depicting a samurai in armor slicing an arc](https://i.ormos.uk/35/cb/35cbaa790cafb21bc777facd3a4f96816fed7993567e8d83923188591af2bdd2.jpg)
 
 # The Unbroken Blade Event Details
 

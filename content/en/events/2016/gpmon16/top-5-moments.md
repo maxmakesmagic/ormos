@@ -70,7 +70,7 @@ When Robert Lombardi posted his first Top 8 appearance in Toronto earlier this y
 
 And he did so in the most impressive manner possible. Facing a win-and-in for the Top 8 with his opponent at two life, Lombardi found that his [Thermo-Alchemist](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) was *just* short of finishing off the game. That is, until he found the perfect way to use the cards in his hand; he cast [Spontaneous Mutation](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Mutation) targeting his Alchemist, only to respond with [Turn Aside](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+Aside) to untap his Alchemist and deal the final point of damage needed to secure a berth in the Top 8.
 
-**![](http://media.wizards.com/2016/events/gpmon16/t8_lombardi.jpg)**
+**![](https://i.ormos.uk/8b/e5/8be55adbaeab0232c08a992de123326d1194a5216ea514bee30ccd03810d1f0e.jpg)**
 
 * * *
 

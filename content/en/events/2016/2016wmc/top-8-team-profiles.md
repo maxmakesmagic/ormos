@@ -648,7 +648,7 @@ Top 8ing is already an insane result because I'll play in my first Pro Tour, but
 
 # Ukraine
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_ukraine1.jpg)
+![](https://i.ormos.uk/11/7e/117e96ecca2293da888a5eb0ea62c75d0a28c5f42bdad4c0e232e936946e222d.jpg)
 
 Historically a country that has typically gotten to Day Two, Ukraine had never broken through the Top 8 until this weekend. Featuring a captain with multiple Grand Prix Top 8s, the team will finally get their chance on the Sunday stage this weekend.
 

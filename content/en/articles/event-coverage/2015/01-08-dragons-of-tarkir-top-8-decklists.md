@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The Pro Tour Qualifier season for Pro Tour *Dragons of Tarkir* is under way. This is your chance to test your knowledge of Standard Constructed, because invitations and tickets to Pro Tour *Dragons of Tarkir* go to PTQ winners!
 
-![](http://media.wizards.com/2014/events/ptq_400.jpg)
+![](https://i.ormos.uk/74/7f/747f5c26a47df63e168ee241f7c449334035993c7f42c661d5f0ce9747cb84aa.jpg)
 
 Look through the events below for Top 8 Standard decklists. Decklists will be updated during the PTQ season. The new season runs December 6, 2014 – February 22, 2015 . For more information about the PTQ season, [click here](https://web.archive.org/web/20150108000000/http://magic.wizards.com/en/content/qualifiers-pro-tour-dragons-of-tarkir).
 

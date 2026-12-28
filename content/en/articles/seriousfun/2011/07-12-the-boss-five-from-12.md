@@ -211,7 +211,7 @@ Perhaps I'm channeling my spirit fingers and getting a little too far into cheer
 
 Didn't we [just go over this](/en/articles/seriousfun/2011/07-05-i-for-one-welcome-our-new-robot-overlord)? Yes, but I didn't fully cover the all-encompassing nature and depth of this fantastic artifact creature. I'm pretty sure it would take several articles to even try to do so. The "Lord lord" has the goods, and you know it—at least based on the ideas I saw kicked my way.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf151_automaton.jpg) 
+![](https://i.ormos.uk/ac/b8/acb8abac049b67a05ced00db85b5a93aee817f033bb798915be39f4c4e7b1eb3.jpg)
 
   
 

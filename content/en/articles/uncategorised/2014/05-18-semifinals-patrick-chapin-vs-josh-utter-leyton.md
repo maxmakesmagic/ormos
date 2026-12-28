@@ -66,7 +66,7 @@ render_recovery: []
 
 Somehow, neither Hall of Famer Patrick Chapin nor reigning Player of the Year and No. 13 Ranked Player Josh Utter-Leyton have managed to win a Pro Tour during their very impressive careers. They've both come close, each making it to the finals of a Pro Tour, but that last little bit has always eluded them. And this battle couldn't come at a more appropriate time. With one Pro Tour remaining on the schedule, both of these players are desperately trying to lock up a spot at the World Championship later this year.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_chapin_utterleyton.jpg)
+![](https://i.ormos.uk/93/fd/93fd0ed33affddc638ca814b261089e044c69712bd28624c466841835b758d23.jpg)
 
 *Hall of Famer Patrick Chapin and No. 13 Ranked Player Josh Utter-Leyton: two players with incredible records and a desire to earn their first Pro Tour title.* 
 

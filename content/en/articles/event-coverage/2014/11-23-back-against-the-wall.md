@@ -48,7 +48,7 @@ Matthew Costa has been a fixture of the Pro Tour since 2011. Last year, Costa wa
 
 I had the opportunity to sit down with Costa to talk about his current situation and his plans to reforge his own fate.
 
-![](http://media.wizards.com/2014/events/gpott14/Costa.JPG)
+![](https://i.ormos.uk/39/46/39468e974f274e6c8c3a873a9d49a6bd172ddf424212725cb77075e9f084f1c1.jpg)
 
 *Matthew Costa*
 

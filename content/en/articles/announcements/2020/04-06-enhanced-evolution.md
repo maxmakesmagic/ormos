@@ -77,7 +77,7 @@ render_recovery:
 ---
 Images of new cards from *Ikoria: Lair of Behemoths* and *Commander (2020 Edition)* will not show up in the lists below. To see those cards, check out either our[*Ikoria*Card Image Gallery](/en/articles/card-image-gallery/2020/04-10-ikoria-lair-of-behemoths) or the *[Commander (2020 Edition)](/en/articles/card-image-gallery/2020/04-07-commander-2020-edition)* Card Image Gallery.
 
-![Otrimi, the Ever-Playful](https://media.wizards.com/2020/iko/en_IxdaJizqmV.png)
+![Otrimi, the Ever-Playful](https://i.ormos.uk/20/2e/202e767fad701e5bf81ee7d397876f037191049ff8ae1a23045b1e9bab24bee9.png)
 
 <section class="archive-deck" data-deck id="enhanced_evolution">
 <h2>Enhanced Evolution</h2>

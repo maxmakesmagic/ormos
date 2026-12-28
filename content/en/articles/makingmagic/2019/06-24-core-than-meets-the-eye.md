@@ -216,9 +216,9 @@ This a creature cycle of Elemental Knights that all cost 2MMM (where M stands fo
 
 **Monocolored Planeswalkers**
 
-![Mu Yanling, Sky Dancer](https://media.wizards.com/2019/m20/en_nJpWZ3yhI9.png)![Sorin, Imperious Bloodlord](https://media.wizards.com/2019/m20/en_baVaf4kTYX.png)
+![Mu Yanling, Sky Dancer](https://media.wizards.com/2019/m20/en_nJpWZ3yhI9.png)![Sorin, Imperious Bloodlord](https://i.ormos.uk/ba/bb/babb0d2e6a84a65b105938b1f7526920ecd0a0f69ffd8f8bb419b0ee93fa14aa.png)
 
-![Chandra, Awakened Inferno](https://media.wizards.com/2019/m20/en_iTPMovcbiG.png)![Vivien, Arkbow Ranger](https://media.wizards.com/2019/m20/en_BuGNGOwmKl.png)
+![Chandra, Awakened Inferno](https://i.ormos.uk/54/f0/54f094f78f0e03790363a6519f2b36bc671bc986100c5bcb467063d5e8b74a0e.png)![Vivien, Arkbow Ranger](https://i.ormos.uk/50/f9/50f981afe89f9a85444d5fc6e6f3433df47fb3dbf43fcfba87c4fc399dc350a0.png)
 
 Another staple of core sets (well, since *Lorwyn*) has been a cycle of monocolored planeswalkers. For a long time, we tended to print the same ones in core sets, but we've started mixing them up a little more, not just using different characters, but making new planeswalker card designs. Chandra had to be the red one as she's the face of the set (and, as I showed you last week, has three different planeswalker cards, one in each rarity other than common). Mu Yanling was chosen for blue because she fit the elemental theme of the set (she has elemental powers controlling air and water). We decided to give Liliana a rest after the events of *War of the Spark*, so Sorin took the mantle of the black planeswalker. (While Sorin is white-black, he definitely leans more toward his black side.) For green, we had a choice between Nissa and Vivien, going with Vivien as she's had a little less time in the spotlight.
 

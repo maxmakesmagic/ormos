@@ -132,7 +132,7 @@ The original version of the card had you record the artist as you played it, but
 
 ## Acornelia, Fashionable Filcher
 
-![Acornelia, Fashionable Filcher](https://media.wizards.com/2020/und/en_APxa8BPet2.png)
+![Acornelia, Fashionable Filcher](https://i.ormos.uk/e5/8d/e58de6d3bb659e04fe3df1f17a2b07b58af96179e58123b5dd6738186c4f5480.png)
 
 Of all the complaints I got from *Unstable*, probably the largest was the lack of a Squirrel commander. The set had [Earl of Squirrel](https://web.archive.org/web/20200211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earl+of+Squirrel), but because it had a stackable ability, we didn't want to make it legendary, so non-Commander Squirrel decks could get multiples out at once. The vast majority of Squirrel cards are either black or green, so that seemed to be the colors the commander wanted to be. We were making enemy-colored commanders, so I saw that as a sign that we needed to put it into *Unsanctioned*.
 
@@ -146,7 +146,7 @@ Two extra tidbits. The first being that when I turned the card in, it just refer
 
 ## Alexander Clamilton
 
-![Alexander Clamilton](https://media.wizards.com/2020/und/en_dXF3dJodQ8.png)
+![Alexander Clamilton](https://i.ormos.uk/51/d1/51d18ebfea50c4263e02707f707d4a8d224ac0564f33b92ab765cab275d2df41.png)
 
 In *Unglued*, I wanted to make fun of our tendency to take animals and turn them into humanoids, so I thought of the silliest animal to do that with. I came up with clams and designed the Clamfolk. As we were looking for fun *Unglued* throwbacks, I suggested that we make a new Clamfolk. The key, as with the previous Clamfolk, was making sure we got a good name. Gaby had suggested Clamity Jane. I thought it was funny but was worried not enough people knew who Calamity Jane was (she was a frontierswoman and renowned sharpshooter). So, I put out a call to the Pit asking for people to get me the best pun clam name they could. One day, Chris Mooney suggested Alexander Clamilton. I said, "We can stop now. We have our card name."
 

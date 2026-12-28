@@ -1147,7 +1147,7 @@ Imperial Lancer
 
 * * *
 
-![](http://media.wizards.com/2017/xln/en_u9Gm7DRdGS.png)
+![](https://i.ormos.uk/bf/95/bf95fd69ac0b5db7b3b96b82ce0a5d30891c3f4549173f10d5d4cb485346087c.png)
 
 Ixalan's Binding  
  3W  
@@ -2130,7 +2130,7 @@ Vraska, Relic Seeker
 
 * * *
 
-![](http://media.wizards.com/2017/xln/en_lrdJDXzb6a.png)
+![](https://i.ormos.uk/35/11/3511c258ce3308e3f27fcb82a48082fdb397671d4b165ad134317bd8cc56999c.png)
 
 Vraska's Contempt  
  2BB  

@@ -67,7 +67,7 @@ Another [Lightning Bolt](https://web.archive.org/web/20140119000000/https://gath
 
 "Now, let's have one good game for a change," Wurmitzer suggested while shuffling. Van der Vaart reminded him, "Your draw in the second was way better than mine in the first, though."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm13_wurmitzer.jpg)
+![](https://i.ormos.uk/77/7f/777f247816562dcc3eb04bbdc252b0109e35f19a0392b0dcf94c44d97f473aa9.jpg)
 
   
 *Bernhard Wurmitzer* 

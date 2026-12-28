@@ -91,7 +91,7 @@ The idea of an Un-Pro Tour is something that I've been wanting to do for years. 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/kibler_profile.jpg)
+![](https://i.ormos.uk/b5/1d/b51d201b6dccdf6edf02b675bc8ff25f246199758c5a7c07511eadbfacc9e630.jpg)
 
 *Hall of Famer Brian Kibler: "I'm pretty skeptical of any sets that don't have Dragons…but sure, why not?"*
 

@@ -58,7 +58,7 @@ Learn more about Grand Prix Las Vegas #1's Top 8 competitors by taking a look th
 
 ### Ben Stark
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-stark.jpg)
+![](https://i.ormos.uk/d0/0a/d00a3be98c6a12717f7c15857c716a7fddfb3e4787d9f6a5558fc7ce2e21dcb6.jpg)
 
 **Age:** 31
 
@@ -97,7 +97,7 @@ Ate Bacchanal Buffet at Caesar's Palace.
 
 ### Marcel Dizon
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-dizon.jpg)
+![](https://i.ormos.uk/d0/24/d024d6699abf542d8edb17fd9abc01bce78bf30321dd06739441f2b653a4ae26.jpg)
 
 **Age:** 24
 
@@ -135,7 +135,7 @@ Top 8
 
 ### Andy Lozano
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-lozano.jpg)
+![](https://i.ormos.uk/f4/4a/f44a6e5352c920a1f2756b95a4b3e504370f78de45b5b911cce3e99da63821c7.jpg)
 
 **Age:** 28
 
@@ -169,7 +169,7 @@ Showed up.
 
 ### David Jetha
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-jetha.jpg)
+![](https://i.ormos.uk/06/c3/06c3a3a18df93adf1fab1279334699bf7721cb06329acd30cd9100ebe07dea5a.jpg)
 
 **Age:** 25
 
@@ -205,7 +205,7 @@ Draft 2 was Black-Green Sacrifice; 3-0
 
 ### Lucas Duchow
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-duchow.jpg)
+![](https://i.ormos.uk/2e/c8/2ec8f379fbe666731e70914cde2bfbafc4d197cb59e87a8bb6eaa30e735b884e.jpg)
 
 **Age:** 32
 
@@ -277,7 +277,7 @@ Beat Alexander Hayne in the race for Worlds.
 
 ### Aaron Lewis
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-lewis.jpg)
+![](https://i.ormos.uk/9e/7c/9e7ce9caf41502853382e30f65315e7ba25023b728c90ac400d3bbcd1d6e630a.jpg)
 
 **Age:** 35
 
@@ -315,7 +315,7 @@ Top seed after Swiss at one of the largest Grand Prix ever.
 
 ### Peter Maginnis
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15-1_t8-maginnis.jpg)
+![](https://i.ormos.uk/e5/df/e5dfd4c477b0a29cc69b688bc7375af8fe240758738c8c004aa081156254953a.jpg)
 
 **Age:** 28
 

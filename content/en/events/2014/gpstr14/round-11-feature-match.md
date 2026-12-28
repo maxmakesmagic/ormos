@@ -124,7 +124,7 @@ However, Winter was lacking a third land to cast the two morphs in his hand.
 
 Floch on the other hand, had both lands and spells and summoned [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert) to trade with Heir of the Wild. He followed up with morphs and more lands, flipping a [Woolly Loxodon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon) and enchanting it with [Dragon Grip](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Grip), to take out a second Heir of the Wild from Winter, still lacking a third land.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm11_floch.jpg)
+![](https://i.ormos.uk/0e/93/0e935dd3839486167fd6b399fc246ef95e883a754fa2d3471147523105cba839.jpg)
 
 *Ivan Floch*
 

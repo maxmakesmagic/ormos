@@ -84,7 +84,7 @@ Volakis had to mulligan down to six in search of a keepable hand, and received M
 
 Unfortunately, it took too long for him to find his green mana. Sjoblom had already deployed [Seeker of the Way](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) and [Butcher of the Horde](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), and the green source that Volakis' deck coughed up was a [Temple of Mystery](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Mystery) that delayed his board development by another turn.
 
-![](http://media.wizards.com/2014/events/gpsto14/FM13_Max_Sjoblom.jpg)
+![](https://i.ormos.uk/a2/5e/a25e7d8e9baea2f8bab1cb2d42743c289f0013fbe87d3888e0196f99121881c7.jpg)
 
 *Max Sjoblom capitalizes on his opponent's mana troubles in Game 3.*
 

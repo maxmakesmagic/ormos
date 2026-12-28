@@ -66,7 +66,7 @@ What deck are you most afraid of this weekend?
 
 ***Yuuya Watanabe:** – Burn* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_kuo2.jpg)
+![](https://i.ormos.uk/64/07/64076de2b4b0d60e966be35e4f60a983cf109f1051dcf237bd0400fa417017a7.jpg)
 
 ***Kuo Tzu Ching:** – Merfolk and Storm* 
 
@@ -74,7 +74,7 @@ What deck are you most afraid of this weekend?
 
 ***Kenji Tsumura:** – Affinity* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_ichikawa2.jpg)
+![](https://i.ormos.uk/3e/ba/3eba93beb7939f304f0f7b35ced2e5976217f186ef6a0c52ecfce17a77339a2c.jpg)
 
 ***Yuuki Ichickawa:** – White Rock* 
 

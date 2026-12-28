@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Pascal Maynard
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_maynard.jpg)
+![](https://i.ormos.uk/e6/9d/e69d14fc70d811646ed5585f831d641c6feab273894a8c44539209753fdfc044.jpg)
 
 **Age:** 21
 
@@ -84,7 +84,7 @@ Tidebinder Mage sideboard; [Goblin Guide](https://web.archive.org/web/2015011100
 
 # Andrew Elenbogen
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_elenbogen.jpg)
+![](https://i.ormos.uk/e6/87/e68778e69e3e032e2e63c44c6938f1d39a05c27d413e9297f3668f6187c3134a.jpg)
 
 **Age:** 21
 
@@ -122,7 +122,7 @@ Ugin, the Spirit Dragon.  He is going in this deck as a two-of!!
 
 # Stephen Speck
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_speck.jpg)
+![](https://i.ormos.uk/d6/6f/d66fc903733f01bf89618143097f9a6f01e02e64a667053e02682f6eefb3840c.jpg)
 
 **Age:** 22
 
@@ -156,7 +156,7 @@ The limited format looks intense. A lot of different angles.
 
 # Scott “Spanky” Lipp
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_lipp.jpg)
+![](https://i.ormos.uk/7f/56/7f560fd10ad29c5865582befd42528cc5107f75493f0ffe2ca01dab2e4735ad1.jpg)
 
 **Age:** 30
 
@@ -188,7 +188,7 @@ Cut [](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/P
 
 # Stephen Berrios
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_berrios.jpg)
+![](https://i.ormos.uk/0f/41/0f411253832119a19e5edd198b85517e7a2de067b5e63f33d2320e8d4ee40a70.jpg)
 
 **Age:** 30
 
@@ -222,7 +222,7 @@ Sideboard: [Blood Moon](https://web.archive.org/web/20150111000000/https://gathe
 
 # Zac Roorda
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_roorda.jpg)
+![](https://i.ormos.uk/00/c0/00c0a5426cd4b88e0f2e2a3eeb431a7751ac5b448781cd644eb097e1960160cc.jpg)
 
 **Age:** 25
 
@@ -256,7 +256,7 @@ New [Figure of Destiny](https://web.archive.org/web/20150111000000/https://gathe
 
 # Erik Peters
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_peters.jpg)
+![](https://i.ormos.uk/8b/ba/8bba7c4d22a0d386f33dc94db4784c34bd9964c6e683e57964eae00f5f87c348.jpg)
 
 **Age:** 28
 
@@ -288,7 +288,7 @@ Dragons!  Dragons!  Dragons!
 
 # Jon Paton
 
-![](http://media.wizards.com/2015/events/gpoma15/TOP8_paton.jpg)
+![](https://i.ormos.uk/b3/4b/b34b8ad7f42b1e7995079c48edbb8bc32ef5a0aba55cf604f1a35648a935ffbb.jpg)
 
 **Age:** 30
 

@@ -48,7 +48,7 @@ Neal Oliver is armed with a [Secret Plans](https://web.archive.org/web/201411230
 
 In the first game, both players developed their boards, but Allegrucci was far ahead with [Pine Walker](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pine+Walker) and [Longshot Squad](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad) to Oliver's pair of morphs. When Allegrucci tried to use [Awaken the Bear](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) to run over Oliver, who was stuck on three lands, Oliver had [Force Away](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) to stay in the tempo game. Eventually, Oliver started drawing lands and Allegrucci found himself in a situation where his opponent had a lot more cards to work with.
 
-![](http://media.wizards.com/2014/events/gpott14/SemiOliver.JPG)
+![](https://i.ormos.uk/04/17/0417e15299c59927e19b71641e0e7c5b3886136cdbe455a05e624e7eb9768668.jpg)
 
 *Neal Oliver*
 

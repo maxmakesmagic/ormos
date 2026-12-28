@@ -79,15 +79,15 @@ With a return to Kamigawa come the usual events: Constructed Leagues reset, Limi
 
 In fact, for this release, we have completely replaced the collation of the *Magic Online* Player Rewards packs! They are now filled to the brim with basic lands, some being distributed here for the very first time! Each MOPR Pack contains one of these basic lands, and they are all completely tradeable!
 
-![](https://media.wizards.com/2022/images/daily/Plains%20in%20MOPR.png)
+![](https://i.ormos.uk/c5/96/c596ccd38721567c67bdc6ce3c6a79d6f8dae033499e81cf15fd6391dd836d67.png)
 
-![](https://media.wizards.com/2022/images/daily/Islands%20in%20MOPR.png)
+![](https://i.ormos.uk/78/7e/787e96a07c29f03305e148790ccd3bbe5f31772a7e69efe4499dac2a94e3d5cc.png)
 
-![](https://media.wizards.com/2022/images/daily/Swamps%20in%20MOPR.png)
+![](https://i.ormos.uk/18/ea/18ea378dc054a6f7ed7345d4c8df37a8f7cda3ca8a62c61cd2662bb9e5edb841.png)
 
-![](https://media.wizards.com/2022/images/daily/Mountains%20in%20MOPR.png)
+![](https://i.ormos.uk/1f/61/1f61e61f932799d5037da6bb63c16b79d468ce604b63880c95439426998b170c.png)
 
-![](https://media.wizards.com/2022/images/daily/Forests%20in%20MOPR.png)
+![](https://i.ormos.uk/f6/06/f60636dee2e1c5081a04dbf1f31b57c3487ba5b1d6a0ffa31c6b6845fd721871.png)
 
 [Full information for the MOPR Program can be found here.](https://web.archive.org/web/20220209000000/https://magic.wizards.com/en/content/magic-online-player-rewards)
 

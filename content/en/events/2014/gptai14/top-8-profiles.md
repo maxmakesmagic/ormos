@@ -55,7 +55,7 @@ render_recovery: []
 Some of the finest players conquered their way into the Top 8 of Grand Prix Taipei 2014. You can learn a little more about these players below.
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Satya.jpg)
+![](https://i.ormos.uk/3b/20/3b2069bd1501ea17d326be174076050f7a5dec1ead22b344437d758a7bb6228f.jpg)
 
 ### Steven Dirga Setya
 
@@ -86,7 +86,7 @@ Makihito Mihara and Paul Rietzl
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Cheng.jpg)
+![](https://i.ormos.uk/6d/33/6d33313affa2d92dddf8e8f20432ae04e1f72cbb79338e0189dfe9ac137ca366.jpg)
 
 ### Cheng Tung Yi
 
@@ -117,7 +117,7 @@ Kuo Tzu Ching
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Takimura.jpg)
+![](https://i.ormos.uk/77/40/774099a91c6ff57fa4fcbd386715dcdcc5ba6fd75dcec1c563a190bf68166c0a.jpg)
 
 ### Takimura Kazuyuki
 
@@ -148,7 +148,7 @@ Makihito Mihara
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Soh.jpg)
+![](https://i.ormos.uk/91/6e/916ee32c73105be4838ebb55f5dabd2430e48f1a4e31abc86c91ad7ff2efb537.jpg)
 
 ### Joe Soh
 
@@ -179,7 +179,7 @@ Terry Soh
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Luo.jpg)
+![](https://i.ormos.uk/85/f8/85f8aefbab84b72d96f0aea382dac991192212c7cb9c6cd110ac63aa277c339e.jpg)
 
 ### Ryan Luo
 
@@ -210,7 +210,7 @@ ME PLEASE, or Makihito Mihara.
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Shair.jpg)
+![](https://i.ormos.uk/67/00/6700bf335e0107f2ea820a9fc87a1053cf395a8e6f53a6cd35c20667c7770ede.jpg)
 
 ### Shair Chung Ngai
 
@@ -241,7 +241,7 @@ Not sure about now, but I hope Lee Shi Tian in the future.
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_L_Chn.jpg)
+![](https://i.ormos.uk/6d/ae/6dae9b791fa43686e2e8127ccc7e0ad415226ba95a03e763e0c06d5ff465e346.jpg)
 
 ### Lyu Li Ciang
 
@@ -272,7 +272,7 @@ Not sure.
   
 
   
-![](http://media.wizards.com/2014/events/gptai14/T8_P_Huang.jpg)
+![](https://i.ormos.uk/e0/5c/e05c93d2e3972cc0b0affeafc8f48b3ca060de7c16c841505df6c3ac639a80b2.jpg)
 
 ### Huang Hao-Shan
 

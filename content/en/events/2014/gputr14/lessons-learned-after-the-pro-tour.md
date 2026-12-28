@@ -110,7 +110,7 @@ Why is White-Green Aggro doing well? Mostly because of the fact that you're play
 
 Last, but certainly not least, Lybaert addressed Naya Aggro. The biggest strength of this deck is that it can play both [Ghor-Clan Rampager](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) and [Voice of Resurgence](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) together. A card this deck is playing that W/R isn't playing is [Brave the Elements](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brave+the+Elements). This deck can finish your opponent off with it and that can make all the difference. "If you combine [Ajani, Caller of the Pride](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) with [Ghor-Clan Rampager](https://web.archive.org/web/20140809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) or some of the other powerhouses in the deck, you can easily deal 10 and more damage in one turn, so if you play against it and you're sitting on 12 life, don't feel too safe."
 
-![](http://media.wizards.com/2014/events/gputr14/01-white-black-control.jpg)
+![](https://i.ormos.uk/04/cc/04cc4c23d8af56d9cfa51a519e67448c7416283682f19b67f1db05f2763c778a.jpg)
 
 *"Playing against White-Black Control can be very tiresome...", Lybaert explained.*
 

@@ -55,7 +55,7 @@ render_recovery: []
 ---
 What Is the *Magic Online* Weekly Announcements Blog?
 
-![](http://media.wizards.com/2015/mtgo/announcement_image.jpg)
+![](https://i.ormos.uk/6e/4a/6e4a7a020ca50c43233f51a0b066f9f7456faed9cbb7fb16e2fad2f3d308ec0b.jpg)
 
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.  
  Check in weekly for the latest updates!

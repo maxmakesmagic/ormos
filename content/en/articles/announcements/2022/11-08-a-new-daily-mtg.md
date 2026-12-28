@@ -78,7 +78,7 @@ In short, things will feel different, but we're still delivering all the officia
 
 Thank you for being a fan and following all the *Magic* here at DailyMTG.
 
-![](https://media.wizards.com/2022/images/daily/c4rd4r7_STX_biblioplex.jpg)
+![](https://i.ormos.uk/72/5e/725e869c0909db5f40904113228143a15e4916dfd7cfce371061cfe5df629e8e.jpg)
 
 The Biblioplex | Art by: [Piotr Dura](https://web.archive.org/web/20221108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22]) 
 

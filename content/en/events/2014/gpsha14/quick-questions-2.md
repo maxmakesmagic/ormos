@@ -74,7 +74,7 @@ What is the best Common, Uncommon and Rare/Mythic Rare for *Khans of Tarkir* Lim
 
  ***Ken Yukuhiro:** [Debilitating Injury](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), [Murderous Cut](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut), and [Duneblast](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Tiago-Chan.jpg)
+![](https://i.ormos.uk/0b/90/0b9027ceddae5bb7c519ec90e37aa9a5ea1568fd468bd11cf9eb63b25469f722.jpg)
 
  ***Tiago Chan:** [Treasure Cruise](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) for Sealed, [Ruthless Ripper](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper), and [Ghostfire Blade](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade)* 
 

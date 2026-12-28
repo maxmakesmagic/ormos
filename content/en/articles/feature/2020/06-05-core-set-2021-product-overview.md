@@ -79,11 +79,11 @@ I'm Ari Zirulnik, the packaging copywriter for *Magic*. I have the pleasure of i
 
 This is the classic *Magic* booster pack. You know what you're getting here: 10 commons, 3 uncommons, 1 rare or mythic rare, 1 land, and 1 token/ad card. Around a third of the time, one of the commons will be replaced by a foil of any rarity. It's also possible that you get a card in a showcase frame, an exciting alternate version of a normal M21 card.
 
-![Teferi's Ageless Insight Showcase](https://media.wizards.com/2020/m21/en_Ne7KRQnkYU.png)
+![Teferi's Ageless Insight Showcase](https://i.ormos.uk/25/03/250366e37cea43c3242cc0e1724c9f449caa7a192170e5840d2256296d63da05.png)
 
 Additionally, M21 Draft Boosters occasionally contain borderless cards!
 
-![Grim Tutor borderless](https://media.wizards.com/2020/m21/en_54KptLxJ1h.png)
+![Grim Tutor borderless](https://i.ormos.uk/49/99/499961761bf40605290b8829e4d32c79f8b05977fe706a7f4cdaabd8d17e3375.png)
 
 Draft Boosters are available on their own, or in a display box of 36 packs.
 
@@ -95,7 +95,7 @@ Draft Boosters are available on their own, or in a display box of 36 packs.
 
 If you buy a display of *Core Set 2021* from a WPN store, you get a free copy of the buy-a-box promo card (while supplies last). It's pretty precious this time around:
 
-![Rin and Seri](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)
+![Rin and Seri](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
 It's a cat. And a dog. And they're best friends. BEST FRIENDS. I don't know if this card is based on a true story, but I think it's best for all of us if we pretend that it is.
 

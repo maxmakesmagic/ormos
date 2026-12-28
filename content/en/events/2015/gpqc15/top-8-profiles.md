@@ -52,7 +52,7 @@ archive_source:
   sha256: 592d54c83372519de7e2ae44f559c05990e39f6dd658e8564ba4153bc87847a5
 render_recovery: []
 ---
-**![](http://media.wizards.com/2015/events/gpqc15/t8_beldon.jpg)Name:** Omar Beldon
+**![](https://i.ormos.uk/31/96/3196bb4a492993c57e09f4db58dd2a3ed16596386bcbdc9a94974f00cb76c1a4.jpg)Name:** Omar Beldon
 
 **Age:** 25
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_mondello.jpg)Name:** Jake Mondello
+**![](https://i.ormos.uk/a3/9c/a39cec6e3e3122deb8727c6fd53dac6c16c81d0d4882a3824f4b9509a038d5ea.jpg)Name:** Jake Mondello
 
 **Age:** 19
 
@@ -129,7 +129,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_lanthier.jpg)Name:** Dan Lanthier
+**![](https://i.ormos.uk/34/c4/34c4c6a1cb5bfa0dbce530d6acac407fff025c7ccb4e4e738701ed1e85b29996.jpg)Name:** Dan Lanthier
 
 **Age:** 28 (it's my birthday!)
 
@@ -155,7 +155,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_maynard.jpg)Name:** Pascal Maynard
+**![](https://i.ormos.uk/27/41/27419e1c4535b9f65627f88200f356d779a458109dd2c1486c0120ef665a0f75.jpg)Name:** Pascal Maynard
 
 **Age:** 22
 
@@ -181,7 +181,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/pollak-rottmann.jpg)Name:** Oliver Polak-Rottmann
+**![](https://i.ormos.uk/13/e5/13e530975d4f09fc57c3d4efd74ff96385bb01040b4bc6de09e09ff9f776e647.jpg)Name:** Oliver Polak-Rottmann
 
 **Age:** 27
 
@@ -207,7 +207,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_duke.jpg)**
+**![](https://i.ormos.uk/f9/c5/f9c5960c8aaee001b79fa93ad0724a13f000e1baa9f77bb36a02b0557257d794.jpg)**
 
 **Name:** Reid Duke
 

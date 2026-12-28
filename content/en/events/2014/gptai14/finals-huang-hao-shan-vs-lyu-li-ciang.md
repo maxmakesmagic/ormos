@@ -88,7 +88,7 @@ Lyu was clearly way behind in terms of board states and life totals, and could o
 
 The Salamander Wizard (bet you didn't pay any attention to it's creature type huh?) made itself unblockable, and Huang reduced Lyu's life total from 15 to 9. Huang kept up two mana to protect [Amphin Pathmage](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amphin+Pathmage), should [Nightfire Giant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightfire+Giant) decide to take its shot.
 
-![](http://media.wizards.com/2014/events/gptai14/Finals_Huang.jpg)
+![](https://i.ormos.uk/ff/52/ff521afb3f223e1f9112054c23344ec8fb7bf8dc6dc6d83e7434a5d6190cdb2d.jpg)
 
  
 

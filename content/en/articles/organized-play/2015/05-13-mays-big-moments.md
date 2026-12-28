@@ -66,7 +66,7 @@ Last weekend saw the conclusion of numbers three and four of a ten-event month f
 
 First up…
 
-![](http://media.wizards.com/2015/images/daily/MTGO_Championship_logo.png)
+![](https://i.ormos.uk/88/eb/88ebc40d6d8a58169150dced3cc842627acd3c5a541412437fb639c498c81935.png)
 
 This Friday, the 2014 *Magic Online* Championship kicks off in downtown Seattle. This three-day event challenges the sixteen players who qualified for this tournament across four different formats: Standard, Booster Draft, Modern, and *Vintage*. Yes, you heard that last format right. Vintage!
 

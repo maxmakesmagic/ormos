@@ -66,7 +66,7 @@ Watanabe made use of the window that Zhang was tapped out to destroy [Mardu Hord
 
 The reason for Watanabe's aggressive trading was immediately obvious. After the bloodbath, he used the cards in his graveyard to pay for [Shambling Attendants](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Attendants) and then [Sultai Scavenger](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger). Zhang was unable to recover from the speed and reached for the sideboard. 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM9-Yuuya-Watanabe.jpg)
+![](https://i.ormos.uk/dd/e5/dde5d60c2adde68b59e876c3ff6ceececd72ec2dac648002e7a4e1f532d80b61.jpg)
 
  *Yuuya Watanabe delves his way to victory.* 
 

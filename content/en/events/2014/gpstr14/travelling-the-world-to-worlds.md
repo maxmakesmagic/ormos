@@ -60,7 +60,7 @@ I ran into him again today and decided I might as well write something about his
 
 Regarding the upcoming World *Magic* Cup, Chung told me Team New Zealand had been working together with the Australian and the Latvian team. Australia seems like a natural fit, but Latvia? "The connection just happened somehow. We'd already been testing together for last year's World Cup," Chung explained. At this point, Justin Cheung, the Australian team captain, chimed in with an interesting fact: "Across the three teams, five of the 12 people are the same from last year."
 
-![](http://media.wizards.com/2014/events/gpstr14/travel_world.jpg)
+![](https://i.ormos.uk/60/85/608545c12d8f67bedda9d6248ae6482698a559e292656239a344dfaf8135d3b3.jpg)
 
 *Justin Cheung and Jason Chung*
 

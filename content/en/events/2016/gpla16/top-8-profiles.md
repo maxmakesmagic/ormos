@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_slutsky2.jpg)Simon Slutsky
+### ![](https://i.ormos.uk/f6/c7/f6c7b776cdf67454a9b54a0b9c977f66ebde60aa29fae81ad1158c821d6f8e06.jpg)Simon Slutsky
 
 **Age:** 33
 
@@ -102,7 +102,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_dominguez.jpg)Javier Dominguez
+### ![](https://i.ormos.uk/0d/7e/0d7eab03491dfe100b743d0838a0a3813c6f839b7ee9026ecd28d11b6210752b.jpg)Javier Dominguez
 
 **Age:** 29
 
@@ -123,7 +123,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_maynard.jpg)Pascal Maynard
+### ![](https://i.ormos.uk/dd/a6/dda6bf87147903a34575bd13f33c3473cbfce1fed41e4cb090b2fde9160d4912.jpg)Pascal Maynard
 
 **Age:** 23
 
@@ -146,7 +146,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_lossett.jpg)Joe Lossett
+### ![](https://i.ormos.uk/80/f9/80f9a4333797ab8b95f94322180d00514176397324601dce6cc379c6fa8f5b5d.jpg)Joe Lossett
 
 **Age:** 36
 
@@ -169,7 +169,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_burkhart.jpg)Corey Burkhart
+### ![](https://i.ormos.uk/ed/bf/edbf023ae2267d3cd6384d1e9c3419ac4c7fb2197d97c7d27d6eade349a0cd64.jpg)Corey Burkhart
 
 **Age:** 24
 
@@ -192,7 +192,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_to.jpg)Cuong-Alexander To
+### ![](https://i.ormos.uk/af/66/af66e0328dfc1a212221b5a9a1d6404a7ceaa7c301bc8892d6c82f091fae0ccc.jpg)Cuong-Alexander To
 
 **Age:** 23
 
@@ -215,7 +215,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_carson.jpg)Erik Carson
+### ![](https://i.ormos.uk/e6/29/e629590d391baf0aceba05cc23ecda97b99684197b2ce2ca13e528ceedac1d5a.jpg)Erik Carson
 
 **Age:** 27
 

@@ -137,7 +137,7 @@ Kind of like a [Suq'Ata Lancer](https://web.archive.org/web/20110630000000/https
 
 Chandra's Phoenix is probably an auto-include four-of in many decks, though in terms of raw power it just seems like a well above average, but still pretty fair spell. That is, you don't get the [Arcbound Ravager](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) or [Memory Jar](https://web.archive.org/web/20110630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) feeling around it. It's just good.
 
-![](http://media.wizards.com/images/magic/daily/td/td149_phoenixArt.jpg)
+![](https://i.ormos.uk/18/6b/186b2e67b2c5335b0c91a727c21efd31365c150bea6155b62d18146a68aba5ae.jpg)
 
 Chandra's Phoenix | Illustration by [Aleksi Briclot](https://web.archive.org/web/20110630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Aleksi+Briclot%22%5D)
 

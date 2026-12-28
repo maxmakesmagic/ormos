@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Standard play the original field of 799 players has been whittled down to but eight people. These eight are the best of the best, the cream of the crop, the literal one percent (well, close enough). Learn more about them here!
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_corderovalle.jpg)
+![](https://i.ormos.uk/f2/e2/f2e2555f2535ec7586e412697c5b960ee4efe540ea0ca2bb9ee38c6f43858aa0.jpg)
 
 ### **Name**: Marcos Antonio Cordero Valle
 
@@ -84,7 +84,7 @@ I prefer three [Erase](https://web.archive.org/web/20150215000000/http://gathere
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_merrien.jpg)
+![](https://i.ormos.uk/4c/54/4c54d83da2d0aa919547078e844eeeacbfbab4a1da328b0a5ea7e0442c22e3b1.jpg)
 
 ### **Name**: Nicholas Merrien
 
@@ -114,7 +114,7 @@ It's close between [Abzan Charm](https://web.archive.org/web/20150215000000/http
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_gerschenson.jpg)
+![](https://i.ormos.uk/01/be/01be847b2f3d217fb5ad51a905d893ee18dcc5e54f69ef5bd3a547642d78cb14.jpg)
 
 ### **Name**: Immanuel Gerschenson
 
@@ -144,7 +144,7 @@ None.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_carvalho.jpg)
+![](https://i.ormos.uk/f5/1c/f51ce288a200b93f58b20923add61cb647b629a4406a0147ae357c5d599fb815.jpg)
 
 ### **Name**: Marcio Carvalho
 
@@ -174,7 +174,7 @@ No changes.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_juza.jpg)
+![](https://i.ormos.uk/cb/1e/cb1ea725ed99e3488984017248c77c59cd3f9bbb51d7197e25c1c70958c4a0a2.jpg)
 
 ### **Name**: Martin Jůza
 
@@ -204,7 +204,7 @@ It's really a combination of cheap removal and card advantage which makes the de
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_ballestergarcia.jpg)
+![](https://i.ormos.uk/7b/60/7b60bd4c69bee01f7dadaee2d0fba7fed2d8eae824cec85116978219f0a27eeb.jpg)
 
 ### **Name**: Carlos Ballester García
 
@@ -234,7 +234,7 @@ I would play the third copy of [Crater's Claws](https://web.archive.org/web/2015
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_habert.jpg)
+![](https://i.ormos.uk/49/08/4908f18feee1ed40ec514428a5f9c04fe71337e7384dcb8f4a490867b098ee8a.jpg)
 
 ### **Name**: Alexandre Habert
 
@@ -264,7 +264,7 @@ Take [Stain the Mind](https://web.archive.org/web/20150215000000/http://gatherer
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/t8_sommen.jpg)
+![](https://i.ormos.uk/55/ef/55ef21151814d99779ba347e8839359d0e9ae4cc5109c3751b46e1e32189bc4f.jpg)
 
 ### **Name**: Pierre Sommen
 

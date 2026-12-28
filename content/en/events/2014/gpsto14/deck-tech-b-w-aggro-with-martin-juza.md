@@ -61,7 +61,7 @@ render_recovery:
 ---
 Although *Khans of Tarkir* has pushed most players towards three-color decks, Platinum pro Martin Jůza is content with two colors only: He showed up with a B/W Aggro deck. 
 
-![](http://media.wizards.com/2014/events/gpsto14/Martin-Juza.jpg)
+![](https://i.ormos.uk/0a/0f/0a0f2eefc81f10c7c2e42e62c97e4354e49d1f31fd179fe21f59d2dd4caba7d9.jpg)
 
 *Martin Jůza* 
 

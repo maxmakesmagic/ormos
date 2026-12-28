@@ -393,7 +393,7 @@ A lot of people liked the idea of filling a Knowledge Pool deck with ![X Mana](h
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_blight.jpg) 
+![](https://i.ormos.uk/fb/07/fb07bbb5a8812bb107359ba2f1c3e4350ab3bc86a33b6eb6f735b6afc97cbaf8.jpg)
 
   
 

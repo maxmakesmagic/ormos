@@ -78,7 +78,7 @@ This veteran superstar and four-time Grand Prix Top 8 competitor from Down Under
 
 Ever since his Top 8 appearance at Pro Tour *Return to Ravnica*, Kelvin Chew (16 Pro Points) has become a mainstay in the regional Grand Prix circuit and consistently cashes whenever he competes, even if he did have to endure a heartbreaking 76th place finish at Pro Tour *Theros*. Hoping for an upset are five-time Grand Prix Top 8 competitor Nicholas Wong (9 Pro Points), Grand Prix Beijing Semifinalist Wong Wei Quan (9 Pro Points), Grand Prix Kuala Lumpur Champion Fabien Li (8 Pro Points) and Grand Prix Singapore Finalist Chapman Sim (8 Pro Points).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/jun_young.JPG)
+![](https://i.ormos.uk/82/3c/823c61e8b9a8739818d11c041ea94269034ea4737d94b473469045bff73ca9c2.jpg)
 
 *6th Place: South Korea - Park Jun Young*
 

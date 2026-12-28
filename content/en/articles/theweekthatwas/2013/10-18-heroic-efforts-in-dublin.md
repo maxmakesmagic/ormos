@@ -132,7 +132,7 @@ In a castle packed to the turrets with the best drafters in the world you can ta
 
 Chapin plans to hit every Standard Grand Prix in the US to build on his successful start to the season and will be playing in Louisville this weekend as he looks to potentially land a berth in the newly expanded World Championship.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_sharfman.jpg)
+![](https://i.ormos.uk/2b/0c/2b0cc133e2e40e0e0c1033cc569d1f29bec3a34dcccca225227f44f5615c0693.jpg)
 
 *#10 – David Sharfman*
 
@@ -176,7 +176,7 @@ Calcano was cagey about any changes he would make to his list going forward, per
 
 "I'll be in Louisville this weekend then probably take a break until GP DC in November. However, I know for sure I'll be at all the *Theros* Limited GPs in North America since I'm a huge fan of this format. Even contemplating GP Kuala Lumpur but we'll see!" 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_majors.JPG)
+![](https://i.ormos.uk/72/a7/72a788477ba22f2cbf2ef44fb7c53ebd44a76c31e84c0ddece1b4a2c640affda.jpg)
 
 *#14 – Michael Majors*
 

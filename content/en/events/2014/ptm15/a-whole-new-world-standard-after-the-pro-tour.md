@@ -80,7 +80,7 @@ Ari Lax believes the Standard form of this weekend was confined by specific powe
 
 Christian Calcano believes that straight Black Devotion is probably better than the versions splashing for a second color, even if those versions had more success on the weekend. Calcano still thinks control is a strong choice going forward. "I would definitely continue playing it." Calcano thinks that control players will likely switch to [Planar Cleansing](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing) versions of the deck in coming weeks to battle the Jund Planeswalker strategies that will become increasingly popular.
 
-![](http://media.wizards.com/2014/events/ptm15/calcano_standard.jpg)
+![](https://i.ormos.uk/cc/15/cc1518bce7bcc972c0b8db66894e5d590f4f3ad9a9a778a7d126a94987abe958.jpg)
 
 *Christian Calcano is confident in sticking with Black Devotion.*
 

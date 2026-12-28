@@ -67,6 +67,6 @@ Players will need to keep track of their energy counter total at events. Unfortu
 
 So in the meantime, please use this downloadable energy counter token.
 
-[![](http://media.wizards.com/2016/images/daily/Energy_Reserves.png)](https://i.ormos.uk/e5/c6/e5c609220c44a56ae75b9c52ce90b3b34fe2dfbbe6cda9d4142643bdc9ed46ec.png)
+[![](https://i.ormos.uk/e5/c6/e5c609220c44a56ae75b9c52ce90b3b34fe2dfbbe6cda9d4142643bdc9ed46ec.png)](https://i.ormos.uk/e5/c6/e5c609220c44a56ae75b9c52ce90b3b34fe2dfbbe6cda9d4142643bdc9ed46ec.png)
 
 Check with your local game store to see if they will have these energy counter token on hand during Kaladesh events.

@@ -69,7 +69,7 @@ This inaugural Super Sunday Series is amazing for many reasons. Sure, it's the f
 
 Covering a few of those categories is Andrew Robdrup—hailing from Kingston, Ontario. He's a grinder who's only played the game for a few years and has already amassed nice finishes. Some will be aware of his name. You might know him as a member of the Canadian World *Magic* Cup team in 2013 (alongside National Champion, No. 20 Jon Stern). But you might know him from the Spirit Award received at the event. The Spirit Award was given out at the World *Magic* Cup because last summer, something amazing happened to Andrew Robdrup.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/canadanats.jpg)
+![](https://i.ormos.uk/74/c8/74c880a6da5942ea840828a4fb9d759aedf8172414306c3a5c33dfd8f78d5dd9.jpg)
 
   
 *2013 Canadian World Magic Cup team* 

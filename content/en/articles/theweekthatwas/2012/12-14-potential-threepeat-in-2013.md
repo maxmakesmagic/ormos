@@ -194,7 +194,7 @@ To that point, Watanabe had been a dominant player on the burgeoning Japanese **
 
 2008 was a relatively quiet season for the Rookie of the Year and he got a little lost in the mix of dominant Japanese players who were on their way to the fourth-straight Player of the Year title for the country. 2009 was a different story, as he rattled off a summer stretch of events that saw him make six Grand Prix Top 8s, the Top 8 of [Pro Tour Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory), and a spot on the Japanese National team. It culminated with him winning the first of his two Player of the Year titles at [Worlds in Rome](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china) that year. It was time to start including him on the list of the game's great players, but if there was any knock on him it was that he only had the one Pro Tour Top 8—something that would remain true until the start of this season in Seattle.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw225_yokohama.jpg) 
+![](https://i.ormos.uk/3a/0b/3a0b002e315b9609a48cf5c767e777e143067d716ec3fa3c316c16c9dca05131.jpg)
 
 *Grand Prix Yokohama Champion* 
 
@@ -222,7 +222,7 @@ The chase for Pro Points is always a frenzied grab for any opportunity to lock u
 
 Paulo Vitor Damo da Rosa lost in the semifinals of that event to Watanabe and explained that Watanabe offers an opponent no quarter when you play against him.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw225_damadarosa_watanabe.jpg) 
+![](https://i.ormos.uk/f1/fa/f1fa6fe9f1f5ca18b0d9c36b850148222c15a4bc1acae8b81f0af3b1256492e0.jpg)
 
  *Damo da Rosa and Watanabe went head-to-head, Round 1 at Pro Tour Amsterdam in 2010* 
 
@@ -240,7 +240,7 @@ Almost right on the heels of the **Magic** Players Championship, Watanabe [retur
 
 And yet...Watanabe just seems to get stronger as his career progresses. He does not waste his opportunities to play. It is worth noting that he has five GP Top 8s this past year in just eight Grand Prix played. If the race gets close and he starts traveling every weekend? It is not inconceivable that he could end up with 100 points this year.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw2252_vargas_watanabe.jpg) 
+![](https://i.ormos.uk/c0/0f/c00f3788948e706cdab56ddf61fbace0905101c2ac3ab19440b2592fd24fbcf6.jpg)
 
 *Scott-Vargas and Watanabe draw a crown at Pro Tour San Juan in 2010* 
 

@@ -88,7 +88,7 @@ render_recovery:
 
 Each notorious New Capenna family has its own Commander deck. Not sure which fits your play style? Try out the [*Streets of New Capenna* quiz](https://web.archive.org/web/20220419000000/https://magic.wizards.com/en/products/streets-of-new-capenna) to see where your familial affinities may lie!
 
-![Streets of New Capenna Commander Product Boxes](https://media.wizards.com/2022/images/daily/en_hhyWY237se.png)
+![Streets of New Capenna Commander Product Boxes](https://i.ormos.uk/c7/10/c710ab02a435423c36b4c926e4eb0045a100db4b4389e6ed646f2283a8e5c46c.png)
 
 # Commander Deck Contents
 

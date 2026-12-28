@@ -74,7 +74,7 @@ This game began with [Pack Rat](https://web.archive.org/web/20140810000000/http:
 
 **Lukas Blohon 1-1 (6) Stanislav Cifka**
 
-![](http://media.wizards.com/2014/events/gputr14/fm13_blohon.jpg)
+![](https://i.ormos.uk/bd/0e/bd0e2a0851854ce9a836814d0e7de5ab05a9e5bc2d4d861156070be61cd247fb.jpg)
 
 *Lukas Blohon* 
 

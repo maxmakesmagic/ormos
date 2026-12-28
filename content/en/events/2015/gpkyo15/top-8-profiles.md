@@ -52,7 +52,7 @@ archive_source:
   sha256: 60a54c818c1bacd79055fee6565c37eaaea949b54b505de2f1e501d3a24fa4d2
 render_recovery: []
 ---
-### ![](http://media.wizards.com/2015/events/gpkyo15/1_EN.jpg)Kazuya Murakami
+### ![](https://i.ormos.uk/ae/9d/ae9da38a2fc06787d602a683ffc095f5d8e80d42e6d9e707e48b1e908d289a9b.jpg)Kazuya Murakami
 
 **Age, Hometown, Occupation:** 23, Aichi Prefecture, student
 
@@ -78,7 +78,7 @@ Day 2: 5-0-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/8_umehara_EN.jpg)Kei Umehara
+### ![](https://i.ormos.uk/6e/68/6e68b93c6eef5bc5c602785871c55e8dc8b0e7fefaf79a53e12fe2ccc6776041.jpg)Kei Umehara
 
 **Age, Hometown, Occupation:** 25, Ōsaka, full-time company employee
 
@@ -105,7 +105,7 @@ Day 2: 5-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/6_yasooka_EN.jpg)Shōta Yasooka
+### ![](https://i.ormos.uk/13/45/1345c0a363d9f7ca1cb3cfad5f0047e1994f12d28ab396e2e2c58b9229ae4870.jpg)Shōta Yasooka
 
 **Age, Hometown, Occupation:** 30, Tōkyō, pro *Magic* player
 
@@ -132,7 +132,7 @@ Day 2: 4-2
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/5_kai_EN.jpg)Kai Sawatari (Thiele)
+### ![](https://i.ormos.uk/41/83/41837ec2b1a100e22a34c448d6bc8dfb99b7f92ce83e37767864cd28a9f1919a.jpg)Kai Sawatari (Thiele)
 
 **Age, Hometown, Occupation:** 23, Tōkyō, card shop employee (TōkyōMTG)
 
@@ -186,7 +186,7 @@ Day 2: 5-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/3_harane_EN.jpg)Kenta Harane
+### ![](https://i.ormos.uk/b9/b2/b9b2e600a959b0d99f20475712053f1c49d6ce17ac96b9b2002737a04f0f0b87.jpg)Kenta Harane
 
 **Age, Hometown, Occupation:** 26, Aichi Prefecture, full-time company employee
 
@@ -238,7 +238,7 @@ Day 2: 5-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/2_EN.jpg)Yukihiro Satake
+### ![](https://i.ormos.uk/6e/dd/6eddf005bd9d99f5dd3b539a41464a4450d189d77226f2ffde820715467827ea.jpg)Yukihiro Satake
 
 **Age, Hometown, Occupation:** 34, Hyōgo Prefecture, full-time company employee
 

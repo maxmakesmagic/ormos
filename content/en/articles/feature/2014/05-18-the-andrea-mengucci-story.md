@@ -71,7 +71,7 @@ Earning any Pro Tour Top 8, let alone one's first, is an accomplishment that doe
 
 Many of the game's elite players rally together to form teams, and it's a trend that exploded in recent years resulting in just about every player you run into participating on a team for testing and support. Mengucci was no different. "We have team: Through the Gate. I'm with Americans," Mengucci said. "Usually, I played with Italians for the Pro Tour. But I cannot say that the team helped me to Top 8 because I did the exact same things I did in the last Pro Tour: I played my own deck."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/mengucciinterview.jpg)
+![](https://i.ormos.uk/f6/0c/f60c0abbbef0dde074615863431aeef2762e0e9541245b1282785254971503bb.jpg)
 
 *Pro Tour Qualifier Winner Andrea Mengucci came in with few expectations, but despite that, his results have propelled him onto the Sunday stage, making this his best Pro Tour performance out of the five that he's played in.* 
 

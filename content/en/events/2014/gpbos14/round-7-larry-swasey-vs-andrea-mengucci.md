@@ -64,7 +64,7 @@ In game one, a turn-two [Thoughtseize](https://web.archive.org/web/2014072700000
 
 It was far from an ideal situation for Mengucci. He was long on land and seemingly short on action. Still he upped her loyalty. They both discarded. Swasey played Vendillion Clique at end of turn, which Mengucci promptly [Lightning Bolt](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)ed, and saw that Mengucci was only holding swamp and [Scavenging Ooze](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). Swasey untapped, [Electrolyze](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze)d Liliana, then played a [Steam Vents](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) untapped, priming the Bolt that Mengucci had seen. Mengucci again upped Liliana, then played his Ooze and slowly incremented it to a 5/5. Swasey was happy to let that happen, what with [Path to Exile](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) still at the ready. Bolt took care of Liliana, then he untapped and dropped the mighty [Geist of Saint Traft](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft).
 
-![](http://media.wizards.com/2014/events/gpbos14/Mengucci.jpg)
+![](https://i.ormos.uk/9d/fe/9dfe10b875fd34c5ad2979286070969e747932d65aec95c8a381c9b8ed35db78.jpg)
 
 *Andrea Mengucci*
 

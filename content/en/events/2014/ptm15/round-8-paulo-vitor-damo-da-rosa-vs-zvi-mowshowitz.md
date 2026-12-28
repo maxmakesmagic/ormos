@@ -84,7 +84,7 @@ Both players kept their hands in the second game. Mowshowitz led off with a turn
 
 Damo da Rosa continued to +1 his Jace and Mowshowitz resolved [Desecration Demon](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). [Sphinx's Revelation](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for two gave Damo da Rosa the sixth land he needed to cast Elspeth, Sun's Champion, giving him plenty of bodies to hold Mowshowitz's army at bay.
 
-![](http://media.wizards.com/2014/events/ptm15/r8_pv.jpg)
+![](https://i.ormos.uk/db/8f/db8f88f835b8222cc5bd7080e074aba5ec30de66806a5e49eb0c5a3c0a532e44.jpg)
 
 *Damo da Rosa's White-Blue deck gives him plenty of cards and plenty of leverage.*
 

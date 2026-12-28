@@ -84,7 +84,7 @@ Now that *War of the Spark* previews are over, it's time to start sharing card-b
 
 # Ajani, the Greathearted
 
-![Ajani, the Greathearted](https://media.wizards.com/2019/war/en_XGbUZxpEtT.png)
+![Ajani, the Greathearted](https://i.ormos.uk/ef/04/ef04cf547a177ebf6ea150fa0fabf18d57d9815dd932c9823865db3d5685282a.png)
 
 Through all of vision design, Ajani was the uncommon green-white planeswalker with just a -2 loyalty ability that added a +1/+1 counter to target creature. The way we designed the uncommon hybrid cycle was to design the abilities first (as hybrid abilities are hard to design) and then match it to the planeswalker that made the most sense with that ability. Ajani seemed the perfect fit for granting +1/+1 counters as his abilities are about enhancing others.
 
@@ -110,7 +110,7 @@ The other issue was because we were using amass, it meant flavorfully the Planes
 
 # Arlinn, Voice of the Pack
 
-![Arlinn, Voice of the Pack](https://media.wizards.com/2019/war/en_bs9pdVJN9t.png)
+![Arlinn, Voice of the Pack](https://i.ormos.uk/60/61/6061d2b4ef3fabd3fa51f23957c7967599d32d3e8813464389ec355cc1e05059.png)
 
 This card started as an uncommon mono-green card with the -2 ability of making a 2/2 creature token. Traditionally, 2/2 green tokens in *Magic* are Wolves, so the obvious choice for this card was Arlinn. We did talk a little about whether we should use Arlinn, as *War of the Spark* didn't have double-faced cards, but the Creative team reminded us that she doesn't transform on any plane other than Innistrad. We later added the static ability, as we liked her being a build-around card for Wolves and Werewolves. The set had so many planeswalkers that we were consciously looking for niche designs whenever we could. There was some talk about moving this up to rare, but Nissa and Vivien already had slots, and we didn't want more than two monocolor planeswalkers of any one color at rare.
 

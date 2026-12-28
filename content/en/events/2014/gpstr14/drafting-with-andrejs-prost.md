@@ -56,7 +56,7 @@ The captain of the Latvian national team was one of the many World *Magic* Cup c
 
 Now he only needed two more wins to turn that into his second career Grand Prix Top 8 (and match his two Pro Tour Top 8s). Obviously, to get there, he first needed to draft another strong deck.
 
-![](http://media.wizards.com/2014/events/gpstr14/draft_prost1.jpg)
+![](https://i.ormos.uk/71/5b/715bad23fcd4dcbcd7bd09b4663fe2036bccabb91a62480b2e982bcb500e01a1.jpg)
 
 *Andrejs Prost*
 

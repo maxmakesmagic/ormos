@@ -62,7 +62,7 @@ Get to know the players that made the Top 8 of Grand Prix Portland 2017!
 
  
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Goe.jpg)
+![](https://i.ormos.uk/61/f7/61f7162d9f36a34285cb31eed0acebd0ae8a474a4c9703a92c2cbce85985154a.jpg)
 
 **Twitter Handle:** @NightFury301
 
@@ -100,7 +100,7 @@ Everything. I've played my entire life for a moment like this and it's the first
 
 ### Derek Candelario
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Candelario.jpg)
+![](https://i.ormos.uk/77/14/7714d0877dac92ddcc0735acc75dc10a8961ba352ecda7f7c31002d7a96a9bfb.jpg)
 
 **Hometown:** San Ramon, CA
 
@@ -168,7 +168,7 @@ Have to pay for dinner for the guys tonight :O
 
 ### Alex Wilson
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Top-8-Wilson.jpg)
+![](https://i.ormos.uk/02/7a/027ae2f1f08874480fbc7e87da912e5007e77dc222dd07d9109358a9a6d63716.jpg)
 
 **Twitter Handle:** @alexmw14
 

@@ -91,7 +91,7 @@ Sun said he was impressed by the amount of mana acceleration in Holiday's deck. 
 
 A [Netcaster Spider](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netcaster+Spider) from Holiday shut down Sun's early attackers. Sun killed it with [Stoke the Flames](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), but Holiday tapped it for convoke in response, casting [Chord of Calling](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling). [Chord of Calling](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) put [Yisan, the Wanderer Bard](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yisan%2C+the+Wanderer+Bard) on the battlefield, but Holiday only had time to activate it once. Sun cast [Burning Anger](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Anger) on [Goblin Roughrider](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Roughrider) the following turn and tapped it to kill Yisan. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Sun.jpg)
+![](https://i.ormos.uk/65/22/65223fa9a8cde574cf414a274ba565f0cf45eee28976572cdc3e4ea70a5b87f9.jpg)
 
   
 

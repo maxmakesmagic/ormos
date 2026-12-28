@@ -58,7 +58,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Andrew Brown
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Brown.jpg)
+![](https://i.ormos.uk/f3/f0/f3f032e0640c99461f39bc7b7be7b7c67250bd86b593d84101c96b7827752e2a.jpg)
 
 **Age:** 22  
 **Hometown:** Santa Monica, CA  
@@ -86,7 +86,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Lukas Parson
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Parson.jpg)
+![](https://i.ormos.uk/07/b6/07b6d9c3792835189c323a92d5896fdd43e03aedc8676e15b614ffe2e23ea98b.jpg)
 
 **Age:** 22  
 **Hometown:** Madisonville, KY  
@@ -114,7 +114,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Samuel Pardee
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Pardee.jpg)
+![](https://i.ormos.uk/e9/f0/e9f0bcb5827ad76b558af23b3a996724bbed066a2836f0ccf025c889fe7ffd6d.jpg)
 
 **Age:** 25  
 **Hometown:** Berkeley, CA  
@@ -142,7 +142,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Valentin Mackl
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Mackl.jpg)
+![](https://i.ormos.uk/fe/db/fedb3b1b8421bebac4256a6f3af62244b1c1c42d280e1368fe8a4ca8375461b6.jpg)
 
 **Age:** 22  
 **Hometown:** Vienna, Austria 
@@ -169,7 +169,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Edward Nguyen
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Nguyen.jpg)
+![](https://i.ormos.uk/db/c0/dbc065d7043b2855c69f09c026537898050a65cdd372d8896264373f0b004a83.jpg)
 
 **Age:** 25  
 **Hometown:** Saigon, Vietnam 
@@ -196,7 +196,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Paul Cheon
 
-![](http://media.wizards.com/2014/events/gpden15/T8-%20Cheon.jpg)
+![](https://i.ormos.uk/7a/75/7a7573b83f66afaeb90bd02e1c1459a7e27c1804cb02d2206f6cc71e66630c74.jpg)
 
 **Age:** 29  
 **Hometown:** Los Angeles  
@@ -224,7 +224,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # Matt Sperling
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Sperling.jpg)
+![](https://i.ormos.uk/a3/0c/a30ccffa9ef623d4cdb35f39c9948eb2b6e934b21a14d33f4971668dac067e43.jpg)
 
 **Age:** 31  
 **Hometown:** San Francisco  
@@ -252,7 +252,7 @@ These are the top 8 players of Grand Prix Denver 2015.
 
 # William Jensen
 
-![](http://media.wizards.com/2014/events/gpden15/T8%20-%20Jensen.jpg)
+![](https://i.ormos.uk/12/08/120874e7e6d248e06472e87a215c551e862f49964837ef9ffe2faba9f0507285.jpg)
 
 **Age:** 32  
 **Hometown:** Mills, MA  

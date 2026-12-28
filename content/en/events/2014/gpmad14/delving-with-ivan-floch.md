@@ -67,7 +67,7 @@ The above-mentioned changes are the following: rather than mainboarding [Counter
 
 Another card that has been questioned by others and that Floch is very happy with is [Thought Scour](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour). Let's hear from the veteran himself: "It is very powerful in my opinion. It's a Prowess enabler at Instant speed and it makes [Treasure Cruise](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) so much better." 
 
-![](http://media.wizards.com/2014/events/gpmad14/ivan-floch-round-14.jpg)
+![](https://i.ormos.uk/08/0b/080bfe73a24118455c5bfc02c830302424811317e4f6b1be584f3586c0de921c.jpg)
 
 *Ivan Floch constantly tries to generate no-win scenarios for his opponents!* 
 

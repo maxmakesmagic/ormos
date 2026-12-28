@@ -75,7 +75,7 @@ Fellow Pro Tour Hall of Fame member Darwin Kastle is that nemesis. Take, for exa
 
 "Well, neither of them are in the Hall of Fame," was the pithy finishing quip from Kibler, who was sporting his team's BUG Control deck that you saw in Round 6's Feature Match with Luis-Scott Vargas. Kastle, however, took a more direct approach.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r7_kastle_kibler.jpg)
+![](https://i.ormos.uk/87/3a/873af4540ef550a6a44a20bd6af6f0ec6cfc5312793bd30a731b35728f564cc8.jpg)
 
 *Hall of Famers Darwin Kastle and Brian Kibler have been longtime rivals on the Pro Tour, with Kibler's lifetime record against Kastle being abysmal. Would he be able to change that around today?* 
 

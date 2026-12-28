@@ -495,7 +495,7 @@ The eight proper names of characters in *Alpha* were:
 
 Baron Sengir, Mishra, Nevinyrral, Pashalik Mons, Serra, and Urza have all been printed as legendary creatures or planeswalkers (and Urza has been printed as both), but Chatzuk and Gaea have yet to be.
 
-![Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_IR0pmQmKyj.png)![Nevinyrral, Urborg Tyrant](https://media.wizards.com/2020/cmr/en_tNmopTfjkH.png)
+![Sengir, the Dark Baron](https://i.ormos.uk/6e/d4/6ed40f4937136ae7aec2a097b0a7a6493c8883630cf6ed8d889f95c22a1f0820.png)![Nevinyrral, Urborg Tyrant](https://media.wizards.com/2020/cmr/en_tNmopTfjkH.png)
 
 *   [![2910](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=%092910)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=%092910)
 *   [![113539](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=%09113539)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=%09113539)
@@ -524,7 +524,7 @@ As of *Commander Legends*, we've seen new cards for Arcades Sabboth, Chromium, J
 
 **Answer to Question #3 – a. Four**
 
-![Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_P8P5rWqs8Y.png)
+![Rograkh, Son of Rohgahh](https://i.ormos.uk/69/f1/69f114db5954dbac0656bbc939d6f1fc91fbbe1085f211cba724bcee82c13963.png)
 
 *   [![136208](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=%09136208)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=%09136208)
 *   [![74431](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=%0974431)](https://web.archive.org/web/20201124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=%0974431)

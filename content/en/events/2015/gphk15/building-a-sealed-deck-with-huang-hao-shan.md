@@ -63,7 +63,7 @@ With the 2014 - 2015 season coming to an end last week, not only are Pro Levels 
 
 Huang Hao Shan's solid performance at Pro Tour Fate Reforged contributed a huge chunk of Pro Points to his final tally and he was able to lock up Gold Level before even heading for Pro Tour *Magic Origins*.
 
-![](http://media.wizards.com/2015/events/gphk15/Building-a-Sealed-Deck-with-Huang-Hao-Shan-Icon.jpg)  
+![](https://i.ormos.uk/96/62/966207b81fd6eda661b272a25c4b8ad9f84937cd54b894d2f2cebcea5b7a4080.jpg)\
 *Huang Hao Shan* 
 
 After a three-year reign, World *Magic* Cup 2012 Champion Tzu Ching Kuo has found himself being overtaken. That also means that Huang is the 2015 Chinese Taipei National Champion who will be leading his team at the World *Magic* Cup in Barcelona this December. 

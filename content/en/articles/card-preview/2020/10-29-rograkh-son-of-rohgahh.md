@@ -79,4 +79,4 @@ The kobolds of Kher Keep worship the great dragon Prossh as if he were a god. Th
 
 One day, their leader Rohgahh had a new idea: the best way to be like his god was to become one himself. From that moment on, he assumed the role of tyrant, demanding tribute and sacrifice equal to what was offered to Prossh. Rograkh, Rohgahh's son, could not bear to watch his father pillage his own people. Not when there were so many other people they could be pillaging instead. He now leads a resistance against his father in attempt to return the kobolds of Kher keep to the path of "righteousness."
 
-![Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_P8P5rWqs8Y.png)![Showcase Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_9MoBx6lJvX.png)
+![Rograkh, Son of Rohgahh](https://i.ormos.uk/69/f1/69f114db5954dbac0656bbc939d6f1fc91fbbe1085f211cba724bcee82c13963.png)![Showcase Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_9MoBx6lJvX.png)

@@ -183,7 +183,7 @@ Target creature gets +3/+3 until end of turn. Put a trample counter on it.
 
 Not all of Ikoria's flora and fauna are out to get you. In fact, some will even be your best friend if your deck is interesting enough to get their attention.
 
-![](https://media.wizards.com/2020/iko/en_zEq39haRya.png)
+![](https://i.ormos.uk/82/40/82407c408ca78ef1d1078aa53650bf45d0e3394b884aec7dab23d28dc67ed8c7.png)
 
 Zirda, the Dawnwaker  
 {1}{r/w}{r/w}  
@@ -902,7 +902,7 @@ Cycling {1} *({1}, Discard this card: Draw a card.)*
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_wSLpNAZQSm.png)
+![](https://i.ormos.uk/d3/d6/d3d6f0080a2c73e449d531a5fceeec7c223c8c15f4d116e8fc7941f67b6888b1.png)
 
 General Kudro of Drannith  
 {1}{W}{B}  
@@ -1056,7 +1056,7 @@ Whenever this creature mutates, other creatures you control get +X/+X until end 
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_67Bpl60YS6.png)
+![](https://i.ormos.uk/7a/21/7a21f0c9450e4ad700b63d4ecf465abd8b28a401e9e389435871ed3d99e95969.png)
 
 Illuna, Apex of Wishes  
 {2}{G}{U}{R}  
@@ -1734,7 +1734,7 @@ Cycling {2} *({2}, Discard this card: Draw a card.)*
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_m4mAsWo7f7.png)
+![](https://i.ormos.uk/ab/36/ab36f4b654ab01ad88fc264665ea84ce955a2e833a9b85f3957588b728d73564.png)
 
 Sanctuary Lockdown  
 {2}{W}  
@@ -2048,7 +2048,7 @@ Whenever this creature mutates, you may cast target noncreature card with conver
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_ZRghg5xsF8.png)
+![](https://i.ormos.uk/e5/71/e57187a15ac4ac1131af0ac12390396b04b16c0bd4cf26281e2bafd75082b4a6.png)
 
 Vivien, Monsters' Advocate  
 {3}{G}{G}  
@@ -2184,7 +2184,7 @@ Lethal damage dealt to creatures you control is determined by their power rather
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_zEq39haRya.png)
+![](https://i.ormos.uk/82/40/82407c408ca78ef1d1078aa53650bf45d0e3394b884aec7dab23d28dc67ed8c7.png)
 
 Zirda, the Dawnwaker  
 {1}{r/w}{r/w}  
@@ -2728,7 +2728,7 @@ Artifact
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_1o4pUYYWHh.png)
+![](https://i.ormos.uk/f4/80/f48093407e1feefda7526d2051f0d7e8ef457dbe821417e03231e3ce47ca828b.png)
 
 Nikara, Lair Scavenger  
 {2}{B}  
@@ -2763,7 +2763,7 @@ When Yannik, Scavenging Sentinel enters the battlefield, exile another creature 
 
 * * *
 
-![](https://media.wizards.com/2020/iko/en_IxdaJizqmV.png)
+![](https://i.ormos.uk/20/2e/202e767fad701e5bf81ee7d397876f037191049ff8ae1a23045b1e9bab24bee9.png)
 
 Otrimi, the Ever-Playful  
 {3}{B}{G}{U}  

@@ -124,7 +124,7 @@ Containment Priest started attacking and was soon joined by [Stoneforge Mystic](
 
 "I'm gonna concede. I played super horrible. Now, I need to find something to blame it on. I guess it has to do with the fact that I ran more than a mile back and forth to my car to get this cloak."
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0374.JPG)
+![](https://i.ormos.uk/86/20/862034e08fe804ded44090357f5bd5379860002e1df438981792fd2719fe6461.jpg)
 
 *Nathan Holt* 
 

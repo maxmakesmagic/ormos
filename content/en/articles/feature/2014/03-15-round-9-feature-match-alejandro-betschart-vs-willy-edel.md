@@ -83,7 +83,7 @@ With a second [Mutavault](https://web.archive.org/web/20140315000000/https://gat
 
 Edel's Phoenixes made his blocks: one in front of [Mutavault](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), the other in front of a rat. [Boros Charm](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) gave the one blocking [Mutavault](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) double strike. That left Betschart with one damaged rat after the combat, which [Searing Blood](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) disposed of, recurring Edel's dead Phoenix. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r9_betschart.jpg)
+![](https://i.ormos.uk/5b/2a/5b2a8f1a60f63d562b0f1f6f312d5b6f25925e280f4a12ffc64dbaad82c5b2b9.jpg)
 
 *Alejandro Betschart* 
 

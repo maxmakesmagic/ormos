@@ -232,7 +232,7 @@ Dina followed the creek to a den of twigs and mud where a family of pests made t
 
 "Hello Bastion, Vedredi, Kiara, and Nenioc," she said, greeting the pests rolling in the mud alongside the water's edge. "How are you today?" The pests, much like trees, rarely answered direct questions. But they did flop around, splashing mud onto Dina's cloak. "I'm here to ask you for a favor," she said. "I need you to take a short trip for me." There was a tug of anxiety as she applied her poultice to the pests—ten in all—who gathered around her. They trusted her, perhaps loved her in their own way. She stroked Nenioc, named for her glade sister who had passed years before. The pest burped and licked Dina's hand. "If I succeed, you'll be back here. Like you never left."
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_js737DsdDD.jpg)
+![](https://i.ormos.uk/8b/0b/8b0bfd6f69fa09ca5e6e3a5023eb5c3d95a3db826ae6bae7a2b57566016a534d.jpg)
 
 Art by: [Randy Vargas](https://web.archive.org/web/20210409000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 

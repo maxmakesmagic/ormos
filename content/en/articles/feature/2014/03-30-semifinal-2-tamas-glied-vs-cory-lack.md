@@ -71,7 +71,7 @@ Cory Lack, a player who felt out of contention in Day One, rallied forward in th
 
 "I think this match-up is pretty good for me," Lack said about his upcoming Semifinal match against Glied. "I think one of the draws for Blue Devotion is a good Black Devotion match-up. I would rather play against [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) than [Nightveil Specter](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). I could be wrong, but I feel I have an advantage."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/sf_lack.jpg)  
+![](https://i.ormos.uk/ab/29/ab29c0f164476cce2dff0ce28e4d44c1dca7d35b78a8477a0c47461bdc89ce41.jpg)\
 *Cory Lack feels good about his chances.* 
 
 Indeed, both players had different perceptions on the match-up, but only one would be correct.
@@ -82,7 +82,7 @@ The splashes for both players were seen in full effect during the first game, wh
 
 With no [Detention Sphere](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) immediately ready, Lack's only option was to slow Glied down with a glut of threats. [Master of Waves](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) with [Cloudfin Raptor](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) in play forced two removal spells from Glied, the first a [Devour Flesh](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) to take out the Raptor before it grew, and the second a [Hero's Downfall](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to shut down the [Master of Waves](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/sf_glied.jpg)  
+![](https://i.ormos.uk/99/26/9926084d8804f6c08e9af215bbb4ac133150386362dd397a9ea48143a9147fd6.jpg)\
 *Glied fights back through Lack's teched out Blue Devotion strategy, hoping to overrun him with [Pack Rat](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s before they are put in detention.* 
 
 However, when Lack found a second [Detention Sphere](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), Glied found himself out of threats and out of options. When Lack's board re-developed with creatures, including [Thassa, God of the Sea](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), Glied was quick to move to a second game...

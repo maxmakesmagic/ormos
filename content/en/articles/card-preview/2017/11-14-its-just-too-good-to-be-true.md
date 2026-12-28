@@ -88,7 +88,7 @@ If you're looking for a place to start, why not start with whatever you love mos
 
 But if we're doing all this work ourselves, we could also snag a [Staff of Nin](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staff+of+Nin) or [Coercive Portal](https://web.archive.org/web/20171114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercive+Portal) instead and keep all the card-drawing fun for ourselves.
 
-![Do-It-Yourself Seraph](https://media.wizards.com/2017/images/daily/c4rd4r7_49JZXmvn3I.jpg)
+![Do-It-Yourself Seraph](https://i.ormos.uk/81/85/818596ebc340b54dd9744d192c0be72ffb28e04587844f61cce4db63ab3e357f.jpg)
 
 Do-It-Yourself Seraph | Art by David Sladek
 

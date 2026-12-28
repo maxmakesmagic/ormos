@@ -171,7 +171,7 @@ The amphin, a race of amphibious humanoids, have lived peacefully for generation
 
 —Gor Muldrak, *Cryptohistories*
 
-![Gor Muldrak, Amphinologist](https://media.wizards.com/2020/cmr/en_R4E8fErEvp.png)![Showcase Gor Muldrak, Amphinologist](https://media.wizards.com/2020/cmr/en_M7ajESZKyW.png)
+![Gor Muldrak, Amphinologist](https://i.ormos.uk/82/5b/825bc6d91510badc82f17751651ee683f2882289d909871cff62214dd9bb3c7b.png)![Showcase Gor Muldrak, Amphinologist](https://media.wizards.com/2020/cmr/en_M7ajESZKyW.png)
 
 * * *
 
@@ -195,7 +195,7 @@ When Karona's trusted acolytes, Sash and Waistcoat, betrayed her and stabbed her
 
 Sparking as a planeswalker, Jeska was taken under the wing of the silver golem Karn. Centuries later, Jeska returned to Dominaria to help close the rifts that had opened above it. She ultimately sacrificed herself to close the largest and final rift, saving Dominaria and the rest of the Multiverse.
 
-![Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_H0eOxLWERK.png)![Borderless Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_SzTqwXLshr.png)
+![Jeska, Thrice Reborn](https://i.ormos.uk/6f/b3/6fb32bab449b54450d971aed101ca5dae96ce08d35d70f78d9b280562bef06b6.png)![Borderless Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_SzTqwXLshr.png)
 
 * * *
 
@@ -331,7 +331,7 @@ The kobolds of Kher Keep worship the great dragon Prossh as if he were a god. Th
 
 One day, their leader Rohgahh had a new idea: the best way to be like his god was to become one himself. From that moment on, he assumed the role of tyrant, demanding tribute and sacrifice equal to what was offered to Prossh. Rograkh, Rohgahh's son, could not bear to watch his father pillage his own people. Not when there were so many other people they could be pillaging instead. He now leads a resistance against his father in attempt to return the kobolds of Kher keep to the path of "righteousness."
 
-![Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_P8P5rWqs8Y.png)![Showcase Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_9MoBx6lJvX.png)
+![Rograkh, Son of Rohgahh](https://i.ormos.uk/69/f1/69f114db5954dbac0656bbc939d6f1fc91fbbe1085f211cba724bcee82c13963.png)![Showcase Rograkh, Son of Rohgahh](https://media.wizards.com/2020/cmr/en_9MoBx6lJvX.png)
 
 * * *
 
@@ -339,7 +339,7 @@ One day, their leader Rohgahh had a new idea: the best way to be like his god wa
 
 Baron Sengir is an ancient vampire lord who figures prominently in tales told to frighten children on a number of planes. Though not a planeswalker himself, the Baron once served as a summoned thrall to powerful planeswalkers in his youth. In ancient Dominaria, his minions were said to have drained the blood of entire continents. Shrewd and intelligent, in between elegant dinners and philosophical discourses, he took over a dwarven fortress in Ulgrotha and slowly built a base of power, the Dark Barony. Over the centuries, he turned more and more of the people of the Homelands into his undead minions. The Baron was last seen at the head of an army of vampires, walking through the mysterious Dwarven Gate—a portal to another plane—in the dungeons of his castle on the eve of the Great Mending. Wherever is on the other side is surely doomed.
 
-![Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_IR0pmQmKyj.png)![Showcase Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_9dUIr1vGCw.png)![Sengir, the Dark Baron Promo](https://media.wizards.com/2020/cmr/en_PlZRY4EdSi.png)
+![Sengir, the Dark Baron](https://i.ormos.uk/6e/d4/6ed40f4937136ae7aec2a097b0a7a6493c8883630cf6ed8d889f95c22a1f0820.png)![Showcase Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_9dUIr1vGCw.png)![Sengir, the Dark Baron Promo](https://media.wizards.com/2020/cmr/en_PlZRY4EdSi.png)
 
 * * *
 
@@ -375,7 +375,7 @@ Researchers have dubbed this phenomenon "The Prismatic Piper," based on the most
 
 Yurlok leads a thrash of viashino on Jund. Utterly fearless, he hunts his prey in deliberately dangerous situations—lava flows make for quite the advantage when you know them like the back of your claw. Of course, a few viashino might fall in themselves, but that is merely the price of the thrash's survival. After the Conflux, Yurlok found his hunting grounds vastly expanded, and he believes Esper could use some lava-adjacent redecorating.
 
-![Yurlok of Scorch Thrash](https://media.wizards.com/2020/cmr/en_5Yxoa7Aqm1.png)![Showcase Yurlok of Scorch Thrash](https://media.wizards.com/2020/cmr/en_vKcERVO2aY.png)
+![Yurlok of Scorch Thrash](https://i.ormos.uk/0c/85/0c8559464a98b83366460a43be2a73a5dc217651477429bb1b20bb5d2ebc1205.png)![Showcase Yurlok of Scorch Thrash](https://media.wizards.com/2020/cmr/en_vKcERVO2aY.png)
 
 * * *
 

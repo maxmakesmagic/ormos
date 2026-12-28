@@ -63,9 +63,9 @@ render_recovery: []
 ---
 We're happy to announce that the *Tempest* block is being remixed as the new *Magic Online*-only set, *Tempest Remastered*!
 
-![](http://media.wizards.com/2015/mtgo/TPR_logo.png)
+![](https://i.ormos.uk/05/91/059118cc27bb62571539780cae1de828720904ab3942f8a1dd9346a7e893f997.png)
 
-![](http://media.wizards.com/2015/mtgo/TPR_Icon_V2.png)
+![](https://i.ormos.uk/33/a8/33a83681f652d0a91828b18d783b668b325a57b53560173c21ffa05b05b7d3ed.png)
 
 **Set Name:** *Tempest Remastered*  
 ***Magic Online* Release Events:** May 6–27, 2015  
@@ -98,7 +98,7 @@ Each pack has a chance at a premium card replacing one of the common slots, with
 
 We'll be revealing which cards will be included in *Tempest Remastered* as we get closer to its release date.
 
-![](http://media.wizards.com/2015/mtgo/TPR_booster_pack.png)
+![](https://i.ormos.uk/a0/de/a0de5e3ac90ebc0f54cc09c68d90764ba305a800f9378dd078f91a5150ca8afd.png)
 
 * * *
 
@@ -142,4 +142,4 @@ We'll be revealing which cards will be included in *Tempest Remastered* as we ge
 
 **Available In:** Booster Packs
 
-![](http://media.wizards.com/2015/mtgo/bottle_gnomes.png)
+![](https://i.ormos.uk/d0/32/d032a826f54842d6e03d93fbf4d8cf05511246571b4606de799a82a5eca94fcc.png)

@@ -56,7 +56,7 @@ The banning of [Deathrite Shaman](https://web.archive.org/web/20140726000000/htt
 
 Through all these changes Patrick Dickmann has stuck to his guns, as he arrived in Boston with—what else—a [Splinter Twin](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)-based combo deck, a strategy he took the Grand Prix Antwerp title prior to the Deathrite banning, and to a Top 4 finish in Valencia. Now Dickmann is hoping that tweaks to his Tarmo-Twin strategy designed to combat recent changes to the metagame will help him make a copy of those performances and secure him the two additional pro points he needs to lock up Platinum status.
 
-![](http://media.wizards.com/2014/events/gpbos14/Dickmann.jpg)
+![](https://i.ormos.uk/ec/23/ec23b381d925e53750dc88fb6b5c8c0fc6e46dec4463c688d0a6cde9dbb85358.jpg)
 
 *Patrick Dickmann*
 

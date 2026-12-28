@@ -106,7 +106,7 @@ On the third turn, Boswell's first Liliana came down to eliminate an [Ornithopte
 
 Boswell had the opening he needed and quickly slapped down a [Stomping Ground](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)—happily taking two damage to bring it into play untapped—and cast his [Shatterstorm](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), setting Bertoncini back to just a [Darksteel Citadel](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Inkmoth Nexus](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) in play.
 
-![](http://media.wizards.com/2014/events/gpbos14/BoswellT4.jpg)
+![](https://i.ormos.uk/a7/07/a7076c4bbe24e850b1d4e2e00f50bc2734d4ba0017314b2b4e25c99164ecc836.jpg)
 
 *Andrew Boswell*
 

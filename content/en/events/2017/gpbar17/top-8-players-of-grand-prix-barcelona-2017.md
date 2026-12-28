@@ -58,7 +58,7 @@ After 15 rounds of Standard, with a total of 1,257 others eliminated, only eight
 
 ### Iñigo Vallejo Pascual
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_vallejo.jpg)
+![](https://i.ormos.uk/4e/de/4ede096c911e17a999ecd317ff505731f5d9d7f20d7eb7ba7ae50ffc2a1fce37.jpg)
 
 **Age:** 24 
 
@@ -86,7 +86,7 @@ Probably the same one, because I split the copies between main deck and sideboar
 
 ### Matthew Pope
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_pope.jpg)
+![](https://i.ormos.uk/00/bd/00bd2d1e4532b371a47251b770e1513780b2627915d9e1eef55a6b9f2f94f3ec.jpg)
 
 **Age:** 23 
 
@@ -114,7 +114,7 @@ Mardu Ballista. Best deck. Relatively straightforward lines of play.
 
 ### Michal Lipinski
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_lipinski.jpg)
+![](https://i.ormos.uk/0d/9e/0d9e31b751b6c17fd9d921634f0206e49d5f90b2ee2eb7734996af2213d3d963.jpg)
 
 **Age:** 27 
 
@@ -142,7 +142,7 @@ Mardu Ballista. I knew basically nothing about Standard, so I picked the first n
 
 ### Yoann Sevaux
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_sevaux.jpg)
+![](https://i.ormos.uk/40/2a/402a120f345ab1d3ae2200a8d1ce40a6c1d7d2090fd31d1d80282429bed25ab2.jpg)
 
 **Age:** 28 
 
@@ -170,7 +170,7 @@ Four-Color Saheeli. Because my friend Soh Weng Heng told me it's the best deck f
 
 ### Petr Sochůrek
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_sochurek.jpg)
+![](https://i.ormos.uk/57/cd/57cdd97cfaab30f85f947e0dd6f10c0b8accd01333447511798262d41d7e7d1c.jpg)
 
 **Age:** 22, 23 on Tuesday 
 
@@ -198,7 +198,7 @@ Four-Color Saheeli. I'm not really an aggro guy and it's the only other viable d
 
 ### Márcio Carvalho
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_carvalho.jpg)
+![](https://i.ormos.uk/39/74/3974e2aae9bad7a7cca17efa3db996dc3d7f74a99f6dba08e979308c6556bb48.jpg)
 
 **Age:** 31 
 
@@ -226,7 +226,7 @@ Mardu. I know the deck well and it is kind to me. So why not?
 
 ### Miguel Castro
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_castro.jpg)
+![](https://i.ormos.uk/43/7e/437e379aaf16f2c090b022e8cfcb5fc92c5a70f6697251b632086dacc1c862ff.jpg)
 
 **Age:** 23 
 
@@ -254,7 +254,7 @@ Skysovereign also.
 
 ### Federico Del Basso
 
-![](http://media.wizards.com/2017/events/gpbar17/t8_delbasso.jpg)
+![](https://i.ormos.uk/0a/ce/0aced66ad742c62836b2e5e67d69695781b2e3486273163e24270e2ee6164f84.jpg)
 
 **Age:** 29 
 

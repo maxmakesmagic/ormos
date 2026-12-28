@@ -66,7 +66,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Yuuki Ichikawa
 
-![](http://media.wizards.com/2016/events/gptai16/T8-YuukiIchikawa.jpg)
+![](https://i.ormos.uk/8a/11/8a11009feb6bb5585b1cc8da9e81958d9d6c4476bb023727919f5aca798e46e2.jpg)
 
 **Age:** 28  
 **Occupation:** Team Cygames Pro Player  
@@ -91,7 +91,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Huang Yung-Ming
 
-![](http://media.wizards.com/2016/events/gptai16/T8-HuangYungMing.jpg)
+![](https://i.ormos.uk/6a/4b/6a4b1beb986f9aba0d4e3eab11eeebb1937aced9506d662dd71ff8f4bd669cd0.jpg)
 
 **Age:** 35  
 **Occupation:** Engineer  
@@ -116,7 +116,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Lee Shi Tian
 
-![](http://media.wizards.com/2016/events/gptai16/T8-LeeShiTian.jpg)
+![](https://i.ormos.uk/3b/b7/3bb7940a541ddcccb4154bfde788971af81304447c49ed74ffb8aa37824b0756.jpg)
 
 **Age:** 29  
 **Occupation:** Accountant and MTG Mint Card Pro Player  
@@ -141,7 +141,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Yuta Takahashi
 
-![](http://media.wizards.com/2016/events/gptai16/T8-YutaTakahashi.jpg)
+![](https://i.ormos.uk/3e/f4/3ef4d3e9a051b383de3fe77addb2b2cee26163fc8fd4b884b3e796674371c737.jpg)
 
 **Age:** 30  
 **Occupation:** Hareruya Employee  
@@ -167,7 +167,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Lien Chien-Hung
 
-![](http://media.wizards.com/2016/events/gptai16/T8-LienChienHung.jpg)
+![](https://i.ormos.uk/47/20/47201207b4253038df0af8f7b715cf916abe12eed8cee2415d2e14dc604fe139.jpg)
 
 **Age:** 32  
 **Occupation:** Engineer  
@@ -192,7 +192,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Mingrerk Setsompop
 
-![](http://media.wizards.com/2016/events/gptai16/T8-SetsompopMingrerk.jpg)
+![](https://i.ormos.uk/ab/9c/ab9cbc1361ded6341021ba18576c4ac89a417a9efd18217e14a428d574d5708b.jpg)
 
 **Age:** 28  
 **Occupation:** Airline Pilot  
@@ -217,7 +217,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Shawn McNeace
 
-![](http://media.wizards.com/2016/events/gptai16/T8-ShawnMcNeace.jpg)
+![](https://i.ormos.uk/aa/75/aa75156b4ba5481db284f03829aa45b199296a8421434f237012effeb1e0e332.jpg)
 
 **Age:** 29  
 **Occupation:** Information Technology  
@@ -242,7 +242,7 @@ Learn more about Grand Prix Taipei's Top 8 competitors, their history at the top
 
 ### Liu Yuchen
 
-![](http://media.wizards.com/2016/events/gptai16/T8-LiuYuchen.jpg)
+![](https://i.ormos.uk/7b/de/7bde190395ed25008f5d77c71ced065735cc5af1f26f075599ef74818e7d4631.jpg)
 
 **Age:** 25 (Today is my birthday!)  
 **Occupation:** MTG Sheep Pro Player  

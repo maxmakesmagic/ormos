@@ -95,7 +95,7 @@ Now, while some of us have been including [Anger of the Gods](https://web.archiv
 
 "I went back to the hotel last night after registration and said 'we have to play [Anger of the Gods](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods),'" said Pro Tour *Dragon's Maze* Quarterfinalist Matej Zatlkaj. With so much Zoo and Melira Pod popping up, Zatlkaj knew [Anger of the Gods](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) could be a break in the format that made Jund a solid choice. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/BigZ_feature.jpg)
+![](https://i.ormos.uk/60/c6/60c610386abd8978b7f500d5adfaaf3982997910a1288a0aa95710028112c0ab.jpg)
 
  *It's no elaborate ruse. Mataej Zatlkaj convinced much of his team to play [Courser of Kruphix](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) in Modern.* 
 

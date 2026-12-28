@@ -1286,7 +1286,7 @@ Until end of turn, target creature becomes a Dragon with base power and toughnes
 
 * * *
 
-![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_GCvMA3GTcE.png)
+![Nadaar, Selfless Paladin](https://i.ormos.uk/93/a5/93a5d2035d7be22f1190c3c3ada8e2c46f08a1d81adf0cca284ddc540e51c385.png)
 
 Nadaar, Selfless Paladin  
 {2}{W}  
@@ -1679,7 +1679,7 @@ Equip {2} *({2}: Attach to target creature you control. Equip only as a sorcery.
 
 * * *
 
-![Tiamat](https://media.wizards.com/2021/afr/en_imcrTx7vhb.png)
+![Tiamat](https://i.ormos.uk/d6/e8/d6e8022f98bf1b0d7ff31988177389468de0c30aeb97d39f777a6e70033ad498.png)
 
 Tiamat  
 {2}{W}{U}{B}{R}{G}  

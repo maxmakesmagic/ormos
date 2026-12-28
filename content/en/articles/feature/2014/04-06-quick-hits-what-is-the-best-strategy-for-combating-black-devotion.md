@@ -61,13 +61,13 @@ archive_source:
   sha256: 852739222d5dd9d411e0c7b5b7ee1b285056fc4f400bdeee6d6474f3a99bed0e
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/hayne_qh.jpg)
+![](https://i.ormos.uk/dc/46/dc46a0d43663ce56dff7947652c43e59a5e0ed1f6cfd66980cdb4bef06b8f431.jpg)
 
  ***No. 11 Ranked Player Alexander Hayne:** "My personal favorite way is to cast big [Sphinx's Revelation](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s and out-draw them, using scry lands to keep your best cards on top of your library to keep them hidden from hand disruption.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/shenhar_qh.jpg)
+![](https://i.ormos.uk/65/55/6555a6c2bbefc8270e4fbb015a009f6a61295236e3bdf03fb5ad0672f63a4cb7.jpg)
 
  ***No. 6 Ranked Player Shahar Shenhar:** "I would say Dredge. Dredge is the best deck you can play to just beat Mono-Black. You could also play a Mono-Red creature deck. [Staff of the Death Magus](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staff+of+the+Death+Magus) is not as insane against a Mono-Red creature deck as it is against the burn deck.* 
 

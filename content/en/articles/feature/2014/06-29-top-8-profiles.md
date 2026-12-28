@@ -64,7 +64,7 @@ render_recovery: []
 After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand Prix Milan is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by taking a look through the Top 8 profiles.
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_floch.jpg)
+![](https://i.ormos.uk/50/63/5063c804281694094d3708f88f6c1897fdd835925d99de626681c92220d9b151.jpg)
 
  
 
@@ -103,7 +103,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_simonot.jpg)
+![](https://i.ormos.uk/c1/b7/c1b71eff614ec89012e88fc30efecc80273904dfcd7b07ba0d442bf6ada08172.jpg)
 
  
 
@@ -142,7 +142,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_carvalho.jpg)
+![](https://i.ormos.uk/dd/a2/dda28b7888af4ce155d925d26b4c4c8d5e856d1072260717386d91b56d87acd2.jpg)
 
  
 
@@ -181,7 +181,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_pestov.jpg)
+![](https://i.ormos.uk/c1/ff/c1ff4789a4bb07f05b46c7d5ebe7bdce7367d4efe4807e7d4da64e282126e088.jpg)
 
  
 
@@ -220,7 +220,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_bohny.jpg)
+![](https://i.ormos.uk/9d/bd/9dbd39794ec2bfa8cbd5c70063e7df7237217bb36b5ec796e37c5bdf89199b2b.jpg)
 
  
 
@@ -259,7 +259,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_citino.jpg)
+![](https://i.ormos.uk/8f/66/8f661c99374cf45de5e37f8211a4a0887ccb3fba218d235c04b5ee17d7285a1e.jpg)
 
  
 
@@ -298,7 +298,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_dezani.jpg)
+![](https://i.ormos.uk/03/f5/03f553b77413f0a53eaaee8fd0b63880c1c2c98f37ea594255699d3ffba3c7b8.jpg)
 
  
 
@@ -337,7 +337,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
  
 
   
-![](http://media.wizards.com/2014/events/gpmil14/t8_wellinger.jpg)
+![](https://i.ormos.uk/46/8f/468f9ea2f597232104679cf6725fa45e919bb228fd2f998f2bef236f50165a12.jpg)
 
  
 

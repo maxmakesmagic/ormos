@@ -77,54 +77,54 @@ Enjoy!
 
 *Click any of the images below to enlarge them.*
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Aberrant_Researcher_Nils-Hamm.jpg)](https://i.ormos.uk/5b/b1/5bb16139c9c0285605528e6145565adf5d078cb1d73ccab2ab34a744e37f4b98.jpg)
+[![](https://i.ormos.uk/5b/b1/5bb16139c9c0285605528e6145565adf5d078cb1d73ccab2ab34a744e37f4b98.jpg)](https://i.ormos.uk/5b/b1/5bb16139c9c0285605528e6145565adf5d078cb1d73ccab2ab34a744e37f4b98.jpg)
 
 Aberrant Researcher | Art by [Nils Hamm](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Perfected_Form_Nils-Hamm.jpg)](https://i.ormos.uk/60/18/6018d919b7655bcb019846ea37c5f3888981aedff29ee87846eef556d3e6510a.jpg)
+[![](https://i.ormos.uk/60/18/6018d919b7655bcb019846ea37c5f3888981aedff29ee87846eef556d3e6510a.jpg)](https://i.ormos.uk/60/18/6018d919b7655bcb019846ea37c5f3888981aedff29ee87846eef556d3e6510a.jpg)
 
 Perfected Form | Art by [Nils Hamm](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Anguished-Unmaking_Wesley-Burt.jpg)](https://i.ormos.uk/40/49/4049f9512f14ec17f6a24cb429f1311c416b332939bb2b82f2570dd836521e55.jpg)
+[![](https://i.ormos.uk/40/49/4049f9512f14ec17f6a24cb429f1311c416b332939bb2b82f2570dd836521e55.jpg)](https://i.ormos.uk/40/49/4049f9512f14ec17f6a24cb429f1311c416b332939bb2b82f2570dd836521e55.jpg)
 
 Anguished Unmaking | Art by [Wesley Burt](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Archangel_Avacyn_James-Ryman.jpg)](https://i.ormos.uk/d9/6b/d96be98b059ad097dc30f2dec2bfe41373abb4edc0ecb46239202c9c8eee89a8.jpg)
+[![](https://i.ormos.uk/d9/6b/d96be98b059ad097dc30f2dec2bfe41373abb4edc0ecb46239202c9c8eee89a8.jpg)](https://i.ormos.uk/d9/6b/d96be98b059ad097dc30f2dec2bfe41373abb4edc0ecb46239202c9c8eee89a8.jpg)
 
 Archangel Avacyn | Art by [James Ryman](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Avacyn_the_Purifier_James-Ryman.jpg)](https://i.ormos.uk/fa/4f/fa4f8f1571c2254b29091b6140f1ac0ba22f856a6725be0a52cc1663cd2f4a14.jpg)
+[![](https://i.ormos.uk/fa/4f/fa4f8f1571c2254b29091b6140f1ac0ba22f856a6725be0a52cc1663cd2f4a14.jpg)](https://i.ormos.uk/fa/4f/fa4f8f1571c2254b29091b6140f1ac0ba22f856a6725be0a52cc1663cd2f4a14.jpg)
 
 Avacyn, the Purifier | Art by [James Ryman](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Arlinn_Kord_Winona-Nelson.jpg)](https://i.ormos.uk/58/47/584778a8b35e6d9cffb5477864bd0628f1afbb08cad938594200cdbbe5207b34.jpg)
+[![](https://i.ormos.uk/58/47/584778a8b35e6d9cffb5477864bd0628f1afbb08cad938594200cdbbe5207b34.jpg)](https://i.ormos.uk/58/47/584778a8b35e6d9cffb5477864bd0628f1afbb08cad938594200cdbbe5207b34.jpg)
 
 Arlinn Kord | Art by [Winona Nelson](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Arlinn_Embraced_by_the_Moon_Winona-Nelson.jpg)](https://i.ormos.uk/e2/dd/e2ddd36c1699dc5e584b63c07b267e287f81901437907f3be6ffd232ff2bd241.jpg)
+[![](https://i.ormos.uk/e2/dd/e2ddd36c1699dc5e584b63c07b267e287f81901437907f3be6ffd232ff2bd241.jpg)](https://i.ormos.uk/e2/dd/e2ddd36c1699dc5e584b63c07b267e287f81901437907f3be6ffd232ff2bd241.jpg)
 
 Arlinn, Embraced by the Moon | Art by [Winona Nelson](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Declaration_in_Stone_Tyler-Jacobson.jpg)](https://i.ormos.uk/17/18/17181bc5e667bd56f0727c1a2ce11742a6188b5f2b963adac880b9dc8dd7d2ee.jpg)
+[![](https://i.ormos.uk/17/18/17181bc5e667bd56f0727c1a2ce11742a6188b5f2b963adac880b9dc8dd7d2ee.jpg)](https://i.ormos.uk/17/18/17181bc5e667bd56f0727c1a2ce11742a6188b5f2b963adac880b9dc8dd7d2ee.jpg)
 
 Declaration in Stone | Art by [Tyler Jacobson](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Jace_Unraveler-of-Secrets_Tyler-Jacobson.jpg)](https://i.ormos.uk/cb/e8/cbe81537d044264927d16274a816592a91adfb66e4a2f26235b4d4a24f9ae7b6.jpg)
+[![](https://i.ormos.uk/cb/e8/cbe81537d044264927d16274a816592a91adfb66e4a2f26235b4d4a24f9ae7b6.jpg)](https://i.ormos.uk/cb/e8/cbe81537d044264927d16274a816592a91adfb66e4a2f26235b4d4a24f9ae7b6.jpg)
 
 Jace, Unraveler of Secrets | Art by [Tyler Jacobson](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Nahiri_the_Harbinger_Aleksi-Briclot.jpg)](https://i.ormos.uk/f9/d2/f9d2944e749e078eb569a9449f6f6f5336005b00b0aab5f721a8ac0fd71d8a80.jpg)
+[![](https://i.ormos.uk/f9/d2/f9d2944e749e078eb569a9449f6f6f5336005b00b0aab5f721a8ac0fd71d8a80.jpg)](https://i.ormos.uk/f9/d2/f9d2944e749e078eb569a9449f6f6f5336005b00b0aab5f721a8ac0fd71d8a80.jpg)
 
 Nahiri, the Harbinger | Art by [Aleksi Briclot](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Relentless_Dead_Ryan-Yee.jpg)](https://i.ormos.uk/ca/1b/ca1b525abbf3c873e476d9073a6cba446228dc09f3c97ec008bb006780b88441.jpg)
+[![](https://i.ormos.uk/ca/1b/ca1b525abbf3c873e476d9073a6cba446228dc09f3c97ec008bb006780b88441.jpg)](https://i.ormos.uk/ca/1b/ca1b525abbf3c873e476d9073a6cba446228dc09f3c97ec008bb006780b88441.jpg)
 
 Relentless Dead | Art by [Ryan Yee](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_Sigarda_Herons_Grace_Chris-Rahn.jpg)](https://i.ormos.uk/ff/1d/ff1d7fccc38c302b7162a0781d45860b1a897ba4c8b26813522276fe061fb318.jpg)
+[![](https://i.ormos.uk/ff/1d/ff1d7fccc38c302b7162a0781d45860b1a897ba4c8b26813522276fe061fb318.jpg)](https://i.ormos.uk/ff/1d/ff1d7fccc38c302b7162a0781d45860b1a897ba4c8b26813522276fe061fb318.jpg)
 
 Sigarda, Heron’s Grace | Art by [Chris Rahn](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/SOI_To_the_Slaughter_Christine-Choi.jpg)](https://i.ormos.uk/fc/47/fc47847b15e6c3c9204f6b15fd9db7c32117152f5e6c14207fa5a1bc3c47c526.jpg)
+[![](https://i.ormos.uk/fc/47/fc47847b15e6c3c9204f6b15fd9db7c32117152f5e6c14207fa5a1bc3c47c526.jpg)](https://i.ormos.uk/fc/47/fc47847b15e6c3c9204f6b15fd9db7c32117152f5e6c14207fa5a1bc3c47c526.jpg)
 
 To the Slaughter | Art by [Christine Choi](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)

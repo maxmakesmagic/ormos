@@ -60,7 +60,7 @@ After fifteen rounds of Standard, nearly 750 players were eliminated, leaving on
 
 ### Qi Wentao
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_QiWenTao.jpg)
+![](https://i.ormos.uk/ff/1e/ff1e8637943dff3a70c81b39bc9f8422e2be93d2a438bde7f6fce759fc9487cd.jpg)
 
 **Hometown:** Beijing, China
 
@@ -90,7 +90,7 @@ I played against many famous players and won.
 
 ### Ryoichi Tamada
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_RyoichiTamada.jpg)
+![](https://i.ormos.uk/d9/17/d917e97f286aa41d1bc7602744d72b93ad1b0b2cc7f99ff7f3777a84c2e0fd1c.jpg)
 
 **Hometown:** Osaka, Japan
 
@@ -120,7 +120,7 @@ I made Top 8 this weekend after making Top 8 last weekend in Grand Prix Kobe. I 
 
 ### Cholo Pascual
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_PascualCholo.jpg)
+![](https://i.ormos.uk/81/61/8161fce958c8e6f268cb58aaf5b64b1350a01481cf7f6ad0a9733c89243e98d8.jpg)
 
 **Hometown:** Makati, Philippines
 
@@ -148,7 +148,7 @@ My opponent attacked for lethal damage but I was able to flash in [Spell Queller
 
 ### Mark Anthony Biala
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_MarkAnthonyBiala.jpg)
+![](https://i.ormos.uk/95/d7/95d775003e92480dd86b71cec47623f77cb4b94f17a9de58747773fb72c84dd0.jpg)
 
 **Hometown:** Manila, Philippines
 
@@ -178,7 +178,7 @@ Mono Black Zombies. It's the best deck of the format.
 
 ### Imman Van Valerio
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_ImmanVanValerio.jpg)
+![](https://i.ormos.uk/ea/0f/ea0ffebe9627e66f3f015d2b79ce30ff263bf9f4f5359ce24eede3897ccdd591.jpg)
 
 **Hometown:** Cainta, Philippines
 
@@ -208,7 +208,7 @@ Attacking with 2 [Glorybringer](https://web.archive.org/web/20170604000000/http:
 
 ### Wee Pang Ming
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_WeePangMing.jpg)
+![](https://i.ormos.uk/ca/80/ca8031f08ff07f18540e734a1060c2bae94a3b6eb19931c8a4a0694677f9a7b1.jpg)
 
 **Hometown:** Kuala Lumpur, Malaysia
 
@@ -238,7 +238,7 @@ Having my opponents read [Uncaged Fury](https://web.archive.org/web/201706040000
 
 ### Coo
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_ReiAnthonyCoo.jpg)
+![](https://i.ormos.uk/d0/be/d0be15bec596b595a75c8a1689561d6c2acf7c43fd8588afc10fbc6ad2c4d1cb.jpg)
 
 **Hometown:** Iloilo City, Philippines
 
@@ -266,7 +266,7 @@ Making the Top 8!
 
 ### Dunstan Tauli
 
-![](http://media.wizards.com/2017/events/gpman17/TOP8_DunstanTauli.jpg)
+![](https://i.ormos.uk/1f/46/1f4631bd602141d538a07b3aae4a9a64a29af9b5f8c10216bd1c43f0e5955516.jpg)
 
 **Hometown:** Cagayan de Oro City, Philippines
 

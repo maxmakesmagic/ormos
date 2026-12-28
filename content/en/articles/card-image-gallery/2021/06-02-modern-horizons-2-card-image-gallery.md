@@ -371,7 +371,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Vedalken Infiltrator](https://media.wizards.com/2021/mh2/en_R602dLtxZZ.png)  
  Vedalken Infiltrator
 
-![Counterspell](https://media.wizards.com/2021/mh2/en_bfRPBIr2N1.png)  
+![Counterspell](https://i.ormos.uk/53/49/53492ba409c83195081ebde5826530533a1d1dfd4157c9877652d543d9635461.png)\
  Counterspell
 
 ![Sea Drake](https://media.wizards.com/2021/mh2/en_7eATgWCKNU.png)  
@@ -918,7 +918,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Dermotaxi](https://media.wizards.com/2021/mh2/en_jV1boDVaRv.png)  
  Dermotaxi
 
-![Diamond Lion](https://media.wizards.com/2021/mh2/en_xAmu3tsHJN.png)  
+![Diamond Lion](https://i.ormos.uk/ab/a1/aba17f3f9b3b02fcd960988f24dba49f84d0ecc1c75b8919eaae4adc6439e544.png)\
  Diamond Lion
 
 ![Fodder Tosser](https://media.wizards.com/2021/mh2/en_7IyzwsZyWM.png)  

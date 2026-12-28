@@ -48,7 +48,7 @@ After 15 rounds, with a total of 1,412 others eliminated, only eight players rem
 
 ### Wenzel Krautmann
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_krautmann.jpg)
+![](https://i.ormos.uk/0c/e6/0ce68cb58785dcbcfb08c0229e9e521df87904cd9c370e378fa84032f9f60ab2.jpg)
 
 **Age:** 33
 
@@ -76,7 +76,7 @@ Five copies of [Faerie Miscreant](https://web.archive.org/web/20150913000000/htt
 
 ### Antonio Del Moral León
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_delmoralleon.jpg)
+![](https://i.ormos.uk/e5/45/e545730522671cd4b34a86a7a622d364ad6a0e49afbe7479019493370cf11c53.jpg)
 
 **Age:** 21
 
@@ -104,7 +104,7 @@ I had no good cards. 1-2 with red-black.
 
 ### Aleksa Telarov
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_telarov.jpg)
+![](https://i.ormos.uk/2c/7a/2c7a9efed4539be56c68dfe9c1036693b7b5ed560fd209d5cdf0852e9f1dcab5.jpg)
 
 **Age:** 25
 
@@ -132,7 +132,7 @@ Mountain. Red-Blue Artifacts. 2-1.
 
 ### Ashraf Abou Omar
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_abouomar.jpg)
+![](https://i.ormos.uk/21/6a/216aa510507c9bb8b6745b2d0c1fe409f750e07dcb2fa78f94f34a86337459cc.jpg)
 
 **Age:** 26
 
@@ -160,7 +160,7 @@ Black-red. [Goblin Piledriver](https://web.archive.org/web/20150913000000/http:/
 
 ### Francesco Giorgio
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_giorgio.jpg)
+![](https://i.ormos.uk/fe/e0/fee00d62d661f271e64379784800860a5ca294096dcbc94b9443c4b70b570649.jpg)
 
 **Age:** 27
 
@@ -188,7 +188,7 @@ Blue-Black, 2-1. Again, [Sphinx's Tutelage](https://web.archive.org/web/20150913
 
 ### Fabrizio Anteri
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_anteri.jpg)
+![](https://i.ormos.uk/de/a4/dea454995d440b43f37c1eb1ed39d7c735d5e4d3c43187a79757191b31bc3123.jpg)
 
 **Age:** 25
 
@@ -216,7 +216,7 @@ Won Grand Prix London four weeks ago, finished in the Top 16 at Grand Prix Pragu
 
 ### Michael Bonde
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_bonde.jpg)
+![](https://i.ormos.uk/9e/77/9e7747dedd0f9a13806756950307172137fd4f5d92bef5fba188ef97c701fa1b.jpg)
 
 **Age:** 28
 
@@ -244,7 +244,7 @@ Red-black, [Act of Treason](https://web.archive.org/web/20150913000000/http://ga
 
 ### Sergiy Sushalskyy
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_t8_sushalskyy.jpg)
+![](https://i.ormos.uk/74/61/74610f0f1bcfb816de4eee794ea183598143e7b1d3359093d52f0ef6df11ad6b.jpg)
 
 **Age:** 32
 

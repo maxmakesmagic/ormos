@@ -44,7 +44,7 @@ archive_source:
   sha256: 585435aacaad90b628ee355581d49c8411ca4ee98ec15a902150e1b26362d631
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/gpmex15/top8-maynard-2.jpg)
+![](https://i.ormos.uk/e5/1c/e51ca37ddf1c9dc4f309e0814072519f1082025aaf982fc9689d6beb22cde8af.jpg)
 
 ### **Name**: Pascal Maynard
 
@@ -68,7 +68,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-juza-2.jpg)
+![](https://i.ormos.uk/b2/b3/b2b3b44a1ac71ebe682ad28c1fae24c1e4793c5028643ee1e1d2d29e5d4d5736.jpg)
 
 ### **Name**: Martin Jůza
 
@@ -92,7 +92,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-canavati-2.jpg)
+![](https://i.ormos.uk/54/ed/54ed90a7b4d3f31b06455ef7c54d04a8770afef7ea7d9154edab63f960c7cae9.jpg)
 
 ### **Name**: Andreas Canavati
 
@@ -116,7 +116,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-flores-2.jpg)
+![](https://i.ormos.uk/45/82/4582690904616c215d056bd3a1143e529d75171c82cf93037c98a2db5e2db9a4.jpg)
 
 ### **Name**: Mario Flores
 
@@ -140,7 +140,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-vieira-2.jpg)
+![](https://i.ormos.uk/91/df/91dff58353d6e534f67cf99e2e6c2b42483f8be472268c919b26aa6bdd6f0a8d.jpg)
 
 ### **Name**: Eduardo Dos Santos Vieira
 
@@ -164,7 +164,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-sim-2.jpg)
+![](https://i.ormos.uk/35/c9/35c9e9bce5514b7a885af7e3ec91fc49472d241b55ec59da68c5f6e2e5057886.jpg)
 
 ### **Name**: Chapman Sim
 
@@ -188,7 +188,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8-martinez-2.jpg)
+![](https://i.ormos.uk/d6/46/d64682c771c203b63da448cfe713f21c2117b8ba54a5ed5b5465f81df4cbb7c7.jpg)
 
 ### **Name**: Axel Martinez
 
@@ -212,7 +212,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmex15/top8_botis-2.jpg)
+![](https://i.ormos.uk/d3/e1/d3e15d881d55648de6a1872f9fb77247466daaeb163a75be5e453cef7adb4691.jpg)
 
 ### **Name**: Juan Carlo Botis
 

@@ -71,7 +71,7 @@ It was a match-up Froehlich was not thrilled to start his Top 8 with, but the Ve
 
 The first game looked fine for Wong in the first two turns, who had three flying creatures on the first turn that could set up a potentially devastating early [Bident of Thassa](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) if Wong had it. However, what Wong did not have was a third land or even a second blue source, his [Godless Shrine](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) proving to be a burden. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_froehlich.jpg)
+![](https://i.ormos.uk/4a/6b/4a6bb964b14c87c37149b021fbff2c9c593af4eafc2215986f66a22a0753dd75.jpg)
 
 *No. 23 Ranked Player Eric Froehlich* 
 
@@ -83,7 +83,7 @@ The second game was a reversal of mana troubles. While Froehlich's start was the
 
 The third game started with both players going to six cards thanks to mulligans. "At least we're both taking mulligans this game," Wong said. "It's funny that out of six opening hands, we've only had one good one between us," Froehlich added. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_wong.jpg)
+![](https://i.ormos.uk/0f/6e/0f6e5e0c0b5eb71cebfe4e6f72a07a5f44da3ea34c9ac2e05cfa44a7949162a4.jpg)
 
 *Gary Wong* 
 

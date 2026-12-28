@@ -588,7 +588,7 @@ It is the simple blade of grass and not the mighty oak tree that best survives t
 
 **Thank you three for joining us today. This was quite enlightening.**
 
-![](http://media.wizards.com/2014/images/daily/cardart_siegerhino.jpg)
+![](https://i.ormos.uk/39/a7/39a79ed5b5edb5c5d7339db162769e39fef7a8588ef1e38d1f9e14c6e01cf1c9.jpg)
 
 [Siege Rhino](https://web.archive.org/web/20140929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) | Art by [Volkan Baga](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan%20Baga%22%5D)
 

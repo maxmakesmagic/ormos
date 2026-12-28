@@ -146,7 +146,7 @@ Looking to turn point-and-click into shuffle-and-deal with equal success, there 
 
 Anyone who has played in the *Magic Online* Qualifiers knows how tough they are. Hundreds of grinders ferociously looking for any sign of weakness in a seemingly endless succession of high-level opponents. Anyone who comes through that particular crucible deserves respect. One stands out, however. Kentarou Yamamoto has multiple Grand Prix Top 8s, and was on camera for approximately seven minutes when losing [the final of Pro Tour San Diego](/en/events/2007/ptsdg07/finals-welcome-to-the-lightning-round) in 2007 to the Sliver Kids, including Jacob van Lunen. What price a Yamamoto/van Lunen rerun?
 
-![](http://media.wizards.com/images/magic/daily/features/feat268_yamamotovanlunen.jpg)
+![](https://i.ormos.uk/d3/0b/d30b5bed0e44b5e241c6e8716501ef117899708eaa00880fb4ae77ff67532c2d.jpg)
 
 *Finals of Pro Tour San Diego*
 

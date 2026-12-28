@@ -58,7 +58,7 @@ Learn more about Grand Prix Louisville's Top 4 teams—including who they are, w
 
 ### **Rubin-Hayne-Sigrist**
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_SiggyTeam.jpg)**
+**![](https://i.ormos.uk/ef/77/ef777cf1d32104a752a4f54d07ce77a8362b7f1c1ef62cd7db3c54ced0bc86bc.jpg)**
 
 **![](http://media.wizards.com/2016/events/gplou16/t8_hayne.jpg)Name:** Alexander Hayne
 
@@ -190,7 +190,7 @@ Learn more about Grand Prix Louisville's Top 4 teams—including who they are, w
 
 ### **Rubin-Boccio-Bragg**
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_BenRubinTeam.jpg)**
+**![](https://i.ormos.uk/5a/f0/5af0ae105e6f8e8509ea7dad568e673c3e4368cf77d74dbd7ad33512c4128323.jpg)**
 
 **![](http://media.wizards.com/2016/events/gplou16/t8_ben.jpg)Name:** Ben Rubin
 
@@ -258,7 +258,7 @@ Learn more about Grand Prix Louisville's Top 4 teams—including who they are, w
 
 ### **Rietzl-Wiegersma-Sperling**
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_RietzlTeam.jpg)**
+**![](https://i.ormos.uk/81/e5/81e51589fc6db0b43866f43fd07a171a7d417a23f1ac20275289d5b89aceaeff.jpg)**
 
 **![](http://media.wizards.com/2016/events/gplou16/t8_rietzl.jpg)Name:** Paul Rietzl
 

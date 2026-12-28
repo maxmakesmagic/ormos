@@ -67,7 +67,7 @@ Holiday fired off the game with a [Cloudfin Raptor](https://web.archive.org/web/
 
 "Mine's not as good", says Wong, disappointed. This proved to be accurate as a turn two [Frostburn Weird](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) and subsequent [Nightveil Specter](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) made the [Cloudfin Raptor](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) a 2/3. The Specter was hit by [Detention Sphere](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), but Holiday had a much stronger board presence and added more with a second [Cloudfin Raptor](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) and a Thassa, already an active 5/5 with devotion and evolved his original Raptor to a 3/4. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/sf_wong.jpg)
+![](https://i.ormos.uk/2b/b5/2bb51e7ce57bba3ce11b3f1505f66312772427dcefb25549ae02c182b5156403.jpg)
 
  *Gary Wong's [Detention Sphere](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s added unique utility to the Blue Devotion archetype.* 
 
@@ -99,7 +99,7 @@ Holiday did have the [Rapid Hybridization](https://web.archive.org/web/201404060
 
 "That's even better than the card I put on the bottom!" lamented Wong.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/sf_holiday.jpg)
+![](https://i.ormos.uk/fc/ce/fcce61fd24e37827c350f3179e007223cf5f38c945b934b9276d6e2d768e2273.jpg)
 
  *Nathan Holiday's [Nightveil Specter](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter)s proved invaluable throughout the third game.* 
 

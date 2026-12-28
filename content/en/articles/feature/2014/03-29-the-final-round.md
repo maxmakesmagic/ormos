@@ -69,7 +69,7 @@ It's hard not to be confident when you are locked into the playoffs, but for a f
 
 The two players that all eyes were on was former **Magic Online** Champion Dmitriy Butakov and Cory Lack, both of who were sitting at 8-6 points. A win for either player would lock them into the Top 4. A loss from Butakov, however, did not knock him out immediately, as his tiebreakers gave him a shot at getting in even despite a match loss in the final round.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/butakov_lack_finalswiss.jpg)  
+![](https://i.ormos.uk/5a/59/5a598660b25aae9587071e2ec1ac20ba38af8b903542b41f286beafa67be571c.jpg)\
 *Dmitriy Butakov and Cory Lack faced off in a match that would determine the fate of more than just these two players in the tournament.* 
 
  
@@ -90,7 +90,7 @@ While Alkio was ahead for the majority of the first game in his match against Se
 
 While Alkio put up a fight with [Whip of Erebos](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), threatening to kill Manfield out of nowhere by recurring copies of [Nemesis of Mortals](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals) that could go monstrous the turn they come in, it was all for naught. A series of [Detention Sphere](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s sealed the deal in the first game.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/alkio_standard.jpg)  
+![](https://i.ormos.uk/14/8a/148aca14b86dba0835bce91fa29351319a6f6b4f7d3e416dcab88667c8b32c53.jpg)\
 *Anssi Alkio fights for his tournament life.* 
 
  

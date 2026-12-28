@@ -66,7 +66,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_lopez.jpg)Name/Nombre:** Erick Manuel Lopez Basulto
+**![](https://i.ormos.uk/22/ea/22ead56d02b98aa9553c8205ad36c0f87dd647c200c6d03af96dccc338c1b2f6.jpg)Name/Nombre:** Erick Manuel Lopez Basulto
 
 **Age/Edad:** 23
 
@@ -98,7 +98,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_dominguez.jpg)Name/Nombre:** Javier Dominguez
+**![](https://i.ormos.uk/67/a2/67a2bab36a7d944861814d47df7645bf581013fc42658df1f7a8180bd72f9ed2.jpg)Name/Nombre:** Javier Dominguez
 
 **Age/Edad:** 29
 
@@ -129,7 +129,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_alvarado.jpg)Name/Nombre:** Saul Alvarado
+**![](https://i.ormos.uk/40/5e/405efaa8b4b1be8bf550b9eda2d413b58129fe01dfd49f81ee50e4df6a480825.jpg)Name/Nombre:** Saul Alvarado
 
 **Age/Edad:** 36
 
@@ -159,7 +159,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_tiu.jpg)Name/Nombre:** Oliver Tiu
+**![](https://i.ormos.uk/42/04/42044945d2598ccb22a448e9a27b74887a0b952cfe416401dac10d42a6544fb2.jpg)Name/Nombre:** Oliver Tiu
 
 **Age/Edad:** 18
 
@@ -190,7 +190,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_derczo.jpg)Name/Nombre:** Michael Derczo
+**![](https://i.ormos.uk/61/58/61586b1fc41e86fa9f268084863241eec11f40eaf27d4136fd7cf8a6b9e38651.jpg)Name/Nombre:** Michael Derczo
 
 **Age/Edad:** 35
 
@@ -220,7 +220,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_manfield.jpg)Name/Nombre:** Seth Manfield
+**![](https://i.ormos.uk/b5/19/b519ab11cf517985ac1957bdd6596878543487a8abd813c5c78f0dd685a469c3.jpg)Name/Nombre:** Seth Manfield
 
 **Age/Edad:** 25
 
@@ -250,7 +250,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_bbd.jpg)Name/Nombre:** Brian Braun-Duin
+**![](https://i.ormos.uk/c7/8c/c78cdb3cdd4da27e0a31a0914761d368e819ed6662629ccdd840032f2312cec6.jpg)Name/Nombre:** Brian Braun-Duin
 
 **Age/Edad:** 29
 
@@ -278,7 +278,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2016/events/gpcos16/t8_fischer.jpg)Name/Nombre:** Brandon Fischer
+**![](https://i.ormos.uk/e3/62/e36267ddab95a3b0cbb570f030a385a48a4da350624548ec271c284fedcbe957.jpg)Name/Nombre:** Brandon Fischer
 
 **Age/Edad:** 26
 

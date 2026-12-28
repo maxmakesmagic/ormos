@@ -94,7 +94,7 @@ Cheng's [Child of Night](https://web.archive.org/web/20140727000000/https://gath
   
 [Fear](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear)ing any annoying auras, Cheng preemptively pointed [Heat Ray](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heat+Ray) to kill the pegasus and added [Rummaging Goblin](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin) to help filter through his draws. Recognizing its importance, Setya wasted no time killing it with [Hunt the Weak](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak), while adding a +1/+1 counter to [Razorfoot Griffin](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorfoot+Griffin). 
 
-![](http://media.wizards.com/2014/events/gptai14/QF_Cheng.jpg)
+![](https://i.ormos.uk/38/f7/38f7013d96163ece2e39aaafc50ee9cf6c3cedde768f1b5fb95e9c4efd2e9636.jpg)
 
   
 

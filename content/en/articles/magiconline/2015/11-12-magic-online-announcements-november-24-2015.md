@@ -132,7 +132,7 @@ Play in the upcoming [Power 9 Challenge](/en/articles/magiconline/2015/10-19-oct
 
 There have been prize updates for this event since it was originally announced—head over to the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/) for the full details.
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

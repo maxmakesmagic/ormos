@@ -78,7 +78,7 @@ Here are 10 questions to test your cyclical knowledge. (That's two cycles' worth
 > 9.   [Celestial Purge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) was a part of a cycle of enemy color "hate cards" in *Magic 2010*. Which card from that cycle was ONLY printed in *M10*? (2 points)
 > 10.  Name [Guile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guile)'s four friends in its cycle. (4 points)
 
-![](http://media.wizards.com/2015/images/daily/cardart_PrimevalTitan.jpg)
+![](https://i.ormos.uk/21/44/2144d659599621bbf7e62cbf39816e035b5d2deb6ca929ab152ca69eb0c1cc72.jpg)
 
 [Primeval Titan](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) | Art by [Aleksi Briclot](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 

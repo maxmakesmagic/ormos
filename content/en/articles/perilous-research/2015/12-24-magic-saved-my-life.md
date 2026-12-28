@@ -112,7 +112,7 @@ At the PTQ, we lost our first round but didn't lose a game throughout the remain
 
 A few months later, we went to the Pro Tour and won the whole thing. It felt scripted. I didn't know that it was possible to be that happy. I felt lighter, like my lungs held more air. I no longer self-identified as the kid that tried to kill himself, because I knew that I would never try it again. My anchor had been cut loose. I wasn't a useless piece of crap that sucked at everything. I was a Pro Tour Champion. More than that, my best friend was also a Pro Tour Champion, and he wouldn't have been if it wasn't for me, and I wouldn't have been if it wasn't for him.
 
-![](http://media.wizards.com/2015/images/daily/sd_champs.jpg)
+![](https://i.ormos.uk/2d/40/2d407cd8c4f3d7463f6729c98db9a7142d5d4aa71f043e82e700c3b886a44416.jpg)
 
 *The Sliver Kids: Jake Van Lunen and Chris Lachmann*
 

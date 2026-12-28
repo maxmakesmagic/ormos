@@ -58,7 +58,7 @@ What's the best common in *Magic 2015* sealed deck?
 
 ***Li Bo:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Soh.jpg)
+![](https://i.ormos.uk/c5/e2/c5e27c9c9ad4556a588ef1f73d20a81828315bea5f74e17b381822a2cf3fed83.jpg)
 
 ***Weng Heng Soh:** – [Triplicate Spirits](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits).* 
 

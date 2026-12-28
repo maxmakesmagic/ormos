@@ -87,7 +87,7 @@ Game 2
 
 Bohny again opened aggressively, with [Golden Hind](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind) and [Feral Invocation](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation). Karsten had [Nullify](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify) for the latter but then couldn't stop Bohny's [Raised by Wolves](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raised+by+Wolves). Karsten's [Fleetfeather Cockatrice](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfeather+Cockatrice) met [Shredding Winds](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shredding+Winds) and already he was way behind, in board development as well as life totals.
 
-![](http://media.wizards.com/2014/events/gpmil14/fm8_bohny.jpg)
+![](https://i.ormos.uk/d2/5a/d25a97757df8d580b5c29ac94d41a9cc7fd9813d17ed6c6d09ee7a30b5b17a79.jpg)
 
 *Nico Bohny*
 

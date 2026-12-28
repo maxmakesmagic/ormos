@@ -71,7 +71,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_robdrup.jpg)
+![](https://i.ormos.uk/06/e0/06e0a97fea7a6f5bc30ef7c4987a9c59b95ee51e8f501a70d921956a0b8d80cb.jpg)
 
 ### Andrew Robdrup
 
@@ -97,7 +97,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_turtenwald.jpg)
+![](https://i.ormos.uk/dc/fd/dcfd33dbbd50820bc498565eae3076a6988a2877ae473716f1ba6fded72651c5.jpg)
 
 ### Owen Turtenwald
 
@@ -123,7 +123,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_luna.jpg)
+![](https://i.ormos.uk/5e/5c/5e5c2d0d7cc35688fb97fc64da3e0813d438cf2876530138174123c80e39b8ae.jpg)
 
 ### Javier Luna
 
@@ -149,7 +149,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_mayer.jpg)
+![](https://i.ormos.uk/90/a0/90a05b2ea28e74a602351335515ae93878760ebfa1f6b123f4d14cda2fabcace.jpg)
 
 ### Manuel Mayer
 
@@ -175,7 +175,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_gao.jpg)
+![](https://i.ormos.uk/b1/77/b1772d06c055326b81b5e2176b26c6dbe3d7687272d3a258b7299f01a2c30ffd.jpg)
 
 ### Gao Tan
 
@@ -201,7 +201,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_yim.jpg)
+![](https://i.ormos.uk/46/cd/46cd86edd17ff2b7d5b35451aa33aa07d12b8a6fd3463b7d32ec9881770fe16c.jpg)
 
 ### Chi Hoi Yim
 
@@ -227,7 +227,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_gruber.jpg)
+![](https://i.ormos.uk/e0/c3/e0c3dc3858f675648b30e8b6064381dc137f941438c0af1e24ac9c233ed6aed1.jpg)
 
 ### Klaas Grüber
 
@@ -253,7 +253,7 @@ render_recovery: []
  
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_mihara.jpg)
+![](https://i.ormos.uk/91/22/9122d2a2f14649b97705bff5890ad9b6464b86fdf6ff5ea24044cdaf6c518a78.jpg)
 
 ### Makihito Mihara
 

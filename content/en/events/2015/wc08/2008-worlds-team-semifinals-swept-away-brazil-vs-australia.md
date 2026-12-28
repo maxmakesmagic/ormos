@@ -52,7 +52,7 @@ archive_source:
   sha256: bb8bcc695de2f619f5e7ff07e4f5fe7f15a1b565e66533298ddd6465fb051c62
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/tsf1_aus_bra.jpg)
+![](https://i.ormos.uk/5b/17/5b17a7051cdaab7eb6d67b8731fe499021ca3dbc2b66ddfa78585ada6a0dd7fb.jpg)
 
 Willy Edel and Aaron Nicastri are both players whose early success helped to propel their countries into the *Magic* spotlight, and they met this weekend on the team Semifinals stage.
 
@@ -76,7 +76,7 @@ Standard – Lau (AUS) 1, Edel (BRA) 0
 
 **Extended – Vagner Casatti (BRA) vs. Aaron Nicastri (AUS)**
 
-![](http://media.wizards.com/2015/events/wc08/tsf1_bra.jpg)
+![](https://i.ormos.uk/6f/1a/6f1a2da1c7d04f731c0db08dc96ceb5279e52b28dacecefde139df22a3ae0d75.jpg)
 
 In the Extended matchup, Casatti opened on a Raven’s Crime, which is normally his best Game 1 tool against Nicastri’s Blue-Black Urzatron deck. Unfortunately for the Brazilians, Nicastri drew and played his singleton [Crucible of Worlds](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) on turn three. Not only is [Crucible of World](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+World)s an excellent card against Casatti’s Death Clouddeck, it’s also a nearly perfect answer to Raven’s Crime.
 
@@ -96,7 +96,7 @@ Standard – Lau (AUS) 2, Edel (BRA) 0
 
 Australia 1, Brazil 0
 
-![](http://media.wizards.com/2015/events/wc08/tsf1_aus.jpg)
+![](https://i.ormos.uk/d0/90/d090ddecc85fc40973fce9a22567640c5906d80e2b70b333c366f4c1c42c0543.jpg)
 
 In Extended, Casatti had a fairly quick, disruptive draw with aKitchen Finks, a Ravenous Balothand a Choke. Nicastri wasn’t able to get anything going fast enough, and when he tried a last-ditch, main phase, [Gifts Ungiven](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) he gave Casatti the opportunity to resolve a lethal Death Cloud, sending them into Game 3.
 
@@ -116,7 +116,7 @@ Meanwhile, in the Legacy match, Cheung played a [Tarmogoyf](https://web.archive.
 
 Cheung attacked with [Tarmogoyf](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and passed the turn without playing a land. De Michielli played aCountryside Crusher that was looking awfully threatening against Cheung’s board of [Wasteland](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) andTarmogoyf.
 
-![](http://media.wizards.com/2015/events/wc08/tsf1_nicastri.jpg)
+![](https://i.ormos.uk/86/18/861811bcdb0207672e76643eff33c76fb135e286e4ab0bbbab6331cef0eb5c06.jpg)
 
 For a moment, things were looking somewhat grim for the Australians, but their luck turned when Cheung drew an [Underground Sea](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea) that turned on his hand full of Snuff Outs and Diabolic Edicts.
 

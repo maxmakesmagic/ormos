@@ -70,7 +70,7 @@ Soh had a much slower start in game 2, trying to dig up a game plan with a [Rumm
 
 A mulligan from Soh left him short on lands for a few turns, but it didn't stop him deploying a team of beaters, bashing through a [Bronze Sable](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) from Huang with a [Crowd's Favor](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd%27s+Favor), and crushing a [Nimbus of the Isles](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+of+the+Isles) that was [Marked by Honor](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marked+by+Honor) with a [Titanic Growth](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth).
 
-![](http://media.wizards.com/2014/events/gptai14/T8_Huang.jpg)
+![](https://i.ormos.uk/3b/9d/3b9dc268655d6540ba07f14a71f3294c6941f65a94ee8c50623072f75c276c19.jpg)
 
 *Hao-Shan Huang begins to fend off Soh's attackers.* 
 

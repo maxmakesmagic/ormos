@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Learn more about Grand Prix Santiago's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_chavarria.jpg)Name:** John Chavarría  
+**![](https://i.ormos.uk/23/09/2309455f04228512ac1c68cf6af997452110768e42ddcb8425b8c595e270909a.jpg)Name:** John Chavarría
   
 **Age:** 40  
   
@@ -72,7 +72,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_santos.jpg)Name:** Eduardo dos Santos Vieira  
+**![](https://i.ormos.uk/1b/dd/1bdd8f36d1f79b16ef586296435f77e1f530d4d35e7a7f61c625d55eb5fb51d2.jpg)Name:** Eduardo dos Santos Vieira
   
 **Age:** 27  
   
@@ -90,7 +90,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_melamed.jpg)Name:** Jonathan Lobo Melamed  
+**![](https://i.ormos.uk/c6/77/c67719f5c94076c33537de2c6122ba31d0250f242e0a401ee61168b0c79420da.jpg)Name:** Jonathan Lobo Melamed
   
 **Age:** 30  
   
@@ -108,7 +108,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_silva.jpg)Name:** Victor Fernando Silva  
+**![](https://i.ormos.uk/d3/68/d3689fc4efa6fdab530de8331eacb44aef85e1f414358d420255dddf4ad52d09.jpg)Name:** Victor Fernando Silva
   
 **Age:** 23  
   
@@ -126,7 +126,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_salvatto.jpg)Name:** Luis Salvatto  
+**![](https://i.ormos.uk/de/25/de25215fadf62ef7fcc6621bfbb09edf41a6b19935f8e1e71a5c6318327da83a.jpg)Name:** Luis Salvatto
   
 **Age:** 27  
   
@@ -144,7 +144,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_cespedes.jpg)Name:** Cristian Cespedes  
+**![](https://i.ormos.uk/1b/09/1b0994cbc5dad231ab4d3704f3a8e18ed5cda1c99d2cf8a347b9c8a0c53f26f6.jpg)Name:** Cristian Cespedes
   
 **Age:** 31  
   
@@ -162,7 +162,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_garcia.jpg)Name:** Ignacio García Sepúlveda  
+**![](https://i.ormos.uk/33/f9/33f9cf530b237b26482322d1edb1da2ff7388a09e100b583324e1dab70c457d0.jpg)Name:** Ignacio García Sepúlveda
   
 **Age:** 27  
   
@@ -180,7 +180,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors—including who they ar
 
   
 
-**![](http://media.wizards.com/2016/events/gpsan16/t8_freitas.jpg)Name:** Marcos Paulo de Jesus Freitas  
+**![](https://i.ormos.uk/b6/77/b677d68bb94495d956b56db4ae9d196bdcb35a0a99e2f37e5654d0184856d7c5.jpg)Name:** Marcos Paulo de Jesus Freitas
   
 **Age:** 28  
   

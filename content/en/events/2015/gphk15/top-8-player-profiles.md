@@ -60,7 +60,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Yam Wing Chun
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Yam_Wing_Chun.jpg)
+![](https://i.ormos.uk/d5/32/d5329094662348aafc0879355d7a5e67dabb9900d4b39052b5212392466e37ae.jpg)
 
 **Hometown:** Hong Kong  
 **Age:** 23  
@@ -85,7 +85,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Chye Yian Hsiang
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Chye_Yian_Hsiang.jpg)
+![](https://i.ormos.uk/5e/15/5e156631e2b3a88573b0cec39196d9cab7392a24489ea64ee561b7b5bf4b34d3.jpg)
 
 **Hometown:** Petaling Jaya, Malaysia  
 **Age:** 32  
@@ -110,7 +110,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Victoriano Lim
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Victoriano_Lim.jpg)
+![](https://i.ormos.uk/c3/cc/c3ccee154a280b992e0b396fb8109d71cf5956f24fa4fd8b333dc63655bb335f.jpg)
 
 **Hometown:** Quezon City, Philippines  
 **Age:** 38  
@@ -135,7 +135,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Liu Yuchen
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Liu_Yuchen.jpg)
+![](https://i.ormos.uk/0b/65/0b651f17d91ff9df7df01f7b0e0987fc10ef7a6124e8553ee7311efd5d921aad.jpg)
 
 **Hometown:** Beijing, China  
 **Age:** 24  
@@ -160,7 +160,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Cheung Lap Chung
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Cheung_Lap_Chung.jpg)
+![](https://i.ormos.uk/86/e2/86e299abe4ab7df4935fefba8fadedcc15d7184749909bf1fa7819cb887dccf6.jpg)
 
 **Hometown:** Hong Kong  
 **Age:** 23  
@@ -185,7 +185,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Kwok Suen Wang
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Kwok_Suen_Wang.jpg)
+![](https://i.ormos.uk/11/f5/11f5bbb47ef62271479b4d3380941f274d21d23404047ed8e44902acfa3f71dd.jpg)
 
 **Hometown:** Hong Kong  
 **Age:** 27  
@@ -210,7 +210,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Wu Songwei
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Wu_Songwei.jpg)
+![](https://i.ormos.uk/6c/a1/6ca1fdca90805b5d942664f974500db4439fb439d3b46dcd75a065f025f7b696.jpg)
 
 **Hometown:** Chengdu, China  
 **Age:** 31  
@@ -235,7 +235,7 @@ A final booster draft and three more rounds separate them from a glittering Cham
 
 ### Jan Ang
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Jan_Ang.jpg)
+![](https://i.ormos.uk/e6/ad/e6ad3eac21314822a358bb36a7f7d1b6967042f2d6c72e88dcdde03db52df6fb.jpg)
 
 **Hometown:** Quezon City, Philippines  
 **Age:** 30  

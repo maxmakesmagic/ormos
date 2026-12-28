@@ -52,7 +52,7 @@ archive_source:
   sha256: 8416e5c52a29b5c6b86dba21008c0c2c8dc46ab6261a563be3b23ca25de86b60
 render_recovery: []
 ---
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_finkel.jpg)Jon Finkel
+### ![](https://i.ormos.uk/da/f1/daf1eff558ffb73cc945a3d27f721ac3734e132602c9bb1e13c3757c44ff7577.jpg)Jon Finkel
 
 **Age:** 37
 
@@ -88,7 +88,7 @@ I'd only need three more to catch Kai for wins.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_yasooka.jpg)Shota Yasooka
+### ![](https://i.ormos.uk/f4/9d/f49d3e9fa49393a0ca697f08a561dd75a2786c8da2ae5c2a86ce2795f796a24d.jpg)Shota Yasooka
 
 **Age:** 31
 
@@ -124,7 +124,7 @@ I would be happy, but I would like to win more.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_mengucci.jpg)Andrea Mengucci
+### ![](https://i.ormos.uk/0c/fc/0cfceee52d783d07f33798837627986d62132964056870a201d174599f8e1c8d.jpg)Andrea Mengucci
 
 **Age:** 23
 
@@ -160,7 +160,7 @@ A dream come true, and seeing all my efforts realized.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_nelson.jpg)Brad Nelson
+### ![](https://i.ormos.uk/82/53/8253a3f8eeb14f187f8885ec7b93d5fb7b066bc9ca7e136eaa9cae2ac74eed88.jpg)Brad Nelson
 
 **Age:** 29
 
@@ -196,7 +196,7 @@ Everything.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_salvatto.jpg)Luis Salvatto
+### ![](https://i.ormos.uk/2c/f8/2cf8a89cf32cde7cae144ad7ef5f8908e27226f91ce8ea9548f05e88bf096a13.jpg)Luis Salvatto
 
 **Age:** 27
 
@@ -234,7 +234,7 @@ Special Thanks to all my team from Argentina, especially to Martin Quiroga, my b
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_rubin.jpg)Steve Rubin
+### ![](https://i.ormos.uk/f9/12/f9123b12600b77da5c15c66b893a24a737e16f0c42852bcdd38a1c56a649fbaf.jpg)Steve Rubin
 
 **Age:** 24
 
@@ -272,7 +272,7 @@ It would be a great accomplishment. It would make me appreciate all the time I'v
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_manfield.jpg)Seth Manfield
+### ![](https://i.ormos.uk/00/82/0082c7f9330077bcd3fe9b0d46a6042f1fd528e65ebecb0fb4c2343750ea6a65.jpg)Seth Manfield
 
 **Age:** 25
 
@@ -312,7 +312,7 @@ After having won Worlds, now it's is the most important accomplishment in *Magic
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/ptsoi/t8_lsv.jpg)Luis Scott-Vargas
+### ![](https://i.ormos.uk/81/20/81207feb930d4501b6d3ed0a043292e4dedab5b41e9aa94f0f741278baec268e.jpg)Luis Scott-Vargas
 
 **Age:** 33
 

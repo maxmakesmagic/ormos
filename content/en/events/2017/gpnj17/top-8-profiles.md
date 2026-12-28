@@ -55,7 +55,7 @@ render_recovery: []
 At the end of Round 15, only eight players remained. A few new faces joined a Top 8 full of Pro Tour regulars and a pair of Hall-of-Famers. Meet your Grand Prix New Jersey Top 8!
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_rietzl.jpg)Name:** Paul Rietzl
+**![](https://i.ormos.uk/65/54/65546904dbef13acb654df3ca4b07d040333029243881bba00b94f1373e9bbea.jpg)Name:** Paul Rietzl
 
 **Age:** It’s impolite to ask.
 
@@ -86,7 +86,7 @@ All I want to do is qualify for Worlds in Boston, where I grew up.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_stark.jpg)Name:** Ben Stark
+**![](https://i.ormos.uk/7d/76/7d76a15c39310688e35b80600b0adb6cb042cf84cf72b2410de05003a6ea104e.jpg)Name:** Ben Stark
 
 **Age:** 33
 
@@ -123,7 +123,7 @@ Top 8 means 4 pro points, and a win means 8!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_lombardi.jpg)Name:** Robert Lombardi
+**![](https://i.ormos.uk/23/2d/232de102b5fdd3e3f9010630a56ea97cfae746fb09c822e6ad1ac972512effb2.jpg)Name:** Robert Lombardi
 
 **Age:** 33
 
@@ -154,7 +154,7 @@ PT invite. Win would lock Silver for the year.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_yu.jpg)Name:** Jarvis Yu
+**![](https://i.ormos.uk/6f/7a/6f7a4e51801548e22161566c13a347bed7685ad77b3861a132b757669c6860cc.jpg)Name:** Jarvis Yu
 
 **Age:** 32
 
@@ -185,7 +185,7 @@ Helps show other people that playing all formats strengthens your skill sets. Wi
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_friedman.jpg)Name:** Ben Friedman
+**![](https://i.ormos.uk/13/39/133973a5244f583258c5cf7634b035eebaac778c80420207dc758981c0292abc.jpg)Name:** Ben Friedman
 
 **Age:** 23
 
@@ -208,7 +208,7 @@ Helps show other people that playing all formats strengthens your skill sets. Wi
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_baumeister.jpg)Name:** Corey Baumeister
+**![](https://i.ormos.uk/1d/80/1d8074755895e87875c9236f7552d429aadc48d180859fa7629aa02becb2cd17.jpg)Name:** Corey Baumeister
 
 **Age:** 25 (26 tomorrow)
 
@@ -239,7 +239,7 @@ Top 8 is huge. It locks in a flight to Japan while getting closer to my goal of 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_moran.jpg)Name:** Kyle Moran
+**![](https://i.ormos.uk/95/a9/95a9c3cf17fac4a62d9684aa5495bd6dae6a015272550984c4c73c6ad3fc4edf.jpg)Name:** Kyle Moran
 
 **Age:** 18
 
@@ -270,7 +270,7 @@ Given that I have never Day 2-ed a GP, I’m half expecting I will wake up from 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpnj17/t8_ayers.jpg)Name:** Brandon Ayers
+**![](https://i.ormos.uk/72/0a/720a5699cff5842d3ff4c3ebc7835250d4bfa2620b2a6ef14afa26ec378fcc9d.jpg)Name:** Brandon Ayers
 
 **Age:** 25
 

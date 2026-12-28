@@ -56,7 +56,7 @@ After 14 rounds of swiss we have our Top 4 teams assembled. Learn more about Gra
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpkyo16/TOP4_matousek_sochrek_ristosky_EN.jpg)  
+![](https://i.ormos.uk/b3/a5/b3a531ee6b37d61827cd7ac897aba5187c7bcb8bcc1298fab73370a0c7782308.jpg)\
 *(left to right) Tom Ristovsky, Petr Sochůrek, Pavel Matousek* 
 
  **Name, Age, Occupation, Hometown, and Previous *Magic* Accomplishments** 
@@ -97,7 +97,7 @@ We've never played it, we're doomed. It will be fun though.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpkyo16/TOP4_matsumoto_tchikawa_takimura_EN.jpg)  
+![](https://i.ormos.uk/59/28/5928f1bff95f3b8e602a43e8f9cd2fa97e188b65272990ca59d745029feac0ae.jpg)\
 *(left to right) Matsumoto Yuki, Yuuki Ichikawa, Kazuyuki Takimura* 
 
 **Name, Age, Occupation, Hometown** 
@@ -142,7 +142,7 @@ We gathered at the sun.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpkyo16/TOP4_harane_matsumoto_hirami_EN.jpg)  
+![](https://i.ormos.uk/71/ad/71ad9953b72755ffd1e43f3e2c66167f97840f6aa3957f5b77af6e4fa108ad98.jpg)\
 *(left to right) Kenta Harane, Fumiya Matsumoto, Tomonori Hirami* 
 
  **Name, Age, Occupation, Hometown, and Previous *Magic* Accomplishments** 
@@ -183,7 +183,7 @@ In one word: "Enjoy"
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpkyo16/TOP4_kitahara_yukuhiro_yamamoto_EN.jpg)  
+![](https://i.ormos.uk/00/2f/002ff7c0fdb191e39e63ca443435b580117f19a64d817dc304877094acac032f.jpg)\
 *(left to right) Kitahara Hiroaki, Ken Yukuhiro, Kentaro Yamamoto* 
 
  **Name, Age, Occupation, Hometown, and Previous *Magic* Accomplishments** 

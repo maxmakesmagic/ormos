@@ -67,7 +67,7 @@ Pu and Sawada faced off in the first round of Day 2, where, according to Sawada,
 
 Sawada led things off with a [Soldier of the Pantheon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon), which Pu [Magma Jet](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)ted. Sawada followed up with a Brimaz, while Pu had a Trouble for 6. Pu tried to mount some pressure with a [Chandra's Phoenix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), but Sawada had a [Detention Sphere](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) for it. A [Magma Jet](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) and [Searing Blood](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) took care of the Brimaz, but Sawada had a second to mount more pressure on Pu. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/sf_sawada.jpg)
+![](https://i.ormos.uk/92/99/929930672315fd5fdf7bc31af708a099f6b35404fcbf2dab1ef9b578ffccbff1.jpg)
 
 *Sawada contemplates a fiery end for his creatures* 
 
@@ -91,7 +91,7 @@ Pu, fighting a losing battle, visibly slumped when Sawada summoned a [Blood Baro
 
 Pu led with a [Mutavault](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), cracking in at Sawada on his second turn. Sawada had only lands, taking 4 points of damage before dropping an untapped watery grave to summon a [Sin Collector](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector). Pu spread a hand of [Magma Jet](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Shock](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Boros Charm](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Blind Obedience](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Obedience) and [Warleader's Helix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), Sawada picking the [Magma Jet](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/sf_pu.jpg)
+![](https://i.ormos.uk/64/1c/641cb996272f95f7ef858cb1e4907097bb3d8ad731e9fd3c285fc2048d499b6b.jpg)
 
 *Pu's only problem is figuring out which burn spell to cast first.* 
 

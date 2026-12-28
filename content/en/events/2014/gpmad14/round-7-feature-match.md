@@ -74,7 +74,7 @@ With just 5 life remaining on his fourth turn, de Diego thought long and hard ho
 
 While Dezani's start in the second game wasn't quite as aggressive, he was still able to invite two copies of [Etched Champion](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) into his party come turn three that started to pick apart de Diego's life points.
 
-![](http://media.wizards.com/2014/events/gpmad14/jeremy-dezani.jpg)
+![](https://i.ormos.uk/e2/83/e283fc71b53de1d1d4a98c10d6d4bb93a7dad40a1c729ba88532d624c9d43c3e.jpg)
 
 *Jeremy Dezani had a slightly less furious start in the second game!*
 

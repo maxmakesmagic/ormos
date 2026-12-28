@@ -198,7 +198,7 @@ It's actually one of the hardest parts about my job. In order for me to do my be
 
 I tend to grip the pack and pull on the back seam until it pops open at top.
 
-> ![](http://media.wizards.com/images/magic/daily/mm/mm99_twitter_misterorange.jpg)
+> ![](https://i.ormos.uk/d5/b2/d5b2da5fec1f0c3441948c70bddb9a034709a774e0961e07fa4b02db8eedce1b.jpg)
 >
 > [misterorange](http://twitter.com/misterorange) @[maro254](http://twitter.com/maro254) How difficult is it to kill a card in design/development? (e.g. one designer doesn't like it, the head designer doesn't, etc)
 

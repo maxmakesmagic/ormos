@@ -58,7 +58,7 @@ Kevin Jones has been on quite the tear recently. After nearly a decade of practi
 
 John Grudzina, a research analyst in commodities trading, has been winning and Top 8ing Vintage events for the last few years. He's won a [Black Lotus](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and [Mox Sapphire](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire) in the last year alone. Grudzina's record this weekend is only tarnished by a single loss at the hands of none other than his finals opponent, Kevin Jones.
 
-![](http://media.wizards.com/2014/events/eternalweekend14/Grudzinafinal.JPG)
+![](https://i.ormos.uk/5b/89/5b89af9bcdc34d2ceea9e343a61d9fbb6f8d9363481b24223fb0abdfc129f111.jpg)
 
 *John Grudzina*
 

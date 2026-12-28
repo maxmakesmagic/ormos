@@ -56,7 +56,7 @@ Eleven days ago, various changes to the Premier Play system were announced, conc
 
 Obviously, this was a topic heavily discussed among players here in Utrecht. The general consensus was definitely in favor of the changes, verging on enthusiastic approval even. One person who was visibly excited for the updates was Valentin Mackl, a Gold level pro from Austria, who had formerly been a vocal critic of some issues with the previous system.
 
-![](http://media.wizards.com/2014/events/gputr14/ppiappp_mackl.jpg)
+![](https://i.ormos.uk/d7/e2/d7e2321d8a5f0aab407e1511021d8d753b71bead8ee33815081e05188365fb3d.jpg)
 
  
 

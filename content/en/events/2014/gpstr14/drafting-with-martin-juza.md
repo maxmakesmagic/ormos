@@ -56,7 +56,7 @@ With two Pro Tour top 8, 18 Grand Prix top 8 and FOUR Grand Prix wins Martin Jů
 
 Martin Jůza won his final round of the Swiss against Swede Marcus Angelin with a curve of [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller), [Bloodfire Expert](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert), [Bring Low](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low), [Arc Lightning](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and Barrage of Boulders. So it wouldn't be a surprise to see him go for the aggressive 2-color strategy again in the top 8. As long as the cards were there of course. 
 
-![](http://media.wizards.com/2014/events/gpstr14/t8_draft_juza.jpg)
+![](https://i.ormos.uk/6e/55/6e55bb4efc4ba29a98020c86d90d30711e254f585f2b8f9d24f0d0531b06d7e5.jpg)
 
 *Martin Jůza* 
 

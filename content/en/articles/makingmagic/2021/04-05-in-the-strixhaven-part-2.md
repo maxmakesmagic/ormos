@@ -229,9 +229,9 @@ The original impetus for *Strixhaven* was to be a set built around MDFCs. When w
 
 **Deans** – I explained above that we wanted the colleges to play up the conflict of the color pair. An idea we came up with early on was to give each college two deans rather than one. Each dean would represent its color's side in the fundamental conflict of the college. Legendary creatures are a great place to help reinforce elements of a faction, so if we wanted conflict to be a core part of it, we could weave that into the leadership. The fact that we had MDFC technology so that both deans could be put on a single card made it clear that this was something we had to do.
 
-![Rowan, Scholar of Sparks](https://media.wizards.com/2021/stx/en_tpUFWeCZYn.png)
+![Rowan, Scholar of Sparks](https://i.ormos.uk/42/38/4238d21fd0b269e77cd4d00e9b40c312a99984929db9091bfd07fb0b5f1879f6.png)
 
-![Will, Scholar of Frost](https://media.wizards.com/2021/stx/en_MMIqUP8lG7.png)
+![Will, Scholar of Frost](https://i.ormos.uk/9f/ea/9feadc31d1da21271fac80b7f78264a8c26e02dd4c651f0e833402b9ca59e011.png)
 
 **Planeswalkers** – We've learned over time that we should start taking advantage of elements within a set to make the planeswalkers feel different where we can. Planeswalker design is limited, so anytime we can use design space only available within a certain set, we should be taking advantage of that. *Kaldheim* used the MDFCs to show Tibalt disguising himself as the Valki, God of Lies. Was there something cool *Strixhaven* could do here?
 

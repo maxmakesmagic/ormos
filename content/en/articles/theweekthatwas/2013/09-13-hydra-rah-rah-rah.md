@@ -182,7 +182,7 @@ Given his choice of winning a Pro Tour, the World Championship, or the World **M
 
 "World Champion just has a good ring to it and the tournament is just more difficult. I think the record you needed for Top 8 at Pro Tour San Diego (12–3–1) is easier to accomplish than the 8–4 needed to Top 4 in the World Championship. While you won't have easy opponents in a Pro Tour, you will still end up playing versus much, much less-experienced guys in a Pro Tour field, even while playing for Top 8."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw264_2_09hygtf555.jpg) 
+![](https://i.ormos.uk/0d/e8/0de8e154898dc8ee8a741d38e19fc91749f9964f74b67964f383daac5570d6c6.jpg)
 
 *Shenhar, 2013 World Champion* 
 

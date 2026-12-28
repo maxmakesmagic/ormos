@@ -60,7 +60,7 @@ So here's a question: what is the most important piece of advice the pros here t
 
 Take, for example, opening a Sealed pool as an individual that contains three powerful rare cards in colors that can't support a stable mana curve of plays early in a game. It's a very real element of the game to tackle, according to No. 23 Ranked Player Eric Froehlich. "The problem in Sealed deck is that when you open your packs, your three best cards would be in three different colors," he explained. "In Team Sealed, you're going to be able to get all your best cards into all of your decks. You need to be able to deal with bombs."
 
-![](http://media.wizards.com/2014/events/gppor14/froehlich_pt.jpg)
+![](https://i.ormos.uk/31/77/3177f338720f7610898dd7c327349e3c2de8284984d5b7b54597ef582af688d6.jpg)
 
 *No. 23 Ranked Player Eric Froehlich*
 

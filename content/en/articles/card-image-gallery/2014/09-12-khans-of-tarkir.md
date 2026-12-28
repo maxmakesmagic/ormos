@@ -95,7 +95,7 @@ render_recovery: []
 ![Defiant Strike](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_w2donrtkou.png)  
 *Defiant Strike*
 
-![End Hostilities](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mjpwadzslx.png)  
+![End Hostilities](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)\
 *End Hostilities*
 
 ![Erase](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pv711v8lfl.png)  
@@ -146,7 +146,7 @@ render_recovery: []
 ![Smite the Monstrous](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_453xv2yusw.png)  
 *Smite the Monstrous*
 
-![Suspension Field](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_53inbo57vc.png)  
+![Suspension Field](https://i.ormos.uk/56/67/5667fddbc66efe8ce6214b09fe2de2540bf7c72afc4d8ad28e467915f2d395b4.png)\
 *Suspension Field*
 
 ![Take Up Arms](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_uivqb4kwcu.png)  
@@ -614,7 +614,7 @@ render_recovery: []
 ![Jeskai Ascendancy](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_c7xd8iloc0.png)  
 *Jeskai Ascendancy*
 
-![Jeskai Charm](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_o8lrynaw2p.png)  
+![Jeskai Charm](https://i.ormos.uk/d0/98/d0985e6bbe32916232d94b2181bc99893f7f4d6a12ca3420f6589a9cb518bd63.png)\
 *Jeskai Charm*
 
 ![Kheru Lich Lord](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_pre1t5pqnd.png)  
@@ -641,7 +641,7 @@ render_recovery: []
 ![Mindswipe](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ahsi99l5sa.png)  
 *Mindswipe*
 
-![Narset, Enlightened Master](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gmtnm402rn.png)  
+![Narset, Enlightened Master](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)\
 *Narset, Enlightened Master*
 
 ![Ponyback Brigade](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_eo85nozmra.png)  
@@ -668,7 +668,7 @@ render_recovery: []
 ![Secret Plans](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_rpanz1wxu8.png)  
 *Secret Plans*
 
-![Sidisi, Brood Tyrant](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)  
+![Sidisi, Brood Tyrant](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)\
 *Sidisi, Brood Tyrant*
 
 ![Siege Rhino](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_h7wied9q2r.png)  
@@ -680,7 +680,7 @@ render_recovery: []
 ![Sorin, Solemn Visitor](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ef1zoy2u8l.png)  
 *Sorin, Solemn Visitor*
 
-![Sultai Ascendancy](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t47sty2u8l.png)  
+![Sultai Ascendancy](https://i.ormos.uk/c9/77/c977aade9b4c83a2b45eafded43afd5ac45ef3a7a1c1321ca93f55bee1d2bae1.png)\
 *Sultai Ascendancy*
 
 ![Sultai Charm](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t41zoy2u8l.png)  

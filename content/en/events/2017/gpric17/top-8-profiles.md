@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Richmond's Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_carpenter.jpg)Name:** Brad Carpenter
+**![](https://i.ormos.uk/4c/80/4c808fc443c6c400815d0c40f5bd155b7dd0f799136929c432eea0d20144a6e5.jpg)Name:** Brad Carpenter
 
 **Age:** 25
 
@@ -86,7 +86,7 @@ Anything blue, because they seem very bad.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_esposito2.jpg)Name:** Evan Esposito
+**![](https://i.ormos.uk/d1/c3/d1c356ae95c298da3d3ce398b54cc993e025e71dc43d12e29ec19b054617e4d1.jpg)Name:** Evan Esposito
 
 **Age:** 28
 
@@ -121,7 +121,7 @@ Jund Trials. Black or Green Cartouche \[[Cartouche of Strength](https://web.arch
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_jones.jpg)Name:** Josh Jones
+**![](https://i.ormos.uk/52/1f/521fb77ce5d700f5671d4526e046e929c99b239cdf9aee0e8f0c92876c4415e4.jpg)Name:** Josh Jones
 
 **Age:** 27
 
@@ -156,7 +156,7 @@ Red is very deep and can go in a bunch of directions.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_barniecki.jpg)Name:** Michael Baraniecki
+**![](https://i.ormos.uk/a2/24/a224d1f82ebbdc03788f300767e079b80f88098225f9045dd67bf8a5e8510ab3.jpg)Name:** Michael Baraniecki
 
 **Age:** 30
 
@@ -189,7 +189,7 @@ EDIFICE OF AUTHORITY
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_dang.jpg)Name:** Martin Dang
+**![](https://i.ormos.uk/e7/b1/e7b1ff1b5ff7c5b7dab045b400b6661f1b0a777e604b1f89de5169073ba24d47.jpg)Name:** Martin Dang
 
 **Age:** 35
 
@@ -222,7 +222,7 @@ Red Trial \[[Trial of Zeal](https://web.archive.org/web/20170507000000/http://ga
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_saporito2.jpg)Name:** Thiago Saporito
+**![](https://i.ormos.uk/2c/8e/2c8ecbb3ac9cde8dba11e11c84b51eda447162345e254de07ea0487671247875.jpg)Name:** Thiago Saporito
 
 **Age:** 23
 
@@ -259,7 +259,7 @@ One Grand Prix Top 8
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_bbd.jpg)Name:** Brian Braun-Duin
+**![](https://i.ormos.uk/2b/6e/2b6e1c9e124e9dea8804180dd36efbe8a73173cc5de8e1c9adcea5f1cd1d921a.jpg)Name:** Brian Braun-Duin
 
 **Age:** 30
 
@@ -295,7 +295,7 @@ Two-time Grand Prix champion
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpric17/t8_kassis.jpg)Name:** Eli Kassis
+**![](https://i.ormos.uk/e5/9f/e59fe7131a2a26750672f7fdc5f5a42c36871b9492d8c8f4137123da9514e189.jpg)Name:** Eli Kassis
 
 **Age:** 33
 

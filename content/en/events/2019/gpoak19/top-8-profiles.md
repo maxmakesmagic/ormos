@@ -56,7 +56,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-dracoulis.jpg)
+![](https://i.ormos.uk/70/f6/70f681a1d357e66741becdecaaeade2de45fc9c13778d7fd6b750fe34f5641bb.jpg)
 
 **Name:** Garth Dracoulis
 
@@ -76,7 +76,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-black.jpg)
+![](https://i.ormos.uk/01/1c/011c9cfda08565608945bd296429ef84db4b54a497c98c71b7b2784d062ab3a1.jpg)
 
 **Name:** Sam Black
 
@@ -96,7 +96,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-kassis.jpg)
+![](https://i.ormos.uk/78/35/783519adede8c40afd324fdb1dc70fa761164f1935dc008f09a82036df710bf0.jpg)
 
 **Name:** Eli "the Old Man" Kassis
 
@@ -116,7 +116,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-nass.jpg)
+![](https://i.ormos.uk/c5/81/c58122277079c0bec294b27d57e7e60a9d0572c8c18e4ed35c941a9791bead2c.jpg)
 
 **Name:** Matt Nass
 
@@ -136,7 +136,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-olson.jpg)
+![](https://i.ormos.uk/07/88/0788f58343af443a892fa14c8aadb0901c335459f45c1f74b9f9e42acf2f01de.jpg)
 
 **Name:** Alex Olson
 
@@ -156,7 +156,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-cochran.jpg)
+![](https://i.ormos.uk/1e/d2/1ed2f619ba13199a9a18cf6c1c1c26799ba6e6cfd513cca485184bd4282baf5a.jpg)
 
 **Name:** Hunter Cochran
 
@@ -176,7 +176,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-haker.jpg)
+![](https://i.ormos.uk/0d/bb/0dbb09c2ec0bdf1531744219df332cee4ce3205f21628b0ee5f028edff1186bb.jpg)
 
 **Name:** Steven Haker
 
@@ -196,7 +196,7 @@ After fifteen rounds of Modern, only eight competitors could continue on. Meet y
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpoak19/gpoakland19_top8-jankovsky.jpg)
+![](https://i.ormos.uk/ea/b0/eab08849c28270509192a31e6d59109f1116f7fbb316d36d5cd1d6b452ad70eb.jpg)
 
 **Name:** Marshall Jankovsky
 

@@ -72,7 +72,7 @@ Shenhar seemed to have the advantage early with a few attackers repeatedly getti
 
 Siow made a risky play by going down to a precarious life total to cast [Bitter Revelation](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation). The card choices were tight and Siow eventually decided to take Rakshasa's Secret over a better spell in fear that the remaining cards in Shenhar's hand were particularly powerful.
 
-![](http://media.wizards.com/2014/events/gpott14/qfshenhar.JPG)
+![](https://i.ormos.uk/58/50/58507c9eb5cbbc28b002b66cf79561a7c084f621f46eb8ab9df5d58111bd7b67.jpg)
 
 *Shahar Shenhar*
 

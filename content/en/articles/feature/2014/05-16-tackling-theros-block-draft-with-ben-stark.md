@@ -65,7 +65,7 @@ render_recovery: []
 
 That's not a phrase any player would want to offer about their draft, and certainly not one you'd expect from Pro Tour Hall of Fame and No.4 Ranked Player Ben Stark. His array of aggressive white-red cards wasn't anything to write home about – though it was serviceable for a 2-1 record to start the day – but you'd be mistaken to take this deck from Stark and assume Limited is a weakness.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/stark.jpg)
+![](https://i.ormos.uk/a4/55/a455c4d10ae9f5e883a59e9cb506b8590157f20e2602b867d86d83c570b8c203.jpg)
 
 *Pro Tour Hall of Fame and 4th-ranked Ben Stark is one of the game's elite Limited players.*
 

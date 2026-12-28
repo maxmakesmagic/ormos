@@ -119,7 +119,7 @@ All this time, somehow and with great care, Dickmann found the opportunity to at
 
 Another turn, another [Pestermite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), another fog at the expense of his board state. Dickmann was surviving, but was treading water. [Tarmogoyf](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) gave him another blocker, and a [Deceiver Exarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) another tapper. That, finally, was enough to discourage Seibold from attacking.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_seibold1.jpg)
+![](https://i.ormos.uk/30/8a/308ab5288d47037873ff81c503d751be16275d2174dc6dd49c07cb7c3c87ae5e.jpg)
 
 *Seibold does what he can in the first game, getting attacks in when possible.*
 

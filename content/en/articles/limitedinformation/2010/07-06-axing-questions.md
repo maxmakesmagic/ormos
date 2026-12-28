@@ -87,7 +87,7 @@ The ***Magic** 2011* Prerelease is this weekend, and I'm looking forward to it.
 
 I enjoy core set play a lot. No, I wouldn't want to draft core sets every day for the rest of my life—I like the newness and the excitement that each new block offers. Just the contrast between the lightning fast *Zendikar* Limited format and the slower, more archetype driven *Rise of the Eldrazi* Limited is enough for me to explain why I'm always excited to draft a new block with new mechanics.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm97_logo.jpg)  
+![](https://i.ormos.uk/b6/ea/b6ea98500f2329930b4bada70525b9d4666fd9a68fb9f9be045b67bcf8c7cd0a.jpg)
 
 Every new block forces us to dramatically rethink the way we play, and every new block gives you a chance to get a huge leg up on your competition. You might be one of the best players at your store or even in the world at *Rise of the Eldrazi* Limited, but when the next block comes out, you're going to have to be ready to learn a lot of new things.
 

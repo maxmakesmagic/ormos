@@ -157,7 +157,7 @@ As for how to use the keyword counters, the Vision Design team (and later the Se
 
 **Small incremental effects** – Another nice thing about keyword counters is that we can use keyword granting in smaller ways. Normally, granting just flying with an aura isn't enough to justify a whole card, but the keyword counter lets us use it as an effect which is part of a larger card. For instance, we were looking for small effects to put on a cycling trigger (I'll get to how cycling came back below), and we were able to make a cycle of uncommon creatures with cycling that all had a keyword allowing them to grant that keyword with a counter if you cycle the card.
 
-![Vivien, Monsters' Advocate](https://media.wizards.com/2020/iko/en_ZRghg5xsF8.png)
+![Vivien, Monsters' Advocate](https://i.ormos.uk/e5/71/e57187a15ac4ac1131af0ac12390396b04b16c0bd4cf26281e2bafd75082b4a6.png)
 
 **Increasing options of effects** – As keyword counters solve the memory issues of granting keywords permanently, they start allowing designers a bit more flexibility in their designs. Vivien, for example, wants to be making Beast creature tokens. In a normal set, they would have to all be the same so that you can remember what they do. Keyword counters change this up, allowing Vivien to have some option in what her Beasts do.
 
@@ -227,7 +227,7 @@ The Set Design and Play Design teams were a bit more aggressive with the cycling
 
 Another trope space of monster movies is the relationship between humans and monsters. (I talked about the history of Humans in *Magic* [two weeks ago](/en/articles/makingmagic/2020/03-30-human-history).) There are two basic relationships: adversaries and allies. *Ikoria* plays with both.
 
-![General Kudro of Drannith](https://media.wizards.com/2020/iko/en_wSLpNAZQSm.png)
+![General Kudro of Drannith](https://i.ormos.uk/d3/d6/d3d6f0080a2c73e449d531a5fceeec7c223c8c15f4d116e8fc7941f67b6888b1.png)
 
 ## Adversaries
 
@@ -239,7 +239,7 @@ What would monster movies be without monsters rampaging through a city? You can'
 
 Not every human, though, hates the monsters. Some bond with them. This relationship is played up through a Human and non-Human mechanical theme that runs through the set. These cards either require you to have one of each, a Human and a non-Human, or have an effect that can affect one of each, encouraging you to play both.
 
-![Illuna, Apex of Wishes](https://media.wizards.com/2020/iko/en_67Bpl60YS6.png)
+![Illuna, Apex of Wishes](https://i.ormos.uk/7a/21/7a21f0c9450e4ad700b63d4ecf465abd8b28a401e9e389435871ed3d99e95969.png)
 
 # Three-Color Theme
 

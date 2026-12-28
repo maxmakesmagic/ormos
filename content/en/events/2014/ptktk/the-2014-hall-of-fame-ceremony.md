@@ -72,7 +72,7 @@ I spoke with Rietzl this morning, and he reiterated that he was humble and thank
 
 Last to take the stage was Makihito Mihara, who with the help of a translator, also expressed his surprise and gratitude at being honored by the *Magic* community, and announced that while he would devoting more time to raising a family in the near future, he would most definitely continue attending tournaments and enjoying playing *Magic*.
 
-![](http://media.wizards.com/2014/events/ptktk/mihara_hof.jpg)
+![](https://i.ormos.uk/ad/03/ad0315dfa65776dd36fda58f4e7218af53a685560564f84ba0127683d1836a88.jpg)
 
 *Hall of Famer Makihito Mihara*
 

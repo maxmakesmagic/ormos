@@ -66,8 +66,8 @@ render_recovery: []
 
 ![packaging](https://media.wizards.com/2018/images/daily/d3piESj2ib.png)
 
-![](https://media.wizards.com/2018/images/daily/en_iEOuZfLSG5.png)![](https://media.wizards.com/2018/images/daily/en_H0VsoClFvy.png)![](https://media.wizards.com/2018/images/daily/en_qUiLTDnZ7D.png)
+![](https://i.ormos.uk/79/8c/798cb19aa1a727414b7e2ffc0a7f77066d28ed345e85e330a5a56dd61b31a2bb.png)![](https://i.ormos.uk/ed/9d/ed9dbddcb0cad35bb77761a834f0497881ff090a566f4f5ce245307dcbb4614f.png)![](https://i.ormos.uk/61/23/6123dca1f8a10a5abe11e3c366f3a5ccfbdea5359ca21d309ea1775d0b81167f.png)
 
-![](https://media.wizards.com/2018/images/daily/en_EXn3133xnJ.png)![](https://media.wizards.com/2018/images/daily/en_vwa81wwSrQ.png)![](https://media.wizards.com/2018/images/daily/en_J3sKHyxiv4.png)
+![](https://i.ormos.uk/e8/ac/e8accf51750306dfe72914c35de149643dcc03c97ac0ef8aed64a7c958feab5b.png)![](https://i.ormos.uk/34/7b/347b9ecee5aa580d4b55791d2ffd6e88145cf0c1080ab8140d551f0dc496b0e1.png)![](https://i.ormos.uk/84/88/8488bf3374f71c7d8c1db3746cb7ba6f569a0161666f5b6db3dc6e9ce2e9dbab.png)
 
-![](https://media.wizards.com/2018/images/daily/en_zYRfhkMLnQ.png)![](https://media.wizards.com/2018/images/daily/en_nnIqHvexiR.png)
+![](https://i.ormos.uk/05/81/0581af150335457ebc832e9f73a4f7ec8409a423e34361e09aa37206c7666da0.png)![](https://i.ormos.uk/6e/81/6e81c206465a4f4fa178b7a0e665b6822665a8ab300bd2b7aa444ba083b6864a.png)

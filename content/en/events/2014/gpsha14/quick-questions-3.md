@@ -70,7 +70,7 @@ What is your favorite Morph creature and why?
 
  ***Gao Tan:** [Abzan Guide](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide). It is powerful in races.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Huang-Hao-Shan.jpg)
+![](https://i.ormos.uk/f3/10/f31003ed5582dcb0a69101a619efd4b6cfe7b4c549be10925c988b7b6d16ceb1.jpg)
 
  ***Huang Hao-Shan:** [Ruthless Ripper](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper). Trades well with everything with a surprise element.* 
 

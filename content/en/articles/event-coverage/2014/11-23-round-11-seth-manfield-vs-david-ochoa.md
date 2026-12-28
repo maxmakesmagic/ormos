@@ -56,7 +56,7 @@ Equally soft-spoken (though less flamboyantly styled) is Seth Manfield, a two-ti
 
 Manfield was first on the board with a [Mardu Hateblade](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade). Ochoa rolled out perfect Jeskai mana with the help of [Flooded Strand](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) and made a morph. Manfield took care of it with [Debilitating Injury](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury). Ochoa took to the skies with [Mistfire Weaver](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver).
 
-![](http://media.wizards.com/2014/events/gpott14/Rd11Ochoa.JPG)
+![](https://i.ormos.uk/12/9e/129ecd9481c4c3f57e7ef4dcc7aba39abba3d8e771a5d73c08c9b417263b181c.jpg)
 
 *David Ochoa*
 

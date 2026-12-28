@@ -105,7 +105,7 @@ Vampires (as we've already seen) come from Sorin, Solemn Visitor. Zombies are sp
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_ef1zoy2u8l.png)
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)
+![](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_cg9861cdt7.png)
 

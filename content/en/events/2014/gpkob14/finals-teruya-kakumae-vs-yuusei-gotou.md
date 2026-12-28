@@ -74,7 +74,7 @@ Without his heavy hitter and out of cards, Gotou was resigned to attacking a poi
 
 Gotou's sideboard came out to play with a first turn [Sunbeam Spellbomb](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbeam+Spellbomb). The Spellbomb entered the fray on the following turn when Gotou enchanted it with [Ensoul Artifact](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact). He followed up his attack with a [Tarmogoyf](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/2014/events/gpkob14/FN_kakumae.jpg)
+![](https://i.ormos.uk/da/12/da123ab46acf4997f39e72cc355929d12221dd7afb37274fc83f56b4be7712ce.jpg)
 
 *Teruya Kakumae*
 

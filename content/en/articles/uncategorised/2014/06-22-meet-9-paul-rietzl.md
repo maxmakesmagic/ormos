@@ -88,7 +88,7 @@ From a rather inauspicious beginning has sprung one of the most impressive long-
 
 Since his first experience traveling the globe for *Magic*, things have definitely moved up for Rietzl. He was able to use his JSS winnings to help pay for his way through the University of Southern California, get his degree, and then move on to professional life. As busy as his life has become in recent years, he has still kept his passion for the game alive and tries his best to balance his professional life with his ability to play *Magic*.
 
-![](http://media.wizards.com/2014/events/gpchi14/rietzlTeam.jpg)
+![](https://i.ormos.uk/1d/0e/1d0e3dea0f5b143de9bc485bddeac3bc8cc663771e29b82a8e1d1a8560e6c7e7.jpg)
 
  
 
@@ -102,7 +102,7 @@ With as full schedule as Rietzl has in his life now, each event matters so much.
 
 What I try to do is to always keep my base level of skill at such a level that, when I have to prepare hardcore for a tournament, I'm not way behind. The way that I do that is to play lots and lots of Sealed Deck. The reason is that Sealed Deck not only keeps me aware of all of the cards in Limited, but it stocks my *Magic Online* account so I always have four of everything when it comes time to build decks for Standard. It also keeps me well apprised of how all of the cards work together so that when it comes time to pick a deck, tune it, and go play in a Grand Prix, I already know all of the cards and the decks I'm going to see.
 
-![](http://media.wizards.com/2014/events/gpchi14/rietzl2.jpg)
+![](https://i.ormos.uk/15/bc/15bc015ba000fd19791dda4d3726e0bd25b14f51b56f8690c1ee6bddadeab756.jpg)
 
  
 

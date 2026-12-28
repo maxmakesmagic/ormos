@@ -254,7 +254,7 @@ Check out the variant cards revealed from [*Commander Legends: Battle for Baldur
 
 ## BLACK
 
-![Ancient Brass Dragon](https://media.wizards.com/2022/clb/en_HevwQdEugC.png)  
+![Ancient Brass Dragon](https://i.ormos.uk/05/cc/05cc8e86aa876070ecda7d3134f9e27c2e753be2dd40d34a13597fa5ac2db911.png)\
  Ancient Brass Dragon
 
 ![Ancient Brass Dragon](https://media.wizards.com/2022/clb/en_0i9uMuJlFt.png)  
@@ -424,7 +424,7 @@ Check out the variant cards revealed from [*Commander Legends: Battle for Baldur
 ![Storm King's Thunder](https://media.wizards.com/2022/clb/en_dwMpB9BcVY.png)  
  Storm King's Thunder
 
-![Wand of Wonder](https://media.wizards.com/2022/clb/en_O5WeA9TIZ4.png)  
+![Wand of Wonder](https://i.ormos.uk/a4/5e/a45eabe3891e9a9b2416dc8da36a00039411aad6ec98ce2f3ffc0c7f1207f133.png)\
  Wand of Wonder
 
 ![Wrathful Red Dragon](https://media.wizards.com/2022/clb/en_HygYL9nfZj.png)  
@@ -518,7 +518,7 @@ Check out the variant cards revealed from [*Commander Legends: Battle for Baldur
 
 ## MULTICOLORED
 
-![Elminster](https://media.wizards.com/2022/clb/en_SZTq10UyZz.png)  
+![Elminster](https://i.ormos.uk/a9/7a/a97a3c90b5442869144096ee1e1b5e18751bf308757e91ec1fdb57d4ac1206a8.png)\
  Elminster
 
 ![Minsc & Boo, Timeless Heroes](https://media.wizards.com/2022/clb/en_JyxJWlNCrS.png)  

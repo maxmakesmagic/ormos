@@ -48,7 +48,7 @@ There are two types of players at a Grand Prix, the ones who come for the experi
 
 It all started back in *Zendikar* Block when Noah played his first game of *Magic*. He liked it so much he used birthday money to buy a few packs of cards and teach his younger brother Sammy to play. As Noah and Sammy delightfully talked about the unbeatable [Hedron Crab](https://web.archive.org/web/20140622000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) deck that milled opponents into oblivion at their kitchen table, it was obvious that *Magic* had brought these two brothers closer together. Fast forward to the days leading up to the M13 prerelease; Freddy, Noah and Sammy's father who was going through a divorce wanted to find a way to spend more time with his children that would be fun for everyone. The boys hastily suggested *Magic* and so began Team Brodanosa (BROthers-DAd-NOah-SAmmy). If mana, spells, combat and the stack weren't difficult enough for a beginner, Noah and Sammy decided to make their dad's first deck werewolf tribal beats, building the deck to revolve around double sided werewolves like [Huntmaster of the Fells](https://web.archive.org/web/20140622000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). 
 
-![](http://media.wizards.com/2014/events/gpchi14/family.jpg)
+![](https://i.ormos.uk/17/7f/177fd132d9bbb4565ffb3a0d7293827a4f3ac4c97aff0abceee46f416d3a7e1e.jpg)
 
 *Team Brodanosa: Noah (Left) Sammy (Middle) Freddy (Right)* 
 

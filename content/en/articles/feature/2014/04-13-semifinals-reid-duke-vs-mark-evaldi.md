@@ -87,7 +87,7 @@ And when he "answered" with a [Bronze Sable](https://web.archive.org/web/2014041
 
 A second Gray Merchant pretty much sealed the deal.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/Evaldi%20SF.JPG)
+![](https://i.ormos.uk/08/7b/087bf5862ac4b9f5e0254110845ca2f43eefcfbdbce7cbd1d1fd3b42c9478060.jpg)
 
 *Mark Evaldi is 1-1 vs. Reid Duke this weekend. Could he steal a third on his way to the finals?* 
 
@@ -99,7 +99,7 @@ He would know.
 
 For the second, Evaldi found himself down a card and missing land drops immediately. His [Deathbellow Raider](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider)s did get in for four damage, but without any help or a third land, Duke easily started pulling away. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/Duke%20SF.JPG)
+![](https://i.ormos.uk/ef/e8/efe8343e2cdb9182425aa93bb09ea917b3223e881a703ff3e4509977f48de486.jpg)
 
 *Does this man look like he has the second Grey Merchant? Because he does.* 
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 "This is possibly the best Standard ever," were Pro Tour Hall of Fame member Paul Rietzl's first words on the subject of this tournament. He was standing with 2014 *Magic* World Championship Finalist (and also Hall of Famer) Pat Chapin, and Pro Tour *Magic 2015* Top 8 finisher Matt Sperling, as the three were solidifying their decklists for the Grand Prix. This deck finessing was nothing new for them. Rietzl even joked about a previous Grand Prix where he was building his deck in the middle of the floor in the tournament hall right before the start of the rounds. 
 
-![](http://media.wizards.com/2014/events/gpden15/Pat%20Chapin,%20Matt%20Sperling,%20Paul%20Rietzl.jpg)
+![](https://i.ormos.uk/37/be/37be14255ba8e2db83032001d347086cd5875eab322f137a09f6d2928cf7befd.jpg)
 
   
 

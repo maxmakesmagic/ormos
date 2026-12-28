@@ -110,7 +110,7 @@ Shenhar grew up playing **Magic** in the Bay area of California and was no stran
 
 "The most important thing I learned on getting better at this game is playing against players that are better than you," said the newest addition to Team ChannelFireball. "It is also important to remember that this game is for fun and the community is great, my competitive self sometimes forgets that, but it's really the best part of this game." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw252_shenhar_finals.jpg) 
+![](https://i.ormos.uk/7b/7f/7b7f7e0d34ad9485d3626d137975a6807e094d5f9f61d41426d88c13cad631bd.jpg)
 
 *Shenhar at GP Houston Finals* 
 

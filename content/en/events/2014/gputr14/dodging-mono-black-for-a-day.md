@@ -101,7 +101,7 @@ Bram Bexkens: "I don't play [Voice of Resurgence](https://web.archive.org/web/20
 
 I would change my sideboard a little bit, though. Rather than [Chandra, Pyromaster](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), I would put in a [Glare of Heresy](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy). I will have to think a little longer about additional changes..." 
 
-![](http://media.wizards.com/2014/events/gputr14/paul-wiederspan.jpg)
+![](https://i.ormos.uk/e7/89/e78959079914eb9511befb139ceaf70fa9f2293f2c146138156277f9c8743422.jpg)
 
  *Paul Wiederspan with his favorite cards of the deck!* 
 

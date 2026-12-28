@@ -207,7 +207,7 @@ I lose the roll and keep Liliana's Caress, Megrim, Mind Rot, Akoum Refuge, and t
 
 My opponent attacks with the single token and makes another one. I reveal Liliana's Caress and draw Dark Tutelage, then cast the Dark Tutelage and pass the turn. My opponent attempts to pump a token and I shoot it with Lightning Bolt. He attacks me down to 8. I reveal Burning Inquiry and a Mountain, and draw Sign in Blood, I cast Liliana's Caress, play my land, cast Sign in Blood to go to 6 and draw a Lightning Bolt and a Terminate, and pass the turn. My opponent attempts to pump the token and I shoot it with my Terminate, my opponent has a Deprive for the Terminate and I take 4 and go down to 2 with two active Dark Tutelage on the table. I reveal Burning Inquiry and a Swamp and I'm alive at 1. I draw another Lightning Bolt, cast both copies of Burning Inquiry, my opponent has a Deprive after the first one resolves and I lose the game to my Dark Tutelage the next turn. 
 
-![](http://media.wizards.com/images/magic/daily/boab/0_1.jpg) 
+![](https://i.ormos.uk/96/63/966363fcab56e4eb27ead8bc3affaba6c7585481c9b8b34b0795023762495b81.jpg)
 
   
 
@@ -220,7 +220,7 @@ I win the roll and keep Swamp, Mountain, Terramorphic Expanse, Mind Rot, Megrim,
 
 I draw a Lightning Bolt then cast Mind Rot—dealing my opponent 8. I Lightning Bolt the Knight of the Reliquary and pass the turn. My opponent hits his fourth land drop and casts a Bloodbraid Elf, he flips into an Oblivion Ring, which removes my Megrim and he passes the turn after his attack. I draw a Doom Blade then cast Blightning. Blightning gets my opponent's last card and, together with Liliana's Caress, deals 5 to him, I then pass the turn. My opponent attacks for another 3 and passes the turn. I draw a Liliana's Caress, cast it, and pass the turn. My opponent casts another Bloodbraid Elf off the top, reveals Fauna Shaman, attacks for 6, and I Doom Blade one of the Bloodbraids. On my turn I draw Sign in Blood, cast it, draw Burning Inquiry and a land, cast Burning Inquiry and win the game. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_1.jpg) 
+![](https://i.ormos.uk/3b/f7/3bf729e1f6142194e41d9d16c06018473660a9084bd06a8348145e58f8b8f8f4.jpg)
 
   
 
@@ -231,7 +231,7 @@ I draw a Lightning Bolt then cast Mind Rot—dealing my opponent 8. I Lightning 
 
 I lose the roll and keep Swamp, Swamp, Mountain, Mountain, Mountain, Blightning, Blightning. My opponent casts a Ponder, shuffles his library, and passes the turn. I draw a Dark Tutelage, play a Swamp, and pass the turn. My opponent casts a See Beyond and passes the turn again. I draw a Liliana's Caress, cast it, and pass the turn. My opponent casts a Pyromancer Ascension and a Ponder to put a counter on the Ascension. I draw a Mind Rot, cast Blightning—dealing my opponent 7 damage—and pass the turn. My opponent casts a Call to Mind returning Ponder and casts Ponder getting a second counter on the Ascension before he passes the turn. I draw a Terminate, cast another Blightning, my opponent goes down to 6, and I pass the turn. My opponent plays his fifth land, casts Time Warp, takes two extra turns, and starts his next turn. He casts a Preordain and copies it. He then casts another Preordain and copies that. Then he casts a See Beyond and copies it. He begins his next turn and casts another Time Warp for two extra turns. During his next turn he casts Foresee and copies it. He then casts a Call to Mind and I concede to his infinite turns. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_2.jpg) 
+![](https://i.ormos.uk/5f/57/5f57c5ad94d53481e7dd20bf9f79f53269baed0f74b6eac5fc58a7ac1d367891.jpg)
 
   
 

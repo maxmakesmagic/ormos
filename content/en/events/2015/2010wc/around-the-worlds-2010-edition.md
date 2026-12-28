@@ -64,7 +64,7 @@ Fortunately food products are a little easier to decode. Milk Tea is a favorite 
 
 When you walk up the steps of the Makuhari Messe convention center the first thing you see is a towering banner for the event featuring a familiar—but disturbingly different—face. Perhaps his identity will be revealed in a soon to be released expansion?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120910_2757.jpg)
+![](https://i.ormos.uk/21/de/21de5f2a02aac1091dabdbf8e63f095a962d5ad4deb0cda293909edfadab3179.jpg)
 
 Before the tournament itself can get underway there are the opening ceremonies and the induction of the new members of the Hall of Fame. The incoming class was greeted by anime caricatures of themselves on the stage where they were going to be inducted.
 
@@ -168,11 +168,11 @@ I can understand being loathe to ask [Liliana Vess](https://web.archive.org/web/
 
 *Magic* card artist Chris Rahn shows off his handiwork before being mobbed by a crowd clamoring for his signature.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2526.jpg)
+![](https://i.ormos.uk/22/ea/22ea1383c5ae06f2f31b61424cec910b179a46afca1b0ba00fd145b2a31ed744.jpg)
 
 [Lotus Cobra](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) has been seeing a lot of play in Standard this weekend and card artist Chippy will be on hand to sign them all throughout the weekend.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2531.jpg)
+![](https://i.ormos.uk/46/97/4697bec7cad90125f5041481c7544b83002ddf374e135ce3d3076274b57504bf.jpg)
 
 Worlds would not feel complete without a visit from *Magic*'s creator Richard Garfield, who will be playing one of the Massive *Magic* decks this weekend—rumor has it that there is a surprise or two lurking within those oversized decks.
 

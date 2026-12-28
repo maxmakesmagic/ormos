@@ -64,7 +64,7 @@ Patrick Dickman has an 8 point lead in Germany. Christian Seibold or Kai Budde c
 
 In Italy, Andrea Mengucci and Samuele Estratti are tied at 21 points. Both players will be playing this weekend. Whichever player finishes better in this final Pro Tour will be representing Italy as captain at the upcoming World *Magic* Cup.
 
-![](http://media.wizards.com/2014/events/ptm15/mengucci_estratti.jpg)
+![](https://i.ormos.uk/5f/e3/5fe321e335785c9bf6f283d14eab2199202aee269bf6413472a1eba8d673581f.jpg)
 
 *Samuelle Estratti (left) and Andrea Mengucci (right) are neck and neck coming into the final Pro Tour of the season!*
 

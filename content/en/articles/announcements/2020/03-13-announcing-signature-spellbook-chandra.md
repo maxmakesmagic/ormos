@@ -75,6 +75,6 @@ Each *Signature Spellbook: Chandra* comes with eight cards plus one premium foil
 
 As a special treat, here's a sneak peek at two of the cards that you'll find in *Signature Spellbook: Chandra*.
 
-![Chandra, Torch of Defiance](https://media.wizards.com/2020/ss3/en_WN2P7iCEn0.png)![Past in Flames](https://media.wizards.com/2020/ss3/en_bH5WL4cqny.png)
+![Chandra, Torch of Defiance](https://i.ormos.uk/38/0a/380a98aa36423eb075951640120e21744fe6ca03a2e889c7d4b95e265baaf018.png)![Past in Flames](https://i.ormos.uk/06/84/0684035caf5590c1713c2d52fe36dc0984512f2528343e38197556b54e3e471b.png)
 
 *Signature Spellbook: Chandra* is available in English exclusively at [local game stores](https://web.archive.org/web/20200313000000/https://locator.wizards.com/) near you starting June 26, 2020.

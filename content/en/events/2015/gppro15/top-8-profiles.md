@@ -57,7 +57,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_sacks.jpg)**Neal Sacks
+### **![](https://i.ormos.uk/71/f6/71f6d068ecd5175fdc4b0a74577dbc22637fc3f9f002695cca2e18a87425b0b1.jpg)**Neal Sacks
 
 **Age:** 24
 
@@ -80,7 +80,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_mcclain.jpg)**Josh McClain
+### **![](https://i.ormos.uk/b2/f4/b2f4792c0002f8adb367a88db4424ed8bd030c75fe7f449ddefb2595efba8f15.jpg)**Josh McClain
 
 **Age:** 25
 
@@ -103,7 +103,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_istfan.jpg)**Raeef Istfan
+### **![](https://i.ormos.uk/4e/ad/4eadd88d1c2695295fffc4780ce0cd6aa2a40b1946a8cca11fbeb246b1dfb76d.jpg)**Raeef Istfan
 
 **Age:** 25
 
@@ -126,7 +126,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_carvalho2.jpg)**Pedro Carvalho
+### **![](https://i.ormos.uk/32/27/3227867d690dfe8f63802fde9a478b3341c2dc68600f5d73ec7f2909057a4e05.jpg)**Pedro Carvalho
 
 **Age:** 28
 
@@ -149,7 +149,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_severson.jpg)**Eric Severson
+### **![](https://i.ormos.uk/f7/e2/f7e26a42c256a767ed26fefb87d5459d72a1091cc8e70a04c07f985ab1ce10b8.jpg)**Eric Severson
 
 **Age:** 23 (As of yesterday!)
 
@@ -172,7 +172,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_mason.jpg)**Sky Mason
+### **![](https://i.ormos.uk/88/d0/88d0a5b3df71e9511f51b111f065e6a904bac460fc4f6b9c81f288ae531b7bc0.jpg)**Sky Mason
 
 **Age:** 21
 
@@ -195,7 +195,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_tiu.jpg)**Oliver Tiu
+### **![](https://i.ormos.uk/a5/7a/a57a87855553aa213fca624636a82cb60f38f6596c885571fbf4bd327cad9473.jpg)**Oliver Tiu
 
 **Age:** 17
 
@@ -218,7 +218,7 @@ Learn more about Grand Prix Providence's Top 8 competitors by taking a look thro
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/gppro15/top8_rubin.jpg)**Steve Rubin
+### **![](https://i.ormos.uk/1e/e5/1ee556362271f4761f27ea3f7575991e7fd634caf6eeb385d43ce82e5c511f9d.jpg)**Steve Rubin
 
 **Age:** 23
 

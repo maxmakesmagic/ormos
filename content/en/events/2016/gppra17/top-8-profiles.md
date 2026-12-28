@@ -58,7 +58,7 @@ After 15 rounds, with a total of 1,997 others eliminated, only eight players rem
 
 ### Roope Metsa
 
-![](http://media.wizards.com/2017/events/gppra17/t8_metsa.jpg)
+![](https://i.ormos.uk/4a/c3/4ac36df52acb2147910b8a19b797e46be7655e13dfe0b4611a281ce042cdf247.jpg)
 
 **Age:** 21
 
@@ -86,7 +86,7 @@ RPTQ Top 8.
 
 ### Fabian Friedrich
 
-![](http://media.wizards.com/2017/events/gppra17/t8_friedrich.jpg)
+![](https://i.ormos.uk/f5/7d/f57d4b95fcb9f0e645cfef9685ef2932b572222c825838e89aaabdcd82d502c7.jpg)
 
 **Age:** 31
 
@@ -114,7 +114,7 @@ Top 8 Grand Prix Paris 2016, Team Germany at the 2016 WMC, one Pro Tour.
 
 ### Yusuf Kemal Vefa
 
-![](http://media.wizards.com/2017/events/gppra17/t8_vefa.jpg)
+![](https://i.ormos.uk/5a/6a/5a6a6457373e56ff1ee3119f7af40d32413759c32c6edf1570219fa8ae7b2ba2.jpg)
 
 **Age:** 43
 
@@ -142,7 +142,7 @@ Green-blue, [Baral's Expertise](https://web.archive.org/web/20170129000000/https
 
 ### Ivan Floch
 
-![](http://media.wizards.com/2017/events/gppra17/t8_floch.jpg)
+![](https://i.ormos.uk/0f/f3/0ff3142ef075adb2a3c903bc963453b9fb5cdcbe04e9d3ef1bab87e47e1be6a2.jpg)
 
 **Age:** 31
 
@@ -170,7 +170,7 @@ Red-black, 2-0-1, [Destructive Tampering](https://web.archive.org/web/2017012900
 
 ### Fabrizio Campanino
 
-![](http://media.wizards.com/2017/events/gppra17/t8_campanino.jpg)
+![](https://i.ormos.uk/bf/49/bf49d606e50bc333a07572e31de0afffe6bdc61485244aba1e357125dc4f3c30.jpg)
 
 **Age:** 27
 
@@ -198,7 +198,7 @@ Playing in five Pro Tours.
 
 ### Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2017/events/gppra17/t8_damodarosa.jpg)
+![](https://i.ormos.uk/ae/22/ae22381b9e0f8e321f9995aa63d061e1dab59932b755ff49643ea57f1df7123a.jpg)
 
 **Age:** 29
 
@@ -226,7 +226,7 @@ Green-white, 3-0, [Oviya Pashiri, Sage Lifecrafter](https://web.archive.org/web/
 
 ### Christoffer Larsen
 
-![](http://media.wizards.com/2017/events/gppra17/t8_larsen.jpg)
+![](https://i.ormos.uk/bc/d9/bcd94bb3bdea7567e9164cc8e59f2c5ffc11e6afbad56ebd7c8fbd7568d829dc.jpg)
 
 **Age:** 28
 
@@ -254,7 +254,7 @@ Less than Paulo. Playing with all the Martins and friends.
 
 ### Florian Koch
 
-![](http://media.wizards.com/2017/events/gppra17/t8_koch.jpg)
+![](https://i.ormos.uk/a6/55/a65521dd92da61ee3c562df65249c7f3bf1359034c8c432373373fdc527870fd.jpg)
 
 **Age:** 35
 

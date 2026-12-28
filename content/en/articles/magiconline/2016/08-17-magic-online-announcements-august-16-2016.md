@@ -91,7 +91,7 @@ Check in weekly for the latest updates!
 
 The September MOPR period runs from August 31, 2016, through September 28, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_flaying_tendrils.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_identity_thief.png)
+![](https://i.ormos.uk/45/f9/45f98fa5cc7dee4a0431eaa6c12426cbe9390970b8ad3a07eb6463671a585229.png)![](https://i.ormos.uk/c6/2f/c62fe2c6092f25580beb5f457952195e747a533797951756cf74a25414e3442e.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils">Flaying Tendrils</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Identity+Thief">Identity Thief</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -99,7 +99,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the August MOPR promos, like this [Angel of Deliverance](https://web.archive.org/web/20160817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Deliverance).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_announcements_angel_of_deliverance.png)
+![](https://i.ormos.uk/e6/40/e6401ff583b523eb02c18b2ebac47d966da511607994cba3c8bd6b7c587090d5.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160817000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 

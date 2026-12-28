@@ -75,7 +75,7 @@ The top name on the standings sheet. It's the most coveted position on the first
 
 Yet things would stay close to home, literally, as the newest Goleador turned out to be Axel Rodriguez, a friend of Calvo's that hailed from the same town about 400 meters from Buenos Aires. Small world! Taking the mantle from his friend, Rodriguez proceeded to defend his position from opponents until the closing bell. First, he took revenge on the Monoblack Devotion menace, dispatching Pedro Laplaza in Round 7. Rodriguez was running another unorthodox choice for the field, opting for an aggressive Esper deck featuring [Lyev Skyknight](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyev+Skyknight), [Precinct Captain](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain), and [Brimaz, King of Oreskos](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos). The aggressive build trumped the Esper Control build in the next round, as Rodriguez was able to defeat Cristian Segula to move within one match of ending the first day of play undefeated. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/koth_rd8.jpg)
+![](https://i.ormos.uk/e2/97/e297cfa75982207797eb4606c198aa9c43fef7c5b6557d25f21b8eb2435cb89b.jpg)
 
 *After picking up the torch from his friend, Axel Rodriguez battled against Cristian Segula* 
 

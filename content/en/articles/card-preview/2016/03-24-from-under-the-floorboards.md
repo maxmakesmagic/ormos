@@ -116,7 +116,7 @@ But here's why you should particularly pay attention to From Under the Floorboar
 
 Jace is best in a deck with plenty of spells. You want him to flip and continue to be useful. That tends to lend Jace to control decks, particularly ones that like to go long. It goes without saying that Jace will probably pair up with Welcome to the Fold. They're in the same color, after all, and creatureless decks are pretty rare these days.
 
-![](http://media.wizards.com/2016/aksdjciawolkcc0_soi/en_UTUODTqXuh.png)
+![](https://i.ormos.uk/48/0b/480b8dd311c7579cdcc636be0240f43f48ab27c702f24e1bc0ba741e0e865645.png)
 
 *Welcome to the club! Here's your creepy cloak. Wednesday is Taco Night. Tuesday was taken.* 
 

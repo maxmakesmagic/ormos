@@ -91,7 +91,7 @@ Cox piled in for damage, though it only put Cunningham to 16. [Soldier of the Pa
 
 A pair of [Experiment One](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One)'s were bumped by another [Soldier of the Pantheon](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) for Cunningham, but when his wurm crashed in again Cox was ready: Blocking with the team, Cox forced Cunningham to use [Boon Satyr](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), and [Boros Charm](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) made the blocking team indestructible. 
 
-![](http://media.wizards.com/2014/events/ptm15/r16_cox.jpg)
+![](https://i.ormos.uk/c2/dc/c2dc16057c42680d536ffd2de3d3713d1293e27defdadbfd57abb2ee8f2db0a0.jpg)
 
 *Cox's deck was full of some brutal game-changing effects.* 
 

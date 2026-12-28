@@ -63,7 +63,7 @@ On a day where everyone is busy with their own builds it is sometimes hard to ge
 
 The first thing I did, as always, was to look at the rares and the lands and see what directions they might pull the pool into. The rares had one of the best cards in the format in [Duneblast](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast), but at first glance not the mana to support it. With just an [Opulent Palace](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opulent+Palace) as Green, White or Black fixers it would be hard to go either White/Black with a Green splash, White/Green with a Black splash or Black/Green with a White splash. Ok, so the deck was going to take a little more effort than that. Time to sort out the playables into piles by color and put lands and multicolor cards in one pile to see what might be worth building. 
 
-![](http://media.wizards.com/2014/events/gpstr14/Playables.jpg)
+![](https://i.ormos.uk/f6/09/f60987d9cb9ddc665bba705b454c1c2f4289410852ba1a1c33e0ed5d05185edd.jpg)
 
   
 

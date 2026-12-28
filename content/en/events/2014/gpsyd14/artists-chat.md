@@ -56,7 +56,7 @@ We were lucky enough to catch up with the two *Magic* artists at GP Sydney, R.K.
 
 "Really, it's up to the artist's interpretation," said Post. "We have to walk a fine line between what the Art Director wants to see, what do you want to see as the artist, and what the audience wants. 'Sexy' sells, but the art direction in *Magic* is not to be disrespectful to women. The pressure away from that is definitely coming from Art Direction. I do like to make armour that would work, not chainmail bikinis." 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R6_Artists.jpg)
+![](https://i.ormos.uk/a7/f3/a7f38289047030afe603b9e2af30c186c42e0092537e7b498a7bd974e53014b4.jpg)
 
   
 

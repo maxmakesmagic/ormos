@@ -98,7 +98,7 @@ render_recovery:
 ---
 You’ve just been hired by Wizards of the Coast. You got your dream job – developing *Magic* cards! About halfway through development work on *Torment*, the lead developer says, “OK, it’s time to point the set for Limited.”
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb5_pic1_en.jpg)
+![](https://i.ormos.uk/d9/d7/d9d737810c5ae6b6b4c639ee3ffb56461fa82a87470b858196baa71c95062396.jpg)
 
 Developer Elaine Chase constructs a sealed deck
 
@@ -138,7 +138,7 @@ Huh? Point?
 
 The team lead says to fill in your ratings into the spreadsheet that he forwarded to you via email… once everyone fills out his or her spreadsheet, the numbers are all averaged together and then the team can see which cards and which colors are better than the others.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb5_pic2_en.jpg)
+![](https://i.ormos.uk/6a/2f/6a2fd9c54bb161e1c9d75d44f946d9fe9a75db84a06dec30e2d9a67ac6ca1767.jpg)
 
 There are actually two different goals for this process. On the one hand, we want to make sure each color is at the appropriate power level. Usually, we want each color to have the same overall score, but not always. For example, if we’ve already figured out that we messed up with the base set of a block then we’ll try to balance things out in the later sets. Or if we ever decided to do something crazy, like make a set where one color was more important than all the others, we’d probably let that color have higher-pointing cards.
 
@@ -162,7 +162,7 @@ Have fun! And tune in next week to see how this experiment turns out.
 
 (Note: Here are the cards you will be asked to "point." You can click on them to see the images, and you can bounce between this window and the survey window if necessary.)
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb5_pic3_en.jpg)
+![](https://i.ormos.uk/7b/fd/7bfd28b8e90e07e8131cd5ddf2f3ad59c3c1f8496776bcfcb02e2d0269c87fc0.jpg)
 
 *   [Cabal Ritual](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual)
 *   [Cabal Surgeon](https://web.archive.org/web/20020201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Surgeon)

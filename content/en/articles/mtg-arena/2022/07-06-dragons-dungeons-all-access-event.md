@@ -81,7 +81,7 @@ render_recovery: []
 
 *\*Hoard of Artifacts*
 
-![Rulebook treatment art of Neera, Wild Mage](https://media.wizards.com/2022/images/daily/qbm8n3brgny.jpg)
+![Rulebook treatment art of Neera, Wild Mage](https://i.ormos.uk/c6/5d/c65d6798a84f4bd0e5ef6bf31816882808878ac493379cfb8a425817744272fe.jpg)
 
 # *Dragons & Dungeons* Event Details
 

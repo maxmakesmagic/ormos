@@ -94,7 +94,7 @@ Blood Artist | Art by [Johannes Voss](https://web.archive.org/web/20121224000000
 
 When it's that big, we can see the artist's painting pretty clearly. Does it look kind of familiar? Click here to see what's there!
 
-![](http://media.wizards.com/images/magic/daily/arcana/968_curseofoblivion.jpg) 
+![](https://i.ormos.uk/8c/13/8c1332154f16d9ac3aab7edf5c2d7aa042fbc5dd16957bd35413262655ce6641.jpg)
 
 Curse of Oblivion | Art by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20121224000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22voss%22]&artist=[%22schirmer%22])
 

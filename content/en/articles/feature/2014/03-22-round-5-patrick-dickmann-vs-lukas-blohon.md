@@ -99,7 +99,7 @@ He fought back with [Bolt of Keranos](https://web.archive.org/web/20140322000000
 
 Blohon was on the play for the first time in the third game and he got the first damage in with a [Spirit of the Labyrinth](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth) after [Fall of the Hammer](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer) once again cleared the path, getting rid of [Satyr Hedonist](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hedonist).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/03-hypnotist.JPG)
+![](https://i.ormos.uk/b5/7f/b57f65b3933a8abd3ecb1003992ee8e2f058496a80505219e16a7aba29fa27f1.jpg)
 
 *Dickmann started to take control of the game.*
 
