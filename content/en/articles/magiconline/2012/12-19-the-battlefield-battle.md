@@ -73,13 +73,13 @@ Hello, digital Planeswalkers! On December 12, we released a build of the **Magic
 
 I'm sure some of you have already discovered the latest changes on your own, but for those who haven't played the beta client recently, there are some nice improvements in the new build. For starters, we caught up on some features and fixed some issues in the Collection scene that didn't quite make it in time for the big Collection-focused update from October 31. The Collection scene now has quick-toggle color filters, .csv importing and exporting, and some revisions to the sorting logic for color and mana costs. We also made some additional performance improvements in Collection, where manipulating thousands of **Magic** cards can take its toll on a CPU.
 
-[![](https://i.ormos.uk/18/63/18634e9bfab9f6633c607fdacc5aac3e88b3f60c5c0b3125333b6993cf29a4f7.jpg)](http://media.wizards.com/images/magic/daily/features/feat226c_collectionsort_large.jpg)
+[![](https://i.ormos.uk/18/63/18634e9bfab9f6633c607fdacc5aac3e88b3f60c5c0b3125333b6993cf29a4f7.jpg)](https://i.ormos.uk/23/97/2397d03b940b906f2d1f7d5c39167709f94f1f49d015eb9ce686139b51569482.jpg)
 
 *Click to expand*
 
 Then, if you go to the Play Lobby, you'll see a bit of a facelift to the way you enter a game. The process for choosing your style of play is much clearer, and when you pick a deck in Constructed Open Play, the format is then auto-selected, allowing you to jump into a game with a minimal number of clicks.
 
-[![](https://i.ormos.uk/1a/05/1a050df5bae52ddd9f2f6f365c26aea77126939bed2b467d4537c14d582a4c4b.jpg)](http://media.wizards.com/images/magic/daily/features/feat226c_playlobby_full.jpg)
+[![](https://i.ormos.uk/1a/05/1a050df5bae52ddd9f2f6f365c26aea77126939bed2b467d4537c14d582a4c4b.jpg)](https://i.ormos.uk/66/54/665461e94ae0594e0c025a4613f2de564aa617e1305bb1b75c4b12ad2c5ea74e.jpg)
 
 *Click to expand*
 
@@ -105,7 +105,7 @@ Sometimes, in that effort to create the best user experience possible on **Magic
 
 Card size, game-state clarity, and board stability (the lack of positional change among permanents) are all important aspects of the battlefield, yet it is difficult to improve one area without making sacrifices in another. The current client, for example, prioritizes board stability highly. Except for basic lands, cards and tokens don't form piles, so each permanent occupies a full card's worth of space on the battlefield. In combat, attacking and blocking creatures do their thing from wherever they sit on the battlefield. Each new permanent that enters the battlefield stays put, except to make room for new permanents or to contract when an existing permanent leaves the battlefield.
 
-[![](https://i.ormos.uk/57/6d/576dc77e689a34e98442d23bfc22526b9f33b711431c32d85c18b1219bc9a9f3.jpg)](http://media.wizards.com/images/magic/daily/features/feat226c_v3_large.jpg)
+[![](https://i.ormos.uk/57/6d/576dc77e689a34e98442d23bfc22526b9f33b711431c32d85c18b1219bc9a9f3.jpg)](https://i.ormos.uk/ff/96/ff96c2eafb175505ab732cdc86c4f014a27c7cee02e30860431055bb6f4fb51a.jpg)
 
 *V3 Battlefield. Click to expand*
 
@@ -123,7 +123,7 @@ We've taken a few important steps in the latest build to address the movement is
 
 Finally, we no longer center attackers; creatures simply move straight up into the red zone when attacking (except on a super-crowded battlefield, which I'll get to in a bit). Perfectly centered attackers were aesthetically pleasing once attackers were declared, but it simply wasn't worth the movement cost to get there. Currently, blockers still have to move to retain the combat-clarifying intentions of the red zone, but we are working on a change to address the movement of permanents around blockers that will be ready in the next build. Overall, though, the latest build is a vast improvement over the hokeypokey that frequently plagued the declaration of attackers to this point in the beta client.
 
-[![](https://i.ormos.uk/75/95/7595be0ad47a38be0a4614b7b9b86c535250cf2c9870743d10a9eae0ea767a25.jpg)](http://media.wizards.com/images/magic/daily/features/feat226c_beta_large.jpg)
+[![](https://i.ormos.uk/75/95/7595be0ad47a38be0a4614b7b9b86c535250cf2c9870743d10a9eae0ea767a25.jpg)](https://i.ormos.uk/85/65/85650b2d79d86355519e3135f18a9f4ba7a291cff873824345289e34da036bc9.jpg)
 
 *Beta Battlefield. Click to expand*
 

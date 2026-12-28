@@ -69,7 +69,7 @@ Also going on over the holidays, [*Vintage Cube*](/en/articles/magiconline/2015/
 
 That's for our entrenched fans. For those of you just starting out, we have another treat for you: the entire Level One course by Reid Duke in e-book form! Click below to download.
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://web.archive.org/web/20151210000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-Kindle.mobi)
+[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
 
 [![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 

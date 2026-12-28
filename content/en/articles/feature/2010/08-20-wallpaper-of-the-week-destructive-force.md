@@ -65,11 +65,11 @@ This week's wallpaper features Jung Park's [Destructive Force](https://web.archi
 
 ![Destructive Force](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/520_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_destructiveforce_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_destructiveforce_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_destructiveforce_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_destructiveforce_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_destructiveforce_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/af/95/af954f3ae98f1ff7e6d4626e310f716db7f9cee039bad432a17c2a7d419311f8.jpg)\
+[1280x960 pixels](https://i.ormos.uk/f7/f5/f7f5c78e3607887a33043ae34d0196947f4e441412ef48c34219a13d80f52663.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/da/fd/dafd99a91388247ed5b82b9596bbdb3446578188c6ca90085441ec9bccf7a6ef.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/22/f1/22f17a8b89954b8119ec2fa39591f437fd69c679b173ff38008ee345259624e8.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/46/a6/46a6678c129766028af3d1c5ef8a391bcb27658a1a6068133317284f13e1ef35.jpg)
 
 ![Destructive Force](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Destructive+Force)
 

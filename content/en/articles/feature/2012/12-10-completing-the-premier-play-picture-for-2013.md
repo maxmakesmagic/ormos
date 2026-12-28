@@ -84,9 +84,8 @@ The Grand Prix schedule in 2013 has been completed, with forty-five Grand Prix t
 
 The breakdown of the 2013 Grand Prix reflects these percentages, with a slight overrepresentation of Asia Pacific caused by the geographical challenges of this region. It is important to note that the ratios are derived from all **Magic** tournament play in a region, not by previous Grand Prix attendance in a given city or country. You can see the complete list of 2013 Grand Prix and formats at the end of this article. 
 
-[![](https://i.ormos.uk/8b/79/8b7955b4e4679aa52d32519847213781d74b9d00268f5455e74dc20851eb2f4c.jpg) 
-
-*Click here to see a larger map image*](http://media.wizards.com/images/magic/daily/features/feat225b_map_large.jpg) 
+[![](https://i.ormos.uk/8b/79/8b7955b4e4679aa52d32519847213781d74b9d00268f5455e74dc20851eb2f4c.jpg)\
+*Click here to see a larger map image*](https://i.ormos.uk/f7/b1/f7b144e0ee422431d05531f18fb60b38e5ee6a6d70364b27357e15b4eb4ba8b6.jpg)
 
   
 

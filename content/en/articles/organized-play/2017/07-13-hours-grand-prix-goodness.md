@@ -68,7 +68,7 @@ First up isn't a playmat but instead a T-shirt that'll be available on prize wal
 
 ![](http://media.wizards.com/2017/images/daily/0cNyPvRoGY.jpg)
 
-The *Hour of Devastation* T-shirt is a nice little expansion on the design for the [*Amonkhet* Grand Prix shirt](http://media.wizards.com/2017/images/daily/BB20170427_Front.jpg), showing the kind of development that you'd expect from a very Bolas-y block.
+The *Hour of Devastation* T-shirt is a nice little expansion on the design for the [*Amonkhet* Grand Prix shirt](https://i.ormos.uk/bd/eb/bdeb0b1c90a3b92b922ba22d4281d6b3ed3e01466fb97d4032be4547c28eaf99.jpg), showing the kind of development that you'd expect from a very Bolas-y block.
 
 And now on to the Grand Prix playmats!
 

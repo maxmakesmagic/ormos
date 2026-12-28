@@ -91,7 +91,7 @@ Since then, we've adopted a more formal procedure for announcing changes to the 
 
 **Issue 3**: Mark Rosewater (you've heard of him!) contributes a **Magic: The Puzzling** and also a description of the final match of the first World championship in which Zak Dolan defeated Bertrand Lestree. 
 
-If you'd like to take a shot at the puzzle, [feel free](http://media.wizards.com/images/magic/daily/arcana/517_puzzle.jpg), but be warned that it works under 1994 rules. And [here's the solution](http://media.wizards.com/images/magic/daily/arcana/517_puzzleanswer.jpg)!
+If you'd like to take a shot at the puzzle, [feel free](https://i.ormos.uk/d2/8b/d28b388dd087702e667edcb934699f78595781c7528cfdb5af8b012c23d4eb7c.jpg), but be warned that it works under 1994 rules. And [here's the solution](https://i.ormos.uk/ef/47/ef47ea18de23d0086c99f01d25c544e5bca061fc04324de7fd3e5808ff461e4f.jpg)!
 
 In Issue 4, Mark became a regular columnist. Behold!
 

@@ -72,7 +72,7 @@ At the heart of Kaladesh is the spirit of invention. It's an optimistic plane th
 
 But first, if you need to catch up on the story, download the full story in eBook form below.
 
-[![](https://i.ormos.uk/00/05/000527507739758d3cf7489eea88a881e451aef398fb809157b212e1fdef74e5.png)Download for Kindle (MOBI)](https://web.archive.org/web/20161110000000/https://media.wizards.com/2016/downloads/ebooks/Kaladesh-Kindle.mobi) [![](https://i.ormos.uk/00/05/000527507739758d3cf7489eea88a881e451aef398fb809157b212e1fdef74e5.png)Download for iBooks (EPUB)](https://media.ormos.uk/18/bb/18bbde1f0a42ef96087992b648ced3ca31477a80368ad115931dab582ea4fcf1.epub)
+[![](https://i.ormos.uk/00/05/000527507739758d3cf7489eea88a881e451aef398fb809157b212e1fdef74e5.png)Download for Kindle (MOBI)](https://media.ormos.uk/b4/0a/b40a28312ec6cf45182c73b45a0820a7b9a3f700360e3b90e0f32b9fbced9dc9.mobi) [![](https://i.ormos.uk/00/05/000527507739758d3cf7489eea88a881e451aef398fb809157b212e1fdef74e5.png)Download for iBooks (EPUB)](https://media.ormos.uk/18/bb/18bbde1f0a42ef96087992b648ced3ca31477a80368ad115931dab582ea4fcf1.epub)
 
 # The Team
 

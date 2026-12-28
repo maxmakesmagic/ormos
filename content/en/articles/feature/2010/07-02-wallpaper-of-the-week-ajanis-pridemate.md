@@ -65,11 +65,11 @@ This week's wallpaper features Svetlin Velinov's Ajani's Pridemate artwork from 
 
 ![Ajani's Pridemate](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/485_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ajanispridemate_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ajanispridemate_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ajanispridemate_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_ajanispridemate_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_ajanispridemate_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/fb/2c/fb2c3ab25b3b5eebe23ac6b82ac772d4848a4824f4c4596fea241451bc87a9ac.jpg)\
+[1280x960 pixels](https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/28/02/2802bc3bea96b17b4daeb5fb27c1e06867b96f1f1a65c1cfc68d0ff3478c554f.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/88/a1/88a13607884e8b91ff915d414b4e8ac3a63f32eaa0e3b68cf843c68c8ed76464.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/c8/13/c8138de35f53c4c68a6195ec5e34dc93bce43711023c6ebe7228263563e84f9d.jpg)
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/M11/perra8nr45_EN.jpg)
 

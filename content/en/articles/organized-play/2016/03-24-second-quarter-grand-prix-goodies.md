@@ -64,7 +64,7 @@ Have you all been enjoying the *Shadows over Innistrad* previews so far? Good, b
 
 # New Seasonal T-Shirt
 
-First up is this. Every season, a new T-shirt becomes available at Grand Prix worldwide, most often through redemption of tickets at the Prize Wall, but sometimes through other avenues and other opportunities. These shirts feature spiffy artwork themed around the set, including hallmarks such as "Heavy Metal Ulamog" and "[Rock On, Kozilek](http://media.wizards.com/2016/images/daily/OP20160108_KOZIT.png)." (Names obviously not official, but fitting since both shirt designs are very metal.)
+First up is this. Every season, a new T-shirt becomes available at Grand Prix worldwide, most often through redemption of tickets at the Prize Wall, but sometimes through other avenues and other opportunities. These shirts feature spiffy artwork themed around the set, including hallmarks such as "Heavy Metal Ulamog" and "[Rock On, Kozilek](https://i.ormos.uk/05/08/050807b4887ac13a9408a28ed1630de588f243ad0bd3f24fea5e61b097fb79dc.jpg)." (Names obviously not official, but fitting since both shirt designs are very metal.)
 
 These shirts have been a mainstay at Grand Prix since last year with Ugin and *Fate Reforged*, and they make a great souvenir of your time at a Grand Prix. The seasonal shirt that you'll find at GPs in April, May, and June features none other than the good-gone-maniacal Angel herself, Avacyn.
 

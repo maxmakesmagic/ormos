@@ -160,9 +160,8 @@ Pauper follows all the usual deckbuilding guidelines for Constructed formats (at
 
 ### Finding Commander on **Magic Online** Wide Beta
 
-[![](https://i.ormos.uk/aa/49/aa49fdcb72fe3c75ba4519986cbb3e82d7d8a19c353494b9986f22c15d97258d.jpg)
-
-*Click to enlarge*](http://media.wizards.com/images/magic/daily/features/format226e_pauper_large.jpg) 
+[![](https://i.ormos.uk/aa/49/aa49fdcb72fe3c75ba4519986cbb3e82d7d8a19c353494b9986f22c15d97258d.jpg)\
+*Click to enlarge*](https://i.ormos.uk/cc/09/cc0983d07c77fce8e323b83fe0f2cdeab4b9dd81b8c9bc38022f2d3c2974a2a2.jpg)
 
  
 

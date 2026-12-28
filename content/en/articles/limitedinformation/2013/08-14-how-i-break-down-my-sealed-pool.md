@@ -135,7 +135,7 @@ When it comes to sorting the rest, I do it with a three-stage method. This means
 
 I do this for all five colors. By the end, I have a matrix that provides a much better view of where the strengths of my card pool lie. Without looking too hard, I have a visual representation of where the true power of my Sealed pool is. If I have a color with a bunch of cards in the Top Row, I know I am very likely to play that color. If I had a pile with a particularly big number of cards in a color, but now that I have sorted it, a bunch of them went to the Unplayables Pile and another chunk are in the Bottom Row, I can deduce that I'm probably not playing that as a primary color.
 
-[![](https://i.ormos.uk/dd/40/dd405980b228adcd60be605a0b7f7ded7ee2eed45139aab8e801e338f633293a.jpg)](http://media.wizards.com/images/magic/daily/li/li260_spreadlarge.jpg)  
+[![](https://i.ormos.uk/dd/40/dd405980b228adcd60be605a0b7f7ded7ee2eed45139aab8e801e338f633293a.jpg)](https://i.ormos.uk/60/ee/60ee2e46890ac6a3988e6aafb733df00757e2e623c5b7fad3f16a43d35f87267.jpg)
 
 This is where the majority of my thinking goes on. I look at each column, and it's pretty easy to just take one or two entire columns out immediately. No bombs, only two Top Row cards, and an overall lack of playables means it's out. I'll just pick up that column and set it aside. My goal is to organize the information in such a way that I can make decisions like this and feel confident that I was working with the necessary amount of information to make that call.
 

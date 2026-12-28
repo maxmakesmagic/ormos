@@ -92,7 +92,7 @@ Paulo covered some thoughts on Blue-Black Pirates above, but Peter has more idea
 
 1.  [Holistic Wisdom: The 7 Best Dinosaurs of *Ixalan*](http://www.mtgmintcard.com/articles/writers/freyalise/holistic-wisdom-the-7-best-dinosaurs-of-ixalan) | MTG Mint Card | Freyalise
 
-There we go! It might not explicitly be about Standard, but it *is* about Dinosaurs! Although I will say that six of these dinos would look better with a little [haste](http://media.wizards.com/2017/xln/en_lhJCu0xjCy.png).
+There we go! It might not explicitly be about Standard, but it *is* about Dinosaurs! Although I will say that six of these dinos would look better with a little [haste](https://i.ormos.uk/d6/01/d6015f9b9a0f5ec542d3423e9cfe72afffc3dbb43a1da50ccdbc8140f1cb0371.png).
 
 1.  [Vraska, Relice Seeker in Black-Green Energy](https://www.channelfireball.com/articles/vraska-relic-seeker-in-gb-energy/) | ChannelFireball | Reid Duke
 

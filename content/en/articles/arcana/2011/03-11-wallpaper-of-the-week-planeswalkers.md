@@ -90,12 +90,12 @@ Okay, now that that's out of the way, how about a wallpaper? And to tie it all t
 
   
 
-[![Magic 2012 Planeswalkers](https://i.ormos.uk/d9/40/d9409d0b90e0e55d8e3046cca1164037d12cfa3685fd0c279e72afd717a25967.jpg "Magic 2012 Planeswalkers")](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_1280x960.jpg)  
- [1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_1024x768.jpg)  
- [1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_1280x960.jpg)  
- [1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_1280x1024.jpg)  
- [2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_2560x1600.jpg)  
- [640x960 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_2012planeswalkers_640x960.jpg) 
+[![Magic 2012 Planeswalkers](https://i.ormos.uk/d9/40/d9409d0b90e0e55d8e3046cca1164037d12cfa3685fd0c279e72afd717a25967.jpg "Magic 2012 Planeswalkers")](https://i.ormos.uk/7c/04/7c0422c4d437f08b413e291da7e1d5f72a3757b23fcc1a74ca0e9d03e3b8369c.jpg)\
+ [1024x768 pixels](https://i.ormos.uk/f3/ec/f3ec7cea2c0ed121096a8e2a3bb65fdd840e324253296fd129636b21caacdf00.jpg)\
+ [1280x960 pixels](https://i.ormos.uk/7c/04/7c0422c4d437f08b413e291da7e1d5f72a3757b23fcc1a74ca0e9d03e3b8369c.jpg)\
+ [1280x1024 pixels](https://i.ormos.uk/e9/68/e968c55423d1c18738d0416d13698488f9a5170ffd723d7e806e7cd64f8eb5ca.jpg)\
+ [2560x1600 pixels](https://i.ormos.uk/f3/bf/f3bfed841e57b8fa910ca7149b30f1a91a1558e13aad5a02fd821c58a0db1acd.jpg)\
+ [640x960 pixels (iPhone)](https://i.ormos.uk/cd/69/cd693de4712e09095c291d9bfd23fb525680deb98042d2e409297f984095fdc9.jpg)
 
   
   

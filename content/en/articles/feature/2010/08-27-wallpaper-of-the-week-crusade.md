@@ -65,11 +65,11 @@ This week's wallpaper features Howard Lyon's [Crusade](https://web.archive.org/w
 
 ![Crusade](https://i.ormos.uk/cb/d5/cbd5ddd4b4f12a082b340c9b3a74b228eaf5b14d49327799352de481d5d0c4ed.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/3d/12/3d1215ff0f9af527a0e555f7b3136b2e5b553834e660ee3b32b204953864c271.jpg)\
+[1280x960 pixels](https://i.ormos.uk/29/39/2939230fa6cc3cd5e5724ec7af6a9a902cb0d5ffec78d9121d511cee71c7a1cd.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/94/73/947374b9f0c1ba7d232845729f3d32b95d2c0f8b4ec3ec488565e9e5ac8909c3.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/a5/65/a5651e90bc82e63eaa27465261839964399cba6eb1fc43165079a9f4221e1c36.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/eb/d6/ebd639fd4e95254fb37f7c86541ec5c121418c84a06fd60960cc7dc85145e5fc.jpg)
 
 ![Crusade](https://i.ormos.uk/51/d9/51d9f235139f6b01d6cddb8f824b566ec6bd25b7fccfc85ae07be373095cf93e.jpg)
 

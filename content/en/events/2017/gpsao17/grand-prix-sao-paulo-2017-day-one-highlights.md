@@ -83,7 +83,7 @@ Around the same time tomorrow, we'll see if Damo da Rosa had managed to break in
 
 The term "format" simply refers to different [ways of playing *Magic*](https://web.archive.org/web/20170812000000/http://magic.wizards.com/en/game-info/gameplay/rules-and-formats/formats) . With so many ways to play such as Standard, Booster Draft, Commander, you'll be surprised to find that there are[even *more* ways to play *Magic*](/en/articles/reconstructed/2014/12-09-five-fun-formats-youve-probably-never-heard-of) than you can imagine. Today, in Sao Paulo, we discovered a bunch of *Magic* enthusiasts trying their hand at [Momir Basic](https://web.archive.org/web/20170812000000/http://magic.wizards.com/en/game-info/gameplay/formats/momir-basic) - on paper!
 
-[![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_MomirBasic1.jpg)](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_MomirBasic1.jpg)
+[![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day1_MomirBasic1.jpg)](https://i.ormos.uk/a7/06/a7063fd93a3c17d36c9e0d73de7e7f634f7cd1a0a3fbef328a9b78e4afc903bb.jpg)
 
 While not all 9,000 creatures were represented, the beauty of this casual format is that the biggest barrier to entry (aside from multicoloured card protectors) is proactivity!
 

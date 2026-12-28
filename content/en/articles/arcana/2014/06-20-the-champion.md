@@ -174,12 +174,12 @@ We have been trying for weeks to provide a bonus wallpaper for all of you, but t
 So here it is, a wallpaper of my favorite piece of art in the entire beautiful block.
 
 [![](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_1280x960_Wallpaper.jpg)  
- 1280x960](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_1280x960_Wallpaper.jpg) 
+ 1280x960](https://i.ormos.uk/10/ed/10edfed15193928eb1cf186c64826451bb662d91d5d5439356f0ef4ebafd3301.jpg)
 
 [![](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_1920x1080_Wallpaper.jpg)  
- 1920x1080](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_1920x1080_Wallpaper.jpg) 
+ 1920x1080](https://i.ormos.uk/21/6e/216e5483b0c18f35e56ace5fd68159ec5e4733c06d55d7b1c0db40dd35526d8e.jpg)
 
 [![](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_2560x1600_Wallpaper.jpg)  
- 2560x1600](http://media.wizards.com/images/magic/daily/wallpapers/Deicide_JOU_2560x1600_Wallpaper.jpg) 
+ 2560x1600](https://i.ormos.uk/ef/ad/efad0bb4ad5d60010d877877f2f56f34e38de6db108e121ae17fb9befebf58dc.jpg)
 
 [Jason Chan](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)'s [Deicide](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deicide).

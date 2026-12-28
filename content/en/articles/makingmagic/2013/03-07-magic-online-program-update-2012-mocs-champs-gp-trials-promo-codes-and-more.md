@@ -139,7 +139,7 @@ While we will be rolling out the Promotional Code program slowly; eventually, we
 
 Players will be able to redeem any promo codes they have earned by going to the **Magic Online** Store, entering the code in the Promo Code field, and clicking Submit. Please note, however, that the promo code entry will only be available in the Wide Beta version of **Magic Online**, which you can [download now](https://web.archive.org/web/20130307000000/http://mtgoclientdepot.onlinegaming.wizards.com/setup.exe). 
 
-[![](https://i.ormos.uk/a7/aa/a7aa2282911fe92ae7eade89ff5c21a381c28378e06385add923edaeee795353.jpg)](http://media.wizards.com/images/magic/daily/features/feat237c_redeemcode_large.jpg)  
+[![](https://i.ormos.uk/a7/aa/a7aa2282911fe92ae7eade89ff5c21a381c28378e06385add923edaeee795353.jpg)](https://i.ormos.uk/b2/e1/b2e1ebad442fea03831d013404601bb85699bcedd4516bb37dffd4c042545742.jpg)
 
 In celebration of our launch, here is a code for the Thursday Night **Magic Online** Promo version of [Avacyn's Pilgrim](https://web.archive.org/web/20130307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim): MTGOCodeLaunch 
 
@@ -157,7 +157,7 @@ Also note that our March 13 downtime includes some infrastructure upgrades and w
 
 The **Magic Online** Wide Beta is progressing nicely and we are getting lots of great feedback. We will be deploying our next major update on March 13, which includes additional improvements to the battlefield, fixes to collection, and the ability to save and load Limited decks during events. Make sure you check out [Ryan Spain](https://web.archive.org/web/20130913040206/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ryan%20Spain)'s Wide Beta feature next week for the full details. 
 
-[![](https://i.ormos.uk/ea/49/ea49789a34b3a933a8d7cd88fc16c56f52b1113302c224097616e09bd8d4be42.jpg)](http://media.wizards.com/images/magic/daily/features/feat237_gruul_large.jpg)  
+[![](https://i.ormos.uk/ea/49/ea49789a34b3a933a8d7cd88fc16c56f52b1113302c224097616e09bd8d4be42.jpg)](https://i.ormos.uk/db/8b/db8b154ad20929bf6aae9c929fe897591f71809e6f8e9131832be2947e251aa3.jpg)
 
 ### Trade Limit Increase
 

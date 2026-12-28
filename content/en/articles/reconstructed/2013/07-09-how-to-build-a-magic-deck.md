@@ -221,7 +221,7 @@ Then—**and this is an important, often-missed part of mana curves:** pull all 
 Once that's all done, you should have something that looks like this:
 
 [![](http://media.wizards.com/images/magic/daily/rc/rc255_goodcurve_small.jpg)  
-Click to enlarge](http://media.wizards.com/images/magic/daily/rc/rc255_goodcurve_big.jpg) 
+Click to enlarge](https://i.ormos.uk/b5/5d/b55d8ab60c3b59200c40440935ee56e4262314c978f421e25cb533d5b738355c.jpg)
 
   
   
@@ -229,7 +229,7 @@ Click to enlarge](http://media.wizards.com/images/magic/daily/rc/rc255_goodcurve
 Now that it's all laid out, you should see if there are any mana gluts. For example, naturally there are plenty of exciting, more-expensive-to-cast cards in **Magic** that cost higher amounts of mana, so it's tempting to fill your deck up on those—but that means you'll often be stuck with scads of those stuck in your hand. Here's an example of a bad mana curve: 
 
 [![](http://media.wizards.com/images/magic/daily/rc/rc255_badcurve_small.jpg)  
-Click to enlarge](http://media.wizards.com/images/magic/daily/rc/rc255_badcurve_big.jpg) 
+Click to enlarge](https://i.ormos.uk/10/3b/103b324c33577b27a6216dfbf3de45e2a425b97a4c2565c6a19c12ef801f113e.jpg)
 
   
   

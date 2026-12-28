@@ -211,4 +211,4 @@ Marshall Sutcliffe hosts the [Limited Resources podcast](http://lrcast.com/), do
 
  
 
-http://media.wizards.com/images/magic/tcg/products/ths/lkasksld8a9sdf8/EN\_THS\_LargeCTA\_MTGOPre\_Active.png
+[http://media.wizards.com/images/magic/tcg/products/ths/lkasksld8a9sdf8/EN\_THS\_LargeCTA\_MTGOPre\_Active.png](https://i.ormos.uk/07/c6/07c654d77cd8176b7309e0fe9e4995007ef733c61df22c27ea17ecd6f08b9139.png)

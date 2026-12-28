@@ -71,10 +71,10 @@ In the gallery below, you can see just a few of the pages this team created to g
 
 The Golgari are a pragmatic guild who are unafraid of the concept that death is a reality of life. The idea that others see the two as opposing forces is naive sentimentality to the Golgari Swarm. They are about the long view. In the end, everything crumbles and rots, and from that rot springs new life.
 
-[![](https://media.wizards.com/2018/images/daily/raNC1yWSnb.jpg)](https://media.wizards.com/2018/images/daily/raNC1yWSnb.jpg "")
+[![](https://media.wizards.com/2018/images/daily/raNC1yWSnb.jpg)](https://i.ormos.uk/c4/bc/c4bcc9c78493a62ca7182077004f3edc88b1e171ddbae4ecb2f5f325532fbf9c.jpg "")
 
-[![](https://media.wizards.com/2018/images/daily/vDIfUOdVuq.jpg)](https://media.wizards.com/2018/images/daily/vDIfUOdVuq.jpg "")
+[![](https://media.wizards.com/2018/images/daily/vDIfUOdVuq.jpg)](https://i.ormos.uk/8a/72/8a721bbe975d611e3863aaf2be39409f3350c0c8b3e218224b2db1d693ea8cf5.jpg "")
 
-[![](https://media.wizards.com/2018/images/daily/evObnebUU0.jpg)](https://media.wizards.com/2018/images/daily/evObnebUU0.jpg "")
+[![](https://media.wizards.com/2018/images/daily/evObnebUU0.jpg)](https://i.ormos.uk/4c/93/4c9364139c58b653abe389bf96ed23b98c8af676efc13e05567505a9804d5550.jpg "")
 
 [![](https://media.wizards.com/2018/images/daily/raNC1yWSnb.jpg)](#) [![](https://media.wizards.com/2018/images/daily/vDIfUOdVuq.jpg)](#) [![](https://media.wizards.com/2018/images/daily/evObnebUU0.jpg)](#)

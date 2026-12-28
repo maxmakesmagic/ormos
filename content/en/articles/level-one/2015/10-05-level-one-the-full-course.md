@@ -82,7 +82,7 @@ However, we know not everyone started looking to learn just as Prof. Duke was ca
 
 That's why we've put together this full course syllabus for anyone looking to improve their play or learn more about *Magic*. Start at the top and work your way down, as Reid designed his articles to bring you along one concept at a time. Already an advanced student? Pick and choose any topics you'd like to brush up on. There's always more to learn from one of the most talented players on the planet.
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://web.archive.org/web/20151005000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-Kindle.mobi)
+[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
 
 [![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 

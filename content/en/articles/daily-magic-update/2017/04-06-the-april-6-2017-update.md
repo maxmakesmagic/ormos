@@ -71,7 +71,7 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on A
 
 Every day until the full set is previewed on April 14, I'll be sharing all the non-DailyMTG previews you can find around the web in this space. Here are today's:
 
-1.  [Mouth to Feed](http://media.wizards.com/2017/dw466ytu5_akh/en_Btaacrcb4R.png) | Us goofing up
+1.  [Mouth to Feed](https://i.ormos.uk/16/b3/16b330cbdcc9cf3aeb52bc32786e9ca56f914dadf643b72b44e34cccee78882d.png) | Us goofing up
 
 Oh, hey! That was . . . not intentional. But, well, it's up. Let's embrace it. Hippo tokens!
 

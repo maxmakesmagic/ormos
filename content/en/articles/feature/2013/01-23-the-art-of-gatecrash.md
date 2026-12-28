@@ -246,7 +246,7 @@ Again, "street readiness." We didn't want to push it too far, but we did want to
 
 [Alpha Authority](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Authority) | Art by [Dave Kendall](https://web.archive.org/web/20130123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dave%20Kendall%22%5D)
 
-[![](https://i.ormos.uk/da/3b/da3b32990240bac65953f98c73cbda574d2eb373cf4c3a4ef9fb8df1498d0d80.jpg)](http://media.wizards.com/images/magic/daily/features/feat213b_domrirade_large.jpg)
+[![](https://i.ormos.uk/da/3b/da3b32990240bac65953f98c73cbda574d2eb373cf4c3a4ef9fb8df1498d0d80.jpg)](https://i.ormos.uk/32/ee/32ee74125096ad31f92111976d916241fde5090ff52e6869ab19c76e50fafd3f.jpg)
 
 Click to Enlarge
 

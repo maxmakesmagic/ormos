@@ -154,9 +154,8 @@ Building a deck in Standard follows the basic Constructed guidelines (at least s
 
 ### Finding Standard on **Magic Online** Wide Beta
 
-[![](http://media.wizards.com/images/magic/daily/features/format226a_screenshot.JPG)
-
-*Click to enlarge*](http://media.wizards.com/images/magic/daily/features/format226a_screenshot_large.JPG) 
+[![](http://media.wizards.com/images/magic/daily/features/format226a_screenshot.JPG)\
+*Click to enlarge*](https://i.ormos.uk/9d/04/9d048eed617a627b2f6991e6c6dfd8d7fa2412ad96baf937e83f5183b96c2012.jpg)
 
  
 

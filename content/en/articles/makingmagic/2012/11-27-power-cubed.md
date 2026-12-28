@@ -97,7 +97,7 @@ What would you take from this pack?
 
   
   
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feat223b_s0ztpddthd_small.jpg)](http://media.wizards.com/images/magic/daily/features/feat223b_s0ztpddthd.jpg)
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feat223b_s0ztpddthd_small.jpg)](https://i.ormos.uk/5b/0f/5b0f452cf72ac35a2676f2d2f3c12f3ba4905ed529db999c255cacac22838783.jpg)
 
 *Click to see all cards*
 

@@ -60,4 +60,4 @@ archive_source:
   sha256: 1c72991985b0fa2176308b3c16e5c26386252e89e7f6533a1cc4f8b111d78511
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/OP20161115_Graphic.png)](http://media.wizards.com/2016/images/daily/OP20161115_Graphic.png)
+[![](http://media.wizards.com/2016/images/daily/OP20161115_Graphic.png)](https://i.ormos.uk/4a/d6/4ad6691a0b4a4bdfd7dc198305a3b09f9f6dfd9e7bbbc5037e54c4dbbc878f03.png)

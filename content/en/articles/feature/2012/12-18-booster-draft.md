@@ -209,9 +209,8 @@ When you sit down to draft, you open one booster pack, pick one card from it to 
 
 ### Finding Draft on **Magic Online** Wide Beta
 
-[![](http://media.wizards.com/images/magic/daily/features/format226b_draft.jpg)
-
-*Click to enlarge*](http://media.wizards.com/images/magic/daily/features/format226b_draft_large.jpg) 
+[![](http://media.wizards.com/images/magic/daily/features/format226b_draft.jpg)\
+*Click to enlarge*](https://i.ormos.uk/3b/83/3b83139e4d01017492d58c63d84a28951717ada7d036c67fd47493b4ba212502.jpg)
 
  
 

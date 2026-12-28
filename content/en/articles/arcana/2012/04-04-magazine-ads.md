@@ -88,6 +88,6 @@ Remember magazines? They were sort of like websites, except they only updated on
 
 ### *Tempest*
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/942_tempest.jpg)](http://media.wizards.com/images/magic/daily/arcana/942_tempestbig.jpg)\
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/942_tempest.jpg)](https://i.ormos.uk/47/20/4720f1dceb6f0f9d2eaafa765eba694df2fd1e55b49dc109e71bd62c40a18c06.jpg)\
 
 You'll notice that the *Tempest* ad covers two pages. If you'd like to see it in the same scale as the other ads, click on it to enlarge the image.

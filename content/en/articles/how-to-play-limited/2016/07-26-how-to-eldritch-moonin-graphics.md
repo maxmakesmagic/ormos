@@ -68,28 +68,28 @@ render_recovery: []
 
 Creatures with enters-the-battlefield abilities work wonders with [Displace](https://web.archive.org/web/20160726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Displace). Try out these two to send your opponent scrambling.
 
-[![](http://media.wizards.com/2016/images/daily/PL20160726_01.jpg)](http://media.wizards.com/2016/images/daily/PL20160726_01.jpg)
+[![](http://media.wizards.com/2016/images/daily/PL20160726_01.jpg)](https://i.ormos.uk/32/7a/327af5c845c20432770dc265636a00c2c8bb5bb1d371b87331addcc0f44e693c.jpg)
 
 * * *
 
 Emerge is an exciting new ability that lets you cast large, terrifying creatures for less mana than normal by sacrificing other creatures. Some creatures, though, actually *want* to be sacrificed.
 
-[![](http://media.wizards.com/2016/images/daily/PL20160726_02.jpg)](http://media.wizards.com/2016/images/daily/PL20160726_02.jpg)
+[![](http://media.wizards.com/2016/images/daily/PL20160726_02.jpg)](https://i.ormos.uk/54/5f/545f171d2807a05b7284cfd88288d788264e682897f5a0db28908c0342ff7075.jpg)
 
 * * *
 
 [Aberrant Researcher](https://web.archive.org/web/20160726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aberrant+Researcher) is a *Shadows over Innistrad* card that looked cool, but was kind of hard to transform. Apparently, we should have been looking in the archives.
 
-[![](http://media.wizards.com/2016/images/daily/PL20160726_03.jpg)](http://media.wizards.com/2016/images/daily/PL20160726_03.jpg)
+[![](http://media.wizards.com/2016/images/daily/PL20160726_03.jpg)](https://i.ormos.uk/19/94/19943a92d89b664a5f2815c25a2e9bd7b1ffb843641b2ad0cebd60b6597fefe1.jpg)
 
 * * *
 
 Humans need some help fighting against the horrors of Emrakul. Thankfully, there *is* help.
 
-[![](http://media.wizards.com/2016/images/daily/PL20160726_04.jpg)](http://media.wizards.com/2016/images/daily/PL20160726_04.jpg)
+[![](http://media.wizards.com/2016/images/daily/PL20160726_04.jpg)](https://i.ormos.uk/95/2f/952fe38e1edadbad80759f44ca09d3cb0be054c03b1f70831230878415f6ca57.jpg)
 
 * * *
 
 Creating a Vampire army can be such tiring work. Maybe quench your thirst with this combo and deal a ton of damage to an unsuspecting opponent.
 
-[![](http://media.wizards.com/2016/images/daily/PL20160726_05.jpg)](http://media.wizards.com/2016/images/daily/PL20160726_05.jpg)
+[![](http://media.wizards.com/2016/images/daily/PL20160726_05.jpg)](https://i.ormos.uk/e6/9c/e69cc6ea88527ef53f4fc7d0a51f47d2b356c7cbfb3b1a7946e7bb39219fe4b8.jpg)

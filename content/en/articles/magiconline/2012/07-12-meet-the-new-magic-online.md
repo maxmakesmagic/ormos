@@ -97,7 +97,7 @@ With the new client on its way, let me take you on a quick tour and I'll show yo
 
 As with any new application, your first introduction to the **Magic Online** beta client will be the installation. The time between starting the download and logging in—a process that is frequently a multi-hour, eat-dinner-and-come-back proposition on the current client—now takes about five minutes for the typical user to go from clicking on the installation link (don't forget to check the [What's Happening](https://web.archive.org/web/20221007121403/https://magic.wizards.com/en/articles/archive/2009-06-29) page Monday for the link) to being greeted by a 25,000-year-old dragon.
 
-[![](https://i.ormos.uk/a3/c7/a3c7dae407a5e2e50419f313eccbe15641406cdd0972cd5965c3ebb1379f5961.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_55f2nvtyi2.png)
+[![](https://i.ormos.uk/a3/c7/a3c7dae407a5e2e50419f313eccbe15641406cdd0972cd5965c3ebb1379f5961.jpg)](https://i.ormos.uk/c7/1a/c71ab82a69f0a0065a7b9da1289323782a5113ee15cdc08457ed78a01d404c78.png)
 
 *Click for full size*
 
@@ -107,7 +107,7 @@ Five minutes! A massive, welcome improvement that carries over into the weekly u
 
 As you log in for the first time, you'll notice a makeover of the Home screen. Nicol Bolas is there, as well as a list of all your buddies currently online. Nicol Bolas represents the default theme, but you can switch to a different theme in your Account tab to match your personal Planeswalker preference, as well as adjusting a variety of settings.
 
-[![](https://i.ormos.uk/13/cd/13cd3f2478986d2613480696a3d29975b35ab214f87cf19f15d8eaa73ecc6133.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_6dmc9wz23g.png)
+[![](https://i.ormos.uk/13/cd/13cd3f2478986d2613480696a3d29975b35ab214f87cf19f15d8eaa73ecc6133.jpg)](https://i.ormos.uk/f2/d2/f2d239aebc3d70880961209ad5d87325ab11aad2c8cca608044757b143d0652c.png)
 
 *Click for full size*
 
@@ -117,7 +117,7 @@ The Account tab is one of several options across the top of the screen. You can 
 
 In the current client, the deck building and collection tools are in two separate tabs despite the heavy overlap in function. For the new UI, we have combined these two areas into a single Collection tab while expanding the collection-filtering functionality. Instead of the icons and drop-down menus of the current client, there is an extensive checkbox system that allows you to drill deeper and more specifically into your collection, whether you are building a deck or just checking out your cards.
 
-[![](https://i.ormos.uk/33/fd/33fde91d34f2e1f4421b363aa6ec43c42b599087791c659bd341a018cbee94f6.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_2g7v3kybs1.png)
+[![](https://i.ormos.uk/33/fd/33fde91d34f2e1f4421b363aa6ec43c42b599087791c659bd341a018cbee94f6.jpg)](https://i.ormos.uk/00/a4/00a4cbf4397b2456b42792df8f58c5e52f7909ed996b65aec942e8b177ed7b85.png)
 
 *Click for full size*
 
@@ -133,7 +133,7 @@ Now it's time to find a game! In the current client, what to do next at this poi
 
 In the new UI, every play experience on **Magic Online** resides in one room: Play. Select from Constructed Open Play, Constructed Tournaments, and Limited Tournaments, and then fine-tune the details like format, level of competition, and deck choice and you are ready to play.
 
-[![](https://i.ormos.uk/44/53/4453b88b155c23e7da00f144d8d38144d8cbfbbbaa39bc5572440151d6d5b16d.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_4cthdm4s7b.png)
+[![](https://i.ormos.uk/44/53/4453b88b155c23e7da00f144d8d38144d8cbfbbbaa39bc5572440151d6d5b16d.jpg)](https://i.ormos.uk/76/3a/763acdde5dcd3c22e92c4fc8716afcd2de36b8d98fd402460d7fd3716b7cd7d1.png)
 
 *Click for full size*
 
@@ -153,7 +153,7 @@ Wait, what? Dragging picks directly into your deck?
 
 That's right! Possibly my favorite feature of the new UI is that instead of simply drafting a pile of cards into a window that you build into a deck after the draft, you can build your deck as you draft! Your main deck and sideboard windows are available from Pick 1, and you can move your picks between those zones at will during the draft, sorting them as you like.
 
-[![](https://i.ormos.uk/2b/7e/2b7e76c9f9669bc814812c110efae7d8bce3103a6d535641b7690eef4db3b533.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_k3lp96jde2.png)
+[![](https://i.ormos.uk/2b/7e/2b7e76c9f9669bc814812c110efae7d8bce3103a6d535641b7690eef4db3b533.jpg)](https://i.ormos.uk/c7/6a/c76ab27352c3b6a2f8c7920c26ec803acc0e80505795758bc843bf502508da3f.png)
 
 *Click for full size*
 
@@ -161,13 +161,13 @@ Besides giving you a great picture of what your deck needs as you draft it, this
 
 Another new feature of the deck-building interface is the card-size slider. In the current client, you can tweak some card-display settings in the options, but the options don't provide much fine-tuning ability, and they can't be changed efficiently on the fly. Now, you can simply drag a slider to resize the cards in a window to fit the needs of that window at that moment, as well as resizing the windows themselves! This allows for a lot of on-the-fly customization of your cards and windows as your deck grows larger or your pick options grow smaller.
 
-[![](https://i.ormos.uk/be/08/be083ffc744c0e6bd2808b08c48eef6190a248bb212e27aee92a36d0879d245f.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_x9z6tra982.png)
+[![](https://i.ormos.uk/be/08/be083ffc744c0e6bd2808b08c48eef6190a248bb212e27aee92a36d0879d245f.jpg)](https://i.ormos.uk/6a/42/6a42a48e3f301446ee46c804bcfa2a921b01fa4832ce38f9d25c239638d4e3b4.png)
 
 *Click for full size*
 
 Once you finish drafting, you'll notice some changes to the Limited deck-building process. In addition to the same deep filtering options found in Collection, we've also added a "Hidden" zone during Limited deck building. If you are like me, one of the first things you do with a paper Sealed Deck is put aside the cards you deem unplayable. This makes it easier to parse the cards you are actually considering for your deck. In the new UI, you can "hide" cards during deck building, which puts them in a third pane other than your main deck and sideboard. You can still access that zone if you change your mind about a card, but it is nice to put that [Wild Defiance](https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Defiance) out of sight when you know it will never make the cut in your deck.
 
-[![](https://i.ormos.uk/ef/7b/ef7bf871b5122d853b702e707f2ba959b9b3f425e20b6126d76ae75348128737.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_irqbyk02a2.png)
+[![](https://i.ormos.uk/ef/7b/ef7bf871b5122d853b702e707f2ba959b9b3f425e20b6126d76ae75348128737.jpg)](https://i.ormos.uk/cb/bb/cbbb554342927370fb381026d88ff04900a7c57687398658d912dd742197b3eb.png)
 
 *Click for full size*
 
@@ -179,7 +179,7 @@ When you join a game, a new game window appears showing the details of your matc
 
 Once the battle begins, longtime **Magic Online** players will notice some changes. First and foremost, it just flat-out looks better. The battlefield is styled attractively to match the theme you've chosen and the cards themselves are sharper and better looking. Most of the panes are resizable, so you can adjust your hand, graveyard, and battlefield zones to your liking. Lesser-used zones like exile, revealed, and shield zones start out collapsed, but pop open when a card or effect enters them.
 
-[![](https://i.ormos.uk/44/87/4487666a984914b8a5b8b9a6a8f40d51003ca62d2ee6234beed0c4b690d6e3c1.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_6undf3i5s2.png)
+[![](https://i.ormos.uk/44/87/4487666a984914b8a5b8b9a6a8f40d51003ca62d2ee6234beed0c4b690d6e3c1.jpg)](https://i.ormos.uk/b0/43/b043990a2e66258a27916c700e0197afbcc26cbd068f3000dc29bc8a2a431f9a.png)
 
 *Click for full size*
 
@@ -189,13 +189,13 @@ Once you start playing and have multiple identical permanents on the battlefield
 
 Now, when I'm ready to attack with some of the tokens I've been creating throughout the game, I don't have to comb the screen counting all of them before doing my combat math; they are all together for easy tracking and easy clicking when I send them into the red zone.
 
-[![](https://i.ormos.uk/02/3c/023c508554f6c45e8bec1bf5fd962d37735c92a42c9e3a2d06b364938203436e.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_glj9pi63zk.png)
+[![](https://i.ormos.uk/02/3c/023c508554f6c45e8bec1bf5fd962d37735c92a42c9e3a2d06b364938203436e.jpg)](https://i.ormos.uk/6a/d7/6ad7f7cfbdbb14db9237aa9d58aa373d2d50ec9a520045e6c397c6448be69c7a.png)
 
 *Click for full size*
 
 In the new UI, the red zone is more than just **Magic** slang; it's an actual zone that appears during combat to make it crystal clear which creatures are attacking and which are blocking. When combat begins, the red zone slides open in the middle of the battlefield. As attackers are declared, they shift into the red zone, so once the attack is underway all attacking creatures are touching the red zone. Conversely, when you move to block, blocking creatures slide into the red zone directly across from the creatures they are blocking.
 
-[![](https://i.ormos.uk/89/0b/890be1f2148e81267a73307a807a318c8486cd493cb8bcfc770ee1fff4099f0e.jpg)](http://media.wizards.com/images/magic/daily/features/feature203_70o8n05s3g.png)
+[![](https://i.ormos.uk/89/0b/890be1f2148e81267a73307a807a318c8486cd493cb8bcfc770ee1fff4099f0e.jpg)](https://i.ormos.uk/54/0d/540dc7102e5a8b259a40345eca83df16218e5aaf45f4d0844a4ca7d8d3e73815.png)
 
 *Click for full size*
 

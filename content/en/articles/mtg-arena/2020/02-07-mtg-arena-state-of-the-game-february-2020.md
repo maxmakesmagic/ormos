@@ -83,7 +83,7 @@ To support the Draft portion of the event, we've added the option for players to
 
 ![Direct Challenge](https://media.wizards.com/2020/images/daily/direct_challenge.png)
 
-Rest assured that this is *not* what we meant when we referred to eight-person drafts in our developer roadmap. We are actively working on the ability for you to draft against other human players completely in-game, however, that feature will be arriving [in a game update later this year](https://media.wizards.com/2020/images/daily/human_draft_v1.png).
+Rest assured that this is *not* what we meant when we referred to eight-person drafts in our developer roadmap. We are actively working on the ability for you to draft against other human players completely in-game, however, that feature will be arriving [in a game update later this year](https://i.ormos.uk/db/a5/dba590d8cf10f468b19f5bdcf89a952d0f7a54039fbf7032f14df0b207fdf2b7.png).
 
 We've also added the option to easily export your decks from Limited events, be they Draft or Sealed. With the February update, you'll see an "Add to Decks" button above your deck box which. . .adds your decklist to your other decks.
 

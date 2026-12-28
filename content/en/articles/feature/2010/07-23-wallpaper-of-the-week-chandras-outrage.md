@@ -65,11 +65,11 @@ This week's wallpaper features Christopher Moeller's [Chandra's Outrage](https:/
 
 ![Chandra's Outrage](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/500_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_chandrasoutrage_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_chandrasoutrage_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_chandrasoutrage_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_chandrasoutrage_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_chandrasoutrage_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg)\
+[1280x960 pixels](https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/07/f4/07f47395e4af93996ae7210f589901e3ed041cc8662dfb0737db951b01c1cb8a.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/b4/b4/b4b4ad18e32ae9803b73203e339d9de3a5312e08d62a89df655572ab7e31df29.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/eb/ea/ebea54da65dab339c1465164d9c086cfcc0dc6c63ee5b51ba5a0ac37ce3fd6c8.jpg)
 
 ![Chandra's Outrage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Outrage)
 

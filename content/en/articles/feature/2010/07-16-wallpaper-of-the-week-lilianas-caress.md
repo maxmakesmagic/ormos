@@ -65,11 +65,11 @@ This week's wallpaper features Steve Argyle's [Liliana's Caress](https://web.arc
 
 ![Liliana's Caress](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/495_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_lilianascaress_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_lilianascaress_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_lilianascaress_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_lilianascaress_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_lilianascaress_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/e4/4e/e44ec530692d48226529340a67dd40c8e366da1690f722bd64f533b559b8dbe6.jpg)\
+[1280x960 pixels](https://i.ormos.uk/36/1d/361d8a5b70a57d2f09403cd10d3d31c0387db54d0380d4b0ca1e67841421ef7a.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/01/6b/016b2fab34497cbfe7de74e14fba14763cd07b48b75f923176478f9ee3fa6eb6.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/6b/e0/6be00a8bc05332982add40e15bf0b4c2fa9c3bd5ba3945aa0ed682d951719a4f.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/a1/b3/a1b34de2b257a78749ff9f4eb432117af531c8af4e214ef1df97ca7d9b26a731.jpg)
 
 ![Liliana's Caress](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana%27s+Caress)
 

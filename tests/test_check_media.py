@@ -97,7 +97,7 @@ def test_downloads_across_the_archive(
 
 def test_reviewed_downloads_and_other_formats(tmp_path: Path) -> None:
     """Keep reviewed external links and list unreviewed documents separately."""
-    word = "https://media.wizards.com/notes.docx"
+    word = "https://www.wizards.com/notes.docx"
     source = _article(
         tmp_path,
         f"[Rules]({_RULES}#page=4) [Notes]({_REPLAY}{word}) [Notes again]({word})",
@@ -120,6 +120,46 @@ def test_reviewed_downloads_and_other_formats(tmp_path: Path) -> None:
                 "example_source": str(source),
             }
         ]
+
+
+def test_media_server_links(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    """Require a decision for each linked file, even without a file extension."""
+    host = "https://media.wizards.com"
+    _article(
+        tmp_path,
+        f"[Wallpaper]({host}/wall.JPG) [Book]({_REPLAY}{host}/book.mobi#start)\n\n"
+        f"[Cover]({host}/cover) [Notes]({host}/release.docx)\n\n"
+        f"[Article]({host}/legacy/article.aspx?x=mtg/daily/example)\n\n"
+        f"[Archive]({_REPLAY}{host}/legacy/archive.aspx?author=example)\n\n"
+        f"[Index]({host}/legacy/) ![Thumbnail]({host}/thumb.png)\n\n"
+        "[Art](https://media.magic.wizards.com/art.jpg)",
+    )
+    assert check_paths(tmp_path / "content", media_report=tmp_path / "review.csv") == 1
+    errors = capsys.readouterr().err
+    for name in ("wall.JPG", "book.mobi", "cover", "release.docx"):
+        assert f"unreviewed media link: {host}/{name}\n" in errors
+    assert errors.count("unreviewed media link") == 4
+
+
+def test_media_server_images(tmp_path: Path) -> None:
+    """Count a linked image on its own page and accept a mapped wallpaper."""
+    wall = "http://media.wizards.com/desktop.jpg"
+    phone = "http://media.wizards.com/phone.jpg"
+    _article(tmp_path, f"[Phone]({_REPLAY}{phone})")
+    _missing(tmp_path, phone)
+    write_new(tmp_path / "sites/desktop.md", f"# Desktop\n\n[Wallpaper]({wall})")
+    write_new(
+        tmp_path / "data/media-urls.jsonl",
+        json.dumps(
+            {
+                "kind": "image",
+                "download": True,
+                "original_url": wall,
+                "target_url": "https://i.ormos.uk/a/b/c.jpg",
+            }
+        ),
+    )
+    assert check_paths(tmp_path / "content", media_report=tmp_path / "review.csv") == 0
 
 
 def test_duplicate_warnings(tmp_path: Path) -> None:
