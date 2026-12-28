@@ -10,7 +10,7 @@ import re
 import shutil
 import subprocess
 from collections import defaultdict
-from collections.abc import Iterable, Iterator
+from collections.abc import Iterable, Iterator, Mapping
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from itertools import islice
@@ -46,17 +46,26 @@ class TitleRecord(TypedDict):
 class HTMLRecord(TypedDict):
     """A rendered page and the filters to add when indexing it."""
 
+    id: str
     source_path: str
+    html_sha256: str | None
     filters: dict[str, list[str]]
 
 
 class SearchIndex:
     """Index the canonical documents already rendered in a site directory."""
 
-    def __init__(self, output: Path, cache: Path | None = None) -> None:
+    def __init__(
+        self,
+        output: Path,
+        cache: Path | None = None,
+        *,
+        html_digests: Mapping[str, str] | None = None,
+    ) -> None:
         """Use the site output directory and an optional cache for full-text shards."""
         self.output = output
         self.cache = cache
+        self.html_digests = html_digests or {}
         self.binary = os.environ.get("ORMOS_PAGEFIND_BINARY")
         self.driver = (
             Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
@@ -90,10 +99,7 @@ class SearchIndex:
                 (
                     name,
                     [
-                        HTMLRecord(
-                            source_path=path.relative_to(self.output).as_posix(),
-                            filters=self._filter_values(searchable[path]),
-                        )
+                        self._html_record(path, searchable[path])
                         for path in files
                         if path in searchable
                     ],
@@ -103,6 +109,19 @@ class SearchIndex:
             copy_runtime=True,
         )
         self._build_bundle(search / "titles", self._title_shards(searchable.values()))
+
+    def _html_record(self, path: Path, document: Document) -> HTMLRecord:
+        """Use the digest of the final page, including any history links or set layout."""
+        digest = self.html_digests.get(document.path)
+        if digest is None and self.cache is not None:
+            # Callers can also index a directory rendered in a previous process.
+            digest = sha256(path.read_bytes()).hexdigest()
+        return HTMLRecord(
+            id=document.id,
+            source_path=path.relative_to(self.output).as_posix(),
+            html_sha256=digest,
+            filters=self._filter_values(document),
+        )
 
     def _build_bundle(
         self,
@@ -297,6 +316,18 @@ class SearchIndex:
         if binary:
             environment["TOKIO_WORKER_THREADS"] = str(threads)
             command = [binary, "build", str(self.output), str(index)]
+            if cache is not None:
+                pages = cache.parent / "pages" / index.name
+                # A finished ZIP hit returns before we request any page records.
+                if restore := environment.get("ORMOS_PAGEFIND_RESTORE"):
+                    restored = subprocess.run(
+                        ["node", restore, str(pages)], check=False
+                    )
+                    if restored.returncode:
+                        logger.warning(
+                            "Could not restore page records for %s", index.name
+                        )
+                command.extend(["--page-cache", str(pages)])
         else:
             # Resolve Pagefind from the checkout even when Python is installed elsewhere.
             command = [
@@ -346,10 +377,8 @@ class SearchIndex:
         )
         digest.update(driver.encode())
         digest.update(b"\0")
+        # The ordered manifest includes each page's digest, path, ID and filters.
         digest.update(inputs.encode())
-        for source in sources:
-            if isinstance(path := source.get("source_path"), str):
-                digest.update(sha256((self.output / path).read_bytes()).digest())
         return self.cache / f"{index.name}.zip", digest.digest()
 
     @staticmethod

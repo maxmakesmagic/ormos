@@ -11,7 +11,7 @@ from zipfile import ZipFile
 import pytest
 
 from ormos.content import ArticleSource, Document
-from ormos.paths import site_file, write_new
+from ormos.paths import site_file, write_html, write_new
 from ormos.search import PAGEFIND_VERSION, SearchIndex
 from ormos.search_order import write_search_order
 
@@ -58,6 +58,7 @@ def _build(
     excluded: tuple[str, ...] = (),
 ) -> Path:
     documents = []
+    digests = {}
     for lang, slug, title, body in reversed(ARTICLES) if reverse else ARTICLES:
         metadata = {
             "id": slug,
@@ -72,9 +73,11 @@ def _build(
         if slug == "mox" and changed_body is not None:
             body = changed_body
         article = ArticleSource(document, body)
-        write_new(site_file(site, document.path), article.render())
+        digests[document.path] = write_html(
+            site_file(site, document.path), article.render()
+        )
         documents.append(document)
-    SearchIndex(site, cache).build(documents, plan)
+    SearchIndex(site, cache, html_digests=digests).build(documents, plan)
     return site / "pagefind"
 
 
@@ -169,6 +172,61 @@ def test_static_full_text_matches_node(
             assert decompress(actual.read_bytes()) == decompress(expected.read_bytes())
         else:
             assert actual.read_bytes() == expected.read_bytes()
+
+
+@pytest.mark.skipif(
+    not os.environ.get("ORMOS_PAGEFIND_BINARY"), reason="requires pagefind-ormos"
+)
+def test_restore_records_only_for_changed_shard(
+    tmp_path: Path,
+    search_plan: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """A clean runner fetches only the changed shard and reparses one article."""
+    cache = tmp_path / "cache"
+    _build(tmp_path / "seed", search_plan, cache=cache)
+    remote = tmp_path / "remote"
+    (cache / "pages").rename(remote)
+    assert len(list(remote.rglob("*.page"))) == len(ARTICLES)
+    restore = tmp_path / "restore.mjs"
+    restore.write_text(
+        """
+        import { appendFileSync, cpSync } from "node:fs";
+        import { basename, dirname, join } from "node:path";
+        const root = dirname(process.argv[1]);
+        const destination = process.argv[2];
+        const group = basename(destination);
+        appendFileSync(join(root, "downloads"), group + "\\n");
+        cpSync(join(root, "remote", group), destination, { recursive: true });
+        """,
+        encoding="utf-8",
+    )
+    monkeypatch.setenv("ORMOS_PAGEFIND_RESTORE", str(restore))
+    read_bytes = Path.read_bytes
+
+    def no_html_read(path: Path) -> bytes:
+        assert path.suffix != ".html", "Ormos must use the renderer's digest"
+        return read_bytes(path)
+
+    monkeypatch.setattr(Path, "read_bytes", no_html_read)
+    body = "A new choice of mana."
+    with caplog.at_level(logging.INFO, logger="ormos.search"):
+        built = _build(
+            tmp_path / "changed", search_plan, cache=cache, changed_body=body
+        )
+        _build(tmp_path / "same", search_plan, cache=cache, changed_body=body)
+    assert (tmp_path / "downloads").read_text(encoding="utf-8").splitlines() == [
+        "part-001"
+    ]
+    reports = [
+        json.loads(msg.removeprefix("part-001: "))
+        for msg in caplog.messages
+        if msg.startswith("part-001: {")
+    ]
+    assert reports == [{"parsed_pages": 1, "reused_pages": 1}]
+    fresh = _build(tmp_path / "fresh", search_plan, changed_body=body)
+    assert _bundle_files(built) == _bundle_files(fresh)
 
 
 def test_changed_article_only_changes_its_shard(

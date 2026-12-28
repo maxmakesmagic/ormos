@@ -25,7 +25,7 @@ from .html import (
     render_template,
 )
 from .media_links import MediaLinks
-from .paths import component, route, site_file, write_new
+from .paths import component, route, site_file, write_html
 from .sealed_decks import mark_unknown_decks
 
 if TYPE_CHECKING:
@@ -700,8 +700,8 @@ def render_document(
     media_links: MediaLinks | None = None,
     card_links: CardLinks | None = None,
     sealed_pools: dict[str, dict] | None = None,
-) -> Document:
-    """Write the rendered page and return its metadata."""
+) -> tuple[Document, str]:
+    """Write the rendered page and return its metadata and HTML digest."""
     source, output = job
     article = ArticleSource.read(source)
     document = article.document
@@ -725,7 +725,7 @@ def render_document(
     body = mark_unknown_decks(
         body, document.title, sealed_pools.get(document.id) if sealed_pools else None
     )
-    write_new(
+    digest = write_html(
         site_file(output, document.path), article.render(body=body, embeds=embeds)
     )
     # A direct link creates a backlink without adding an embedded player.
@@ -735,5 +735,5 @@ def render_document(
             if item_id in flash.items:
                 ids[item_id] = None
         if ids:
-            return replace(document, flash_ids=tuple(ids))
-    return document
+            document = replace(document, flash_ids=tuple(ids))
+    return document, digest

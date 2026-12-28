@@ -103,7 +103,7 @@ def _init_render_worker(
     _worker_sealed_pools = sealed_pools
 
 
-def _render_archive_document(job: tuple[Path, Path]) -> Document:
+def _render_archive_document(job: tuple[Path, Path]) -> tuple[Document, str]:
     return render_document(
         job,
         flash=_worker_flash,
@@ -208,7 +208,7 @@ class ArchiveBuilder:
                 card_links,
                 sealed_decks.by_article(),
             )
-            write_histories(site.output, site.entries.values())
+            write_histories(site.output, site.entries.values(), site.html_digests)
             sealed_paths = sealed_decks.write(site)
             if sealed_paths:
                 copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
@@ -264,7 +264,7 @@ class ArchiveBuilder:
             )
             plan = data / "search-plan.json"
             searchable = site.search_documents()
-            SearchIndex(site.output, cache).build(
+            SearchIndex(site.output, cache, html_digests=site.html_digests).build(
                 searchable, plan if plan.is_file() else None
             )
             if media_records:
@@ -304,8 +304,11 @@ class ArchiveBuilder:
             initargs=(flash, media_links, card_links, sealed_pools),
             maxtasksperchild=32,
         ) as pool:
-            for document in pool.imap(_render_archive_document, jobs, chunksize=8):
+            for document, digest in pool.imap(
+                _render_archive_document, jobs, chunksize=8
+            ):
                 site.add_document(document)
+                site.html_digests[document.path] = digest
                 rendered = len(site.entries)
                 if rendered % 10_000 == 0:
                     logger.info("Rendered %s documents", f"{rendered:,}")

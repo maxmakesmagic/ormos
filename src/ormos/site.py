@@ -33,7 +33,7 @@ from .html import (
 )
 from .media_links import MediaLinks
 from .media_search import MediaSearchRecord
-from .paths import component, read_json_lines, route, site_file, write_new
+from .paths import component, read_json_lines, route, site_file, write_html, write_new
 from .podcasts import PodcastLibrary
 from .profiles import AuthorProfile
 from .search import SearchIndex
@@ -239,6 +239,7 @@ class Site:
         self.event_names = dict(event_names or {})
         self.author_profiles = dict(author_profiles or {})
         self.entries: dict[str, Document] = {}
+        self.html_digests: dict[str, str] = {}
         self.site_pages: list[Document] = []
         self.standalone_urls: dict[str, str] = {}
         self.search_targets: dict[str, tuple[str, str]] = {}
@@ -256,7 +257,7 @@ class Site:
         """Register the page path and write its HTML file."""
         path = route(path)
         self._record_path(path)
-        write_new(site_file(self.output, path), html)
+        self.html_digests[path] = write_html(site_file(self.output, path), html)
 
     def content_page(
         self,
