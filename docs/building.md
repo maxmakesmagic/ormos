@@ -18,6 +18,8 @@ Open [the local site](http://localhost:8000/). For each new build, choose a fres
 
 ## Reuse the search index
 
+CI uses the static [pagefind-ormos binary](https://github.com/maxmakesmagic/pagefind-ormos/releases) for full-text search. To use it locally on Linux x86-64, set `ORMOS_PAGEFIND_BINARY` to the path of the executable. Without it the builder uses Node.js. Title and transcript search always use Node.js.
+
 To reuse full-text Pagefind shards across local builds, pass `--pagefind-cache <directory>`. The builder reads the cache when the page order, HTML bytes, and indexing settings match.
 
 For changes to the archive, see [Editing the archive](editing.md). To compare a build with the deployed site, see [Deployment](deployment.md).

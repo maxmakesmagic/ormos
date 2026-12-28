@@ -57,6 +57,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: |
+            .github/actions/setup-pagefind
             sites
             src
             tests
@@ -74,8 +75,7 @@ jobs:
           enable-cache: false
       - name: Install locked dependencies
         run: uv sync --locked --group deploy
-      - name: Install Pagefind
-        run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: ./.github/actions/setup-pagefind
       - name: Run pytest
         env:
           ORMOS_R2_ACCOUNT_ID: ${{ vars.ORMOS_R2_ACCOUNT_ID }}

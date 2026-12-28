@@ -25,6 +25,7 @@ def main() -> int:
             "package-lock.json",
             # Include build helpers explicitly and exclude other CI scripts.
             ".github/actions/build-site",
+            ".github/actions/setup-pagefind",
             ".github/scripts/prepare-runner.sh",
             ":(glob)**/*.py",
             ":(exclude,glob).github/scripts/**/*.py",

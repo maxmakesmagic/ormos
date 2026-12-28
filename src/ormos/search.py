@@ -57,6 +57,15 @@ class SearchIndex:
         """Use the site output directory and an optional cache for full-text shards."""
         self.output = output
         self.cache = cache
+        self.binary = os.environ.get("ORMOS_PAGEFIND_BINARY")
+        self.driver = (
+            Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
+        )
+        self.full_text_driver = (
+            sha256(Path(self.binary).read_bytes()).hexdigest()
+            if self.binary and cache is not None
+            else self.driver
+        )
 
     def build(
         self, documents: Iterable[Document], plan_path: Path | None = None
@@ -262,9 +271,11 @@ class SearchIndex:
     def _build_shard(
         self, index: Path, sources: list[HTMLRecord] | list[TitleRecord], threads: int
     ) -> list[str]:
-        driver = Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
+        binary = self.binary if "source_path" in sources[0] else None
         inputs = json.dumps(sources)
-        cache, key = self._shard_cache(index, sources, threads, driver, inputs)
+        cache, key = self._shard_cache(
+            index, sources, threads, self.full_text_driver, inputs
+        )
         if (
             cache is not None
             and (languages := self._restore_shard(cache, key, index, len(sources)))
@@ -275,7 +286,7 @@ class SearchIndex:
 
         index.mkdir()
         environment = {**os.environ, "RAYON_NUM_THREADS": str(threads)}
-        # Keep the selected executable and index settings tied to the lockfile.
+        # Do not let inherited overrides change the cached index settings.
         for override in (
             "PAGEFIND_BINARY_PATH",
             "PAGEFIND_EXTENDED_BINARY_PATH",
@@ -283,18 +294,22 @@ class SearchIndex:
             "npm_config_arch",
         ):
             environment.pop(override, None)
-        # Resolve the locked Node package from the checkout, even when the
-        # Python package is installed into a virtual environment elsewhere.
-        result = subprocess.run(
-            [
+        if binary:
+            environment["TOKIO_WORKER_THREADS"] = str(threads)
+            command = [binary, "build", str(self.output), str(index)]
+        else:
+            # Resolve Pagefind from the checkout even when Python is installed elsewhere.
+            command = [
                 "node",
                 "--input-type=module",
                 "--eval",
-                driver,
+                self.driver,
                 "--",
                 str(self.output),
                 str(index),
-            ],
+            ]
+        result = subprocess.run(
+            command,
             env=environment,
             input=inputs,
             stdout=subprocess.PIPE,
