@@ -136,7 +136,7 @@ Chandra wasn't a woman who would appreciate his protectiveness.
     )
     library = FlashLibrary((eye,))
     site = Site(tmp_path / "site")
-    document = render_document((source, site.output), flash=library.references())
+    document, _ = render_document((source, site.output), flash=library.references())
     site.add_document(document)
     library.write_pages(site)
 
@@ -215,7 +215,7 @@ The **original body** is still here.
         encoding="utf-8",
     )
     output = tmp_path / "output"
-    document = render_document((source, output), flash=flash)
+    document, _ = render_document((source, output), flash=flash)
     article = site_file(output, document.path).read_text(encoding="utf-8")
 
     assert document.flash_ids == (linked.id, unrelated.id)

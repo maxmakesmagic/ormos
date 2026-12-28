@@ -4,6 +4,7 @@ import json
 import re
 import unicodedata
 from collections.abc import Iterator
+from hashlib import sha256
 from pathlib import Path
 
 SAFE_COMPONENT = re.compile(r"[A-Za-z0-9_~-][A-Za-z0-9._~-]*\Z")
@@ -79,6 +80,15 @@ def write_new(path: Path, value: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("x", encoding="utf-8", newline="\n") as out:
         out.write(value)
+
+
+def write_html(path: Path, html: str, *, overwrite: bool = False) -> str:
+    """Return the digest of the exact bytes written for the search index."""
+    data = html.encode("utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("wb" if overwrite else "xb") as out:
+        out.write(data)
+    return sha256(data).hexdigest()
 
 
 def read_json_lines(path: Path) -> Iterator[dict]:

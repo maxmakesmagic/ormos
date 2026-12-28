@@ -9,7 +9,7 @@ runs:
       env:
         GH_TOKEN: ${{ github.token }}
         # renovate: datasource=github-releases depName=maxmakesmagic/pagefind-ormos extractVersion=^ormos-v(?<version>.+)$
-        PAGEFIND_ORMOS_VERSION: '0.2.0'
+        PAGEFIND_ORMOS_VERSION: '0.3.0'
       run: |
         npm ci --ignore-scripts --no-audit --no-fund
         gh release download "ormos-v$PAGEFIND_ORMOS_VERSION" --repo maxmakesmagic/pagefind-ormos \

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .content import Document
 from .html import HISTORIES, render_template
-from .paths import site_file, write_new
+from .paths import site_file, write_html, write_new
 
 _ROW = re.compile(r"((?:news-(\d{4}-\d\d-\d\d)-)?b\d+)-(header|\d+)")
 
@@ -135,7 +135,9 @@ class _Transcript(HTMLParser):
             self.depth -= 1
 
 
-def _link_versions(output: Path, versions: list[Document]) -> None:
+def _link_versions(
+    output: Path, versions: list[Document], html_digests: dict[str, str]
+) -> None:
     """Compare adjacent captures after Markdown rendering, before search indexing."""
     versions.sort(key=lambda d: (d.history_day or date.max, d.path))
     previous: Counter[str] = Counter()
@@ -160,11 +162,15 @@ def _link_versions(output: Path, versions: list[Document]) -> None:
             removed=list((previous - current).elements()),
             added=list((current - previous).elements()),
         )
-        path.write_text(html.replace(marker, navigation), encoding="utf-8")
+        html_digests[document.path] = write_html(
+            path, html.replace(marker, navigation), overwrite=True
+        )
         previous = current
 
 
-def write_histories(output: Path, documents: Collection[Document]) -> None:
+def write_histories(
+    output: Path, documents: Collection[Document], html_digests: dict[str, str]
+) -> None:
     """Index each history separately and compare only its timestamped revisions."""
     series: dict[str, list[Document]] = defaultdict(list)
     for document in documents:
@@ -172,7 +178,7 @@ def write_histories(output: Path, documents: Collection[Document]) -> None:
             series[slug].append(document)
 
     for slug, members in series.items():
-        _link_versions(output, [doc for doc in members if doc.history])
+        _link_versions(output, [doc for doc in members if doc.history], html_digests)
         _write_table_index(output, slug, members, documents)
 
 

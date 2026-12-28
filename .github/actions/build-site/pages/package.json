@@ -1,0 +1,7 @@
+{
+  "name": "ormos-pagefind-action",
+  "private": true,
+  "dependencies": {
+    "@actions/cache": "6.3.0"
+  }
+}

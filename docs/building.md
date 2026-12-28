@@ -20,7 +20,11 @@ Open [the local site](http://localhost:8000/). For each new build, choose a fres
 
 CI uses the static [pagefind-ormos binary](https://github.com/maxmakesmagic/pagefind-ormos/releases) for full-text search. To use it locally on Linux x86-64, set `ORMOS_PAGEFIND_BINARY` to the path of the executable. Without it the builder uses Node.js. Title and transcript search always use Node.js.
 
-To reuse full-text Pagefind shards across local builds, pass `--pagefind-cache <directory>`. The builder reads the cache when the page order, HTML bytes, and indexing settings match.
+To reuse full-text search indexes across local builds, pass `--pagefind-cache <directory>`. Keep the cache outside the published site. Each shard contains one group of pages in search plan order. Ormos can restore a finished shard when the pages, their order, the filters and the indexing settings match.
+
+With pagefind-ormos 0.3.0 or later, the same option also saves compressed records under `pages/<shard>/`. Ormos calculates a digest as it writes each HTML page. When a shard changes, Pagefind reads the HTML only for new or changed pages and any page with a missing or damaged record. It rebuilds the shard in the original order.
+
+CI restores the finished ZIP files together. It downloads page records separately for each shard that needs a rebuild. Pull requests only read the shared cache. Successful builds on `main` save the updated records. The test and build jobs share `PAGEFIND_ORMOS_VERSION` in [the setup action](../.github/actions/setup-pagefind/action.yml).
 
 For changes to the archive, see [Editing the archive](editing.md). To compare a build with the deployed site, see [Deployment](deployment.md).
 

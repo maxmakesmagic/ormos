@@ -42,19 +42,24 @@ runs:
         if-no-files-found: ignore
         retention-days: 7
     - uses: ./.github/actions/setup-pagefind
+    - name: Install and test the GitHub Actions cache client
+      working-directory: .github/actions/build-site/pages
+      run: |
+        npm ci --ignore-scripts --no-audit --no-fund
+        node --test cache.test.mjs
+      shell: bash
     - name: Restore Pagefind cache
       id: pagefind-cache
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       continue-on-error: true
       with:
-        path: ${{ runner.temp }}/pagefind-cache
+        path: ${{ runner.temp }}/pagefind-cache/*.zip
         key: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-${{ github.sha }}
         restore-keys: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-
     - name: Render and index the archive
-      run: >-
-        uv run --locked --no-sync ormos-build --require-direct-downloads
-        --output "$RUNNER_TEMP/site" --pagefind-cache "$RUNNER_TEMP/pagefind-cache"
-      shell: bash
+      uses: ./.github/actions/build-site/pages
+      env:
+        PAGEFIND_CACHE_VERSION: ${{ hashFiles('node_modules/.bin/pagefind-ormos') }}
     - name: Save Pagefind cache
       if: >-
         ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -63,5 +68,5 @@ runs:
       uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       continue-on-error: true
       with:
-        path: ${{ runner.temp }}/pagefind-cache
+        path: ${{ runner.temp }}/pagefind-cache/*.zip
         key: ${{ steps.pagefind-cache.outputs.cache-primary-key }}

@@ -255,7 +255,7 @@ def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
             }
         ),
     )
-    ArchiveBuilder(root, data, output, 1).build()
+    ArchiveBuilder(root, data, output, 1, pagefind_cache=tmp_path / "cache").build()
     for titles in (False, True):
         results = _search_records(output, titles=titles)
         assert set(results) == {"/sets/vanguard"}
