@@ -129,7 +129,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ![](https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg) 
 
-[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131596a.jpg) | [1024x768](https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131596c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131596d.jpg)
+[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131596a.jpg) | [1024x768](https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131596c.jpg) | [1600x1200](https://i.ormos.uk/a3/ee/a3ee3e0f9b64bdb48d135b880f0ff4d01c4a8cc9101c206721dc955e87f98f65.jpg)
 
   
 
@@ -161,7 +161,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ![](https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg) 
 
-[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131590a.jpg) | [1024x768](https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131590c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131590d.jpg)
+[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131590a.jpg) | [1024x768](https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131590c.jpg) | [1600x1200](https://i.ormos.uk/1e/fe/1efe20706de92b707af9f18b27f21cd14d08cdc1c3e347f670a584f7e011780a.jpg)
 
   
 

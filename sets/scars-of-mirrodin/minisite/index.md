@@ -27,6 +27,17 @@ layout:
         artist: Min Yum
         page: /sets/scars-of-mirrodin/minisite/chancellor-of-the-annex
         source: /en/articles/on-the-mirrodin-site/2011/02-11-on-the-mirrodin-site-february-5-11-2011
+    - key: W1
+      x: 10
+      y: 36
+      entries:
+      - title: Platinum Emperion
+        kind: Card scan
+        image: https://i.ormos.uk/5b/a1/5ba11a93233c7abd0a50827a42a6d8b251955ca3b892a8842dc18e15db0e9f55.jpg
+        artist: Chris Rahn
+        page: /sets/scars-of-mirrodin/minisite/platinum-emperion
+        source: https://web.archive.org/web/20151013032346/http://community.wizards.com/comment/33224201#comment-33223461
+        source_label: Wizards forums
     - key: puresteel-paladin
       x: 14
       y: 32
@@ -143,7 +154,9 @@ layout:
         artist: Volkan Baǵa
         source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
     # In Six Secrets Behind the Sets, Doug Beyer directs readers to the right for Elesh Norn.
-    - key: elesh-norn-grand-cenobite
+    # https://web.archive.org/web/20151011061934/http://community.wizards.com/comment/36348906#comment-36351541
+    - key: W14
+      alias: elesh-norn-grand-cenobite
       x: 97
       y: 37
       entries:
@@ -152,6 +165,7 @@ layout:
         faction: Phyrexian
         image: https://i.ormos.uk/64/1f/641ff4a1cdbe5412867f396715757d2170a0195e65188cba231b5afcbcd01035.jpg
         artist: Igor Kieryluk
+        page: /sets/scars-of-mirrodin/minisite/elesh-norn-grand-cenobite
         source: /en/articles/on-the-mirrodin-site/2011/03-11-on-the-mirrodin-site-march-5-11-2011
   - name: islands
     artist: Jung Park
@@ -168,6 +182,16 @@ layout:
         faction: Phyrexian
         description: “Drakes, birds, serpents ... these things are inefficient. The land will welcome our improvements.”
         source: /en/articles/on-the-mirrodin-site/2010/10-22-on-the-mirrodin-site-october-16-22
+    - key: U6
+      x: 24
+      y: 40
+      entries:
+      - title: Trinket Mage
+        kind: Card scan
+        image: https://i.ormos.uk/04/ef/04ef58f6134ea0c2688df390d0951ab018c0379dc2941153b304f0ebb6320bfe.jpg
+        artist: Scott Chou
+        source: https://web.archive.org/web/20151013015536/http://community.wizards.com/comment/33224776#post-2793076
+        source_label: Wizards forums
     - key: U10
       x: 34
       y: 34
@@ -198,6 +222,18 @@ layout:
         image: https://i.ormos.uk/1e/10/1e104ddc176bc894942c9116dadf9ba65d9335d20a8feaba213b21822f0029ba.jpg
         thumbnail: https://i.ormos.uk/a8/23/a8230460aaa84ca088e04a6f2bdba69541f5bd2703d4571ae6bdc577aa57c17d.jpg
         source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
+    # HairlessThoctar locates the wallpaper on the Phyrexian Island in the linked report.
+    - key: phyrexian-metamorph
+      x: 73
+      y: 58
+      entries:
+      - title: Phyrexian Metamorph
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/51/9a/519a777702a817f7d5ccc1e380295fe2360d3757119975cc5a7edf5fc51448ab.jpg
+        artist: Jana Schirmer & Johannes Voss
+        page: /sets/scars-of-mirrodin/minisite/phyrexian-metamorph
+        source: /en/articles/on-the-mirrodin-site/2011/02-18-on-the-mirrodin-site-february-12-18-2011
     - key: argent-mutation
       x: 83
       y: 56
@@ -283,8 +319,13 @@ layout:
       - title: Sheoldred, Whispering One
         kind: Wallpaper
         faction: Phyrexian
-        image: https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg
+        wallpapers:
+        - size: 1600×1200
+          image: https://i.ormos.uk/1e/fe/1efe20706de92b707af9f18b27f21cd14d08cdc1c3e347f670a584f7e011780a.jpg
+        - size: 1280×960
+          image: https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg
         artist: Jana Schirmer & Johannes Voss
+        page: /sets/scars-of-mirrodin/minisite/sheoldred-whispering-one
         source: /en/articles/on-the-mirrodin-site/2011/03-04-on-the-mirrodin-site-february-19-25-2011
   - name: mountains
     artist: Tomasz Jedruszek
@@ -301,6 +342,7 @@ layout:
         faction: Phyrexian
         image: https://i.ormos.uk/29/07/29075661898318ffcd12805daba4a3e3e2b265609d2d40711ae4857b57e3262c.jpg
         artist: Brad Rigney
+        page: /sets/scars-of-mirrodin/minisite/urabrask-the-hidden
         source: /en/articles/on-the-mirrodin-site/2011/02-11-on-the-mirrodin-site-february-5-11-2011
     - key: geosurge
       x: 15
@@ -441,8 +483,13 @@ layout:
       - title: Melira, Sylvok Outcast
         kind: Wallpaper
         faction: Mirran
-        image: https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg
+        wallpapers:
+        - size: 1600×1200
+          image: https://i.ormos.uk/a3/ee/a3ee3e0f9b64bdb48d135b880f0ff4d01c4a8cc9101c206721dc955e87f98f65.jpg
+        - size: 1280×960
+          image: https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg
         artist: Min Yum
+        page: /sets/scars-of-mirrodin/minisite/melira-sylvok-outcast
         source: /en/articles/on-the-mirrodin-site/2011/02-18-on-the-mirrodin-site-february-12-18-2011
     - key: G9
       x: 49
@@ -453,6 +500,7 @@ layout:
         image: https://i.ormos.uk/4c/24/4c2407a5d44840acf58e0f9ba85500ac76e2939c888092bd97a1848491b9052c.jpg
         artist: Karl Kopinski
         page: /sets/scars-of-mirrodin/minisite/ezuri-renegade-leader
+        source_label: MTG Salvation
         source: https://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/227402-som-world-of-mirrodin-reveals?comment=26
     - key: G12
       x: 59
@@ -469,16 +517,6 @@ layout:
         - size: 1024×768
           image: https://i.ormos.uk/80/95/809553f183c09108fe3b148ef6e8a1e7476c3ffa7061b805f6d4fb21844546ab.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
-    - key: darksteel-relic
-      x: 67
-      y: 34
-      entries:
-      - title: Darksteel Relic
-        kind: Wallpaper
-        faction: Mirran
-        image: https://i.ormos.uk/75/3d/753d1025d0f38904e83269c607947aa8d876f4d5f224bdb3c0110aed6b521ac7.jpg
-        artist: Daniel Ljunggren
-        source: /en/articles/on-the-mirrodin-site/2011/03-18-on-the-mirrodin-site-march-12-18-2011
     - key: brutalizer-exarch
       x: 77
       y: 58
@@ -498,6 +536,7 @@ layout:
         faction: Phyrexian
         image: https://i.ormos.uk/44/3e/443eeaa4cd627fd6c2dac524b2b03e179d689b1a15cfd2b4c11165216544fe73.jpg
         artist: Karl Kopinski
+        page: /sets/scars-of-mirrodin/minisite/vorinclex-voice-of-hunger
         source: /en/articles/on-the-mirrodin-site/2011/02-25-on-the-mirrodin-site-february-19-25-2011
     - key: unwinding-clock
       x: 93
@@ -509,6 +548,19 @@ layout:
         image: https://i.ormos.uk/cc/4a/cc4a56e5adf6fd452113f50ced824a906c1caf9f15d24de7db97132bdae1ab05.jpg
         artist: Mike Bierek
         source: /en/articles/on-the-mirrodin-site/2011/04-08-on-the-mirrodin-site-april-2-8-2011
+    # “Top right of Mirran Forest.” https://web.archive.org/web/20151011050034/http://community.wizards.com/comment/37110306#comment-37110391
+    - key: G17
+      alias: darksteel-relic
+      x: 95
+      y: 29
+      entries:
+      - title: Darksteel Relic
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/75/3d/753d1025d0f38904e83269c607947aa8d876f4d5f224bdb3c0110aed6b521ac7.jpg
+        artist: Daniel Ljunggren
+        page: /sets/scars-of-mirrodin/minisite/darksteel-relic
+        source: /en/articles/on-the-mirrodin-site/2011/03-18-on-the-mirrodin-site-march-12-18-2011
 ---
 <section id="stories">
 
@@ -537,8 +589,15 @@ layout:
 - [Koth’s Courier](/sets/scars-of-mirrodin/minisite/koths-courier)
 - [Skithiryx, the Blight Dragon](/sets/scars-of-mirrodin/minisite/skithiryx-the-blight-dragon)
 - [Chancellor of the Annex](/sets/scars-of-mirrodin/minisite/chancellor-of-the-annex)
+- [Urabrask the Hidden](/sets/scars-of-mirrodin/minisite/urabrask-the-hidden)
+- [Melira, Sylvok Outcast](/sets/scars-of-mirrodin/minisite/melira-sylvok-outcast)
+- [Phyrexian Metamorph](/sets/scars-of-mirrodin/minisite/phyrexian-metamorph)
+- [Vorinclex, Voice of Hunger](/sets/scars-of-mirrodin/minisite/vorinclex-voice-of-hunger)
+- [Sheoldred, Whispering One](/sets/scars-of-mirrodin/minisite/sheoldred-whispering-one)
+- [Elesh Norn, Grand Cenobite](/sets/scars-of-mirrodin/minisite/elesh-norn-grand-cenobite)
+- [Darksteel Relic](/sets/scars-of-mirrodin/minisite/darksteel-relic)
 
-DavFlamerock posted these transcriptions on the [Wizards Community forums](https://web.archive.org/web/20150922105711/http://community.wizards.com/content/forum-topic/2993811).
+DavFlamerock collected many of these reports on the [Wizards Community forums](https://web.archive.org/web/20150922105711/http://community.wizards.com/content/forum-topic/2993811).
 
 </section>
 
