@@ -70,7 +70,7 @@ Rinehart was bluffing and Ranger found a [Viscera Seer](https://web.archive.org/
 
 **Nathan Holiday 1 - 0 Charlie Rinehart**
 
-![](http://media.wizards.com/2014/events/gpbos14/r10_holiday.jpg)
+![](https://i.ormos.uk/93/99/93991f44935259c5b1a3d022df9421ed2149e84a867815a58ba9de5868520fbc.jpg)
 
 *Nathan Holiday*
 

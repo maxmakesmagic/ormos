@@ -195,7 +195,7 @@ It's 2016: The Year of Modern Flashbacks! If you want to build up a collection f
 
 Play in the upcoming [Power 9 Challenge](/en/articles/magiconline/2015/10-19-october-2015-event-changes#powerninechallenge) on Saturday, February 27 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

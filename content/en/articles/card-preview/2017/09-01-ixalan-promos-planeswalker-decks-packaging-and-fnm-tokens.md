@@ -98,7 +98,7 @@ On to the promos! First up is the Buy-a-Box promo. We're doing something a touch
 
 The primary promo will be in your local language, but the booster contents will only be available in English and Japanese. You can see images of Burning Sun's Avatar and the Buy-a-Box booster right about . . . here:
 
-![](http://media.wizards.com/2017/xln/en_C1oC1OiTqv_b.png)
+![](https://i.ormos.uk/87/63/87633da78a0348cfe2d7c06ef7b11cb6b6524f14262a8d9b240d926345f59ae4.png)
 
 ![](http://media.wizards.com/2017/images/daily/2FbT3Gecxf.png)
 

@@ -56,7 +56,7 @@ After fifteen rounds of Standard, with a total of 745 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_dominguez.jpg)
+![](https://i.ormos.uk/cd/eb/cdeb4ba003c9914deb540e87ee75058d056c15e21eefebc03f6651f1e5990fc0.jpg)
 
 **Name:** Javier Dominguez
 
@@ -84,7 +84,7 @@ White-Blue Control. I was trying to beat [Goblin Chainwhirler](https://web.archi
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_dang.jpg)
+![](https://i.ormos.uk/66/0e/660e08775a051b460b65f6bf90b73d9d9446143dde74be83afba757eea592707.jpg)
 
 **Name:** Martin Dang
 
@@ -112,7 +112,7 @@ White-Blue. I tuned it for the Red-Black matchup. It's also what I played at the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_blohon.jpg)
+![](https://i.ormos.uk/a0/e7/a0e706b766087ac5288f741bb19d08422a82e37cbe202a3c41c9ca6b35a3d129.jpg)
 
 **Name:** Lukas Blohon
 
@@ -140,7 +140,7 @@ Red-Black Aggro. It is too good not to play it and Thomas Hendriks gave me a gre
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_aahlstroem.jpg)
+![](https://i.ormos.uk/6b/99/6b99a731641f12ed82d2bfa43a8b450c3bbaf63f7eb6423be49b4fcd75ab0696.jpg)
 
 **Name:** Christian Aahlstroem
 
@@ -168,7 +168,7 @@ Reid Duke and Owen Turtenwald's Pro Tour deck, exact same 75. Got home from the 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_maurer.jpg)
+![](https://i.ormos.uk/be/fa/befaf3b523834944c3b6d417713f57e44c43611829c547e54689b7f91085be28.jpg)
 
 **Name:** Tobias Maurer
 
@@ -196,7 +196,7 @@ Mono-Red. I didn't have time to test, and I played the deck before. It's the bes
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_kernke.jpg)
+![](https://i.ormos.uk/cc/04/cc042e80feae9cd951642b7df9489dbfd317e6746f5ce0479dd11176bee9720a.jpg)
 
 **Name:** Tim Kernke
 
@@ -224,7 +224,7 @@ Mono-Red Aggro. I didn't expect much from the event and wanted to play a deck th
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_sanchez.jpg)
+![](https://i.ormos.uk/59/55/59555c9ddf2e929551e4256d99afd7113e2ace4cf1f41ad0a13d4c77e3b7301d.jpg)
 
 **Name:** Francisco Sanchez
 
@@ -252,7 +252,7 @@ More [Glorybringer](https://web.archive.org/web/20180610000000/https://gatherer.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpcop18/t8_stahle-nilsson.jpg)
+![](https://i.ormos.uk/36/12/36129c83229b9e7fad9ea814c4bd2fb037b4dba5885d18f8a14c7f6181a54301.jpg)
 
 **Name:** Joakim Stahle-Nilsson
 

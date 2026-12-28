@@ -67,7 +67,7 @@ The first game was dominated by a very aggressive start from Alcaraz who found [
 
 Dezani on the other hand had a [Blood-Toll Harpy](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy), but it couldn't quite stem the bleeding thanks to a timely [Triton Tactics](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) that made sure Alcaraz would not only get to keep his creatures, but also add counters to them. Dezani went down to 14.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-triton-tactics.jpg)  
+![](https://i.ormos.uk/7f/ea/7fea61a0d5e5b89e7238c616b71d9327a815e801ef1cc0c9945a92b16104cebe.jpg)\
 *[Triton Tactics](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) combined with [Phalanx Leader](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) put Alcaraz far ahead in this game!* 
 
  
@@ -80,7 +80,7 @@ Dezani discarded a second copy to [Blood-Toll Harpy](https://web.archive.org/web
 
 [Commune with the Gods](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) didn't exactly get Dezani what he needed, but for the first time since the beginning of the match, Alcaraz took a breather. Apparently, he didn't have another targeting spell. He passed play and it was up to Dezani who had a [Marshmist Titan](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshmist+Titan).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-celestial-archon.jpg)  
+![](https://i.ormos.uk/7d/6d/7d6d45a4a81467989dbb525a2d3e3a637279558a7fae8e0de36b846816760179.jpg)\
 *A devastating [Celestial Archon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Archon) spelled doom for Dezani's hopes to turn this game around!* 
 
  
@@ -97,7 +97,7 @@ In fact, after he attacked with his [Nyxborn Wolf](https://web.archive.org/web/2
 
 Alcaraz took the invitation to claim control of the game, adding Nyxborn Shieldmade and enchanting it with [Chosen by Heliod](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/03-alcaraz-claiming-control.jpg)  
+![](https://i.ormos.uk/b0/aa/b0aae0bff3a3fbb0d4b056001d7dbde02df039f58ca7ee48d8248e286defec3d.jpg)\
 *Alcaraz had now claimed control of the game!* 
 
  
@@ -124,7 +124,7 @@ He was now out of tricks, however, only holding on to two more lands. He didn't 
 
 Dezani was apparently also running out of gas, not making any plays on his next turn.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/05-double-attacks.jpg)  
+![](https://i.ormos.uk/90/e7/90e7e2e67a8835dc17c9fc725dd3912aefb94850a56170d0793083d6d39a0734.jpg)\
 *Dezani was forced to block with his token.* 
 
  
@@ -139,7 +139,7 @@ He finally drew into [Phalanx Leader](https://web.archive.org/web/20140323000000
 
 While things seemed to be going downhill for Dezani, the tokens that got produced by [Pheres-Band Raiders](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Raiders) were still helping him to hang in there. This time it was Alcaraz who lost a creature when the Raiders attacked, but that was all that happened on Dezani's turn.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/06-alcaraz-ending.jpg)  
+![](https://i.ormos.uk/1c/a7/1ca71e7025ba2b5fb56318133459133e2bfa4112be396967f17c90ed2a3ecf17.jpg)\
 *After [Retraction Helix](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix) and [Wavecrash Triton](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) cleared the path, Alcaraz attacked for game!* 
 
  

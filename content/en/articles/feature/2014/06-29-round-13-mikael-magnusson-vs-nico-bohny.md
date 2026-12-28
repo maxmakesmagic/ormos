@@ -85,7 +85,7 @@ The problem though, when you can't pressure your opponent who gets stuck on land
 
 It looked like he could get there after stealing [Tymaret, the Murder King](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King) with Siren of the Silent Fang. But when Bohny started hitting his lands and follow up with Flame Wreath Phoenix, Borderline Minotaur, and a crucial [Gray Merchant of Asphodel](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), it turned out Magnusson was one point of damage short in the race against the Phoenix, and Bohny finished the job with Cavern Lampard on his Phoenix.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM13_Bohny.jpg)
+![](https://i.ormos.uk/27/40/27407c436e60510da8afda7046a591b174023d54e8148f12917514e096824106.jpg)
 
 *Nico Bohny against Magnusson's mediocre hand.*
 

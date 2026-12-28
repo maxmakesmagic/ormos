@@ -88,7 +88,7 @@ A long-awaited return to the PT.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/hernandez.jpg)
+![](https://i.ormos.uk/1a/df/1adfda808a6bcd85c693b4d5ccc6333f6ebf529cef73c2c675699fd366f08f98.jpg)
 
 **Name:** Adam Hernandez
 
@@ -178,7 +178,7 @@ I can in fact still win even AFTER being in the #MTGHoF
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/lynn.jpg)
+![](https://i.ormos.uk/60/d2/60d2cfd40dc4c13e92bcd122b85658f0462b7480a99de77dbdc4fafc5f590efb.jpg)
 
 **Name:** Brian Lynn
 
@@ -238,7 +238,7 @@ Everything. I've worked so hard for this. I want to thank everyone for supportin
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmil18/krut.jpg)
+![](https://i.ormos.uk/2b/7f/2b7f9b068a112c0f5b057e24ea715e673f757a8657bb796698d0cc111cd9a1bf.jpg)
 
 **Name:** Isaak Krut
 

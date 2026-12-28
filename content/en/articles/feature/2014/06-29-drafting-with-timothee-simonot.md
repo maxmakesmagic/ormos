@@ -65,7 +65,7 @@ With a Grand Prix title to his name and a win at last year's World *Magic* Cup, 
 
 The, oh so precious, pack one greeted the Frenchman with some interesting options. The rare was [Launch the Fleet](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+the+Fleet), maybe not an ideal first pick even if you do end up with a White heroic-based deck. The other noteworthy cards were [Sightless Brawler](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sightless+Brawler), [Nyx Infusion](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx+Infusion), [Ravenous Leucrocota](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Leucrocota) and a Dacra Mystic. Simonot took his time before settling for Dacra Mystic. 
 
-![](http://media.wizards.com/2014/events/gpmil14/simonotdraft1.jpg)
+![](https://i.ormos.uk/dd/ae/ddaee683259758aed699f2124a2e28a99acdf5dad4c8087a7187b90b7ed5a660.jpg)
 
   
 

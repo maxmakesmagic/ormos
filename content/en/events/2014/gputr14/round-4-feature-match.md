@@ -108,7 +108,7 @@ It seemed like a more evenly matched fight this time around thanks to Dickmann f
 
 Without anything left to use Ajani's effect on, Anteri now decided to aim for face rather than his opponent's Planeswalker, turning the whole match upside down! 
 
-![](http://media.wizards.com/2014/events/gputr14/fabrizio-anteri.jpg)
+![](https://i.ormos.uk/b5/0d/b50d61d5240e50d874f12affd13b7817a37e54aa8ed49810f0bd7e530f438cf8.jpg)
 
  *Fabrizio Anteri was now sitting in the driver's seat!* 
 

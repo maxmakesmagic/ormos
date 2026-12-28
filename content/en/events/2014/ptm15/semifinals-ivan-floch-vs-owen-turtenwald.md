@@ -72,7 +72,7 @@ When [Obzedat, Ghost Council](https://web.archive.org/web/20140803000000/https:/
 
 The game appeared to be a stalemate, but the presence of [Sphinx's Revelation](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) in Floch's deck gave him a decisive advantage, even if he didn't have one in hand yet. With a fistful of spells, Floch countered and destroyed every threat Turtenwald could present. Meanwhile, he had resolved multiple copies of [Jace, Architect of Thought](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and used the minus two ability. Turtenwald tried to get back into the game with [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), but [Planar Cleansing](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing) was used to destroy the card drawing aura. 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_floch.jpg)
+![](https://i.ormos.uk/ee/b4/eeb42d6241f89fb54425d85cded39c84e9a81c80c4ecb4ec3b966c51019b0058.jpg)
 
  *Floch's relentless sweepers are difficult to overcome.* 
 

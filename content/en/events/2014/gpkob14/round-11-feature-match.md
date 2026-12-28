@@ -68,7 +68,7 @@ The Games
 
 Yukuhiro was stalled on just two lands, and without green mana early in game one. [Inquisition of Kozilek](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) and [Thoughtseize](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) taxed Mori's hand, and he churned through his deck with all four [Serum Visions](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). Yukuhiro finally hit his third land and bot on the board with [Lingering Souls](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Another [Thoughtseize](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) drew out [Cryptic Command](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) the turn after, clearing the way to resolve [Tarmogoyf](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/2014/events/gpkob14/r11_yukuhiro.jpg)
+![](https://i.ormos.uk/9e/2f/9e2f718385959ca6ec2530bb1d9c0680e55dc915c55d03acf6a9b5f1133a469d.jpg)
 
 *Ken Yukuhiro*
 

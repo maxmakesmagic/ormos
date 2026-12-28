@@ -98,7 +98,7 @@ Wu then made a second [Reverent Hunter](https://web.archive.org/web/201408210000
 
 "I only have two [Ranger's Guile](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger%27s+Guile) in the sideboard. I was lucky to draw them both," Wu admitted. Facing a duo of huge [Reverent Hunter](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter)s, Karsten was forced to chump block with [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) before eventually extending the hand.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r11_karsten.JPG)
+![](https://i.ormos.uk/03/af/03af2d7d30a020d2f51864006576728f3b018d48196f7f7c5ab550d833221dde.jpg)
 
 *Despite being beat by double [Reverent Hunter](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter) and double [Ranger's Guile](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger%27s+Guile), Frank Karsten was all smiles for the camera.*
 

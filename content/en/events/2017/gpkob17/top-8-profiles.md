@@ -58,7 +58,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors—including who they are, w
 
 ### Joe Soh
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_8_soh_EN.jpg)
+![](https://i.ormos.uk/a3/fb/a3fb7c487dc9996211139b33f9d63fb3125f83458584d7ddeb929d5c92b29872.jpg)
 
 **Age:** 29
 
@@ -84,7 +84,7 @@ Turn 2 [Tidehollow Sculler](https://web.archive.org/web/20170528000000/http://ga
 
 ### Terumasa Kojima
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_6_kojima_EN.jpg)
+![](https://i.ormos.uk/d5/36/d5365d82eee45ad22b2b4abf7b9e339594784116fbef821f14bde11d671a4a85.jpg)
 
 **Age:** 27
 
@@ -110,7 +110,7 @@ Nothing special.
 
 ### Park Bi-o
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_4_park_EN.jpg)
+![](https://i.ormos.uk/30/c3/30c396e0ad074028d250fc3d5b0a7f2df611e6d1d2a9edcddcc4d5070e3c9089.jpg)
 
 **Age:** 34
 
@@ -136,7 +136,7 @@ I had a very lucky event all week.
 
 ### Fumiyasu Suzuike
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_7_suzuike_EN.jpg)
+![](https://i.ormos.uk/a1/1a/a11a23c58702b8d088e69aadb232511b544e65809b391c11fd202da88f15c4c7.jpg)
 
 **Age:** 27
 
@@ -164,7 +164,7 @@ Casting [Chalice of the Void](https://web.archive.org/web/20170528000000/http://
 
 ### Tomoya Tsubouchi
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_1_tsubouchi.jpg)
+![](https://i.ormos.uk/67/3d/673d7ee68cd71d3dec4c59bbca9dd29b69ca5697825dbfee8fcdf332f172ca23.jpg)
 
 **Age:** 30
 
@@ -190,7 +190,7 @@ I need to learn how to play [Spoils of the Vault](https://web.archive.org/web/20
 
 ### Takeshi Kagawa
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_2_kagawa_EN.jpg)
+![](https://i.ormos.uk/f2/ac/f2aca0eea990c78ea9c6821f5a8c030a0fbd0767d83e4f38898343f672f3e4fb.jpg)
 
 **Age:** 29
 
@@ -216,7 +216,7 @@ I surprised many opponents by getting [Arcbound Ravager](https://web.archive.org
 
 ### Akio Chiba
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_3_chiba_EN.jpg)
+![](https://i.ormos.uk/bd/25/bd25815981b3f03e0da21b91175f8bdb5eb57d1ffc0f805ffa7971ef050e8278.jpg)
 
 **Age:** 30
 
@@ -242,7 +242,7 @@ I was paired against an Esper [Polymorph](https://web.archive.org/web/2017052800
 
 ### Ryoichi Tamada
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TOP8_5_tamada_EN.jpg)
+![](https://i.ormos.uk/71/6e/716ef126c288f60bd5d78fb605563d133b068d55e8261c791fd8779e875227cf.jpg)
 
 **Age:** 32
 

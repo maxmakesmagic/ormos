@@ -56,7 +56,7 @@ Yuuki Ichikawa is one of the rising stars of Japan and has recently proven himse
 
 Now that he is qualified for Pro Tour 2015 Core Set in Portland, Ichikawa was in the search for just one Pro Point today in order to lock up Gold Level for the next season. He went 8-1 yesterday in the Sealed Deck portion and found himself in Pod 1.
 
-![](http://media.wizards.com/2014/events/gptai14/Yuuki_Ichikawa.JPG)
+![](https://i.ormos.uk/22/09/2209f441151ded003103203f03ca3e9ebf268b910e3831b8de63b349a5bae158.jpg)
 
 Booster One
 

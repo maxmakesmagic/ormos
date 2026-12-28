@@ -111,7 +111,7 @@ Eventually Martell flipped up an [Abomination of Gudul](https://web.archive.org/
 
 [Abzan Falconer](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) came down, and was joined by a [Salt Road Patrol](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Road+Patrol), being able to hold off Martell's fliers, and it looked like no player had the upper hand.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm7_martell.jpg)
+![](https://i.ormos.uk/92/73/92730a98503b382c1067babd225daf47d9a4fcda6362f7422b27c5c88b6ad955.jpg)
 
 *Tom Martell*
 

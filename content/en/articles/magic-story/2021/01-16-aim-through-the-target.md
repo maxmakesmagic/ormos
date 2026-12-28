@@ -88,7 +88,7 @@ render_recovery: []
 
 For a tight, breathless moment, there was no ground. Niko's boot came down through shimmering unrealities and landed on a plank of wood with a light thump. It was much smoother than the first time they traveled. Shorter, easier, the momentum carrying them forward on a tiny boat from a lonely outpost on an ice-strewn shore, through the skin between worlds, to an entirely different port. The skiff bumped against a wooden pylon, and Niko hauled themself up to get their bearings. Everything was so bright after the spate of gloomy weather that dogged the Kannah on Bretagard. The vast network of docks twined lazily over a mirror-black lake, with no land in any direction except the dock, barely visible in the cool mist.
 
-![Niko Aris](https://media.wizards.com/2020/images/daily/0PzR2yKqll.jpg)
+![Niko Aris](https://i.ormos.uk/bc/53/bc53c4f636bd072d6bf357ecd06244f29b76274921d1e10a7963582fa3225034.jpg)
 
 Niko Aris | Art by: [Winona Nelson](https://web.archive.org/web/20210116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Winona%20Nelson%22%5D)
 

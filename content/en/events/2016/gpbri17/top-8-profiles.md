@@ -58,7 +58,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Oliver Oks
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Oks.jpg)
+![](https://i.ormos.uk/7c/40/7c40bac0ce04634980520345ffaa383900324a6276e90f0e01e0a321ab75777f.jpg)
 
 **Hometown:** Adelaide, South Australia.  
 **Age:** 37  
@@ -73,7 +73,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Zen Takahashi
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Takahashi.jpg)
+![](https://i.ormos.uk/d6/7e/d67e9cf9a8e6e2497f78ab584aa9aec41f5c24de0eec1a0396a1a787a6a8c8f1.jpg)
 
 **Hometown:** Auckland, New Zealand  
 **Age:** 19  
@@ -88,7 +88,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Lee Shi Tian
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Lee.jpg)
+![](https://i.ormos.uk/ef/8b/ef8bca0134c12fe698d7db24356b7b5674f2e69db08d5c91b36f27ccb26f7e83.jpg)
 
 **Hometown:** Hong Kong  
 **Age:** 29  
@@ -103,7 +103,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Timothy Cheng
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Cheng.jpg)
+![](https://i.ormos.uk/61/7a/617a6cca889bc8e45d1468733760854b46251565fcaa58d2857120d597465040.jpg)
 
 **Hometown:** Sydney, New South Wales.  
 **Age:** 33  
@@ -118,7 +118,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Chris Grimshaw
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Grimshaw.jpg)
+![](https://i.ormos.uk/3f/8d/3f8d557e09c9095ff06626ea0340b5a2c72e4d9002ca561d14b91daf6f26ecc9.jpg)
 
 **Hometown:** Auckland, New Zealand  
 **Age:** 32  
@@ -133,7 +133,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Tetsu Kawaguchi
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Kawaguchi.jpg)
+![](https://i.ormos.uk/84/8e/848edb1e74b77df1c79565166e6f6b24224e8dc3a0d70cd68bb7f98372b50eb6.jpg)
 
 **Hometown:** Kyoto, Japan  
 **Age:** 25  
@@ -148,7 +148,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### Sean Hume
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Hume.jpg)
+![](https://i.ormos.uk/93/0c/930ca676fbc5967070757fb1df3c2c6ac4d7f768f8afe63654a41a274c6d86f4.jpg)
 
 **Hometown:** Palmerston North, New Zealand  
 **Age:** 24  
@@ -163,7 +163,7 @@ Do you want to know more about our Top 8 players here at Grand Prix Brisbane? We
 
 ### James Larsen-Scott
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_T8P_Larsen-Scott.jpg)
+![](https://i.ormos.uk/70/16/701649bdd7e5a13a30aa9051984c1cdfe894b765e498377404355c33d0ed4d87.jpg)
 
 **Hometown:** Hobart, Tasmania.  
 **Age:** 19  

@@ -70,7 +70,7 @@ Reid Duke, the No. 4-ranked player, multiple Grand Prix winner, and Pro Tour *Ma
 
 Is [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) the real deal? "It's the real deal. It's really, really good. It's not going anywhere," Duke said. "You should either be playing [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) or doing something really special to beat it – some kind of totally alternative way to approaching the game. I think it would be a mistake to play a non-[Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) creature deck, but something like an [Ancient Tomb](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb)-[Chalice of the Void](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) deck or some deck that made good use of main deck [Leyline of the Void](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void). It's got to be some way that you're not playing right into their game." 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_lax.jpg)
+![](https://i.ormos.uk/48/d7/48d7741a5902f242009a5698dd9af08daf4a29db59ea024e0cc786eff341d1ca.jpg)
 
   
 

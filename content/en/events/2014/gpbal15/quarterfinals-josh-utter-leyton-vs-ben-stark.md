@@ -80,7 +80,7 @@ The second game was a similar affair, Stark leading [Disowned Ancestor](https://
 
 [Take Up Arms](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Take+Up+Arms) arrived to give Stark some bodies as Utter-Leyton continued to build his forces wider with another [Bloodfire Expert](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert) and [Mardu Warshrieker](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker). Utter-Leyton used [Burn Away](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Away) to kill off the High [Sentinel](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel)s but [Sorin, Solemn Visitor](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) was Stark's second baddie of the match, giving his creatures power and lifelink to even the lifetotals out at 15 to 17. Raider's Spoils and [Chief of the Scale](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Scale) beefed up Stark's Warriors further and gave him plenty of triggers to draw cards. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-semi-utter-leyton.jpg)
+![](https://i.ormos.uk/52/f7/52f7164ee1051fd9ec287d605f353abad337f853e129abf63225a3585d8a6ed1.jpg)
 
   
 

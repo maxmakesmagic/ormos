@@ -62,7 +62,7 @@ The Games
 
 The first game was a short affair with Ougi only seeing single land over in his first 6 turns. Thus, Ichikawa had more than enough time to find his combo. By the time Ougi found his second land, it was too late. Ichikawa used [Deceiver Exarch](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) to lock down one of Ougi's lands, untapped and cast [Splinter Twin](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) to take the first game.
 
-![](http://media.wizards.com/2014/events/gpkob14/r15_ichikawa.jpg)
+![](https://i.ormos.uk/47/cc/47ccbd64a7ea2efe87448f30cc1344951f1c9c1f6ac070930e707629c72d28d2.jpg)
 
 *Yuuki Ichikawa*
 

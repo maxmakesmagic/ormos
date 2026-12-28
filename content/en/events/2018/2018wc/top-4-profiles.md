@@ -56,7 +56,7 @@ Only four competitors remain in the 2018 *Magic: The Gathering* World Championsh
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-dominguez-profile.jpg)
+![](https://i.ormos.uk/4e/c5/4ec5866ce60e7c8faec9c0f0f390aa66c35f8316094daec6c8121854b49d132a.jpg)
 
 **Name:** Javier Dominguez ([@Thalaiet](https://twitter.com/Thalaiet))
 
@@ -76,7 +76,7 @@ Though he said he tries not to tie his happiness to any specific tournament wins
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-kowalski-profile.jpg)
+![](https://i.ormos.uk/7f/7f/7f7fc9bba8d7195747cc8a167103e0827c4213074f8942016ccb6f4ecb000460.jpg)
 
 **Name:** Grzegorz Kowalski ([@urlich00](https://twitter.com/urlich00))
 
@@ -114,7 +114,7 @@ This weekend, after swiftly 3-0ing his first draft pod, he piloted the only Mono
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-shenhar-profile.jpg)
+![](https://i.ormos.uk/39/f4/39f4618a5db7399079cd705a8d72bb781ec7376ad5318b2fdb18708f08e26749.jpg)
 
 **Shahar Shenhar** ([@shaharshenhar](https://twitter.com/shaharshenhar))
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 What will you miss most about *Theros* Block Limited?
 
-![](http://media.wizards.com/2014/events/gpmil14/QQAnteri.jpg)
+![](https://i.ormos.uk/b0/46/b046d7a15aca8be9d9f17b518fc6a11b685f16d9422ba68e8d2c5057847f9f7d.jpg)
 
 ***Fabrizio Anteri:** – I'll really miss all the ways to play around combat tricks. There are so many tricks in this format that it takes a lot of skill to play around them. Which makes combat very skill intense.* 
 

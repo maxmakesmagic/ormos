@@ -80,7 +80,7 @@ render_recovery: []
 ---
 *This pitiful world. So flawed, so painfully imperfect, but at least it is malleable. Easy to construct a shell. The shell is gruesome and inelegant, but no more so than those already here. They will not notice. Too concerned with individual things. They claim to be united, but they do not yet know of true unity. They do not yet know the Machine Orthodoxy. But they will.*
 
-![Sheoldred, the Apocalypse stained-glass art](https://media.wizards.com/2022/images/daily/m6c6atxs8wj.jpg)
+![Sheoldred, the Apocalypse stained-glass art](https://i.ormos.uk/7c/12/7c12199a72ea9242f6b9bdf4b7e6b6e9ff6b8b4c1601bdedded422a90c62798e.jpg)
 
 # Sleeper Agents Event Details
 

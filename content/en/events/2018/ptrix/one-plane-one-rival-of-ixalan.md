@@ -80,7 +80,7 @@ Going into Day Two in the top seed, Moscato returned to the Rival table in Round
 
 In the next two rounds, the Rival lost their spots almost as quickly as they gained it. Esper Berthoud was defeated by Javier Dominguez in Round 10, and then Dominguez got himself killed by Jon Stern in Round 11. Pascal Vieren swooped in for the kill in Round 12.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-pascal.jpg)  
+![](https://i.ormos.uk/c8/b7/c8b77e639a144aa9c4fb753c2388f0214af7e5a5029d23030c5647c0026bdfb1.jpg)\
 *At the end of the day, it was Pascal Vieren who gained control of the Rivals table in Round 12, and he never let it go.*
 
 It was all Vieren after that.

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 After 15 rounds of Standard, with a total of 1,689 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_hunt.jpg)Matthew Hunt
+### ![](https://i.ormos.uk/49/62/49624dd6b70aad1321fcfe296cfbb01e6e146725d9a439dbcfa674803ec12d31.jpg)Matthew Hunt
 
 **Age:** 28
 
@@ -88,7 +88,7 @@ Ulamog not really. [Drowner of Hope](https://web.archive.org/web/20160529000000/
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_vuorela.jpg)Lauri Vuorela
+### ![](https://i.ormos.uk/b0/0d/b00d66403d02945b3a6863d97f41379dc23347d6e2385c0cbd507938d99636b6.jpg)Lauri Vuorela
 
 **Age:** 30
 
@@ -114,7 +114,7 @@ I'm not sure, maybe play something else instead of the Nissa, because she didn't
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_christensen.jpg)Oscar Christensen
+### ![](https://i.ormos.uk/c1/b5/c1b5bf023d297dda2ca63ac8324c3e2bc9487ae65920e9b52bf70506919886fd.jpg)Oscar Christensen
 
 **Age:** 20
 
@@ -140,7 +140,7 @@ All of the four-ofs.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_friberg.jpg)Jonas Friberg
+### ![](https://i.ormos.uk/40/ab/40ab970dc3f2320efbab641f58f2b72521bd80d338508114caa97609343db238.jpg)Jonas Friberg
 
 **Age:** 21
 
@@ -166,7 +166,7 @@ I would add a [Radiant Flames](https://web.archive.org/web/20160529000000/http:/
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_henry.jpg)Julien Henry
+### ![](https://i.ormos.uk/2d/22/2d221a25db398f19452c9ad651287975dd206e2d70585916f6c0051a49044984.jpg)Julien Henry
 
 **Age:** 23
 
@@ -192,7 +192,7 @@ I would not play [Clip Wings](https://web.archive.org/web/20160529000000/http://
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_larsen.jpg)Christoffer Larsen
+### ![](https://i.ormos.uk/cc/f8/ccf828b239dc7a335d000cd8c76e130191b2f040968997ae64cad414845711ea.jpg)Christoffer Larsen
 
 **Age:** 27
 
@@ -218,7 +218,7 @@ Nothing performed very well.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_bajerowicz.jpg)Adam Bajerowicz
+### ![](https://i.ormos.uk/38/f9/38f98a7d1263907b9e4fd5de44b2ea84b2892116c8b3ea3a9f1cfa2454364162.jpg)Adam Bajerowicz
 
 **Age:** 31
 
@@ -244,7 +244,7 @@ I would not change anything.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpman16/gpman16_t8_levy.jpg)Raphaël Lévy
+### ![](https://i.ormos.uk/92/b1/92b112db9e4d1d4410552da75d6181e8ea6c79bffba0efd4be33462bd1c4b4f3.jpg)Raphaël Lévy
 
 **Age:** 34
 

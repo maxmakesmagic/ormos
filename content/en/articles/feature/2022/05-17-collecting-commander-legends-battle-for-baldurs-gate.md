@@ -101,11 +101,11 @@ Every Set Booster contains a foil-etched legend; one-third of the foil etched le
 
 There are three borderless planeswalkers in *Commander Legends: Battle for Baldur's Gate*:
 
-![Elminster](https://media.wizards.com/2022/clb/en_CRrefgk1O6.png) ![Borderless Elminster](https://media.wizards.com/2022/clb/en_SZTq10UyZz.png)
+![Elminster](https://media.wizards.com/2022/clb/en_CRrefgk1O6.png) ![Borderless Elminster](https://i.ormos.uk/a9/7a/a97a3c90b5442869144096ee1e1b5e18751bf308757e91ec1fdb57d4ac1206a8.png)
 
 There is also a cycle of five mythic rare Dragons in *Commander Legends: Battle for Baldur's Gate*. Each Dragon is looking forward to dealing combat damage to your opponents, and each is available in a borderless version.
 
-![Ancient Brass Dragon](https://media.wizards.com/2022/clb/en_XYiDaJRegl.png) ![Borderless Ancient Brass Dragon](https://media.wizards.com/2022/clb/en_HevwQdEugC.png)
+![Ancient Brass Dragon](https://media.wizards.com/2022/clb/en_XYiDaJRegl.png) ![Borderless Ancient Brass Dragon](https://i.ormos.uk/05/cc/05cc8e86aa876070ecda7d3134f9e27c2e753be2dd40d34a13597fa5ac2db911.png)
 
 Five other sweet *Commander Legends: Battle for Baldur's Gate* mythic rares have borderless versions, including Bramble Sovereign.
 

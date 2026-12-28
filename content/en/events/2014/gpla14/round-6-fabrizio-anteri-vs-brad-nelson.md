@@ -102,7 +102,7 @@ After the game, when the two were shuffling Anteri said, "I forgot I mulliganed 
 
 The rubber match would come down to attrition, lots of attrition. Nelson's sideboard [Read the Bones](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) was key for him—playing the role [Dig Through Time](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) did in Anteri's deck. His early [Seeker of the Way](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) got Anteri down to 13 quickly, then became [Butcher of the Horde](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) fodder, once the 2/2 had outlived its usefulness. It sat on the field, awaiting sacrifice.
 
-![](http://media.wizards.com/2014/events/gpla14/R6%20-%20Nelson.jpg)
+![](https://i.ormos.uk/c0/93/c0939bf5ae1dc761d910235cfb70ecad5ce7e948bb4498c570e4b3e5d29830d9.jpg)
 
 *Brad Nelson*
 

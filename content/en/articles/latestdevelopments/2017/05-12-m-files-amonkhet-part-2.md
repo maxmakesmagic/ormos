@@ -67,21 +67,21 @@ Hello and welcome to another week of Latest Developments! Last week, we started 
 
 ## Click to Reveal
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)**DGH**—Dave Humpherys, *Amonkhet* co-lead developer
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DGH**—Dave Humpherys, *Amonkhet* co-lead developer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK**—Matt Tabak, editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV**—Gavin Verhey, designer
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID**—Ian Duke, developer
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID**—Ian Duke, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA**—Tim Aten, former editor and seven-time *Jeopardy!* Champion
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, former editor and seven-time *Jeopardy!* Champion
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, developer
 

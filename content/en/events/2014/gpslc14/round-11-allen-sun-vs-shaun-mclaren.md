@@ -73,7 +73,7 @@ Shaun McLaren's Blue-White was a bit slower out of the gates, but used a [Gargoy
 
 Sun went into thought when the convoke sorcery was cast. He decided to [Burning Anger](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Anger) up his [Typhoid Rats](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats). The build-your-own-deathtouch-Tim \[[Prodigal Sorcerer](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer)\] would have been a more than enough to deal with the spirits, but McLaren had [Solemn Offering](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Offering) ready—gaining some life to boot (that's not a Canadian reference). 
 
-![](http://media.wizards.com/2014/events/gpslc14/Allen%20Sun%20King%20of%20the%20Hill.jpg)
+![](https://i.ormos.uk/17/97/1797f966bc6a2b4a83967f4763499e78ef374312148e0db16931ed7494b27b12.jpg)
 
   
 

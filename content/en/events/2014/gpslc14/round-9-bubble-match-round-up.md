@@ -80,7 +80,7 @@ Owen Turtenwald was able to defeat Aris Najeeg 2-1 in a nail-biting fashion. Owe
 
 And in the final game, Najeeg revealed [Spectra Ward](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward) early when he fetched it with Heliod's Pilgrim. Owen waited and waited with a [Negate](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) in his hand. He waited and waited and waited until he backed Najeeg into having to cast the Aura or die on the spot. [Negate](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) took out the game-winning white Enchantment and Turtenwald advanced to the second day of the Grand Prix. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Matt%20Sperling%20and%20James%20Dye.jpg)
+![](https://i.ormos.uk/f8/e1/f8e1ded52b720e9ce2f7a8b50e9f95ea9b9778a8c079a6fbb771f5f560832629.jpg)
 
   
 

@@ -96,7 +96,7 @@ Van der Vegt started with [Favored Hoplite](https://web.archive.org/web/20141025
 
 Polak-Rottmann killed it off with Hero's Downfall when he had the chance, and then cast [Whip of Erebos](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). His board was empty, but not for long: He returned [Sidisi, Brood Tyrant](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) (put there with [Satyr Wayfinder](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) earlier) from the graveyard and got immediately two 2/2 Zombies: one when Sidisi entered the battlefield and one when Sidisi attacked. In the process, he put a new Sidisi in his graveyard, ensuring that he could keep on going.
 
-![](http://media.wizards.com/2014/events/gpsto14/Jan-van-der-Vegt.jpg)
+![](https://i.ormos.uk/1b/f5/1bf5ee927c42a3ddd461cdf7fc2c8b6f44f899452e23d971e6c1dba0d9482ba5.jpg)
 
 *Jan van der Vegt*
 

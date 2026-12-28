@@ -64,7 +64,7 @@ Wilson continued from Hayne, "After pulling the unplayables, we'll look at all t
 
 "It's all about power over synergy." reinforced Wilson.
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R4_Hayne_Sealed.jpg)
+![](https://i.ormos.uk/98/09/980921d0450f87b6a942e0b087b873a572fc10d1304e96b3ed5b70da2a30202c.jpg)
 
 *While the early birds might get the worms, these guys got to sleep in.*
 

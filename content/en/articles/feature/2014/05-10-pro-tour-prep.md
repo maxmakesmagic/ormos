@@ -69,7 +69,7 @@ When it comes to building block constructed decks in a new format, often there s
 
 Christian Seibold finished in the top eight of Pro Tour *Born of the Gods*, and is working with various German players including his friend Patrick Dickmann who was there with him. He admitted that there was still work to do - with new decks appearing all the time to consider, compare, test and tune. While Dickmann's familiarity with the Modern format was a huge asset in Valencia working on a deck tuner's format, it would be interesting to see how he would fare when creating something new without as much information on how the metagame might look. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/seibold.jpg)
+![](https://i.ormos.uk/af/13/af138a103f06ed0d62ac25a1df02ba6c368f5b695d777969632cc43d594e2196.jpg)
 
 *Christian Seibold* 
 
@@ -85,7 +85,7 @@ For this weekend he would be all about learning more about the limited format be
 
 If you want to talk about softly spoken players who make waves with their plays, then few can compete with Guillaume Wafo-Tapa of France. He already has a Block Constructed Pro Tour title from Pro Tour Yokohama, and *Time Spiral* block constructed. A player known for his love of control decks, he took that one down with [Mystical Teachings](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), and I was keen to know how he felt about a block constructed Pro Tour where he'd have a chance to play with Elspeth, Sun's Champion. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/tapa.jpg)
+![](https://i.ormos.uk/f0/73/f073ff5c69ccdb502f136739a04db65eafbc69bef80016b660b55c17e36d1201.jpg)
 
 *Guillaume Wafo-Tapa* 
 

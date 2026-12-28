@@ -78,7 +78,7 @@ Osorio led out with a pair of painlands. Luna scryed and then summoned
 
 However, Luna's hand was a little slow. He got another free land, attacked for two and summoned a second Caryatid. Osorio drew his next card slowly, then peeked at [Windswept Heath](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath). That got him a forest, but he simply passed with his mana open. Luna fetched to get a second look with his Courser and found Nykthos, which powered out [Hornet Queen](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen).
 
-![](http://media.wizards.com/2014/events/gpsan14/Javier-Luna.jpg)
+![](https://i.ormos.uk/0f/76/0f764213943a5a336c97e3fd90e8dc0977dff5b7e914ba777eb27860cf98a699.jpg)
 
 *Javier Luna*
 

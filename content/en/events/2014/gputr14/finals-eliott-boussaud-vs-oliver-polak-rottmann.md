@@ -84,7 +84,7 @@ Polak-Rottmann's two Masters, their tokens, and the [Mutavault](https://web.arch
 
 **Eliott Boussaud 0-2 Oliver Polak-Rottmann**
 
-![](http://media.wizards.com/2014/events/gputr14/f_end.jpg)
+![](https://i.ormos.uk/cb/13/cb13638085abea9a56b7d7f5bd47a79e793d8f2cd4280297b4c88dc5a641a359.jpg)
 
 *Oliver Polak-Rottmann* 
 

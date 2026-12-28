@@ -114,7 +114,7 @@ However, the next Blood Baron attack revealed [Advent of the Wurm](https://web.a
 
 Putting Cox to 4 on the next attack, Turtenwald presented an army the Cox couldn't surmount: Cox extended hand hand to the former Player of the Year.
 
-![](http://media.wizards.com/2014/events/ptm15/qf_owenwin.jpg)
+![](https://i.ormos.uk/3c/3c/3c3c7ba468b6f3ea610bee25584a155163a3ef73ecf1b9cfbf6b37eb227a238c.jpg)
 
 *Cox extends the hand to Turtenwald after a brutal two games.*
 

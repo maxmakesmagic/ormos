@@ -416,7 +416,7 @@ Because he doesn't have Think Twice and Forbidden Alchemy, Caleb has to lean on 
 
 How does the returning Divination work in this deck?
 
-![](http://media.wizards.com/images/magic/daily/td/td164_divination.jpg) 
+![](https://i.ormos.uk/56/73/567327bf0d9ef3b327947deaede8ba2b54a2d2153255428e98eff03e4b697adf.jpg)
 
   
 

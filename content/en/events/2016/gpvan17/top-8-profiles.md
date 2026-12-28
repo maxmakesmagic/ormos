@@ -55,7 +55,7 @@ render_recovery: []
 The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three hometown heroes from north of the border. Before they started their matches, we asked each of the players about their deck choices for the weekend and got to know them a little better.
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-leyton.jpg)Name:** Josh Utter-Leyton 
+**![](https://i.ormos.uk/d3/8a/d38af4051a9c53225f358ebefc94b212c3b2380000b49c93a128a4a83267f30c.jpg)Name:** Josh Utter-Leyton
 
 **Age:** 31 
 
@@ -80,7 +80,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-simard2.jpg)Name:** Jason Simard 
+**![](https://i.ormos.uk/33/00/330002e3d59d67afdb2d04dabdf7c28b8aa076cb5f1347656834abb741c467d8.jpg)Name:** Jason Simard
 
 **Age:** 38 
 
@@ -108,7 +108,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-black.jpg)Name:** Samuel Black 
+**![](https://i.ormos.uk/57/dd/57dd89a78ffa1d1fe71e119bc381b86bcb07ba45897cdf3936b42c226703b6db.jpg)Name:** Samuel Black
 
 **Age:** 34 
 
@@ -137,7 +137,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-severson.jpg)Name:** Eric Severson 
+**![](https://i.ormos.uk/7d/66/7d66e52a531e7a070eb99307e285b32521dd51da243e6d8b5a8b5d8ee5923c4a.jpg)Name:** Eric Severson
 
 **Age:** 25 
 
@@ -164,7 +164,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-stern.jpg)Name:** Jon Stern 
+**![](https://i.ormos.uk/57/07/5707049924a329653380ee28e6c0818f3e7e0fb8497f0158e849c8bde248f421.jpg)Name:** Jon Stern
 
 **Age:** 39 
 
@@ -191,7 +191,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-knox.jpg)Name:** Nathaniel Knox 
+**![](https://i.ormos.uk/26/cf/26cfdf876d8e131b1da9f75fe0423c078fe525fb70a2eccc8b2e19fb1c4458bf.jpg)Name:** Nathaniel Knox
 
 **Age:** 16 
 
@@ -217,7 +217,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-zaczek.jpg)Name:** Jonathon Zaczek 
+**![](https://i.ormos.uk/4f/55/4f558537f112eada0257a8fa6b91704b7aa1f62bd4d8b1a7ab67c301f478c47c.jpg)Name:** Jonathon Zaczek
 
 **Age:** 31 
 
@@ -243,7 +243,7 @@ The Top 8 of Grand Prix Vancouver featured five Pro Tour regulars and three home
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpvan17/t8-thompson.jpg)Name:** Gerry Thompson 
+**![](https://i.ormos.uk/98/3a/983a9d3314d704ad2fd5964db498cdf4e94e9ab055a2251c1e10e48e6253ade5.jpg)Name:** Gerry Thompson
 
 **Age:** 32 
 

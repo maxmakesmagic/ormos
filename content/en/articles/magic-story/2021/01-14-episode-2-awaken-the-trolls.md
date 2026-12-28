@@ -235,7 +235,7 @@ The other trolls roared and banged their fists on the ground, spread out in a se
 
 "Need a hand?" came a voice from her left.
 
-![Tyvar Kell](https://media.wizards.com/2020/images/daily/9RLrF3fswQ_icon.jpg)
+![Tyvar Kell](https://i.ormos.uk/cb/58/cb589a7cf445d6a298766fe03060b4a161be3c44a8002be333de11486c8f55f8.jpg)
 
 Tyvar Kell | Art by: [Chris Rallis](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

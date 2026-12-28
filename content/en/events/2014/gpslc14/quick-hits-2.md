@@ -70,7 +70,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme%20Verdict)
 
-![](http://media.wizards.com/2014/events/gpslc14/frohlich_d1.jpg)
+![](https://i.ormos.uk/a0/b7/a0b76df514e1c61a65671101971a8fb0a6145febd7c6ec6771daa0e8e36d238b.jpg)
 
 "I like the control cards. At the same time I'm happy to see them go but I was happy to play with four Azorius cards: [Detention Sphere](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), [Sphinx's Revelation](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), [Supreme Verdict](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), [Azorius Charm](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm)."
 

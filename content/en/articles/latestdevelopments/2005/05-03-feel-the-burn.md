@@ -153,7 +153,7 @@ Those all had their own sets of problems, and in the end, the team resigned them
 
 ### Paul's Vanguard Corner
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_paulsottosanti.jpg)
+![](https://i.ormos.uk/61/52/6152c66d09d51d935d2e32536202a5ae35491ef08e9442ce7b0c0819ba73a2d5.jpg)
 
 From the beginning of the Vanguard process, we knew that we needed to have the ability to tweak the hand sizes and life totals of the avatars. There simply wasn't enough time to thoroughly test the format, because as fun as Vanguard is, it isn't as high of a priority as, say, *Guildpact*. That said, it's not our goal to endlessly tinker with the format; we just want to get it to a place where there are a number of diverse strategies that are viable. To that end we've decreased the power of two of the avatars and increased the power of three others. (If you're not familiar with the Vanguard abilities on *Magic Online*, the [Vanguard FAQ](https://web.archive.org/web/20050503000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/vanguard) has a complete explanation of what we're talking about, as well a chart showing all the avatars available and what abilities they grant.)
 

@@ -66,7 +66,7 @@ Soh turned up the pressure with [Bear's Companion](https://web.archive.org/web/2
 
 Well... nobody could possibly come back from that...
 
-![](http://media.wizards.com/2014/events/gpsha14/FM15-Joe-Soh.jpg)
+![](https://i.ormos.uk/83/7f/837f9a974ada49eb5809c89e5c7c00e3428d8516823d190c39eace7a257b2eaa.jpg)
 
 *Joe Soh's [Kheru Spellsnatcher](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) does a great impression of [Willbender](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender).* 
 

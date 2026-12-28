@@ -703,7 +703,7 @@ Kirby served up a flavorful Feast of a deck, saying only: "I just want to create
 
 Griffin Guernsey typed up this comedic entry based around the word Party, complete with prime party animal Animar, Soul of Elements:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl164_animar.jpg) 
+![](https://i.ormos.uk/e6/72/e6721a5587c720066ebe4bc4488296ba5175f1b98a249c46d35e944bb7c29850.jpg)
 
   
 

@@ -55,7 +55,7 @@ render_recovery: []
 The following eight players managed to navigate 15 grueling rounds of Standard at Grand Prix Utrecht without losing more than two of those. Find out more about them below.
 
   
-![](http://media.wizards.com/2014/events/gputr14/1-richard-webels-top-8a.jpg)
+![](https://i.ormos.uk/db/45/db45e84bd8e62b49147f631688e36fe6fbcddad87dfa9700c1992163384c2a3e.jpg)
 
 ### Richard Webels
 
@@ -77,7 +77,7 @@ Maybe cut a [Divination](https://web.archive.org/web/20140810000000/http://gathe
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/2-susanne-bornelov-top-8a.jpg)
+![](https://i.ormos.uk/09/cf/09cf618ca3dc968860caed4c7cf8eb5451b0e394f359d1d2c89a090c2e0eb6f7.jpg)
 
 ### Susanne Bornelöv
 
@@ -99,7 +99,7 @@ No changes.
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/4-eliott-boussaudi-top-8a.jpg)
+![](https://i.ormos.uk/b0/3a/b03af003aae1189519c2a734a690fde26ef764982a888900968c9c9427118050.jpg)
 
 ### Eliott Boussaud
 
@@ -121,7 +121,7 @@ Hard to say. I would probably cut a [Negate](https://web.archive.org/web/2014081
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/5-ciprian-catana-top-8a.jpg)
+![](https://i.ormos.uk/9c/9c/9c9c1d113b633ce63d7360c5ab6c075b484e790ed214a7fc1ce61ab19ef2ad8f.jpg)
 
 ### Ciprian Catana
 
@@ -143,7 +143,7 @@ I would not change my current deck.
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/6-alex-stok-top-8a.jpg)
+![](https://i.ormos.uk/a2/49/a249f19fd5ab1f56cb93d813fb6869e306fc8a561b2684b9fe76c6d1794ea4af.jpg)
 
 ### Alex Stok
 
@@ -165,7 +165,7 @@ No idea. (Sorry.)
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/7-armel-primot-top-8a.jpg)
+![](https://i.ormos.uk/52/90/5290735fe437bda5f199a0d29b3dfb61850fbf4b63ee1f762bb0d5937e44a724.jpg)
 
 ### Armel Primot
 
@@ -187,7 +187,7 @@ Not much, as long as I play against Black-White …
   
 
   
-![](http://media.wizards.com/2014/events/gputr14/3-oliver-polak-rottmann-top-8a.jpg)
+![](https://i.ormos.uk/30/69/3069f05dacebb13bd8023d6ffc399312b23c1662783d2934ffc7a66de9eaf70c.jpg)
 
 ### Oliver Polak-Rottmann
 
@@ -211,7 +211,7 @@ None.
 *   [Complete coverage of Grand Prix Utrecht 2014](/en/articles/event-coverage/undated/grand-prix-utrecht-2014-coverage-events)
 
   
-![](http://media.wizards.com/2014/events/gputr14/8-christoffer-larsen-top-8a.jpg)
+![](https://i.ormos.uk/5e/56/5e56dcfb31f73d24d289538dc1be207f98703dab71e9b98dff10e1f4f631c641.jpg)
 
 ### Christoffer Enggaard Larsen
 

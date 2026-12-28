@@ -65,7 +65,7 @@ With Pro Tour *Journey into Nyx* just around the corner, many players are lookin
 
 While Saito is not currently a regular on the Pro Tour, his influence on international **Magic** is still very much felt. Even if you speak not a word of Japanese, his Twitter account of @TomoharuSaito is a goldmine of valuable information, often in picture form. Cunningly skirting the 140 character limit by using pictures to tell a thousand words, Saito regularly posts images of his latest constructed masterpieces (including 16 *Journey into Nyx* Standard lists at last count). Lately this has branched out into pictures of various draft decks too, and their records. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/saito.jpg)
+![](https://i.ormos.uk/5e/55/5e551262b693a013027295d6e4c6dc77bd40bc0ac184d0f9b33188f49f1f13b1.jpg)
 
 *Tomoharu Saito* 
 

@@ -65,7 +65,7 @@ Um, okay, so he might not have actually been playing those Top 8s per se...
 
 If you've been following video coverage over the last few years you might have noticed the presence of a strange individual regularly sitting in the feature match area. That person is Neil Rigby and their job is to make sure the life totals and other pertinent information is updated on the video coverage overlays.
 
-![](http://media.wizards.com/2016/events/gplon16/Neil-Rigby-in-thought.jpg)  
+![](https://i.ormos.uk/04/e9/04e99f514d068ccd706ab1bd022592a060cf90c10665b7ea21b904f824fa43ec.jpg)\
 *Neil Rigby in thought*
 
 But I'm not here to talk about Rigby's coverage duties. Ask around for who qualifies as one of Britain's Limited experts and Neil Rigby's name will invariably crop up. He's been playing a long time, has two previous Grand Prix Top 8s to his name, and is usually the first person I go to if I want to get insight on a new Limited format. I also knew for this tournament that Rigby had spent the five days prior to the Grand Prix involved in a fairly intensive draft camp and would likely have plenty of insight on the new *Kaladesh* Limited format.

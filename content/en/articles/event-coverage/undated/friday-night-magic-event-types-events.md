@@ -100,7 +100,7 @@ Download and Play Now](http://mtgo.com/)
 
 More Events
 
-![](http://media.wizards.com/2017/28_Inline_Store_Locator.png)
+![](https://i.ormos.uk/95/bc/95bc0bf22512d4fada8e6893b8c90b0a02bada0e1dc0381c7a73857e65fb5c22.png)
 
 ### Your store's schedule is just a click away.
 

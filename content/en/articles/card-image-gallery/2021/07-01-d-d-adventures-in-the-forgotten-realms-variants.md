@@ -271,7 +271,7 @@ To view the regular cards, check out our [*Adventures in the Forgotten Realms* C
 
 ## LAND
 
-![Cave of the Frost Dragon](https://media.wizards.com/2021/afr/en_Bb87hSOIL6.png)  
+![Cave of the Frost Dragon](https://i.ormos.uk/35/80/3580c80df2766de3e80a6654516ecc084a02fca833a87c0e6f258cd91ce873aa.png)\
  Cave of the Frost Dragon
 
 ![Den of the Bugbear](https://media.wizards.com/2021/afr/en_1biiR0rsiX.png)  

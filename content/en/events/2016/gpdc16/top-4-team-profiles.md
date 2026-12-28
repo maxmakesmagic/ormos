@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 4 teams for 
 
 **TEAM Nass, Pardee, Wilson**
 
-**![](http://media.wizards.com/2016/events/gpdc16/T4-Group---Nass,-Pardee,-Wilson.jpg)**
+**![](https://i.ormos.uk/c0/b9/c0b9a13977bc8c90a5f30261748969bd059ca8f86365255a62fee1959626da98.jpg)**
 
 ### **![](http://media.wizards.com/2016/events/gpdc16/t8_nass.jpg)**Matthew Nass
 
@@ -152,7 +152,7 @@ Win.
 
 **TEAM Severa, Cohen, Hron**
 
-**![](http://media.wizards.com/2016/events/gpdc16/T4---Hron,-Severa,-Cohen.jpg)**
+**![](https://i.ormos.uk/27/40/274011213225348dcffc92ad9d81436ecea9b62fa9a0031722aeeee703cb85d7.jpg)**
 
 ### **![](http://media.wizards.com/2016/events/gpdc16/t8_severa.jpg)**Matt Severa
 
@@ -246,7 +246,7 @@ Build all the Sealed decks.
 
 **TEAM Turtenwald, Jensen, Duke**
 
-**![](http://media.wizards.com/2016/events/gpdc16/T4-Group---Duke,-Jensen,-Turtenwald.jpg)**
+**![](https://i.ormos.uk/ca/51/ca51c4a4373e4403de5ab5ec278a30c5b905d07ff8b2a250ee1e48d0de5b63f1.jpg)**
 
 ### **![](http://media.wizards.com/2016/events/gpdc16/t8_turtenwald.jpg)**Owen Turtenwald
 
@@ -306,7 +306,7 @@ Build all the Sealed decks.
 
 **TEAM Spaulding, Hoaen, Martell**
 
-**![](http://media.wizards.com/2016/events/gpdc16/T4-Group---Hoaen,-Spaulding,-Martell.jpg)**
+**![](https://i.ormos.uk/84/be/84bea5708e48179d3b5192d401a64713152bb73395b961e383797dda2ecddfa0.jpg)**
 
 ### **![](http://media.wizards.com/2016/events/gpdc16/t8_spaulding.jpg)**Ian Spaulding
 

@@ -156,7 +156,7 @@ There are three players with five Top 8s. When you go by Pro Points, the first o
 
 Luis Scott-Vargas comes onto the ballot this year and the the [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) champion has to be considered a favorite to be inducted, as he meets all the statistical criteria and all the intangible criteria. His three-year median finish is 16.5 and he is a beloved community figure. He has been written on my ballot in indelible ink for a couple of years now. In my mind, he is the only slam dunk candidate on the ballot, which has led to the heated discussion on social media. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw254_2_1ui0ob0zxw.jpg) 
+![](https://i.ormos.uk/a5/f9/a5f97cf5d2ba26692249dc3e8da155af5fc56ae4b3c1e91bc545646e7765e822.jpg)
 
   
  *Luis Scott-Vargas* 
@@ -171,7 +171,7 @@ This crop of players has become crowded of late, with multiple players getting t
 
 Tsuyoshi Ikeda has been on the ballot since 2007 and surged with his fourth Top 8 in 2009 in [Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory) but the longevity of his career seems to work against him in voter's minds. Of course, being in Japan has not helped either, where his community efforts as a store owner and tournament organizer are much more opaque than if he were almost anywhere else in the world. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw254_3_1ui0ob0zxw.jpg) 
+![](https://i.ormos.uk/51/db/51dbf24056d1a66096a25ef1fd570ed499cbf0ee0906be3e2d94c26f06fdca01.jpg)
 
   
  *Tsuyoshi Ikeda* 
@@ -197,7 +197,7 @@ Joining Mihara and Stark in the recently-crossed-the-fourth-PT Top 8 category is
 
 I was talking to someone about Mark Herberholz at [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas) and he was clearly dismayed at all the Hall of Fame talk around Willy Edel, Ben Stark, and Makihito Mihara. Not that he was suggesting they were not worthy of being in the Hall of Fame discussion, rather it was the exclusion of Herberholz—who already had four Top 8s and [a win](/en/events/2006/pthon06/living-on-heezy-street), along with a pedigree as an outstanding deck builder—from that discussion. Discuss. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw254_9_1ui0ob0zxw.jpg) 
+![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg)
 
   
  *Mark Herberholz* 
@@ -216,7 +216,7 @@ Chris Pikula does not have that elusive win, but he came within one scant vote o
 
 Eric Froehlich memorably and emotionally earned his third Top 8 at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and is someone whose name has come up in the public discussion about ballots. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw254_10_1ui0ob0zxw_1.jpg) 
+![](https://i.ormos.uk/59/cc/59cc460f8df84699e53e622ea5df527a65f81a719720fa59a614757925994862.jpg)
 
   
  *Eric Froehlich* 

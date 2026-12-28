@@ -77,7 +77,7 @@ A brief glimpse of hope shimmered in the distance for Watanabe, when he buffed h
 
 Well, not for very long though. Ge was ready with [Searing Blood](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) to kill one of the [Pack Rat](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s and a third [Boros Charm](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) prompted Watanabe to reach for his sideboard. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/sf_ge.JPG)
+![](https://i.ormos.uk/27/78/27789f597a5e11786e3df0e09868636b8cf6f8188368a0f6db704b00e7e8ddc0.jpg)
 
  *Triple [Boros Charm](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm)s lead Ben Ge to victory.* 
 
@@ -113,7 +113,7 @@ A pair of [Duress](https://web.archive.org/web/20140330000000/https://gatherer.w
 
 **Ben Ge 1 – Yuuya Watanabe 2** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/sf_watanabe.JPG)
+![](https://i.ormos.uk/5e/62/5e6237835dd76a76326bd99f8cf511fad04f54f29bcde2306b0f43d71469e82a.jpg)
 
 *Yuuya Watanabe does his maths... Yup, we think he is still Alive & Well.* 
 

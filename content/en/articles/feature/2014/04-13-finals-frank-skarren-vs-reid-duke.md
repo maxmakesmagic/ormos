@@ -83,7 +83,7 @@ For the first time in the Top 8, Duke faced someone who could parry his blows wi
 
 For his park, Duke wasn't doing nothing, but his something was far less impressive. [Fanatic of Mogis](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis) and [Disciple of Phenax](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) were fine cards, but they certainly weren't stopping a 5/4 flier any time soon. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/Finals%20Duke.JPG)
+![](https://i.ormos.uk/1c/e0/1ce0414aa8eaef0c3df3c5665202b9a183656868706aa676488edd16f51d798e.jpg)
 
 *Reid Duke has been pretty much unstoppable in this Top 8. Could anyone slow the world's second-ranked player?* 
 
@@ -101,7 +101,7 @@ However, the Gorgon was delayed another turn when Duke was forced to Lash the Wh
 
 All the while [Vaporkin](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) was plugging away, two damage at a time. When it was joined by a [Nimbus Naiad](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad)-enhanced [Centaur Courser](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser), Duke was very suddenly on the verge of death. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/Finals%20Skarren.JPG)
+![](https://i.ormos.uk/db/62/db62927c8cf36aaa17253d38530655124caef818974857397c337cf8dff29b35.jpg)
 
 *Frank Skarren might have raised an eyebrow or two at his deck and his opening hands, but it all seemed to work out for the limited master.* 
 

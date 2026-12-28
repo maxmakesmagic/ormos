@@ -94,7 +94,7 @@ Friedman's pace of playing creatures had slowed for another reason as well: He w
 
 "I was suspicious," Friedman admitted as he nodded, still missing a Swamp.
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_rd6-friedman.jpg)
+![](https://i.ormos.uk/6b/52/6b5297f448481ffc34fe2edb1b7b4c0eb2a1530fed7c782a4bbfb022666936f4.jpg)
 
 *Ben Friedman was riding his wave of consistency to continuous Pro Tour qualifications. He seemed overdue for a win on the Grand Prix circuit.* 
 

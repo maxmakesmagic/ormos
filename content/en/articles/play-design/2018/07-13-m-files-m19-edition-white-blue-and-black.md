@@ -68,7 +68,7 @@ Want to know whose comments you're reading? Click below.
 
 ## Cast of Commenters
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg)**DEL** – Del Laugel, lead editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL** – Del Laugel, lead editor
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, lead vision designer, lead set designer
 
@@ -78,11 +78,11 @@ Want to know whose comments you're reading? Click below.
 
 ![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)**SPS** – Sam Stoddard, set designer
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, set designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN** – Ken Nagle, set designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, set designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, Play Design lead
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
 ![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg)**ROSEJ** – James Rose, *Magic: The Gathering Arena* designer
 
@@ -98,11 +98,11 @@ Want to know whose comments you're reading? Click below.
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF** – Aaron Forsythe, senior director of R&D
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg)**MJG** – Mark Globus, director of product design
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, director of product design
 
 * * *
 

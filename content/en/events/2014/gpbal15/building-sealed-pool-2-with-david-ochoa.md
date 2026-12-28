@@ -61,7 +61,7 @@ render_recovery:
 ---
 After a quick skim through the pool, ChannelFireball's David Ochoa began by sorting each color by its playable creatures and assessing which color combinations his nonbasic lands would best enable. "I generally try to just play whatever the best cards in my pool are, but having a strong curve can be a workaround if your pool is not great."
 
-![](http://media.wizards.com/2014/events/gpbal15/sealed-2-ochoa-portrait.jpg)
+![](https://i.ormos.uk/7c/06/7c067fb47bf4fb35b2dcfd670082aae76034b66298bf79456f1fdfca895d1157.jpg)
 
 *David Ochoa, about to face some tough decisions.* 
 

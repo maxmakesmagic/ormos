@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_wiznitzer.jpg)Name:** Aryeh Wiznitzer
+**![](https://i.ormos.uk/8d/66/8d66de09a44d405b260cf5087ad72524637983e5ac5cf3b0bcb2e31e8591a045.jpg)Name:** Aryeh Wiznitzer
 
 **Age:** 32
 
@@ -86,7 +86,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_pressley.jpg)Name:** Joseph “Tyler” Pressley
+**![](https://i.ormos.uk/c0/44/c0449e5a388bba307c0de689e73da826668885f8cc25d092bbe9384ed16fb6c8.jpg)Name:** Joseph “Tyler” Pressley
 
 **Age:** 21
 
@@ -116,7 +116,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_smith.jpg)Name:** Evan Smith
+**![](https://i.ormos.uk/c6/99/c699738603143a00872198f8ed5721444c323a5d7daa2a3aa8d724f5576ffc4d.jpg)Name:** Evan Smith
 
 **Age:** 23
 
@@ -147,7 +147,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_martell.jpg)Name:** Tom Martell
+**![](https://i.ormos.uk/62/03/62030345b40b12f521a209ce9a87767d2a07f6c5aa8806dea6d1c6b36e9ec8b7.jpg)Name:** Tom Martell
 
 **Age:** 33
 
@@ -177,7 +177,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_musser.jpg)Name:** Dan Musser
+**![](https://i.ormos.uk/d8/14/d8141295d44939d1c1945ffce9748cb1fc00d3612634ceafb0e28180ef6ee821.jpg)Name:** Dan Musser
 
 **Age:** 30
 
@@ -207,7 +207,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_turtenwald.jpg)Name:** Owen Turtenwald
+**![](https://i.ormos.uk/4b/e5/4be5d5a7d3a83547812bd9db2956c849b80d5b7dcb4e4f88cf05f1c1c179f8df.jpg)Name:** Owen Turtenwald
 
 **Age:** 26
 
@@ -237,7 +237,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_black.jpg)**
+**![](https://i.ormos.uk/09/cb/09cbf51c90b3eeca8b334333b8f3f0435da44921289e451314b1eb129de9fb6c.jpg)**
 
 **Name:** Sam Black
 
@@ -269,7 +269,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpatl15/t8_eason.jpg)Name:** Brian Eason
+**![](https://i.ormos.uk/8d/e8/8de820b9018395082a8dbf5a95d5bf9b47c1f14d176f946915196052c5178a9a.jpg)Name:** Brian Eason
 
 **Age:** 23
 

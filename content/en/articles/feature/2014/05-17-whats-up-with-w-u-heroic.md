@@ -77,7 +77,7 @@ What happened to make a deck that looks as good as this on paper turn into one o
 
 Still, one player managed to have a perfect day on Day One with the deck, and he doesn't think the deck is as bad as the overall results might indicate. Jared Boettcher, the current Rookie of the Year leader, played the deck to a perfect 5-0 record on Day One and had picked up yet another win by the time I talked to him on Day Two. When I asked him about how he thought he was able to do so well with the deck where others were floundering, he had a few theories.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/boettcher.jpg)
+![](https://i.ormos.uk/4a/fa/4afaff90ed221883064e61d9f63a2fcbc87f220eb40e14fa8377af5a0d027bfc.jpg)
 
 *Jared Boettcher, current rookie of the year, was the only person to battle through Day One's Block Constructed rounds undefeated with W/U Heroic, a deck that looks great on paper but has fallen flat here at the Pro Tour.* 
 

@@ -70,7 +70,7 @@ Here, Vieira paused to consider his next move. He decided to keep all his troops
 
 Vieira was first on the board with a [Fleecemane Lion](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and even got to hit with it thanks to [Glare of Heresy](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) on Soto's Anafenza. It soon fell to [Abzan Charm](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) however, as did the [Siege Rhino](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) that stepped into its place. Meanwhile Soto was getting in for two a turn with [Courser of Kruphix](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). Vieira's draw wasn't developing. He made a [Fleecemane Lion](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) but could only spend a turn making it monstrous after Soto summoned a Siege Lion.
 
-![](http://media.wizards.com/2014/events/gpsan14/Dos-Santos-Vieira.jpg)
+![](https://i.ormos.uk/6d/c9/6dc9b732c68660c49a727149e77f1657ed97f0590ec0a2331ed46e84aba81edd.jpg)
 
 *Eduardo dos Santos Vieira*
 

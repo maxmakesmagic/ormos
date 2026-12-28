@@ -65,7 +65,7 @@ A former Grand Prix champion and US national champion with a Pro Tour Top 8 to h
 
 He was joined in the feature match area by Ben Seck (whose deck-building feature you can catch on the stream later), and while De Rosa was already sorting through his cards, his old friend ambushed him and took a peek over his shoulder. "A little snooping," he joked, to which De Rosa replied: "You can help me!"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blogsdant1.jpg)
+![](https://i.ormos.uk/dd/7f/dd7fcaa09072a54bed0ee778609b35986c78c1d7af0469b123a8a316116b711a.jpg)
 
 *Antonino De Rosa* 
 
@@ -79,7 +79,7 @@ For a while, De Rosa abandoned black and instead concentrated on green as a basi
 
 Green-black was basically the only chance he had, and he took it. "The white's not good, red isn't a color at all, and blue has no creatures," he complained. He cast a sad glance at [Extinguish All Hope](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extinguish+All+Hope): "I probably want more enchantment creatures with this ..." To be fair, he did have [Humbler of Mortals](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humbler+of+Mortals), [Nylea's Disciple](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple), [Nylea, God of the Hunt](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt) itself, [Grim Guardian](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Guardian), and [Fate Unraveler](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Unraveler) along with two more bestow guys for a total of seven. "Still, I think the card is a little sketchy." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/blogsdant2.jpg)
+![](https://i.ormos.uk/b7/e2/b7e22c7ded2ebb2580b0b7f8eea3461ed4da5b444ccd8db09017eb268ccc8c3b.jpg)
 
   
 

@@ -94,7 +94,7 @@ And, of course, Vintage wouldn’t be Vintage without the occasional first-turn 
 
 Of course, not every deck looks to win on the first turn. Some just try to prevent their opponents from doing, well, anything at all.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/tanglewire.jpg)
+![](https://i.ormos.uk/14/40/1440f5c2bfef1673d4681269dce3b5da721ace1849ee8be0ef3be0ebd38bce8c.jpg)
 
 There’s always room to innovate in Vintage as well. For instance, one player brought Stasis to the table. In the first photo, you can see one of the ways he planned to maintain the enchantment. In the second, you can see one of the odd ways his plans were thwarted.
 

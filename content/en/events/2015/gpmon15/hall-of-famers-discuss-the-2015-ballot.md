@@ -64,7 +64,7 @@ First I caught up with William Jensen, currently ranked fifteenth on the Top 25 
 
 Globetrotter Shuhei Nakamura was still shaking off the cobwebs after riding a red-eye into Montreal this morning. He woke up enough to build his sealed deck and I grabbed him before tiredness could take hold. Topping his ballot is the stone-cold assassin, Shota Yasooka. "I have voted for Yasooka every year he has been eligible. People say he doesn't have enough Top 8's... I think if he had one more he would get in." Yasooka has long been considered one of the game's strongest players, but his resume is short on elite finishes. He only put up his second Top 8 at Brussels this year. "Also, he has a lot of accomplishments not on the stats page. Player of the Year. *Magic Online* Player of the Year. He's the only one with both."
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmon15_hof_herberholz.jpg)  
+![](https://i.ormos.uk/89/ca/89caa81078b2ce63c6351a418ca9aa43ef613e655a0f96b2c1c976ff7df3e848.jpg)\
 *Mark Herberholz* 
 
 Last on my list was Jelger Wiegersma, elected to the Hall in 2008. Soft-spoken and wary of hyperbole, Wiegersma is a tough man to get a sound bite out of. The second name on his ballot is a dark horse candidate, but one with a lot of high-profile backers: Mark Herberholz. "You know, four Top 8's with a win... pretty good." That's definitely one way of putting it. When I pushed for more, Wiegersma simply added "He was one of the really good players." Sometimes it's that nebulous spark of greatness that means the most, even if it doesn't show up on a list of accomplishments.

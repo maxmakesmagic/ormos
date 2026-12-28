@@ -119,7 +119,7 @@ Dreadful Apathy
 ![Eidolon of Obstruction](https://media.wizards.com/2019/thb/en_3VTvxUcW6z.png)  
 Eidolon of Obstruction
 
-![Elspeth Conquers Death](https://media.wizards.com/2019/thb/en_dvY3rdlJLC.png)  
+![Elspeth Conquers Death](https://i.ormos.uk/1a/a8/1aa8d9eb58ebfb6df03add9b4ce52b2305e3fc113fabe3f330eae1dcae373001.png)\
 Elspeth Conquers Death
 
 ![Elspeth, Sun's Nemesis](https://media.wizards.com/2019/thb/en_pA2gnDImLa.png)  
@@ -363,7 +363,7 @@ Elspeth's Nightmare
 ![Enemy of Enlightenment](https://media.wizards.com/2019/thb/en_VG2vRlTSeP.png)  
 Enemy of Enlightenment
 
-![Erebos, Bleak-Hearted](https://media.wizards.com/2019/thb/en_tU6PJf1wgW.png)  
+![Erebos, Bleak-Hearted](https://i.ormos.uk/b1/2c/b12ca0971f9156cb3742312a562126b99be76aaf575b065070cb62e789c13051.png)\
 Erebos, Bleak-Hearted
 
 ![Erebos's Intervention](https://media.wizards.com/2019/thb/en_vR7EnXbUzq.png)  
@@ -777,7 +777,7 @@ Slaughter-Priest of Mogis
 ![Staggering Insight](https://media.wizards.com/2019/thb/en_C5BETCd0bi.png)  
 Staggering Insight
 
-![Uro, Titan of Nature's Wrath](https://media.wizards.com/2019/thb/en_sE0KSSyd9K.png)  
+![Uro, Titan of Nature's Wrath](https://i.ormos.uk/2b/f1/2bf12f001c2a036b19313a2a414ec2410f6f62da64567cd85b4e517a42da2c64.png)\
 Uro, Titan of Nature's Wrath
 
 ![Warden of the Chained](https://media.wizards.com/2019/thb/en_Pij89QsmMR.png)  

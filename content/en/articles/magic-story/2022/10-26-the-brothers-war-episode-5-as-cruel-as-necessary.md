@@ -109,7 +109,7 @@ He never got used to this part. He hated this moment, this tearing of his spark 
 
 "Go."
 
-![](https://media.wizards.com/2022/images/daily/1kcFxaYLOS.jpg)
+![](https://i.ormos.uk/93/5a/935ac72abe69fcd1dea99291294c906855921f92ca357f45deb197abd0c6c6fd.jpg)
 
 Art by: [Kekai Kotaki](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 

@@ -69,7 +69,7 @@ render_recovery: []
 
  ***Pro Tour Champion, Ari Lax** - "I was at Eternal Weekend last year and, after watching some games of Vintage, I knew I wanted to acquire a set of Power 9. I immediately started grabbing every piece I could get my hands on and I had all nine in the next four weeks."* 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/QQWilliams.jpg)
+![](https://i.ormos.uk/50/9c/509c25ea93e47dec9edf1f11211d821a24f2395142706e4955325096bb5d9ac1.jpg)
 
  ***Pro Tour Top 8 Competitor, David Williams** - "They gave everyone a foil [Balduvian Horde](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Horde) at a tournament I went to. At the time, it was one of the most highly sought-after cards around. I traded mine for a beat-up copy of [Ancestral Recall](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) and [Mox Sapphire](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire)."* 
 

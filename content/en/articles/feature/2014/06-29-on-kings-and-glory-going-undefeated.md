@@ -121,7 +121,7 @@ While not really a monstrous deck, Yam Wing Chun used Red-Green "Monsters" to ad
 
 Conley Woods, a longtime feature of the Pro Tour, had earned an undefeated slot as well today by mixing things up with a Blue-Green deck that transformed into a Red-Green deck splashing Blue during matches. [Boon Satyr](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) was a common thread between the decks.
 
-![](http://media.wizards.com/2014/events/gpdc14/r9_2.jpg)
+![](https://i.ormos.uk/7d/7c/7d7c367706f3e5995af8e57614f64f13cc6a09c5af35fcc7fc869b8533518ae6.jpg)
 
  
 

@@ -70,7 +70,7 @@ render_recovery:
 ---
 Seated in pod 8 on Day 2 of Grand Prix Washington D.C., David Ochoa looked for all the world like a rail-thin boxer before a fight: coiled, tensed and ready to draft. So when the judge told players to open up their stamped pack "A"—aka Journey Into Nyx —Ochoa smartly riffled through the cards, snapped up the "mythic uncommon"[Hour of Need](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need) and never looked back. 
 
-![](http://media.wizards.com/2014/events/gpdc14/draft_ochoa.JPG)
+![](https://i.ormos.uk/4e/d4/4ed428fabc65a9f1a62ac6dce0c51062e980058e88a83c4735dd2c8bd5e33aec.jpg)
 
   
 

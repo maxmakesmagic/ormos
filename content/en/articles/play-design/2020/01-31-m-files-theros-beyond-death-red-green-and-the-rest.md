@@ -70,23 +70,23 @@ Click below to put faces to the monikers and meet our commenters.
 
 ## Cast of Characters
 
-**![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg) MAGO** – Mark Gottlieb, THB lead designer  
+**![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg) MAGO** – Mark Gottlieb, THB lead designer\
 **![](http://media.wizards.com/2019/images/daily/Authorpic_Gregg_Lubin.jpg) GREGG** – Gregg Luben, THB lead editor  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg) TABAK** – Matt Tabak, senior editor  
+**![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK** – Matt Tabak, senior editor\
 **![](http://media.wizards.com/2019/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, former play designer (now esports manager)  
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
-**![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) KEN** – Ken Nagle, senior game designer  
+**![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, senior game designer\
 **![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
 **![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg) DGH** – Dave Humpherys, game design architect  
+**![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humpherys, game design architect\
 **![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF** – Aaron Forsythe, director of R&D  
+**![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, director of R&D\
 **![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead Developer  
 **![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg) VEEN** – Andrew Veen, former set designer  
 **![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, principal editor  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg) ID** – Ian Duke, technical lead of Play Design  
-**![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg) SPS** – Sam Stoddard, former set designer and early THB lead designer  
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, principal editor\
+**![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, technical lead of Play Design\
+**![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg) SPS** – Sam Stoddard, former set designer and early THB lead designer\
 **![](http://media.wizards.com/2020/images/daily/authorpic_JadineKlomparens.jpg) JK** – Jadine Klomparens, play designer  
 **![](http://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) HINDERM** – Michael Hinderaker, play designer  
 **![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg) NKM** – Nat Moes, editor  

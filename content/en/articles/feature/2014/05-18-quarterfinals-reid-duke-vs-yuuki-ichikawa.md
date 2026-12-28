@@ -95,7 +95,7 @@ Ichikawa, meanwhile, drew nothing but lands for the first three turns, and his f
 
 The wheels really started to turn when Ichikawa resolved [Ajani, Mentor of Heroes](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Mentor+of+Heroes) and pocketed a [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) for his troubles. Ajani could lead to a ton of card advantage down the road, so Duke had to come up with something, especially when Ichikawa threw down an [Elspeth, Sun's Champion](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) the following turn. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_duke.jpg)
+![](https://i.ormos.uk/6b/0a/6b0a8b44e869b34add6806f78f3a42f8fe8175f468a858b31cb5a22accd2249e.jpg)
 
 *Duke struggles to combat multiple planeswalkers.* 
 

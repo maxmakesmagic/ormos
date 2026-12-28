@@ -123,7 +123,7 @@ To view the regular cards, check out our [*Strixhaven: School of Mages* Card Ima
 ![Revitalize](https://media.wizards.com/2021/stx/en_8lQ2dkA011.png)  
  Revitalize
 
-![Swords to Plowshares](https://media.wizards.com/2021/stx/en_GvGcna4vRF.png)  
+![Swords to Plowshares](https://i.ormos.uk/d1/f9/d1f9a18e62f9bb46d0aef9053a6341f0d7c66e08e58622bea657fe64ee30c1d6.png)\
  Swords to Plowshares
 
 ![Teferi's Protection](https://media.wizards.com/2021/stx/en_n6MqNNcUNr.png)  
@@ -245,7 +245,7 @@ To view the regular cards, check out our [*Strixhaven: School of Mages* Card Ima
 ![Negate](https://media.wizards.com/2021/stx/en_hR60VYmLir.png)  
  Negate
 
-![Opt](https://media.wizards.com/2021/stx/en_VoOTzlGkF7.png)  
+![Opt](https://i.ormos.uk/bf/31/bf3155c0b63fb7ade241e31e2c9a7e7d3895baba89a72fe607729419d950d337.png)\
  Opt
 
 ![Strategic Planning](https://media.wizards.com/2021/stx/en_9uWkIHwfLl.png)  
@@ -254,7 +254,7 @@ To view the regular cards, check out our [*Strixhaven: School of Mages* Card Ima
 ![Tezzeret's Gambit](https://media.wizards.com/2021/stx/en_zX5VjGftPR.png)  
  Tezzeret's Gambit
 
-![Time Warp](https://media.wizards.com/2021/stx/en_upAklHKLFj.png)  
+![Time Warp](https://i.ormos.uk/cc/5f/cc5f6a6c8d92f9e959200d0edda1cfc31f38a28f4c988b9341f78938392573ca.png)\
  Time Warp
 
 ![Whirlwind Denial](https://media.wizards.com/2021/stx/en_tBppYAPtkZ.png)  
@@ -370,7 +370,7 @@ To view the regular cards, check out our [*Strixhaven: School of Mages* Card Ima
 ![Doom Blade](https://media.wizards.com/2021/stx/en_TSFa90moUW.png)  
  Doom Blade
 
-![Duress](https://media.wizards.com/2021/stx/en_86MtC0M2SH.png)  
+![Duress](https://i.ormos.uk/b0/5c/b05cf24844e95c8339d3fca83080d03d369fa61ec15712473faf6871f23abba9.png)\
  Duress
 
 ![Eliminate](https://media.wizards.com/2021/stx/en_rTyuQUkskU.png)  
@@ -504,7 +504,7 @@ To view the regular cards, check out our [*Strixhaven: School of Mages* Card Ima
 ![Infuriate](https://media.wizards.com/2021/stx/en_YAHhzi3RTn.png)  
  Infuriate
 
-![Lightning Bolt](https://media.wizards.com/2021/stx/en_dLmhxxX9Xi.png)  
+![Lightning Bolt](https://i.ormos.uk/31/50/315017f98803ed5be9d933b923195d55faf2ab4f348de42d20ad2f66ef841b47.png)\
  Lightning Bolt
 
 ![Mizzix's Mastery](https://media.wizards.com/2021/stx/en_FKSb2K9N27.png)  

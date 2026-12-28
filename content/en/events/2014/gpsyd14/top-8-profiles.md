@@ -106,7 +106,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Tomoharu Saito
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8P_TomoharuSaito.jpg)
+![](https://i.ormos.uk/42/e3/42e38230da319aa8b271162cf921d9b5112fbe636e3f0086f97fd6a0e583f810.jpg)
 
 **Age:** 30  
 **Hometown:** Tokyo, Japan  

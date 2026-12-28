@@ -174,7 +174,7 @@ It's actually one of the hardest parts about my job. In order for me to do my be
 
 I tend to grip the pack and pull on the back seam until it pops open at top.
 
-> ![](http://media.wizards.com/images/magic/daily/mm/mm99_twitter_misterorange.jpg) [misterorange](http://twitter.com/misterorange) @[maro254](http://twitter.com/maro254) How difficult is it to kill a card in design/development? (e.g. one designer doesn't like it, the head designer doesn't, etc)
+> ![](https://i.ormos.uk/d5/b2/d5b2da5fec1f0c3441948c70bddb9a034709a774e0961e07fa4b02db8eedce1b.jpg) [misterorange](http://twitter.com/misterorange) @[maro254](http://twitter.com/maro254) How difficult is it to kill a card in design/development? (e.g. one designer doesn't like it, the head designer doesn't, etc)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Lotus Cobra" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lotus%20Cobra&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Hornet Sting" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hornet%20Sting&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

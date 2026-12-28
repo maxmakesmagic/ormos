@@ -99,7 +99,7 @@ While there are a few players around the room who opted to just leave [Domri Rad
 
 Rounding out the prospective top five decks of the early part of Grand Prix Buenos Aires is Monored Devotion. This one is easily the biggest surprise of the event for me thus far. After a disappointing showing at Pro Tour *Theros*, many people had written the deck off. Yet here in Buenos Aires, [Boros Reckoner](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Hammer of Purphoros](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Purphoros), and [Fanatic of Mogis](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis) are out in force. Even more surprising, the deck appears to be winning, as there are far more copies of the deck in the higher tables than in the lower. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/Monored.jpg)
+![](https://i.ormos.uk/50/4c/504c71400d724fb7af36fd76a09d40194adcd923314e74a2288952c0e98bff74.jpg)
 
  *[Boros Reckoner](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)?! What year is this, 2013?!* 
 

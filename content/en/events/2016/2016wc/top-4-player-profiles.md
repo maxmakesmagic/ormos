@@ -60,7 +60,7 @@ Learn a little more about these four by reading their player profiles below!
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/2016wc/2016wc_t4_bbd.jpg)**
+### **![](https://i.ormos.uk/45/19/451927bea1440d1a6ad49ac9ea07f38c233177231b5febe27c630fa2f83efe55.jpg)**
 
 **Brian Braun-Duin**
 
@@ -84,7 +84,7 @@ He felt he had a really good preparation for this event, having done a lot of te
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/2016wc/2016wc_t4_yasooka.jpg)**
+### **![](https://i.ormos.uk/8b/44/8b4471e41c05d1881d4420d609804cb7241ace33ec449337261b1b527f324ca4.jpg)**
 
 **Shota Yasooka**
 
@@ -108,7 +108,7 @@ How did making the Top 4 feel for him? "The game starts now, really."
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/2016wc/2016wc_t4_tiu.jpg)**
+### **![](https://i.ormos.uk/c5/8a/c58a507fcfa6cadffce8e356282f7caffa5b5f5a1ead1d559c2a2abd2880cfc7.jpg)**
 
 **Oliver Tiu**
 
@@ -132,7 +132,7 @@ On what winning would mean, Tiu said: "It would be the most amazing thing in the
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/2016wc/2016wc_t4_carvalho.jpg)**
+### **![](https://i.ormos.uk/c3/f0/c3f06d337b673a129036eb9d3c82a3358a05ec5a376ff360783a343eca22453d.jpg)**
 
 **Márcio Carvalho**
 

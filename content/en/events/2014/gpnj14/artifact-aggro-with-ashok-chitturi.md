@@ -63,7 +63,7 @@ Ashok "AC" Chitturi has been playing Eternal formats for more than a decade at t
 
 I sat down with AC to talk about his exciting new aggressive Legacy strategy. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0393.JPG)
+![](https://i.ormos.uk/59/e3/59e3b08600b36e8102216ed13e557ef757bdb1864ae2bc0fcf43370c4e2752df.jpg)
 
   
 

@@ -302,7 +302,7 @@ From ordinary to extraordinary, all these beautiful treatments can be found in P
 
 Solving a case this big is a career achievement for any detective, and there are amazing mementos from the case you'll want keep to tell the tale for years.
 
-![Alquist Proft, Master Sleuth (Invisible Ink)](https://media.wizards.com/2024/images/daily/en_z9mLUbrdUNgz.png)
+![Alquist Proft, Master Sleuth (Invisible Ink)](https://i.ormos.uk/a2/02/a20210fc605e8eb8bd8bf042449136729a699e8cb4f52983c1f5a12a9dc5ffe5.png)
 
 **Alquist Proft, Master Sleuth (Invisible Ink)**
 

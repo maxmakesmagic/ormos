@@ -75,7 +75,7 @@ His next Standard Grand Prix was Miami, where Nelson made it to the Top 4 with J
 
 At Grand Prix Louisville, just one week after Top 32ing Pro Tour *Theros*, Brad again made the elmination rounds before losing in the Top 8 to Brian Braun-Duin, both players where piloting identical versions of Black Devotion. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpchi14/bradnelson.jpg)
+![](https://i.ormos.uk/28/a7/28a7dfd08c3e043fb429598d526e61fdb4d7844b20052d9cdf293c31d83e217a.jpg)
 
   
 

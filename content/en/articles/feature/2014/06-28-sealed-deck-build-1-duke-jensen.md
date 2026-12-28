@@ -72,7 +72,7 @@ Earlier we showed you a Sealed pool that, despite a few obviously-powerful rares
 
 The first decision was whether or not the green was playable. Despite the powerful rares and mythics, the card quality in the color wasn't very deep. That meant if they were to play the most powerful cards in the pool they would need a second color to provide a foundation for the rest of the deck.
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_jensenreid.jpg)
+![](https://i.ormos.uk/6c/63/6c63e68d07c4780398edb6d2b5c8d00986c70c6e031bd541eae291904c1a35e0.jpg)
 
 *Jensen examines a handful of cards to determine the final inclusion in the deck. He and Duke hosted a Sealed deck building seminar on Friday and followed that up by building our mystery pool this weekend.* 
 

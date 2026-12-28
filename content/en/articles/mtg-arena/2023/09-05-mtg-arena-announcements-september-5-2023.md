@@ -94,7 +94,7 @@ We also have [updated details on Golden Packs and individual card rewards](/en/a
 
 ## It's September—Get Bonus XP!
 
-[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://i.ormos.uk/a7/16/a7164518b6a36cd925b785d629c8e218840e04d206c10bce3bc8cc6a24049312.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 Now that we're officially into September, you can start earning XP for your *MTG Arena* account by playing in *Magic* events at Wizards Play Network (WPN) game stores. Just register for an event using your Wizards Account and play in events like the [*Wilds of Eldraine* Prerelease](https://magic.gg/news/wilds-of-eldraine-prerelease-primer), Friday Night *Magic*, and more. 
 

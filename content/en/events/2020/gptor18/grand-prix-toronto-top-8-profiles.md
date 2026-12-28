@@ -77,7 +77,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Stern.jpg)
+![](https://i.ormos.uk/f8/46/f84603e3ba315c901d6b1ee154cfb0a02c4098e0d95a12dc8f2f4047b9c566ed.jpg)
 
 **Name:** Jon Stern
 
@@ -98,7 +98,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Purcell.jpg)
+![](https://i.ormos.uk/b8/12/b81292e03e21977fd5a9e25f64468162b3d7ad2465bd139f9ae48f0ba6d77a3d.jpg)
 
 **Name:** Luke Purcell
 
@@ -119,7 +119,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Zhang.jpg)
+![](https://i.ormos.uk/a5/f8/a5f805815a378bff2533d3f95d9196caefdd5da0749ce73391e9d89194b11db4.jpg)
 
 **Name:** Jonathan Zhang
 

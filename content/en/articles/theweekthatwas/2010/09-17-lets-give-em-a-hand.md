@@ -123,7 +123,7 @@ With the threat of Hand of the Praetors you can ill afford to get yourself anywh
 
 You attack with your flyer and resign yourself to another poison counter. Your opponent casts today's preview card, gets two poison counters on you with another Plague Stinger attack, and then casts another infect creature and something that proliferates. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/iuf75tuyfgihjimolsdfes.jpg) 
+![](https://i.ormos.uk/e3/3c/e33c2d362e702212ae42e24e5eced1be9aa3e98ecf391adbb63d3090820a23b3.jpg)
 
   
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Following the Top 8 draft, eight players gathered in the feature match area with brand-new decks for the first of the three single-elimination rounds. We have four matches to covere, so let's get to it, shall we?
 
-![](http://media.wizards.com/2014/events/gpstr14/qf1.jpg)
+![](https://i.ormos.uk/80/7f/807fc56fefe59da20bae4eec30087517b3a2ff00622bdbbd139d8c8d3fda6a1f.jpg)
 
 *Oleg Plisov (Abzan) vs. Pierre Dagen (Abzan)* 
 

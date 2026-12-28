@@ -112,7 +112,7 @@ Foster unmorphed an unblocked [Abzan Guide](https://web.archive.org/web/20141214
 
 "[Flying Crane Technique](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique)?" Foster asked gamely. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D2-fosterRd10.jpg)
+![](https://i.ormos.uk/e5/d5/e5d58888ac379714a428067cf3aa15d3d1a1fc93a08529c031186fc3b1b3d30e.jpg)
 
 *David Foster's deck was more a tour of some of the best Khans of Tarkir cards than a deck built around one clan.* 
 

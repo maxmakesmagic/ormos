@@ -139,7 +139,7 @@ The MOCS 2015 August Season runs from July 29, 2015, through August 26, 2015. Th
 
 The August MOPR period runs from July 29, 2015, through August 26, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_relic_seeker.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_serum_visions.png)
+![](https://i.ormos.uk/f1/6b/f16b09e60a320131836c07b99af46e0c1cc79f3124a851d4552fa82bc24e040d.png)![](https://i.ormos.uk/f6/22/f6220fe23b588826b9e4d7a34ca673b39851e31a1c9a7185c7fa572f638250fc.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Seeker">Relic Seeker</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions">Serum Visions</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

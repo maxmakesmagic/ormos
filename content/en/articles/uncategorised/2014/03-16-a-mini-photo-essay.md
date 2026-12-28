@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Over the course of the weekend, we have seen some great things in or around the tournament venue for Grand Prix Buenos Aires. It seemed only appropriate to archive these sights in a little overview. While this photo essay isn't going to quite the extent as the Pro Tours do, when Pro Tour photographer Craig Gibson is on site and at the ready, this will at least be able to provide a small glimpse into the fun and excitement of Agentina's largest Grand Prix if you were unable to attend. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo1.jpg)
+![](https://i.ormos.uk/67/b5/67b52705874d1719b4194521e8a0092a77aa2d119f9d443676ab1b8fae03cd14.jpg)
 
  *A Grand Prix tends to bring out some phenomenal **Magic** cosplay work, and these two amazing cosplayers are no exception, making some remarkable portrayals of [Chandra Nalaar](https://web.archive.org/web/20140316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar) and [Liliana Vess](https://web.archive.org/web/20140316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess).* 
 

@@ -95,7 +95,7 @@ But the drawback on [Master of the Feast](https://web.archive.org/web/2014062800
 
 **Burns 1 — Walker 1** 
 
-![](http://media.wizards.com/2014/events/gpdc14/rd6_burns.jpg)
+![](https://i.ormos.uk/7d/99/7d99218ff9670e0a45a746c450a43f7546154d43a2b718eb315fc21511ca4482.jpg)
 
  *Burns' [Mogis, God of Slaughter](https://web.archive.org/web/20140628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%2C+God+of+Slaughter) proved how powerful it can be without ever even threatening to attack.* 
 

@@ -86,7 +86,7 @@ Bing fought valiantly with [Kill Shot](https://web.archive.org/web/2014112900000
 
 This was a quick and easy affair and easy to recount too. After a mulligan, Bohny only cast one [Mardu Skullhunter](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter) during the first five turns of the game, followed by an Unyielding Kumar which immediately yielded to [Arc Lightning](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and one [Woolly Loxodon](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon) which immediately met its [Crackling Doom](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom).
 
-![](http://media.wizards.com/2014/events/gpstr14/fm8_han.jpg)
+![](https://i.ormos.uk/7f/ff/7fffd2e8c40963c738bde8045dd30df379ec743586fe59e6e24c741dc30f530b.jpg)
 
 *Bing Han*
 

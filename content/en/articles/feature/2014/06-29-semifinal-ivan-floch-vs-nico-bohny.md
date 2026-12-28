@@ -79,7 +79,7 @@ From this point on, Bohny was easily able to take over the game with the help of
 
 Game 2 
 
-![](http://media.wizards.com/2014/events/gpmil14/sf2_bohny.jpg)
+![](https://i.ormos.uk/bf/4b/bf4b24340acc41a70974817e11117445dcef4f3641f84ff380915cb56308879f.jpg)
 
   
 

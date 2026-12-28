@@ -101,7 +101,7 @@ I also have a special treat for my dearest friends (you folks). I was sifting th
 
 # SET BOOSTERS
 
-![KHM Set Booster Display](https://media.wizards.com/2020/images/daily/en_X8xhGNF2iD.png)
+![KHM Set Booster Display](https://i.ormos.uk/f5/0d/f50dc69f9848ce991f7c574f4b471b80b55916fd294e19ed3dc0f389712dc479.png)
 
 First up is Set Boosters. Returning from *Zendikar Rising*, Set Boosters are designed for those times when you just want to have fun opening a pack of cards. They are a joy to look through from start to finish and contain a guaranteed foil and one to four rares or up to one rare and three mythic rares. ***(Editor's Note: We have clarified the maximum number of mythic rares that can be opened in one Set Booster pack.)*** Here's what you'll find inside:
 
@@ -130,7 +130,7 @@ A realm where warriors ride giant dogs into battle. Each dog is extremely cute *
 
 # DRAFT BOOSTERS
 
-![KHM Draft Booster Display](https://media.wizards.com/2020/images/daily/en_za6ZgVv9lt.png)
+![KHM Draft Booster Display](https://i.ormos.uk/c4/cd/c4cd8727fcb07c48df7c4a40376c0816a0603e5d06e08fd46b4d1533a4ae12a1.png)
 
 As always, *Kaldheim* comes in Draft Boosters. These are by far the best way to play any Limited format. This is the classic *Magic* booster, and the contents are pretty straightforward:
 
@@ -197,7 +197,7 @@ An infinite ocean with a single turtle floating in the middle of it. Rejected fo
 
 # COMMANDER DECKS
 
-![KHM Commander decks](https://media.wizards.com/2020/images/daily/en_ROax9qxVet.png)
+![KHM Commander decks](https://i.ormos.uk/25/9b/259b31a9a0a513c8e92d592bdf6a91e7556163ef78d24cd8f7187cfc04acb098.png)
 
 Just like *Zendikar Rising* and *Commander Legends*, *Kaldheim* releases with two associated Commander decks. Each deck has 8 new cards (that's more than ZNR and CMR!) and comes with 100 cards (1 foil commander and 99 non-foil cards), 10 double-sided tokens, and 1 Life Wheel™. These decks are a great way to get into the format or just try something new. Let's take quick a look at the decks and meet the commanders:
 
@@ -221,7 +221,7 @@ The initial pitch for Surtland involved the realm balancing precariously in the 
 
 # BUNDLE
 
-![KHM Bundle](https://media.wizards.com/2020/images/daily/en_zZXllqZci4.png)
+![KHM Bundle](https://i.ormos.uk/cb/24/cb241daea32c54aa577b8a11537a21897ee7883d23f8681e9bc586329e10e0be.png)
 
 Next up is the Bundle! Bundles are perfect for players who want to grab a whole bunch of cards with some extra goodies on the side. They also make great gifts for the other *Magic* fans in your life. Bundles contain the following:
 

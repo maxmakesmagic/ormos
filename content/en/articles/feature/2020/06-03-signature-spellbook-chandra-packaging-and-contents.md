@@ -75,8 +75,8 @@ render_recovery: []
 
 ![SS3 Packaging](https://media.wizards.com/2020/images/daily/46JQ8S8fUl.png)
 
-![Chandra, Torch of Defiance](https://media.wizards.com/2020/images/daily/en_WN2P7iCEn0.png)![Cathartic Reunion](https://media.wizards.com/2020/images/daily/en_j6ATQ39oAG.png)![Fiery Confluence](https://media.wizards.com/2020/images/daily/en_t0OBVlUNHD.png)
+![Chandra, Torch of Defiance](https://i.ormos.uk/38/0a/380a98aa36423eb075951640120e21744fe6ca03a2e889c7d4b95e265baaf018.png)![Cathartic Reunion](https://i.ormos.uk/8b/e4/8be479a67a71e624d0381f71dcf3730db756d78d9865f9ad81c575cb5e64a1d1.png)![Fiery Confluence](https://i.ormos.uk/0c/89/0c89c810c80d95c25410c9b5147d9ff8a70fac5c15a0c260269e5aa620e4126b.png)
 
-![Past in Flames](https://media.wizards.com/2020/images/daily/en_bH5WL4cqny.png)![Pyroblast](https://media.wizards.com/2020/images/daily/en_ukLEf55IIE.png)![Pyromancer Ascension](https://media.wizards.com/2020/images/daily/en_nX99TIEGUa.png)
+![Past in Flames](https://i.ormos.uk/06/84/0684035caf5590c1713c2d52fe36dc0984512f2528343e38197556b54e3e471b.png)![Pyroblast](https://i.ormos.uk/f1/e7/f1e7e0cdcb10d8fa64cc9c3a856da0aa8c560e538daee2efb1af3b50766b24f7.png)![Pyromancer Ascension](https://i.ormos.uk/50/c1/50c19d51af3a8fc772fdb4a04d351a0c56f63a5bb6cfa74b4ad56af204defa58.png)
 
-![Rite of Flame](https://media.wizards.com/2020/images/daily/en_Z4fNyFhhWq.png)![Young Pyromancer](https://media.wizards.com/2020/images/daily/en_1JH1EdZ7pq.png)
+![Rite of Flame](https://i.ormos.uk/47/7e/477e5e478dde6d273f4dfe824f252b603c5643d009182f89e428a5ce16837465.png)![Young Pyromancer](https://i.ormos.uk/af/bc/afbc82020435fd403dee2b01e9ba86a4402ecbad6bee4804c4c85d2db0dfc5cf.png)

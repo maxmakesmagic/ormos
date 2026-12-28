@@ -56,7 +56,7 @@ In the distant past, James Zhang was a force to be reckoned with in the Australi
 
 Park's White/Black deck developed early but Zhang come back over the top with a [Garruk, Apex Predator](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Apex+Predator) he was fortunate to receive fifth pick in pack two. Park rebuilt with a [Divine Favor](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Favor) on a [Rotfeaster Maggot](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotfeaster+Maggot), and Zhang was unable to muster anything to stop it. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_Zhang.jpg)
+![](https://i.ormos.uk/ff/e0/ffe0fd95657c7df86f959ce1e6e5bbae000deab88127dcd658c52a21fe06bc48.jpg)
 
 *James Zhang is hoping to win his second GP Sydney in a decade.* 
 

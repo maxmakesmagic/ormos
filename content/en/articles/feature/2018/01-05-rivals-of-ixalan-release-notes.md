@@ -175,7 +175,7 @@ Aggressive Urge
 
 * * *
 
-![](https://media.wizards.com/2017/rix/en_JZGdbMbeJh.png)
+![](https://i.ormos.uk/79/d4/79d49886fb1101ec6d7066c65b5f5010e0996280ed7f74217df7328fede13fa8.png)
 
 Angrath, Minotaur Pirate *(Planeswalker Deck Only)*  
  4BR  

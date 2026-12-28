@@ -68,7 +68,7 @@ Sato, unphased by his lack of [Lotus Bloom](https://web.archive.org/web/20140823
 
 Yasooka dropped Sato to 3 life after a pair of attacks with [Creeping Tar Pit](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) and [Batterskull](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) and forced Sato to combo off or find an answer on his following turn. 
 
-![](http://media.wizards.com/2014/events/gpkob14/r10_yasooka.jpg)
+![](https://i.ormos.uk/f6/d9/f6d9a035633eed9518fd4772ae7700b4b2f020bbcb50521f26cc5d05a72d06f2.jpg)
 
 *Shota Yasooka* 
 

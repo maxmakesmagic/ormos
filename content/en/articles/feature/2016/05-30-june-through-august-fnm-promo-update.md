@@ -85,7 +85,7 @@ Looking for something? Well, if that something is a land (that's right, any land
 
 Play in an FNM this July, and this could be you! Wait, *yours*, not you. (Wizards of the Coast does not endorse, condone, or engage in freaky magical person-stretching.) This painful-looking take on [Spatial Contortion](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spatial+Contortion) from Joseph Meehan is July's promo card, and it's ready to twist your opponent's creatures into oblivion—or your own into damage-dealing monstrosities!
 
-![](http://media.wizards.com/2016/images/daily/idfSc4kUN4.png)
+![](https://i.ormos.uk/23/7f/237ffb1b84a6b0be355e8516723c8ccdd9b88674789db2756c84db2fb3792daa.png)
 
 ![](http://media.wizards.com/2016/images/daily/c4rd4r7_idfSc4kUN4.jpg)
 

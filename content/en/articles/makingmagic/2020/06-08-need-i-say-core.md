@@ -110,7 +110,7 @@ Aaron started by thinking about how he could make this core set stand out. Aaron
 
 Aaron and his Vision Design team (Doug Beyer, Mark Heggen, and himself) poured through old sets looking for cool candidates. They were aggressive in their choices. With each one, they'd go to Play Design and talk about what it would mean to Standard to bring that card back. This challenge would get passed along to Adam and his Set Design team (Sam Stoddard, Yoni Skolnik, Corey Bowen, Donald Smith Jr., Andrew Brown, and Ari Nieh) who took up the gauntlet.
 
-![Borderless Ugin](https://media.wizards.com/2020/m21/en_v8HvBdTA1S.png)![Variant Grim Tutor](https://media.wizards.com/2020/m21/en_54KptLxJ1h.png)
+![Borderless Ugin](https://media.wizards.com/2020/m21/en_v8HvBdTA1S.png)![Variant Grim Tutor](https://i.ormos.uk/49/99/499961761bf40605290b8829e4d32c79f8b05977fe706a7f4cdaabd8d17e3375.png)
 
 Two of the more aggressive choices, [Ugin, the Spirit Dragon](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) and [Grim Tutor](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Tutor), were handed off from Vision Design, but Set Design also found a bunch of cool reprints. (Note the ones I'm showing are just the ones that have been spoiled so far. There are other reprint goodies in the set.)
 

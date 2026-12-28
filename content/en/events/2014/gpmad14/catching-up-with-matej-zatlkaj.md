@@ -64,7 +64,7 @@ He added that it's very ironic, considering how much more important (at least in
 
 A very interesting theory and we could probably name drop quite a few accomplished players to back up this claim; we agreed that more people tend to remember the winners of a Grand Prix than the second place finishers in Pro Tours.
 
-![](http://media.wizards.com/2014/events/gpmad14/matej-zatlkaj.jpg)
+![](https://i.ormos.uk/f0/50/f050d227b06f381ba189aa86674d7162ba8052ddc85acccadf65538e792bcfbe.jpg)
 
 *Matej Zatlkaj is one of the most successful European players!*
 

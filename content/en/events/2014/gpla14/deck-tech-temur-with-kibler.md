@@ -61,7 +61,7 @@ render_recovery:
 ---
 Pro Tour Hall of Famer Brian Kibler finished Day 1 on top of the standings with his take on Temur Aggro. "It's been a while! Now that there are no more Lifebane Zombies, I can actually win!" he exclaimed after his final attack with [Savage Knuckleblade](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) put him at a pristine 9-0 record. 
 
-![](http://media.wizards.com/2014/events/gpla14/Brian%20Kibler%20with%20some%20of%20his%20favorite%20cards.JPG)
+![](https://i.ormos.uk/0d/f3/0df3df8039bd1e8cc5ab926f23e11616e23d8479c69b17c778e9f17d7154dee5.jpg)
 
 *Brian Kibler with some of his favorite cards.* 
 

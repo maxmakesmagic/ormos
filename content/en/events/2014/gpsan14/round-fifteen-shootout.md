@@ -58,7 +58,7 @@ Cristobal Rosas Antipa (36 points) v Eduardo dos Santos Vieira (34 points)
 
 Pavel Matousek (33 points) v Daniel Gaete Quezada (33 points)
 
-![](http://media.wizards.com/2014/events/gpsan14/The-Last-Round.jpg)
+![](https://i.ormos.uk/ae/b6/aeb62199c19cc149e38db767d07a9b8a1f6ac5e823a0086cd4750c38762f69bb.jpg)
 
 For Cristobal, this was a bitter pill to swallow. The pair-down meant that he had to play this last round, rather than guaranteeing a Top 8 spot with an Intentional Draw. His opponent was the awesome *Magic Online* Brazilian powerhouse Eduardo dos Santos Vieira, known as L1ch0 online. It was possible that Antipa could reach the Top 8 even with a loss. On the other table, things were at least slightly more clear cut. 33 points would not be enough for either the Czech Matousek, nor the Chilean Quezada. A win would take them into the 36 point tiebreak puzzle.
 

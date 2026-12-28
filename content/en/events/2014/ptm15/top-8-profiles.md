@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2014/events/ptm15/t8_sperling.jpg)
+![](https://i.ormos.uk/8d/04/8d04235a9a91cf2699600657ea7925749150521a91bc4935004384652bd08fe1.jpg)
 
 ### Matt Sperling
 
@@ -86,7 +86,7 @@ render_recovery: []
  Whoever responded to my Facebook status where I asked for input/help: Patrick Sullivan, Adrian Sullivan, Anand Khare, Frank Gilson, Dustin Cristos, Adam Barnello, Jason Ford, Jarvis Yu, and Mark Herberholz.
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_jensen.jpg)
+![](https://i.ormos.uk/1b/f6/1bf6317b708932773e157ca2970049c4d7f44c1b97763a10678ec2a18304cd55.jpg)
 
 ### William Jensen
 
@@ -119,7 +119,7 @@ render_recovery: []
  ChannelFireball Pantheon
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_ichikawa.jpg)
+![](https://i.ormos.uk/12/c7/12c7aa5833708cba0f50f6b45ad68a0409ac837d8f90a9f0e14bbc7efc13ebbf.jpg)
 
 ### Yuuki Ichikawa
 
@@ -152,7 +152,7 @@ render_recovery: []
  Kentaro Yamamoto
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_cox.jpg)
+![](https://i.ormos.uk/32/49/3249a4cbfee8d10ff3d2289e64adb565aa1405fa658e8bc790455ec2ab169ed6.jpg)
 
 ### Patrick Cox
 
@@ -185,7 +185,7 @@ render_recovery: []
  Team ChannelFireball
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_cunningham.jpg)
+![](https://i.ormos.uk/92/f9/92f96facce7e534b5064d69591db60f427534e489eb2e42c3a459743797a8500.jpg)
 
 ### Jackson Cunningham
 
@@ -215,7 +215,7 @@ render_recovery: []
  Jeff Cunningham trained me from scratch. This is my first Pro Tour and Constructed tournament.
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_floch.jpg)
+![](https://i.ormos.uk/ce/72/ce7258c7485d06eeb9a61a1b39f5b0920e6a16e533b4c990c8546c8e821c7c3d.jpg)
 
 ### Ivan Floch
 
@@ -248,7 +248,7 @@ render_recovery: []
  Stanislav Cifka, Martin Juza, Frank Karsten, Matej Zatlkaj, Robert Jurkovič, Robin Dollar, Adam Koska, Nikola Vavra, and Petr Sochurek.
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_turtenwald.jpg)
+![](https://i.ormos.uk/5e/44/5e443621ff339915f06c338fdaf6a9d87916396c0083ab18fe3506e91ceddba7.jpg)
 
 ### Owen Turtenwald
 
@@ -281,7 +281,7 @@ render_recovery: []
  ChannelFireball The Pantheon
 
   
-![](http://media.wizards.com/2014/events/ptm15/t8_mondon.jpg)
+![](https://i.ormos.uk/47/16/4716acbd5b7b6c19d2c111ab53aeab7afcb6cedd1d23cc78c1bde7f045503a9e.jpg)
 
 ### Pierre-Christophe Mondon
 

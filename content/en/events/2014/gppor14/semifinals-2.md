@@ -86,7 +86,7 @@ Yu got his revenge in Game 2, using an [Elvish Mystic](https://web.archive.org/w
 
 And in that decider Yu had all the right answers for the Weitz's riddles. A [Reclamation Sage](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) destroyed a [Stab Wound](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound), a [Hunt the Weak](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) took care of [Accursed Spirit](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accursed+Spirit) and [Undergrowth Scavenger](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undergrowth+Scavenger) outclassed anything on the other side of the board, giving the match to Yu and leaving the fate of the semifinals on Katz and Severson.
 
-![](http://media.wizards.com/2014/events/gppor14/sf_katz.jpg)
+![](https://i.ormos.uk/8b/2f/8b2fc04f72cb91ce4c80f3f26f511b6d91d74e67f665d8b68fd2dfc65270578f.jpg)
 
 **Katz vs. Severson**
 

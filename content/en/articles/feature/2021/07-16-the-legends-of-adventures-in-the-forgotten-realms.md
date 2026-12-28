@@ -195,7 +195,7 @@ Curious and studious, Hama Pashar is more interested in acquiring knowledge than
 
 **Nadaar, Selfless Paladin**
 
-![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_GCvMA3GTcE.png)![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)
+![Nadaar, Selfless Paladin](https://i.ormos.uk/93/a5/93a5d2035d7be22f1190c3c3ada8e2c46f08a1d81adf0cca284ddc540e51c385.png)![Nadaar, Selfless Paladin](https://media.wizards.com/2021/afr/en_BGAMt0sRFy.png)
 
 Bold and confident, the bronze-scaled dragonborn paladin Nadaar leads the adventuring party as they explore ruins across the Forgotten Realms. Though he never lets his enjoyment of exploration blunt his alertness—as danger certainly lurks around every corner—he takes a gleeful delight in all the precarious situations he ends up in. He knows his companions find comfort in having his armored bulk between them and any danger that lies ahead, and he is more than happy to bear the brunt of any attack.
 
@@ -438,7 +438,7 @@ Learn more:
 
 **Tiamat**
 
-![Tiamat](https://media.wizards.com/2021/afr/en_imcrTx7vhb.png)![Tiamat](https://media.wizards.com/2021/afr/en_rYOv6gakm1.png)
+![Tiamat](https://i.ormos.uk/d6/e8/d6e8022f98bf1b0d7ff31988177389468de0c30aeb97d39f777a6e70033ad498.png)![Tiamat](https://media.wizards.com/2021/afr/en_rYOv6gakm1.png)
 
 The five-headed progenitor of the chromatic dragons, Tiamat embodies the greed and vices of evil dragonkind. She dwells on Avernus, the first layer of the Nine Hells, but she believes that the Multiverse and all its treasures will one day be hers alone.
 

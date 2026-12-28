@@ -61,7 +61,7 @@ render_recovery:
 ---
 "The deck is really good against fair aggro decks or grindy midrange decks, but it has a hard time beating burn spells or countermagic," Michael Bonde explained when the video coverage team interviewed him at the beginning of the day. 
 
-![](http://media.wizards.com/2014/events/gpsto14/Michael-Bonde.jpg)
+![](https://i.ormos.uk/b2/c3/b2c33cfbd884272653a1f118df28b5c615fcf86546c73662a14ba4d82a4ba17a.jpg)
 
 *Michael Bonde* 
 

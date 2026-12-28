@@ -82,7 +82,7 @@ What else changes moving to Team Draft? In a normal draft you have to remember w
 
 Of course, there's usually more than one side to a story. Another team might have a different answer.
 
-![](http://media.wizards.com/2014/events/gpnas14/skarren_team.jpg)
+![](https://i.ormos.uk/bc/02/bc02150d323103ad2d9a7cca339ca36f613694e34bcd40e5d69222262b3d787c.jpg)
 
 *From left to right: 17th-ranked Alexander Hayne, Craig Wescoe, and Frank Skarren.*
 

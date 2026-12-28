@@ -102,7 +102,7 @@ Beyond that, the field seems extremely diverse at the top tables. Let's take a l
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/Elvestop.JPG)
+![](https://i.ormos.uk/59/fe/59fe25587f9710c6291cf0590d7c2d23075ad2d2466466a12e53b572ef206fe7.jpg)
 
  *Elves are performing well in the hands of experienced pilots.* 
 

@@ -57,7 +57,7 @@ After many rounds of Swiss and some great games of Magic, the Top 8 of Grand Pri
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_botelho.jpg)Name:** Chris Botelho
+**![](https://i.ormos.uk/72/2e/722e75b4caae39a0ae33c68704703af294838d5233a0d907aa7e7413f743af5c.jpg)Name:** Chris Botelho
 
 **Age:** 23
 
@@ -88,7 +88,7 @@ I'm almost too shell-shocked to say. Getting onto the Pro Tour is already unbeli
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_oliver.jpg)Name:** Oliver Tomajko
+**![](https://i.ormos.uk/f1/8a/f18a8be4770fa29f3858e2d48eb6b22353abd3911d806f36564eade3bcd4519f.jpg)Name:** Oliver Tomajko
 
 **Age:** 1738/115.867 \[15\]
 
@@ -119,7 +119,7 @@ It means that I get to go to the next PT and also that my brother, Gabriel, does
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_rietzl.jpg)Name:** Paul Rietzl
+**![](https://i.ormos.uk/5b/22/5b22a2cb4a534da85cb14881ad6a99051719fcac2fe53e1d603b15532a9affef.jpg)Name:** Paul Rietzl
 
 **Age:** 31
 
@@ -148,7 +148,7 @@ Helps wash the bad taste of Sydney out of my mouth. If I won it would be gone co
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_hantz.jpg)Name:** Michael Hantz
+**![](https://i.ormos.uk/b8/3f/b83f5c1397e893437bc1b8085284ca9054771f84a48ae6b3e633ff1ee86ed642.jpg)Name:** Michael Hantz
 
 **Age:** 26
 
@@ -179,7 +179,7 @@ Back on the PT! The 8 points would be a great start to a run at Gold.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_woo.jpg)Name:** Travis Woo
+**![](https://i.ormos.uk/8b/d7/8bd741db7fb8e7fff9ef85fe05896f8f93b98c71f5846c41f03e8280cba3703f.jpg)Name:** Travis Woo
 
 Age: 26
 
@@ -210,7 +210,7 @@ Feels good. Would be awesome to hold the trophy. #Magicforgood
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_mick.jpg)Name:** Max Mick
+**![](https://i.ormos.uk/9b/3d/9b3d13f33b4b62f66be969a48af41cbedd3d5133b6b3af0ec1d159943968c0ec.jpg)Name:** Max Mick
 
 **Age:** 14
 
@@ -241,7 +241,7 @@ It means a ton because it's my first Pro Tour and my first large event win.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_tanner.jpg)Name:** Tanner von Difloe
+**![](https://i.ormos.uk/04/e7/04e770d60e43ce604358bf45df4d06e32ea1f0524f21e721ab77af456b0ee556.jpg)Name:** Tanner von Difloe
 
 **Age:** 19
 
@@ -270,7 +270,7 @@ This is my first Top 8 at a high-level tournament, so it's pretty exciting.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gppor16/t8_santana.jpg)Name:** Robert Santana
+**![](https://i.ormos.uk/16/57/1657104a2647454760b2b6f133e551a4d06b1261aa280a46d70dec7dd9b43707.jpg)Name:** Robert Santana
 
 **Age:** 26
 

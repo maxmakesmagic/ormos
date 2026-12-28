@@ -69,7 +69,7 @@ Today's King of the Hill path is a hero's journey that left plenty of fallen pla
 
 Defending Pro Tour *Born of the Gods* champion and No. 11 Ranked Player Shaun McLaren got off to a rocky start by immediately falling off the throne as King of the Hill. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/mengucci.jpg)
+![](https://i.ormos.uk/6c/d6/6cd646b2c071c26b80766e23880dae7f76eac4d9800248cd3d82da5d3cabeb90.jpg)
 
  *Andrea Mengucci was able to de-throne Pro Tour* Born of the Gods *Champion Shaun Mclaren from the King of the Hill in Round 1. And as the tournament progressed, Mengucci made sure to keep that same seat warm personally all day.* 
 
@@ -101,7 +101,7 @@ The final round of Day 1 brought Mengucci to the ultimate ordeal he had to face:
 
 In the second game it was Chapin who, using the aid of Elspeth to his own ends, finally defeated the one who had been enthroned all day as King of the Hill. Of course, this meant an undefeated Chapin was now the king himself and was scheduled to return tomorrow to defend his domain.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/chapin_koth.jpg)
+![](https://i.ormos.uk/2b/ae/2bae01c18ff2cb145a9029445ef49d87c2b8cc7bbc008877272894dd3d7bf0a7.jpg)
 
  *Mengucci's incredible run as the King of the Hill was ended by Patrick Chapin thanks in part to the King of the Hill of Block Constructed: [Elspeth, Sun's Champion](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion).* 
 

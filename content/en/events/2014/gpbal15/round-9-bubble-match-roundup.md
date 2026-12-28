@@ -74,7 +74,7 @@ The deathtouch [Ruthless Ripper](https://web.archive.org/web/20141214000000/http
 
 Across the event hall, Pro Tour *Khans of Tarkir* semifinalist Mike Sigrist was squaring off in a bubble match against Ben Friedman, who looked to have his back against the wall in Game 3 as he faced down Sigrist's Temur army. Friedman had attempted to outlast the onslaught, with a [Disowned Ancestor](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) and an [Ainok Bond-Kin](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin), but an attack from Sigrist's [Rattleclaw Mystic](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic), [Longshot Squad](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad) and [Savage Knuckleblade](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) were too much to handle, and Friedman extended his hand, putting Sigrist into Day 2.
 
-![](http://media.wizards.com/2014/events/gpbal15/round-9-bbd.jpg)
+![](https://i.ormos.uk/e0/88/e08819bcb8aa9252311131853d9d0bbe274fc01583c4535db4c54cc5e3253422.jpg)
 
  *Mitchell Garrant's (right) [Sorin, Solemn Visitor](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) made several appearances, but never managed to stay long enough to defeat Brian Braun-Duin's morph army.* 
 

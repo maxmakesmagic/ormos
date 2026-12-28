@@ -70,7 +70,7 @@ Still, the game has become so competitive that it can be hard to properly prepar
 
 Simply put, the communities of many of the Southeast Asian countries are just smaller than the communities of most of the other regions in the world. Enter Team MTG Mint Card. Originally rising to recognition through the efforts of Chinese Taipei's Tzu-Ching Kuo and Hong Kong's Lee Shi Tian, MTG Mint Card has blossomed into one of the top teams in **Magic**, deserving of recognition alongside the other big boys of the game. The team has gone through a number of roster changes from Pro Tour to Pro Tour. This season, they notably worked with Japanese master Ken Yukuhiro for Pro Tour *Born of the Gods*, eventually putting Lee Shi Tian into the Top 8. Their other notable pickups were two little-known professional players from South Korea: Nam Sung Wook and Jun Young Park. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/mtgmintcard.jpg)
+![](https://i.ormos.uk/46/ce/46ce25690be6f578d475ac950ff8790033a667b98fd9925e30746bfc36a35e0f.jpg)
 
  *Team MTG Mint Card has become the shining force behind Asian **Magic** on the Pro Tour.* 
 
@@ -84,7 +84,7 @@ And it was a team effort all along. As soon as Nam locked up his Top 8, there wa
 
 Plati-Nam's performance in this Pro Tour speaks to their growth as a team and their skill level on the international stage. The team is made up of ten players from five different countries: Tan Gao and Han Bing of China, Wing Chun Yam and Lee Shi Tian of Hong Kong, Kelvin Chew and Chapman Sim of Singapore, Jun Young Park and Nam Sung Wook of South Korea, and Tzu-Ching Kuo and Ryan Young of Chinese Taipei. Each of these groups of players tested in their own internal tournaments, brought the results of each of them together, and then bashed them into one another until they had decided what was best. In the end, this resulted in the main deck of the Junk Constellation deck that the Korean team designed being combined with a new sideboard worked out by the team. This combination yielded fantastic results, catapulting Lee and Han into Platinum status for this upcoming season.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/nam.jpg)
+![](https://i.ormos.uk/79/d8/79d804e80bd65db75e57a6a0e01d2c9c8a5a83358f3b5eed6339e5d3fc0a6d50.jpg)
 
  *Nam's performance secures him Platinum status for next season, as the points he will get at Pro Tour **Magic** 2015 will earn him the threshold required.* 
 

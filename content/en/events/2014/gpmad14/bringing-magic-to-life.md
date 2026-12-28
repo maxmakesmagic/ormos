@@ -58,7 +58,7 @@ According to the Gatherer, Bulgaria's very own Svetlin Velinov is just one card 
 
 Quite a few of the cards he created have seen some tournament play and that is part of the reason why so many players wanted to get their copies of [Abrupt Decay](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), [Goblin Rabblemaster](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), or [Thundermaw Hellkite](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) signed by the artist.
 
-![](http://media.wizards.com/2014/events/gpmad14/16-artists-on-saturday.jpg)
+![](https://i.ormos.uk/fd/69/fd69166c342de058cd445a698f6579746e88219fb779314aed9af677049f31f1.jpg)
 
 *The Artists Booth was very popular with players on Saturday morning.*
 

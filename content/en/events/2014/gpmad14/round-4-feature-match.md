@@ -76,7 +76,7 @@ He used the opening and he tried to resolve [Pestermite](https://web.archive.org
 
 In the second game, Dickmann found a [Relic of Progenitus](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) in his opening hand and this way, he was able to slow down Riffert tremendously at the start of the game.
 
-![](http://media.wizards.com/2014/events/gpmad14/patrick-dickmann.jpg)
+![](https://i.ormos.uk/a4/61/a461e4bdf2d0bd78779e6f2ead1d5f35729e64763d44de8afa643bab298ea452.jpg)
 
 *Patrick Dickmann only needed one more game win to remain undefeated!*
 

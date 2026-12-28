@@ -102,7 +102,7 @@ Yes, it feels like relaxing on Easy Street when you have that much surprise [Lif
 
 "So you gain..." Lanthier counted it out on the board, "twenty-two."
 
-![](http://media.wizards.com/2014/events/gpott14/r4Lanthier.JPG)
+![](https://i.ormos.uk/aa/a2/aaa2aa217202cf189fb67420b3fe00a39a370169c58f460a274827084b852d14.jpg)
 
 *Dan Lanthier*
 

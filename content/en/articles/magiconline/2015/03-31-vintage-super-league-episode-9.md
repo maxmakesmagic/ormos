@@ -86,15 +86,15 @@ View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-v
 
 * * *
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep9_img1.jpg)
+![](https://i.ormos.uk/c5/58/c558beda0b17615f3e4a540406966d2f8e5d05cc02aa7b2cc76caa686f8663db.jpg)
 
 The way the pairings worked out, none of the five players at 3-5 are paired against each other. In other words, every single match this week features one player who can clinch “not last” by winning their match, but risks falling into a relegation tiebreaker if they lose. The key match will be the last match of the night: longtime close friends David and Bob wrap up the season with David’s elimination match. Note that there is guaranteed to be a tie for last if Dave wins, because at a minimum that will mean that Bob has lost … if every other 3-5 player wins then Bob and Dave actually just play again (though with different decks and on a different show).
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep9_img2.jpg)
+![](https://i.ormos.uk/5b/a0/5ba0d646d43fb143cf5d266012e20b93a184a3251dc3845931fcd3e3ff8893f7.jpg)
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep9_img3.jpg)
+![](https://i.ormos.uk/3a/3c/3a3c59cd798bea5fa81dc3bd71c973ab77e69b486a198890dfcaba509916fe14.jpg)
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep9_img4.jpg)
+![](https://i.ormos.uk/54/c4/54c49a4ef480c19e5581bed053f43498eb803d48a630c5c0fb5a5cc01912ad98.jpg)
 
 Speaking of David having his back against the wall, you will not believe what he pulled off last week against Rich Shay in order to stay alive and create all of this week’s drama. Skip ahead to the [8:15 mark](https://youtu.be/qyA5OGAPNeo?t=8m15s) to watch the truly crazy game, but the first 8 minutes are also worth watching if you want more context about the decks and the cards they are playing.
 

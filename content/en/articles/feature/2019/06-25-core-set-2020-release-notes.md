@@ -95,7 +95,7 @@ Go to [Locator.Wizards.com](https://web.archive.org/web/20190625000000/http://lo
 
 *Core Set 2020* prominently features the fiery Planeswalker Chandra Nalaar—her suite of awesome pyromantic abilities is represented not only by a variety of her spells, but also on three planeswalker cards available in booster packs (one uncommon, one rare, and one mythic rare) and a fourth that is included in the Chandra Planeswalker Deck.
 
-![Chandra, Novice Pyromancer](https://media.wizards.com/2019/m20/en_6nUh8cUFNU.png)
+![Chandra, Novice Pyromancer](https://i.ormos.uk/bd/b5/bdb528bcfec73a3167724091bec209f34dc27b062b5f1e7e42054f60c2ab3b8e.png)
 
 Chandra, Novice Pyromancer  
  3R  
@@ -612,7 +612,7 @@ Cerulean Drake
 
 * * *
 
-![Chandra, Acolyte of Flame](https://media.wizards.com/2019/m20/en_X4B4w4FaNX.png)
+![Chandra, Acolyte of Flame](https://i.ormos.uk/ef/42/ef4252ea3109091466484d090cf85f349b57360bb396ffc6cf0ec238283f0212.png)
 
 Chandra, Acolyte of Flame  
  1RR  
@@ -629,7 +629,7 @@ Chandra, Acolyte of Flame
 
 * * *
 
-![Chandra, Awakened Inferno](https://media.wizards.com/2019/m20/en_iTPMovcbiG.png)
+![Chandra, Awakened Inferno](https://i.ormos.uk/54/f0/54f094f78f0e03790363a6519f2b36bc671bc986100c5bcb467063d5e8b74a0e.png)
 
 Chandra, Awakened Inferno  
  4RR  
@@ -666,7 +666,7 @@ Chandra, Flame's Fury *(Planeswalker Deck only)*
 
 * * *
 
-![Chandra, Novice Pyromancer](https://media.wizards.com/2019/m20/en_6nUh8cUFNU.png)
+![Chandra, Novice Pyromancer](https://i.ormos.uk/bd/b5/bdb528bcfec73a3167724091bec209f34dc27b062b5f1e7e42054f60c2ab3b8e.png)
 
 Chandra, Novice Pyromancer  
  3R  
@@ -2079,7 +2079,7 @@ Sleep Paralysis
 
 * * *
 
-![Sorin, Imperious Bloodlord](https://media.wizards.com/2019/m20/en_baVaf4kTYX.png)
+![Sorin, Imperious Bloodlord](https://i.ormos.uk/ba/bb/babb0d2e6a84a65b105938b1f7526920ecd0a0f69ffd8f8bb419b0ee93fa14aa.png)
 
 Sorin, Imperious Bloodlord  
  2B  
@@ -2358,7 +2358,7 @@ Vilis, Broker of Blood
 
 * * *
 
-![Vivien, Arkbow Ranger](https://media.wizards.com/2019/m20/en_BuGNGOwmKl.png)
+![Vivien, Arkbow Ranger](https://i.ormos.uk/50/f9/50f981afe89f9a85444d5fc6e6f3433df47fb3dbf43fcfba87c4fc399dc350a0.png)
 
 Vivien, Arkbow Ranger  
  1GGG  
@@ -2402,7 +2402,7 @@ Vivien's Crocodile *(Planeswalker Deck only)*
 
 * * *
 
-![Voracious Hydra](https://media.wizards.com/2019/m20/en_uyHAjmIPvo.png)
+![Voracious Hydra](https://i.ormos.uk/8c/fc/8cfcae974567a993255572f91b418c49cf56bb868b2e56ef6656276e0ac669fd.png)
 
 Voracious Hydra  
  XGG  

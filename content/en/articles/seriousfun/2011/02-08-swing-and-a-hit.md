@@ -92,7 +92,7 @@ render_recovery:
 ---
 If the rumbling stampede of creatures didn't tip you off already perhaps the piercing burst of voice should: it's Battle Cry Week here, celebrating one of the newest mechanics to join **Magic**. In the face of the enemy, Mirrans charge forward and attack! 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf129_hero.jpg)  
+![](https://i.ormos.uk/af/93/af936a2c481cc701b34eca267770d08a569f9a7798c9455b4bef6da38d1bb5f2.jpg)
 
 Of course, with just seven cards to work with it's a less-than-tricky proposition. Since the answer to "How many ways are there to let loose a battle cry?" is pretty dull, the question then naturally becomes "How much fun can we really have with these guys?"  
  Answer: more than you'd suspect.

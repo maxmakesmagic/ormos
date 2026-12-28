@@ -59,7 +59,7 @@ After 15 hard-fought rounds of Standard, with a total of 1,162 others eliminated
 Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they are, why they chose their Standard deck, and more—by taking a look through the Top 8 profiles!
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Micheal-Maurici.jpg)MICHEAL MAURICI**
+**![](https://i.ormos.uk/5c/f6/5cf623dbea41c026dedefa0d11b6bdc3310814bce38af08ef20385929aa9a3f8.jpg)MICHEAL MAURICI**
 
 **Age**: 28
 
@@ -82,7 +82,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Arjan-van-Leeuwen.jpg)ARJAN VAN LEEUWEN**
+**![](https://i.ormos.uk/38/e5/38e5f4172c4736019036cf02fe0a5ea2bfffbd740bc90e9967e092922b99ad72.jpg)ARJAN VAN LEEUWEN**
 
 **Age**: 48
 
@@ -105,7 +105,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Benjamin-Luft.jpg)BENJAMIN LUFT**
+**![](https://i.ormos.uk/b6/73/b673be6f95c56c0c82701e319aafcf19e3bcd4d1a2fb2f1be466add9a841df35.jpg)BENJAMIN LUFT**
 
 **Age**: 31
 
@@ -128,7 +128,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Lukas-Blohon2.jpg)LUKAS BLOHON**
+**![](https://i.ormos.uk/9e/aa/9eaa31c89bd79669ccfb19e7f552251310e546651a689e1472049a98c666e23b.jpg)LUKAS BLOHON**
 
 **Age**: 27
 
@@ -151,7 +151,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Jelco-Bodewes2.jpg)JELCO BODEWES**
+**![](https://i.ormos.uk/f3/50/f350dceb8e11ab00c4762d168a9818f951b61b88d9bc17a8451ee3a9944e05e7.jpg)JELCO BODEWES**
 
 **Age**: 23
 
@@ -174,7 +174,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Thomas-Hendriks2.jpg)THOMAS HENDRIKS**
+**![](https://i.ormos.uk/fa/ab/faab527ab907a1e07a51b79870188bf2adcd191ed628c86c668cd08b2e6bec8b.jpg)THOMAS HENDRIKS**
 
 **Age**: 24
 
@@ -197,7 +197,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Alexander-Mertins.jpg)ALEXANDER MERTINS**
+**![](https://i.ormos.uk/34/0a/340a72525e712f9ef7fc3677dc949ad0396a1d824efda074dd1da01f3d5c4492.jpg)ALEXANDER MERTINS**
 
 **Age**: 26
 
@@ -220,7 +220,7 @@ Learn more about Grand Prix Amsterdam's Top 8 competitors—including who they a
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Top8_Raphael-Coors.jpg)RAPHAEL COORS**
+**![](https://i.ormos.uk/d3/1e/d31e4dcf1a650f01d8011cfad39947f0dadedb48724592037067502830fc5d6c.jpg)RAPHAEL COORS**
 
 **Age**: 30
 

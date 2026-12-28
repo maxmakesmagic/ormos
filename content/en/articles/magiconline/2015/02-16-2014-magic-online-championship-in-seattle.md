@@ -80,7 +80,7 @@ The sixteen 2014 *Magic Online* Championship finalists include:
 *   Two MOCS Last-Chance Qualifier winners
 *   The defending 2013 *Magic Online* champion, Lars Dam
 
-![](http://media.wizards.com/2015/mtgo/winner_photo.jpg)
+![](https://i.ormos.uk/9f/36/9f3632ef1a59938f9fbb9df4139356ee480e3fae1bb009e884076d4587d4f981.jpg)
 
 Think you have the skills to make it to next year's 2015 *Magic Online* Championship? The 2015 *Magic Online* Championship Series is under way now. Visit [this page](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en/2015-magic-online-championship-series) for more information and a full schedule of season championships.
 

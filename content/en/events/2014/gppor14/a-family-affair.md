@@ -112,7 +112,7 @@ The events that followed are also something you're hard-pressed to find outside 
 
 "We were soundly defeated," Lax announced to the gathered crowd. "They played really well."
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5087.JPG)
+![](https://i.ormos.uk/6c/4e/6c4e0a8bba844ceb14b212ecb7ab5cc126973b98298069542ef182a33fc4fbe9.jpg)
 
 *Randy and Stone look on as 13-year-old Richy puts away the game against Pro Tour *Dragon's Maze* champion Craig Wescoe. Wescoe, Hayne and Lax were happy to talk to the Kaechs and sign tokens for the family after losing to them in Round 4 of Grand Prix Portland.* 
 

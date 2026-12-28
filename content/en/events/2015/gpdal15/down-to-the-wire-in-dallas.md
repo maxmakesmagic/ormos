@@ -68,7 +68,7 @@ It's been the dominant story of the past few months, and with good reason. Both 
 
 Hayne, with 42 points, has a three-point lead over Maynard. But the [Tarmogoyf](https://web.archive.org/web/20150725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) aficionado has refused to go down quietly; he made the trip to Buenos Aires a month ago and pulled out a surprise win to tie Hayne and breathe fresh life into the race. Hayne, not to be outdone, struck back with an 11th-place finish in Montreal the next week to pick up three points.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-maynard.jpg)  
+![](https://i.ormos.uk/6b/ca/6bca25d9207615f56e1ce8f04548962216d8a3f6ebe307a35cfd77c9eb1343ce.jpg)\
 *Maynard threw down the gauntlet after his victory in Buenos Aires.*
 
 That brings us to this weekend, where everything is on the line for both players. Hayne — who last year missed Worlds on a tiebreaker — has the edge entering the Grand Prix, but it's anyone's race.

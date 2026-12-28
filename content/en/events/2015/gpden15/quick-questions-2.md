@@ -76,7 +76,7 @@ In this Standard, just about everything is playable. But sometimes "just about" 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Paul%20Cheon.jpg)
+![](https://i.ormos.uk/a0/b5/a0b5108aa0397425e4515527a89b960e3123556622d131ddb22c45de067784d9.jpg)
 
  ***Paul Cheon:** I think Blue Control is pretty unplayable right now. I just need one more early blue disruption spell. The best two-mana counterspell is [Disdainful Stroke](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke), and that's a late-game card. Can I just get a [Mana Leak](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) one time?* 
 

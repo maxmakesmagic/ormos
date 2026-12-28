@@ -54,7 +54,7 @@ render_recovery: []
 ---
 To many, Gold level pro, Craig Wescoe needs no introduction. Wescoe has five Grand Prix Top 8s and three Pro Tour Top 8s, including a win. Wescoe has proven, time and again, that he has what it takes to compete and win at the very highest levels of competition. I had the opportunity to sit down with the 2013 Pro Tour San Diego Champion for a conversation about his relationship with *Magic*: the Gathering.
 
-![](http://media.wizards.com/2014/events/gpden15/wescoe.JPG)
+![](https://i.ormos.uk/c0/0d/c00dd5017b3b66bc5bb6955cd43285961e24330d65f522c9f24bef79d62ad3b4.jpg)
 
 *Craig Wescoe*
 

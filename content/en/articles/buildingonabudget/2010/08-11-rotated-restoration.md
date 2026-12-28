@@ -240,7 +240,7 @@ I lost the roll and picked up Island, Mountain, Fieldmist Borderpost, Mistvein B
 
 I drew Ardent Plea after using the Rift Bolt on my opponent's face. I played my Island, cast Coalition Relic, sacrificed both my lands to the Greater Gargadon, and cast Ardent Plea. I flipped into a Restore Balance and destroyed all four of my opponent's lands and both of his creatures. I passed the turn back to my opponent. He passed the turn back without any play. I drew Tezzeret the Seeker, cast my last Borderpost, and passed the turn. My opponent played a Cascade Bluffs and passed the turn back. I drew a Forest, played it, cast Tezzeret the Seeker, and untapped a pair of artifacts. My opponent used his Ancestral Vision on himself, played a Flooded Grove, and passed the turn back to me. I used Tezzeret's ultimate and attacked for lethal damage. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -253,7 +253,7 @@ I won the roll, mulliganed, and kept Plains, Veinfire Borderpost, Wildfield Bord
 
 I drew another Coaltion Relic and attempted to cast it. My opponent used a Cryptic Command to counter the Coalition Relic and return a Borderpost back to my hand. My opponent attacked me for 3 and passed the turn back. I drew Greater Gargadon, replayed my Borderpost, and passed the turn. My opponent attacked me for 6 after activating a Mutavault, and passed the turn. It was a do-or-die situation so I attempted to cast Ardent Plea, I cascaded into Restore Balance and my opponent had the Spellstutter Sprite. On his turn he had another land and was able to activate the Mutavault and the Conclave. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_1.jpg) 
+![](https://i.ormos.uk/3b/f7/3bf729e1f6142194e41d9d16c06018473660a9084bd06a8348145e58f8b8f8f4.jpg)
 
   
 
@@ -264,7 +264,7 @@ I drew another Coaltion Relic and attempted to cast it. My opponent used a Crypt
 
 I lost the roll and kept Island, Swamp, Veinfire Borderpost, Coalition Relic, Greater Gargadon, Demonic Dread, Restore Balance. My opponent played a land and passed the turn. I drew a Mountain, played it, suspended Greater Gargadon, and passed the turn. My opponent cycled a guy on my end step, drew for his turn, played another land and passed the turn. I drew a Mistvein Borderpost, cast both of my Borderposts, and passed the turn. My opponent cycled another creature on my end step. My opponent evoked an Ingot Chewer and destroyed one of my Borderpost before passing the turn. I drew a Wildfield Borderpost, cast it, and passed the turn back to my opponent. My opponent drew another Ingot Chewer off the top and evoked it. He cast an Ardent Plea and flipped into Living End, the Ingot Chewers destroyed the remainder of my mana and he attacked me with a 5/1. I drew for my turn and didn't find any help. I conceded. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_2.jpg) 
+![](https://i.ormos.uk/5f/57/5f57c5ad94d53481e7dd20bf9f79f53269baed0f74b6eac5fc58a7ac1d367891.jpg)
 
   
 
@@ -277,7 +277,7 @@ I won the roll, mulliganed twice, and kept, Mountain, Greater Gargadon, Firewild
 
 I drew the Greater Gargadon I had revealed the turn before, suspended it, played my land, tapped it for mana, sacrificed it to the second Gargadon, cast Violent Outburst, and flipped into Restore Balance. I left my opponent with no cards in hand and no permanents in play. I passed the turn. My opponent drew his card and passed the turn. I drew an Island, played it, sacrificed all my permanents to the Greater Gargadon with less counters, attacked for 9, and passed the turn. My opponent drew another card and passed the turn. I attacked for another 9 and passed the turn. My opponent drew for his turn and conceded. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_2.jpg) 
+![](https://i.ormos.uk/8e/65/8e658a0c0adaa807eaa5dcafac2418bb8258bd63089ce35609394effde711372.jpg)
 
   
 

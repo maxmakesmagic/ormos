@@ -57,7 +57,7 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Field Reports** 
 
-![](http://media.wizards.com/images/magic/daily/activity/da685_kessla.jpg)
+![](https://i.ormos.uk/92/fd/92fd21523a7480348ce572db266c69fb7723588c35a9de9a04349f58fb5429c5.jpg)
 
 [Kessla of Temple Might](https://web.archive.org/web/20130408094820/http://www.wizards.com/magic/mirrodin/#!blog,1010) 
 

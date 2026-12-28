@@ -82,7 +82,7 @@ Like the first game, both players had to mulligan, but that didn't stop the litt
 
 Then Red-Green Monsters did as it does. Scheid powered out a fourth-turn [Stormbreath Dragon](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and began the assault. That was hit with a Hero's Downfall, obviously, but Scheid didn't miss a beat and cast a second. 
 
-![](http://media.wizards.com/2014/events/gpla14/SF%20-%20Scheid.jpg)
+![](https://i.ormos.uk/77/46/7746eb978d74bc9bff0ee1a1a7bb6a5804927ec70604c880d2042edca528b5a5.jpg)
 
 *Daniel Scheid* 
 

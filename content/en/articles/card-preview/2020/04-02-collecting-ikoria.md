@@ -114,7 +114,7 @@ Lukka highlights a different approach to living in a world filled with monsters.
 
 There is one additional showcase treatment that you could get in the showcase rare or mythic rare slot featuring amazing new lands, but we can't show you those just yet!
 
-![Luminous Broodmoth](https://media.wizards.com/2020/iko/en_PjLvkLzdSQ.png)
+![Luminous Broodmoth](https://i.ormos.uk/e6/c9/e6c99670008feeb5700e9d5ea5ae785548f0d18193bbb6e09eb953f6f2808e02.png)
 
 As we worked on *Ikoria: Lair of Behemoths*, we knew we had an amazing opportunity to tap into the cultural phenomenon of Godzilla. *Magic* was finally going to a world filled with its most epic monsters, so it was too good of an opportunity to miss partnering with the Toho Corporation and its iconic monsters such as Godzilla, Mothra, and King Ghidorah. We call these cards Godzilla Series Monster cards.
 

@@ -75,7 +75,7 @@ The pair began to trade both damage and creatures until a [Stoneshock Giant](htt
 
 Again the mirrored starts, though this time Jensen had the more impressive one in Solider of the Pantheon, compared to Yam's [Akroan Crusader](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader). Of course, when [Flamespeaker's Will](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker%27s+Will) landed on the [Crusade](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)r to both allow it to crash in and create a blocker to trade with the Soldier, that conventional wisdom was challenged. 
 
-![](http://media.wizards.com/2014/events/gpdc14/q_yam.jpg)
+![](https://i.ormos.uk/67/5c/675c6160eb64d4f5de166553b9a5c35d3b8ff348804f956812a634122655d7c4.jpg)
 
   
 

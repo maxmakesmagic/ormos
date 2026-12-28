@@ -64,7 +64,7 @@ As Watanabe began his third game with a [Sungrace Pegasus](https://web.archive.o
 
 A Saito win meant that three tight matches would all come down to the final game between hall of famer Kenji Tsumura taking on Jeremy Lochridge. In the end Tsumura's green fatties were just fat enough to break through to give him the win and his team a ticket into Day 2.
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5132.JPG)
+![](https://i.ormos.uk/38/b6/38b6f376a5bf784fa8657d36b157acd44248db7e8faea081c1af06efff2aa2e0.jpg)
 
 *The powerhouse team from Japan squeaked out a close victory to advance to Day 2.* 
 

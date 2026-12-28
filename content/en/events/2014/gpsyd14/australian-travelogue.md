@@ -58,7 +58,7 @@ Hayne won Pro Tour *Avacyn Restored* in 2012 with a rogue Miracles deck, and has
 
 "We've already seen the Opera house and the Harbour Bridge, and visited the Botanic Gardens," said Hayne, "After the GP we'll be spending a week up in Cairns, seeing the rainforest and Great Barrier Reef."
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R5_HayneWilson_Travel.jpg)
+![](https://i.ormos.uk/98/6a/986a97e12c38c4087324e470cc04d6dab6600b4d6cdf80602fdc0befb5b4e95f.jpg)
 
 *Jacob Wilson and Alexander Hayne chat whimsically of their travels.* 
 

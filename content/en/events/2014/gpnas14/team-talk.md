@@ -82,7 +82,7 @@ There is a lot of doubling back in Team Sealed deck construction. There's also a
 
 Pro Tour champions (17) Alex Hayne and Craig Wescoe, along with Grand Prix champ Frank Skarren, starting moving around their seats to figure out who should play which build, and to get extra eyes on each deck. The scuffle of metal chair legs on the ground and few steps around the table added to the general murmur of the room.
 
-![](http://media.wizards.com/2014/events/gpnas14/Craig%20Wescoe,%20Frank%20Skarren,%20Alex%20Hayne.jpg)
+![](https://i.ormos.uk/5a/72/5a72ef5ac7873cb71f1470962f7da471b9b386e17857636c6013db10132b3963.jpg)
 
 *Craig Wescoe, Frank Skarren, Alex Hayne* 
 

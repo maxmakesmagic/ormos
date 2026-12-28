@@ -64,7 +64,7 @@ Both players emptied their hands quickly and soon the board was a mess while Oli
 
 That all changed in the blink of an eye when Black broke the stalemate with a backbreaking [Incremental Growth](https://web.archive.org/web/20141123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth), though. He started charging into the red zone and Oliver, ahead many cards, quickly found himself chump blocking just to survive. 
 
-![](http://media.wizards.com/2014/events/gpott14/qfoliver.JPG)
+![](https://i.ormos.uk/af/51/af5176e6edca4836c22aa426e257e35f80e34f0ccab38a5b93ff5f8ce48ca74b.jpg)
 
 *Neal Oliver* 
 

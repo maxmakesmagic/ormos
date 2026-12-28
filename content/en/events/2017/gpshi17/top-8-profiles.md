@@ -60,7 +60,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Ryohei Kirino
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Ryohei-Kirino.jpg)
+![](https://i.ormos.uk/cc/22/cc2212607e7debbf7c8fb74fa290d7056bcfc8b54077597fc5edb5be87ca63f2.jpg)
 
 **Age**: 27 
 
@@ -84,7 +84,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Wentao Qi
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Qi-Wentao.jpg)
+![](https://i.ormos.uk/0a/50/0a5004e85b1ebf7a0630047c28470189684926c2ecd3a0c040c79a6b009b4dfd.jpg)
 
 **Age**: 29 
 
@@ -108,7 +108,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Masayasu Tanahashi
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Masayasu-Tanahashi.jpg)
+![](https://i.ormos.uk/4a/5e/4a5e61a340d22c2391a8d45b71fe55a3182c1502e7e4c998a3a4717d33904e1b.jpg)
 
 **Age**: 33 
 
@@ -132,7 +132,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Yusuke Sasabe
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Yusuke-Sasabe.jpg)
+![](https://i.ormos.uk/b4/27/b42716bc8b0123956e91c11e83d6cdfb669814f54ee962fb09419ecf329ca725.jpg)
 
 **Age**: 27 
 
@@ -154,7 +154,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Sungeun Je
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Je-Sungeun.jpg)
+![](https://i.ormos.uk/bf/f3/bff36b020a161eeaabfe9d1a8031f73f3e001037de37fee92ea00e201bbc9876.jpg)
 
 **Age**: 30 
 
@@ -178,7 +178,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Takanori Watanabe
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Takanori-Watanabe.jpg)
+![](https://i.ormos.uk/7c/a5/7ca59fa1df10fab6e1f0e3990c9e684af8eb308f00c176d2b6f43a5d533d64cd.jpg)
 
 **Age**: 27 
 
@@ -204,7 +204,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Akihiro Miyamoto
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Akihiro-Miyamoto.jpg)
+![](https://i.ormos.uk/9b/8f/9b8fe7acbd2f8f65d5c20f62d67fe8f8c8ee44ffa12ea59186c02fbe6e0a6736.jpg)
 
 **Age**: 28 
 
@@ -228,7 +228,7 @@ After 15 rounds of Standard, only eight players remained in the running for the 
 
 ### Motoaki Itou
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Motoaki-Itou.jpg)
+![](https://i.ormos.uk/94/e1/94e1ee8327e5e17bf29693fe542ce4792b5c5fc4d025c8d7fb2e32bc4df7ccdb.jpg)
 
 **Age**: 31 
 

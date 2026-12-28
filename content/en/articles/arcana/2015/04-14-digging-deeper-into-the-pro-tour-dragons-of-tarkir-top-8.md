@@ -73,7 +73,7 @@ So who are these people? What did the Top 8 mean to them?
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/dang_ptdtk.jpg)
+![](https://i.ormos.uk/e6/92/e692d810b7523ff3ccdf6ab48193c9328868f53b89f9a35d8f9be453f39c8572.jpg)
 
 *Martin Dang*
 
@@ -85,7 +85,7 @@ And he did. He qualified for this Pro Tour via *Magic Online* and its Championsh
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/sullivan_ptdtk.jpg)
+![](https://i.ormos.uk/0c/a3/0ca312839520f0f25afdcb7e37ae2e162a408be78a39e81693a9e30cd59533bb.jpg)
 
 *Adrian Sullivan*
 
@@ -97,7 +97,7 @@ Sullivan stated that a Pro Tour victory would mean "the culmination of 22 years 
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/ohlschwagger_ptdtk.jpg)
+![](https://i.ormos.uk/27/98/2798e2b7a4073fc65376dc8fa2737c98749d3f0366a1e4a6e5b2a0ce52af4b04.jpg)
 
 *Andrew Ohlschwager*
 
@@ -121,7 +121,7 @@ He described Chung as a very laid-back and relaxed person, typical of the player
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/strasky_ptdtk.jpg)
+![](https://i.ormos.uk/e6/fe/e6fe52106962077119b6aa92fd0782ac8f7e699c6a71c283c77251c93984d35d.jpg)
 
 *Ondrej Strasky*
 
@@ -133,7 +133,7 @@ In any case, one can hardly argue with Strasky's results. For Strasky, this Top 
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/hendricks_ptdtk.jpg)
+![](https://i.ormos.uk/8c/40/8c402406f56c5bd53d461810b9c49f3ad0a6f718ee2c6aa4903b89f98c1b404a.jpg)
 
 *Thomas Hendriks*
 
@@ -147,7 +147,7 @@ The Cabin Crew also had a nickname for Hendriks. "Whereas Straca was 'the kid,' 
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/cammilluzzi_ptdtk.jpg)
+![](https://i.ormos.uk/09/47/09472cf6b62bbb9de4cb0f4f540c1e148868c1951db5a2900dd971a7c76c6750.jpg)
 
 *Marco Cammilluzzi*
 
@@ -159,7 +159,7 @@ Alessandro Portaro, who has known Cammilluzzi for eight years ("Nine maybe? I do
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/yasooka_ptdtk.jpg)
+![](https://i.ormos.uk/b6/e5/b6e54fdb66b00d1936adfec251c8b6ccb87fc1bbe6ff1527a05daa4ffcb97df6.jpg)
 
 Shota Yasooka
 

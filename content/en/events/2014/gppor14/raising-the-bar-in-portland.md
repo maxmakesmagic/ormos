@@ -76,7 +76,7 @@ The next domino was the prize structure. Rather than simply offering packs for w
 
 That's exactly that the Prize Wall does. Players can choose to either receive booster packs or special tickets for their finishes in side events. They can save up those tickets over the course of the weekend to trade them in for an array of prizes offered by Cascade Games and ChannelFireball, from novelty prizes such as the axe and a set of Funko Pop! vinyl figures to rare cards or From the Vault sets. 
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5057.JPG)
+![](https://i.ormos.uk/ad/1e/ad1e80698f2f908c8f1652b41b94164de35fea7c519435c9eebdf943cedd2efa.jpg)
 
   
 

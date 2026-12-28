@@ -64,7 +64,7 @@ What are the best cards in both your Booster Drafts today?
  ***Han Bing:** Pod 1: [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws)  
  Pod 2: [Utter End](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Charles-Lai.jpg)
+![](https://i.ormos.uk/d0/50/d050a348afe952f75609beebfd25ea92e88ce9d59fe1a5628fb6a67b45d01e6c.jpg)
 
  ***Charles Lai:** Pod 1: [Winterflame](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame). It won me a crucial game.  
  Pod 2: Either [Siege Rhino](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) or [High Sentinels of Arashin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin).* 
@@ -74,7 +74,7 @@ What are the best cards in both your Booster Drafts today?
  ***Yuuki Ichikawa:** Pod 1: [Empty the Pits](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). That card is crazy.  
  Pod 2: Double [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten)!* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Zhang-Mengqiu.jpg)
+![](https://i.ormos.uk/19/d2/19d223dedd9ea77bdc7ed354a0094ca00c6d1296b20d6b9fc3c90223eae8ea74.jpg)
 
  ***Zhang Mengqiu:** Pod 1: [Butcher of the Horde](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde)  
  Pod 2: My deck is terrible, I think the best card is [Warden of the Eye](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye).* 

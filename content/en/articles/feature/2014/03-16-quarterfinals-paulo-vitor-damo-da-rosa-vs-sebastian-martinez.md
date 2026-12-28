@@ -67,7 +67,7 @@ Considering the way Brazilian Hall of Famer Paulo Vitor Damo da Rosa has been ru
 
 Damo da Rosa has chosen to go with Esper Control for Grand Prix Buenos Aires, no big surprise given his history with the deck. Still, he has been disillusioned with it in recent weeks, as he has said that it feels like he can never seem to win with the deck, but can't ever seem to beat it when he plays against it. If his Top 8 appearance is any indication, it appears that he and the deck have hashed out their differences, as he stands ready to try for his second Grand Prix title.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/qf_pv.jpg)
+![](https://i.ormos.uk/27/07/2707ac1d9c2a5af4c92d1af2b05491b6d75dd77e8bcb0cde120b038842ef88c6.jpg)
 
   
 
@@ -77,7 +77,7 @@ Martinez, meanwhile, found his deck in an unlikely place: winning a random US lo
 
 Martinez jumped out to an early lead against his neighbor to the north. The combined efforts of a [Mutavault](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and [Lifebane Zombie](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) dropped Damo da Rosa all the way down to 7, all the while keeping more or less perfect information on the contents of Damo da Rosa's hand. Before the death blow could come, Damo da Rosa managed to piece together a [Detention Sphere](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), [Last Breath](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath), and his own [Mutavault](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) to completely neuter Martinez's attack. The most thrilling moment of the game came just two turns later, after Damo da Rosa had scryed a card to the top of his deck with [Temple of Deceit](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Deceit). Martinez made an attempt to cast [Rakdos's Return](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return), tapping out to try and clear Damo da Rosa's hand. The Brazilian Hall of Famer calmly tapped all but two of his mana to cast [Sphinx's Revelation](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for three, drawing into the [Syncopate](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) that he had placed on top of his deck, which he promptly cast with his remaining two mana. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/qf_martinez.jpg)
+![](https://i.ormos.uk/ad/dd/adddf9cbf6beef7abde1eacdad22f9280aab3eb92830869416d1644e1f608499.jpg)
 
   
 

@@ -56,7 +56,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 
  
 
-**![](http://media.wizards.com/2015/events/gpsan15/t8_caceres.jpg)Rodrigo A López Cáceres**
+**![](https://i.ormos.uk/a5/2b/a52b5bd527a47d1070337555f482ab30ae2506165b3a29eb1e5c90edd4fa4fc8.jpg)Rodrigo A López Cáceres**
 
 **Age, Hometown, Occupation**: 29 / Santiago
 
@@ -73,7 +73,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_truyol.jpg)Esteban Truyol**
+**![](https://i.ormos.uk/ba/78/ba78662052f4408d39883d7fe184da87adf5707457ff100ad449a926b887cdd2.jpg)Esteban Truyol**
 
 **Age, Hometown, Occupation**: 30 / Santiago / Filmmaker
 
@@ -89,7 +89,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpsan15/t8_flores.jpg)Christian Flores**
+**![](https://i.ormos.uk/e6/90/e690cb0e2a9807e5e07541b5d24aa9accd7aa6c0008cf27dff4b3d163278d734.jpg)Christian Flores**
 
 **Age, Hometown, Occupation**: 31 / Santiago / Freelance
 
@@ -106,7 +106,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_ochoa.jpg)Claudio Barrientos Ochoa**
+**![](https://i.ormos.uk/32/47/324708742899f36776231c54aaa51de621bbdd05697ee75136931cff0ed5fcf7.jpg)Claudio Barrientos Ochoa**
 
 **Age, Hometown, Occupation**: 30 / Both in the north and south of Chile!
 
@@ -123,7 +123,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_sanchez.jpg)Alberto Sanchez**
+**![](https://i.ormos.uk/9e/e8/9ee89d201549e5c4468b677317b26fe703008e466533bc033f53f753121e362c.jpg)Alberto Sanchez**
 
 **Age, Hometown, Occupation**: 28 / Santiago ./ Actor
 
@@ -140,7 +140,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_saito.jpg)Tomoharu Saito**
+**![](https://i.ormos.uk/a7/ea/a7ea8b9a58cb92a7e4d1bcb47609b6cea6c59ef3f4e2ac1dbb4f280ecc3bc5af.jpg)Tomoharu Saito**
 
 **Age, Hometown, Occupation**: 31 / Narita, Chiba, Japan / Hareruya CEO and Pro Player
 
@@ -157,7 +157,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_guerra.jpg)Jorge Guerra**
+**![](https://i.ormos.uk/f7/09/f70925531b45d94dd380c9739bf89fd1ae29e08cde768c1cee172db7fd1f46ab.jpg)Jorge Guerra**
 
 **Age, Hometown, Occupation**: 28 / Santiago / Software Developer
 
@@ -174,7 +174,7 @@ Learn more about Grand Prix Santiago's Top 8 competitors by taking a look throug
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpsan15/t8_quirago.jpg)Martin Quiroga**
+**![](https://i.ormos.uk/69/0e/690ecaf3845bb215f11c1a6e467cf1049b8dcc6607f040e0552b42a932187d2b.jpg)Martin Quiroga**
 
 **Age, Hometown, Occupation**: 27 / Argentina / Limited Pro
 

@@ -47,7 +47,7 @@ render_recovery: []
 These eight players battled through fifteen rounds of fierce Legacy competition, going up against some of the most powerful decks that Magic has to offer. Congratulations to the GP Vegas Legacy Top 8 competitors!
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_keith.jpg)Name:** Jody Keith
+**![](https://i.ormos.uk/dc/a9/dca9ee8e4073b4781196a60279dbe41fa6672df6ea522a4dc8bf89f1d6504cf2.jpg)Name:** Jody Keith
 
 **Twitter Handle:** @JodyMFKeith
 
@@ -80,7 +80,7 @@ It would mean the most to me. I’ve been playing long enough, and all the suppo
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_cathro.jpg)Name:** Daniel Cathro
+**![](https://i.ormos.uk/45/61/45617db82d101c5894a4116f19a87d3148ff2e6471bf03a84bda8915c7f17004.jpg)Name:** Daniel Cathro
 
 **Twitter Handle:** @djcathro
 
@@ -113,7 +113,7 @@ A lot? It would make it hard to match my finish tomorrow at the Modern Grand Pri
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_iaali.jpg)Name:** Chris Iaali
+**![](https://i.ormos.uk/84/6f/846f075e9e2a961a35ae1e94a0e1e72bf342202a4e7388bba7a8a589606f2451.jpg)Name:** Chris Iaali
 
 **Hometown:** Riverside, CA
 
@@ -142,7 +142,7 @@ It would tie me with GP Portland winner Robert Santana for most Grand Prix wins 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_haversat.jpg)Name:** Jake Haversat
+**![](https://i.ormos.uk/83/c5/83c55d53273f34d32057a446a3e70e6f9b7adf2d952641970edc1020077c0912.jpg)Name:** Jake Haversat
 
 **Twitter Handle:** @InsolentNeonate
 
@@ -175,7 +175,7 @@ A good start to the weekend.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_calderon.jpg)Name:** Andrew Calderon
+**![](https://i.ormos.uk/ae/4b/ae4bd1497e28f1402bf8ce4640bc6f4007eddb72888dcecc448ea287f9d13df7.jpg)Name:** Andrew Calderon
 
 **Hometown:** Miami
 
@@ -208,7 +208,7 @@ Bringing a major trophy back to my gaming community.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_tharmaratnam.jpg)Name:** Samuel Tharmaratnam (Sammy T)
+**![](https://i.ormos.uk/c2/52/c252798eee5b3bb7c1d7f7f2ef7533a36486bef8265e0637fbbd9288d9299405.jpg)Name:** Samuel Tharmaratnam (Sammy T)
 
 **Twitter Handle:** @SammyTMTG
 

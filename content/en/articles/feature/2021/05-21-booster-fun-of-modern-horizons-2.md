@@ -145,7 +145,7 @@ Borderless cards are a perpetual fan favorite—and why not? *Magic* alternate a
 
 Consider for a moment the versatile, the humble, Counterspell:
 
-![Modern Horizons 2 Counterspell card](https://media.wizards.com/2021/mh2/en_bfRPBIr2N1.png)![Modern Horizons 2 borderless Counterspell card](https://media.wizards.com/2021/mh2/en_mkySyoXR1c.png)
+![Modern Horizons 2 Counterspell card](https://i.ormos.uk/53/49/53492ba409c83195081ebde5826530533a1d1dfd4157c9877652d543d9635461.png)![Modern Horizons 2 borderless Counterspell card](https://media.wizards.com/2021/mh2/en_mkySyoXR1c.png)
 
 Who are we kidding? Humility is not in this card's vocabulary!
 

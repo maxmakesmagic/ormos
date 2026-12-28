@@ -76,7 +76,7 @@ Oliver won the roll and chose to draw, keeping a hand with two Forests, Island, 
 
 On Soorani's turn he cast [Scout the Borders](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout+the+Borders), with a [Treasure Cruise](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and a handful of other spells heading to the graveyard and indicating that Soorani's deck would be leaning heavily on the delve mechanic. His follow-up play, a [Rakshasa Vizier](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Vizier), confirmed this.
 
-![](http://media.wizards.com/2014/events/gpbal15/round-5-feature-soorani.jpg)
+![](https://i.ormos.uk/20/e4/20e4c95253caab001aff6d0f6921cfe67050930e571fad06bf74a16e84d3bab5.jpg)
 
 *Soorani pushes his advantage as Oliver misses land drops.* 
 

@@ -94,7 +94,7 @@ Lee Sharpe, Digital Product Manager for *Magic Online* Events, returns to bring 
 
 Read the full [article](/en/articles/magiconline/2015/10-19-october-2015-event-changes) for the details on how you can get the Power Nine . . .
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 . . .as well as this disturbing textless promo!
 

@@ -70,7 +70,7 @@ Preparing for four different formats can also prove difficult if you're short on
 
 "A deck like [Gifts Ungiven](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) requires practice, not theory," said Butakov. "And I didn't have a lot of time to practice." This led to his choice being Jund for the day, as Jund theoretically is very good against a more aggressive metagame. He is not alone. Two other players also chose to sleeve up Jund, making it the most popular deck for the Modern portion of this event. He is joined by Tamas Glied and Bing Luke as the tournament's Jund pilots.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/butakov_ingame.jpg)  
+![](https://i.ormos.uk/0b/e2/0be2276ecd0c13cf5886bcae724b0d9f5ba588428971c6e066d8d1a74a15b899.jpg)\
 *Dmitriy Butakov went with the deck that is easier to prepare with in theory, rather than the archetype that is best to prepare with through practice.* 
 
  
@@ -79,7 +79,7 @@ Alongside Jund as the most played archetype is Tarmo-Twin, with David Kaufmann, 
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/alkio_ingame.jpg)  
+![](https://i.ormos.uk/ae/d4/aed42762b3bc9f55552f03c97a786fdc5f339632a8f3b8393956428ffdfd5f6b.jpg)\
 *Alkio swapped deck builds from Pro Tour *Born of the Gods* to this event, though he is still playing the same archetype.* 
 
  
@@ -92,7 +92,7 @@ Sitting at two pilots each are Melira Pod, being played by Seth Manfield and Lar
 
 With regards to Melira Pod, the concern of the life combo not being an active win condition due to **Magic Online**'s timer was certainly a concern for players like Manfield. "If this were a paper event, I'd just jam Pod," Manfield said. "And against an unknown field like this one, I still think Melira Pod is my choice. But I was – and still am – worried of timing out. I don't think the life combo with Melira Pod matters much in this field, but it's still a worry."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/manfield_ingame.jpg)  
+![](https://i.ormos.uk/d7/fe/d7fef262b088522b24206b60f114211985f93f9053195d64caf48cba41707dba.jpg)\
 *Seth Manfield was wavering between Melira Pod or another option, given that one of the Pod win conditions was hardly an actual way to win in **Magic Online**. However, in the end, he ended up going with the deck he is most comfortable with.* 
 
  
@@ -103,7 +103,7 @@ On the other side of the two-of archetypes, Merfolk has the advantage of being a
 
 The deck also takes full advantage of [Meddling Mage](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), a creature that Rogasner in particular wanted to play for this event. "I wanted to play a deck with [Meddling Mage](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), and Merfolk was the best shell for that," he said. "I've been playing Merfolk for years, but then I stopped when [Supreme Verdict](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) and [Abrupt Decay](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) were printed since those cards wreck the deck." He noted that the addition of [Meddling Mage](https://web.archive.org/web/20140328000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) shores up these weaknesses a lot, giving him a way to stop not only combo cards from resolving against him, but uncounterable creature-killers like the aforementioned removal spells.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/merfolk_players.jpg)  
+![](https://i.ormos.uk/07/26/0726e0518b8e9cc858d3c6a66bf1d53567df8b120bcb7559619b8fb1b9416153.jpg)\
 *Both Gabriel Rogasner and Ondrej Strasky, the tournament's two Modern Merfolk players, fittingly sitting side-by-side at their appropriate stations.* 
 
  

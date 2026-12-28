@@ -67,7 +67,7 @@ Game one, in general, should be good for the control deck; the black deck has si
 
 The match started slowly, with both players having no action in the first turns. On turn two, Ward played an untapped dual land, taking 2 and representing [Syncopate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). Now, Berni had a choice, he could call the bluff (or choose to get the [Syncopate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) out of the way), or he could wait a turn. He chose to wait a turn, in the likelihood that Ward does not have another untapped land. He did just take two to play his land after all, which he would not have done if he had a basic land to play instead, so there is a decent chance he will not be able to cast [Syncopate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) for two on the following turn. Ward played another untapped dual land on turn three, and Berni decided he's had enough waiting and cast a [Nightveil Specter](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), which sure enough drew out the [Syncopate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_ward.jpg)
+![](https://i.ormos.uk/da/59/da59c7bc83beae7322d53e2a26b3e0a4d53bed374efa128569d49e20157fddd1.jpg)
 
 *Daniel Ward* 
 
@@ -81,7 +81,7 @@ first game. Ward played [Jace, Architect of Thought](https://web.archive.org/web
 
 "Yeah, but you had to draw the [Dissolve](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) to stop one," Berni responded.Ward drew another Elspeth, which threatened to pull the game away, but Berni had the fourth [Underworld Connections](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), and managed to draw into double [Gray Merchant of Asphodel](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) before the Elspeth could ultimate and kill him. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/qf_berni.jpg)
+![](https://i.ormos.uk/7d/79/7d79a570866d68cad10791e96f783ebc8856be6496e1cedffcc6ac8d09c647db.jpg)
 
 *Robert Berni* 
 

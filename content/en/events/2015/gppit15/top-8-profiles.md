@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2015/events/gppit15/t8_long.jpg)Name:** Rob Long
+**![](https://i.ormos.uk/24/d0/24d02d71c229ab2fd9361af04d563e21c774e4dfbacfa9287a1c79444d078863.jpg)Name:** Rob Long
 
 **Age:** 28
 
@@ -80,7 +80,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2015/events/gppit15/t8_cucunato.jpg)Name:** Rob Cucunato
+**![](https://i.ormos.uk/32/a2/32a2d61f27b3cdd7d2693f9e38963a1f79616bb3e22c1eb3009ac6cb6bd84479.jpg)Name:** Rob Cucunato
 
 **Age:** 29
 
@@ -102,7 +102,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2015/events/gppit15/t8_webster.jpg)Name:** Aaron Webster
+**![](https://i.ormos.uk/76/d1/76d1ebd359acd0ae1dc6bb7b6502c10d6f5619745b2d4412da94c5749610de7e.jpg)Name:** Aaron Webster
 
 **Age:** 23
 
@@ -124,7 +124,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
   
   
-**![](http://media.wizards.com/2015/events/gppit15/t8_nikolich.jpg)Name:** Benjamin Nikolich
+**![](https://i.ormos.uk/c3/21/c321dccdd44e51d022c0931658c73aeebe5b4aeea0ed6677f89493d5682482a7.jpg)Name:** Benjamin Nikolich
 
 **Age:** 18
 
@@ -144,7 +144,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gppit15/t8_nguyen.jpg)Name:** Thien Nguyen
+**![](https://i.ormos.uk/1c/65/1c65ba997055ae1430996a16c7096edf701f251e3ce7f161ea37229b1a8a3f14.jpg)Name:** Thien Nguyen
 
 **Age:** 25
 
@@ -164,7 +164,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gppit15/t8_bianchi.jpg)Name:** Alex Bianchi
+**![](https://i.ormos.uk/67/58/67588d69103930eae152164f5fc1ee4f7973d7c65bfbad3b20cdcdc96bd0cdeb.jpg)Name:** Alex Bianchi
 
 **Age:** 27
 
@@ -184,7 +184,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gppit15/t8_burkhart.jpg)Name:** Corey Burkhart
+**![](https://i.ormos.uk/46/9e/469e684c3a53103b96a7531ad940932341bafc80f21d2212c84f5a33a2c151c0.jpg)Name:** Corey Burkhart
 
 **Age:** 23
 
@@ -204,7 +204,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gppit15/t8_wescoe.jpg)Name:** Craig Wescoe
+**![](https://i.ormos.uk/d6/59/d65902b8815c7362077b1983138f1e33638a0250c17912d8e2bcc320705ba96d.jpg)Name:** Craig Wescoe
 
 **Age:** 32
 

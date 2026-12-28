@@ -56,7 +56,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Yuki Matsumoto
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_matsumoto-Yuki.jpg)
+ ![](https://i.ormos.uk/51/4c/514c063ab7b04f1744ecc8387f0ccdc0295336c2a094a73695e1caf0f474a136.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 23  
@@ -90,7 +90,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Shinji Nakano
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_nakano-Shinji.jpg)
+ ![](https://i.ormos.uk/10/a7/10a7094f05d395701e036d109afd612577be0120cc59222784e38db8e9a0428e.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 26  
@@ -124,7 +124,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Akito Shinoda
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_shinoda-Akito.jpg)
+ ![](https://i.ormos.uk/8d/0e/8d0eacd580595e3c5996481a399edfe8298701d0d00375e88592ea343a93686d.jpg)
 
 **Hometown:** Kyoto  
 **Age:** 21  
@@ -158,7 +158,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Junichi Yabuta
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_yabuta-Junichi.jpg)
+ ![](https://i.ormos.uk/ba/b5/bab54b73a0fc0ac2b4cccdd27598cacf1224d7e5a7ebb73e1938c1863788306d.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 30
@@ -191,7 +191,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Bo Sun
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_bo-Sun.jpg)
+ ![](https://i.ormos.uk/ec/49/ec490dbe7ba28cc59479bcfccfda9e931a1ff366b7b9dcd83f5a29b921742d01.jpg)
 
 **Hometown:** Beijing,China  
 **Age:** 33  
@@ -227,7 +227,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Satoshi Yamaguchi
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_yamaguchi-Satoshi.jpg)
+ ![](https://i.ormos.uk/dd/2c/dd2cb473d2bb2fcfd1c4f36821e2fa2aade72753867415d474a6842bbff8dd2f.jpg)
 
 **Hometown:** Aichi  
 **Age:** 32  
@@ -261,7 +261,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Yuuki Ichikawa
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_ichikawa-Yuuki.jpg)
+ ![](https://i.ormos.uk/52/ef/52efa3fa55301932e36f946fe6d574d2fc204493517a57d541ce2a1d5c795af1.jpg)
 
 **Hometown:** Kanagawa  
 **Age:** 26  
@@ -295,7 +295,7 @@ The field of 2205 players has been narrowed down to 8. You can learn more about 
 
 # Chihiro Kawada
 
- ![](http://media.wizards.com/2015/events/gpshi15/TOP8_kawada-Chihiro.jpg)
+ ![](https://i.ormos.uk/d0/9c/d09c9b3ffb0ca14eb1df42c1f3ba508c4adbd6ff60bf0f548e61fd72a831761c.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 28  

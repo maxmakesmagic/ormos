@@ -56,7 +56,7 @@ After fifteen rounds of Standard, with a total of 1,331 others eliminated, only 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_huschenbeth.jpg)
+![](https://i.ormos.uk/fb/2f/fb2f4954223387e33952ba95adcc3a52ca6b1306a6ec09ef1d64f90fe7c4eb07.jpg)
 
 **Name:** Arne Huschenbeth
 
@@ -84,7 +84,7 @@ Izzet Phoenix. It's good against Jeskai and Golgari, and we expected the winners
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_nassif.jpg)
+![](https://i.ormos.uk/2e/18/2e18f7b83c54fec2bfc1669341590ff770619054967170b2f2d06e804e7b0949.jpg)
 
 **Name:** Gabriel Nassif
 
@@ -168,7 +168,7 @@ Jeskai Control. I followed advice from Guillaume Wafo-[Tapa](https://web.archive
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplil18/t8_busson.jpg)
+![](https://i.ormos.uk/7e/6e/7e6e3676849b48bcff9dc4e9d2971df0e600a691c5209df44835cd8be63e3480.jpg)
 
 **Name:** Etienne Busson
 

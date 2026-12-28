@@ -56,7 +56,7 @@ After 16 rounds, only eight players remained in the running for the fame and the
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-salvatto.jpg)
+![](https://i.ormos.uk/33/52/335206e7d48484f77adc850980fd938b2d34d3e33df801b8b66a572d4b98e2c1.jpg)
 
 **Name:** Luis Salvatto
 
@@ -96,7 +96,7 @@ Another gift from life—having success doing what you love. That means happines
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-thompson.jpg)
+![](https://i.ormos.uk/2d/e8/2de8b580ec062ac806dcd5dd53e9dc8d4ebc70e5d3e3ecdb855067314d32a2c9.jpg)
 
 **Name:** Gerry Thompson
 
@@ -134,7 +134,7 @@ That Korey McDuffie chose the right mentor.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-pascal.jpg)
+![](https://i.ormos.uk/c8/b7/c8b77e639a144aa9c4fb753c2388f0214af7e5a5029d23030c5647c0026bdfb1.jpg)
 
 **Name:** Pascal Vieren
 
@@ -172,7 +172,7 @@ It would be awesome!
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-yukuhiro.jpg)
+![](https://i.ormos.uk/ec/a9/eca967be1e6d5be0b8336608aaec476394d5e256ad74d2236f4b87a95d79b3c2.jpg)
 
 **Name:** Ken Yukuhiro
 
@@ -214,7 +214,7 @@ It is my goal.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-domiguez.jpg)
+![](https://i.ormos.uk/d9/90/d99062037c67b116716696789ed200beb66a303fb6a7807e7dd0e9dc8ce562bf.jpg)
 
 **Name:** Javier Dominguez
 
@@ -254,7 +254,7 @@ A bigger reward for all the training I've done.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-duke.jpg)
+![](https://i.ormos.uk/1a/33/1a3372df79a3ab16c343e1609ae4815d1272ac7942febbcd4eec78284b72738d.jpg)
 
 **Name:** Reid Duke
 
@@ -292,7 +292,7 @@ The culmination of 23 years playing *Magic*.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-depraz.jpg)
+![](https://i.ormos.uk/05/d5/05d5597da7107d6872256a83e5a4cbfefd3841f73832795f7da9fc1e69871f65.jpg)
 
 **Name:** Jean-Emmanuel Depraz
 
@@ -330,7 +330,7 @@ Another dream come true.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-mengucci.jpg)
+![](https://i.ormos.uk/b6/c3/b6c3d3630182cfabaa3034518737c789295ad8f68e5e1d92e7faa6c2bdd6d78c.jpg)
 
 **Name:** Andrea Mengucci
 

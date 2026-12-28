@@ -126,7 +126,7 @@ The next Legacy Challenge is coming up on April 8! Big prizes are on the line fo
 
 The April MOPR period runs from March 29, 2017, through April 26, 2017. Here are the promo cards:
 
-<table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo</p>&#10;&#10;			<p><img src="http://media.wizards.com/2017/dw466ytu5_akh/oracles_vault_promo.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle%27s+Vault">Oracle's Vault</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo</p>&#10;&#10;			<p><img src="http://media.wizards.com/2017/dw466ytu5_akh/servo_expedition_promo.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servo+Exhibition">Servo Exhibition</a></p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo</p>&#10;&#10;			<p><img src="https://i.ormos.uk/4c/0c/4c0c6ae97b027c1083ac1e1848693d6c5c754f245c4ad13e3369630b267519b6.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle%27s+Vault">Oracle's Vault</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo</p>&#10;&#10;			<p><img src="https://i.ormos.uk/4a/a0/4aa0486e9b02fbe9d55c2e4f00e6824f98af7cd930048dbf389f0b3c138e96eb.png"></p>&#10;&#10;			<p><a href="https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servo+Exhibition">Servo Exhibition</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
 Play in one or more events during the February MOPR period and you'll get a non-premium [Oracle's Vault](https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle%27s+Vault). Five or more and you'll get an additional premium [Oracle's Vault](https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle%27s+Vault). Spend at least $20 total in the *Magic Online* Store during this MOPR period and you'll get a non-premium [Servo Exhibition](https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servo+Exhibition). By spending $40 or more, you'll get an additional premium [Servo Exhibition](https://web.archive.org/web/20170404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servo+Exhibition).
 
@@ -152,7 +152,7 @@ After Monday, April 10, Constructed Pro Tour Qualifier Preliminaries will revert
 
 Season 6 of Vintage Super League concludes tonight! Tune it at 5 p.m. PT on [twitch.tv/magic](https://web.archive.org/web/20170601050947/http://magic.wizards.com/en/articles/archive/magic-online/twitch.tv/magic) to catch the finale live! For more information on Vintage Super League, [check out their website here](https://vintagesuperleague.com/about/).
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

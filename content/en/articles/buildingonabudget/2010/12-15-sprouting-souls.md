@@ -231,7 +231,7 @@ It wasn't enough against Steel Artifact, though. The deck put a lot more power o
 
 Then I found Fracturing Gust. If ever there was a card that simply said, "I win" against Steel Artifact, it would be named Fracturing Gust. I started siding out my Goblin Assaults and Dragon Fodders for Fracturing Gusts and Arc Trails. Suddenly, the match-up felt very good. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab121_theCardsFooter.jpg) 
+![](https://i.ormos.uk/fb/fd/fbfdb785c653ab5b64494acd5085246f7c13f746c4ae5ddfc3fb6933f96f43c2.jpg)
 
   
 
@@ -325,7 +325,7 @@ Sideboarding:
 +4 Guttural Response  
  +2 Duress
 
-![](http://media.wizards.com/images/magic/daily/boab/game2.jpg) 
+![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab121_cryptic.jpg)
@@ -334,7 +334,7 @@ I kept Putrid Leech, Sprouting Thrinax, Sprouting Thrinax, Savage Lands, Copperl
 
 I figured that if my opponent had a removal spell in this spot it would mess with Cryptic Command mana. There was no countermagic for my Sprouting Thrinax, so I can assume an opposing hand clogged up with bigger spells. My opponent took the 7 damage. I cast Sprouting Thrinax in my second main with a red mana up. My opponent tried a Cryptic Command, but I had the Guttural Response ready. My opponent made another Faerie token and passed the turn. I drew Duress, cast it, my opponent cast a Cryptic Command countering it and tapping my team. I cast Blightning and played my Vivid land before passing the turn. My opponent made another Faerie token and bashed again. I drew another Blightning, attacked with my team, and Blightninged after combat. My opponent conceded after the draw step. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -353,7 +353,7 @@ Sideboarding:
  +3 Fracturing Gust  
  +4 Arc Trail
 
-![](http://media.wizards.com/images/magic/daily/boab/game2.jpg) 
+![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab121_mox.jpg)
@@ -362,7 +362,7 @@ I mulliganed down to six and kept Nest Invader, Sprouting Thrinax, Fracturing Gu
 
 I drew Bloodbraid Elf, cast it, flipped into Nest Invader, and passed the turn. My opponent played Tempered Steel, attacked with the team, I chumped both Master of Etheriums, and passed the turn. I drew for my turn and cast Fracturing Gust using the Nest Invader token. I gained 10 life, bashed with my team, and passed back to my opponent (who only had two lands in play). After the draw my opponent conceded. 
 
-![](http://media.wizards.com/images/magic/daily/boab/game3.jpg) 
+![](https://i.ormos.uk/f7/57/f757a6f8c45d14275f33ea9884f94e8a6389b88f07f935193cec9c81f6e037cc.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab121_master.jpg)
@@ -371,7 +371,7 @@ I kept Arc Trail, Bloodbraid Elf, Blightning, Savage Lands, Mountain, Forest, Fo
 
 I untap, cast Bloodbraid Elf, and flip into Blightning. I elect not to attack and simply pass the turn. My opponent attacks with the Ranger, and I trade with my Bloodbraid Elf. I cast another Bloodbraid Elf on my turn, flip past a Fracturing Gust, hit a Sprouting Thrinax, attack for 3, and then passed the turn. My opponent cast another Steel Overseer, and passed the turn. I attack for 9, cast another Sprouting Thrinax, and pass the turn back. My opponent concedes when I cast Torrent of Souls the next turn. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 

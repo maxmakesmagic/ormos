@@ -56,7 +56,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Liu.jpg)
+![](https://i.ormos.uk/39/6a/396a79d8c0bb6d8d5aaba2c776b7acc82aa9b25c0a2efd560a43830f37a872fe.jpg)
 
 **Name:** Calvin Liu
 
@@ -78,7 +78,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Tsujikawa.jpg)
+![](https://i.ormos.uk/ea/2d/ea2d9cd3c0fcab078b1fa5a85ae026acec1d6ec5b77a73cac1532b89b95c4b8f.jpg)
 
 **Name:** Taiga Tsujikawa
 
@@ -100,7 +100,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Khoo.jpg)
+![](https://i.ormos.uk/5e/02/5e02ee8ba4ecb07296fc4bc034f26ca34c90655e468c0bd80b45fea2a35e5dbb.jpg)
 
 **Name:** Shawn Khoo
 
@@ -210,7 +210,7 @@ After fifteen rounds, only eight players remained in the running for the fame an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmel18/GPMelb_T8_Pathirana.jpg)
+![](https://i.ormos.uk/3e/9f/3e9f4a2ca7cd5e9dfc7da0251510d88caacff0b8467e6ce044cf583ec90b8801.jpg)
 
 **Name:** Prads Pathirana
 

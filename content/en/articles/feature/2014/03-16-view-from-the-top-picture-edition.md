@@ -69,7 +69,7 @@ There are only two rounds of play remaining before the cut to the Top 8 here in 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/KoH.jpg)
+![](https://i.ormos.uk/dc/f5/dcf546da8cc2f5450ad589978a961b1ce124c8cbf246e9502a8be258b796a4b7.jpg)
 
 *In fact, one of them might be piloted by our current Goleador del Torneo, Hall of Famer Paulo Vitor Damo da Rosa! Let's take a close look at what he's up against...* 
 

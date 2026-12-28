@@ -56,7 +56,7 @@ Only 8 players out of 908 remained standing after fifteen rounds of Swiss! Let's
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_1UtsunomiyaTakumi.jpg)
+![](https://i.ormos.uk/fa/69/fa69aef0ed9b5b3094b236ecebd3352ff10a77ef944cfe319db1880ef0f6cc83.jpg)
 
 **Name:** Takumi Utsunomiya
 
@@ -88,7 +88,7 @@ Assassin's Trophy. It's the best card for Bridge Vine.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_2XuSiying.jpg)
+![](https://i.ormos.uk/37/92/3792ffb0d2356531bf0b5a5b503488941ed851506dc642ed6ce6012623586462.jpg)
 
 **Name:** Xu Siying
 
@@ -116,7 +116,7 @@ I like Assassin's Trophy!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_3HoshideNaonari.jpg)
+![](https://i.ormos.uk/ed/28/ed28e6ea8c6d42a0bd635fb2da39d3aa2a0e9452892e849a26d0fc9a8df78ee8.jpg)
 
 **Name:** Naonari Hoshide
 
@@ -148,7 +148,7 @@ I was busy preparing competitive matches, so I haven't looked at the cards yet. 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_4ShotaTakao.jpg)
+![](https://i.ormos.uk/ef/52/ef52fbed451ee791cd7cad8d873d60e33333ef3c13f87016a95e41719fe8658d.jpg)
 
 **Name:** Shota Takao
 
@@ -178,7 +178,7 @@ Goblin Cratermaker. It's similar to [Abrade](https://web.archive.org/web/2018091
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_5TanLunYi.jpg)
+![](https://i.ormos.uk/5c/da/5cda65d1d65c0eebd3b01402e2cd4d876a84d29c2ee9541fde46f67a22adea12.jpg)
 
 **Name:** Tan Lun Yi
 
@@ -210,7 +210,7 @@ Assassin's Trophy. I'm a fan of Black-Green decks in both Standard and Modern.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_6QuintonLip.jpg)
+![](https://i.ormos.uk/c8/ba/c8ba1bf2babc864e72eefcbad03d97a6be325546dbdeb489fc5f5d1ed830b12f.jpg)
 
 **Name:** Quinton Lip
 
@@ -242,7 +242,7 @@ Assassin's Trophy. It's metagame changing!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_7XuFei.jpg)
+![](https://i.ormos.uk/b5/45/b54514c4b361c1b1ff9e1381ed36a2a3171e448fe6559fd83d418e35938b92f1.jpg)
 
 **Name:** Xu Fei
 
@@ -268,7 +268,7 @@ Not sure.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_8XiongJian.jpg)
+![](https://i.ormos.uk/6a/5d/6a5d7618cdec03a8393c76a566afa357bf165cff4afafadf534b891f28f9ceb7.jpg)
 
 **Name:** Xiong Jian
 

@@ -56,7 +56,7 @@ Here are your final eight players who made it through the Texas gauntlet to make
 
 ### Aryeh Wiznitzer
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-wiznitzer.jpg)
+![](https://i.ormos.uk/b9/d6/b9d66de87651c34f3f988da6c7a5c1c107c0fbc34dac7fb7a392ce5e4b65eaeb.jpg)
 
 **Age:** 31
 
@@ -89,7 +89,7 @@ Chandra's Parents \[[Pia and Kiran Nalaar](https://web.archive.org/web/201507260
 
 ### Dan Jordan
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-jordan.jpg)
+![](https://i.ormos.uk/d8/e4/d8e4b447b94d1c44d79710ce5d42cd309b86cf0fa83608bb03d7c4816c187fb6.jpg)
 
 **Age:** 24
 
@@ -120,7 +120,7 @@ The [Siege-Gang Commander](https://web.archive.org/web/20150726000000/http://gat
 
 ### Ross Merriam
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-merriam.jpg)
+![](https://i.ormos.uk/01/07/01071ab6f12f6f73d6ed609b62ede1cb322e50406e1e4c9f4aafb8cd75d3b5bd.jpg)
 
 **Age:** 26
 
@@ -156,7 +156,7 @@ Veteran Sidearm, because my decks were full of small creatures.
 
 ### Joel Larsson
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-larsson.jpg)
+![](https://i.ormos.uk/4d/68/4d680fc33a56949c94382bdfd16e2d9b94b04a26e5ee23f19942965b262fb7d7.jpg)
 
 **Age:** 23
 
@@ -189,7 +189,7 @@ Jace, [Pia and Kiran Nalaar](https://web.archive.org/web/20150726000000/http://g
 
 ### Shuhei Nakamura
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-nakamura.jpg)
+![](https://i.ormos.uk/e0/ff/e0fffadd2a93f1eda98a19204b19b8f7d8845f67f268a1025b675d59bc7c34c0.jpg)
 
 **Age:** 33?
 
@@ -209,7 +209,7 @@ Jace, [Pia and Kiran Nalaar](https://web.archive.org/web/20150726000000/http://g
 
 ### Gregory Orange
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-orange.jpg)
+![](https://i.ormos.uk/06/67/0667f88ab352fc2d5fe455745bec98c40bdbba502c449a163d1151e81c0431e8.jpg)
 
 **Age:** 22
 
@@ -229,7 +229,7 @@ Jace, [Pia and Kiran Nalaar](https://web.archive.org/web/20150726000000/http://g
 
 ### Nathaniel “Pandabeast24” Smith
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-smith.jpg)
+![](https://i.ormos.uk/6e/be/6ebe548965b45be313ac3ad328bffa0fe0a6d6c11dcd6c44d1ccafba30d8d0bf.jpg)
 
 **Age:** 20
 
@@ -249,7 +249,7 @@ Jace, [Pia and Kiran Nalaar](https://web.archive.org/web/20150726000000/http://g
 
 ### David Ochoa
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_t8-ochoa.jpg)
+![](https://i.ormos.uk/d0/f8/d0f84136ef663c6ac79a39e24a87f69dc81c9db7d9ba5a6cedf8ac5119531f5c.jpg)
 
 **Age:** 33
 

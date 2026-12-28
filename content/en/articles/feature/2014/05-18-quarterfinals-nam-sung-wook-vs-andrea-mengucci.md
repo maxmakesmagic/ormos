@@ -111,7 +111,7 @@ With [Polis Crusher](https://web.archive.org/web/20140518000000/https://gatherer
 
 It's important to note that he only had [Sylvan Caryatid](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to produce white mana and was without a land in hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_nam.jpg)
+![](https://i.ormos.uk/77/69/7769cbbdbe16b1b073fba06e696632158923b6a48391b02625699b7b018fb442.jpg)
 
  *Nam's Constellation deck is capable of a ton of card advantage courtesy of [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Eidolon of Blossoms](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms).* 
 

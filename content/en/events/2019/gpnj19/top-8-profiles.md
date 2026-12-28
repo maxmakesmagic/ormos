@@ -54,7 +54,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-dylan-gellis.jpg)
+![](https://i.ormos.uk/dd/ba/ddba1717138b8548929d2cb742d29f593debcac5f18c167b4d633a6d006fcd69.jpg)
 
 **Name:** Dylan Gellis
 
@@ -86,7 +86,7 @@ I mean, clearly Azorius. Why else would I draft it twice?
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-bryan-mabie.jpg)
+![](https://i.ormos.uk/e4/d4/e4d4289e72eaf29b228eb06c6ff57b730bee83413885812c1f5e3af15bb2836d.jpg)
 
 **Name:** Bryan Mabie
 
@@ -118,7 +118,7 @@ Pick a guild and try to stick with it, if possible.
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-christian-calcano.jpg)
+![](https://i.ormos.uk/18/11/1811ce72941da8b3909bf4848e344754019d52221def34797b5accffb26f7015.jpg)
 
 **Name:** Christian Calcano
 
@@ -150,7 +150,7 @@ Open good rares and hope my guild is open
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-chase-masters.jpg)
+![](https://i.ormos.uk/f9/0a/f90a7743aa0577e18a5a5eef214a53bcfc064f1d0c67970ce7eb3494d3385d38.jpg)
 
 **Name:** Chase Masters
 
@@ -182,7 +182,7 @@ Staying open then drafting three colors like Temur or Bant
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-paulo-vitor-damo-da-rosa.jpg)
+![](https://i.ormos.uk/4b/fd/4bfd803e6b510875d27c51bf42db1fa31acda9a6c322f0fa02017ea2e30980c8.jpg)
 
 **Name:** Paulo Vitor damo da Rosa
 
@@ -214,7 +214,7 @@ The set is very new, so I don't really have one yet.
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-collin-rountree.jpg)
+![](https://i.ormos.uk/19/f7/19f792363e555c1f0f6ddcdc19a05801d43112e0c5f9588ae87113b68063c9ce.jpg)
 
 **Name:** Collin Rountree
 
@@ -246,7 +246,7 @@ Blue cards
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-stephen-king.jpg)
+![](https://i.ormos.uk/18/9a/189a7e699c91e9299425ba36713a3c6162fec647862a145b700c4710d368d331.jpg)
 
 **Name:** Stephen King
 
@@ -278,7 +278,7 @@ Absolutely no idea
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpnj19/t8-max-williams.jpg)
+![](https://i.ormos.uk/ea/01/ea0132062d570d326bc1c999effa74cc3b8a4c4b6b36b81a6e5f8140dd982817.jpg)
 
 **Name:** Max Williams
 

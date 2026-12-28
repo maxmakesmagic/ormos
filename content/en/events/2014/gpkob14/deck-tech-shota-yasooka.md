@@ -83,7 +83,7 @@ One of Yasooka's favorite main deck cards is a pair of Relic Of [Progenitus](htt
 
 Between his main deck and sideboard, Yasooka has a number of interesting choices. "In matchups that go long, I can board in [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) and Meloku, The Clouded Mirror. Against [Blood Moon](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), I have Talisman of Dominance and [Dimir Signet](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet) to cast my colored spells. Playing against both [Blood Moon](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) and [Ancient Grudge](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) can be really tough,but I have [Negate](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and [Flashfreeze](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) to make it a little easier."
 
-![](http://media.wizards.com/2014/events/gpkob14/r5_yasooka.jpg)
+![](https://i.ormos.uk/73/d2/73d25d0efe1b926e32e2da37e7f51d10b39804efc99bd0980d23ffde29c2466d.jpg)
 
  
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Congratulations to the Top 4 Teams of Pro Tour 25th Anniversary!
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-HotSauceGames.jpg)
+![](https://i.ormos.uk/e0/a6/e0a6185fadf103e4054fbd94c8b7ce1ff9204c85558405f65a03cb91dbb6be0d.jpg)
 
 # Wu – Hull - Orange
 
@@ -118,7 +118,7 @@ Reasonably awesome.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-ChannelFireball.jpg)
+![](https://i.ormos.uk/82/9a/829ab75425d9991c9c774aad30077ac7552d1dbe9c6b6a521e2c7fc1b2d3f112.jpg)
 
 # Utter-Leyton – Stark – Jůza (ChannelFireball)
 
@@ -182,7 +182,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4HareruyaLatin.jpg)
+![](https://i.ormos.uk/0d/e9/0de971bc3c6e885cbeed3db340535c0bb71e93c7ba941054d79ab83e438659aa.jpg)
 
 # Carvalho – Saporito – Romão (Hareruya Latin)
 
@@ -234,7 +234,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-NeirynckTeam.jpg)
+![](https://i.ormos.uk/28/4c/284c5dd4d399f73b46b5ca5ad034b07fec842de447fc41841adf7202dd609e07.jpg)
 
 # Gregoir - Neirynck - Van Der Paelt
 

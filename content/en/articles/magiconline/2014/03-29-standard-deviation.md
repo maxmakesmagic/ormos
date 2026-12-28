@@ -85,7 +85,7 @@ The more shocking Black Devotion deck in this field however belongs to Tamas Gli
 
 "I played Mono-Black a lot before *Born of the Gods*, and whe Bile Blight came out, everyone was putting at least three in their main deck because it is so good against [Pack Rat](https://web.archive.org/web/20140329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)," Glied explained. "I would not play [Nightveil Specter](https://web.archive.org/web/20140329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) main. It dies to [Dark Betrayal](https://web.archive.org/web/20140329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal) out of the sideboard, and all of the removal now. It's also three black, and sometimes you draw a [Mutavault](https://web.archive.org/web/20140329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) or two and can't even cast it. I wanted to swap it out, and the best card I could swap into is Ashiok, because it is amazingly good against Mono-Black."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/glied_standard.jpg)  
+![](https://i.ormos.uk/9c/86/9c862a683ef2bb1f0397142c4d65ffb330bc009338609121e8d6e41b37636b64.jpg)\
 *Tamas Glied is a huge advocate for [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) as the direction Black Devotion should be moving towards.* 
 
  

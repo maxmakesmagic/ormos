@@ -77,22 +77,22 @@ So why don't you take a break and do the *Magic* equivalent of stopping to smell
 
 Enjoy!
 
-[![](http://media.wizards.com/2016/images/daily/NmvTA4hhAJ.jpg)](https://i.ormos.uk/8b/a4/8ba4e86811f74308dc96b6d2263a42cebad67bc7ffb9b397399e99bfe114b6f4.jpg)
+[![](https://i.ormos.uk/8b/a4/8ba4e86811f74308dc96b6d2263a42cebad67bc7ffb9b397399e99bfe114b6f4.jpg)](https://i.ormos.uk/8b/a4/8ba4e86811f74308dc96b6d2263a42cebad67bc7ffb9b397399e99bfe114b6f4.jpg)
 
 Oath of Liliana | Art by [Wesley Burt](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/sVuWAMFnnB.jpg)](https://i.ormos.uk/ed/7b/ed7bfd28c9253251720393148b4ec88a1259d6936d9098869b9e031931e7bf85.jpg)
+[![](https://i.ormos.uk/ed/7b/ed7bfd28c9253251720393148b4ec88a1259d6936d9098869b9e031931e7bf85.jpg)](https://i.ormos.uk/ed/7b/ed7bfd28c9253251720393148b4ec88a1259d6936d9098869b9e031931e7bf85.jpg)
 
 Deploy the Gatewatch | Art by [Wesley Burt](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/7IfiGwVi8g.jpg)](https://i.ormos.uk/08/1d/081d61d9c27a4a949fcbf6877612cc6150dc522e16f78a7cd16bf369099b21cd.jpg)
+[![](https://i.ormos.uk/08/1d/081d61d9c27a4a949fcbf6877612cc6150dc522e16f78a7cd16bf369099b21cd.jpg)](https://i.ormos.uk/08/1d/081d61d9c27a4a949fcbf6877612cc6150dc522e16f78a7cd16bf369099b21cd.jpg)
 
 Cryptbreaker | Art by [Darek Zabrocki](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darek+Zabrocki%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/YNst0Ondpc.jpg)](https://i.ormos.uk/f4/a2/f4a2389a153d10b5da03aea9e4189731ed37b20bb459ce5522ebe2871f3b5282.jpg)
+[![](https://i.ormos.uk/f4/a2/f4a2389a153d10b5da03aea9e4189731ed37b20bb459ce5522ebe2871f3b5282.jpg)](https://i.ormos.uk/f4/a2/f4a2389a153d10b5da03aea9e4189731ed37b20bb459ce5522ebe2871f3b5282.jpg)
 
 Dark Salvation | Art by [Cynthia Sheppard](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/7sD2gkSG2R.jpg)](https://i.ormos.uk/4c/a0/4ca0c6b1d1f924649ebbaaed2cced52860406d6a0fbaa7c6bd050cc3241dddec.jpg)
+[![](https://i.ormos.uk/4c/a0/4ca0c6b1d1f924649ebbaaed2cced52860406d6a0fbaa7c6bd050cc3241dddec.jpg)](https://i.ormos.uk/4c/a0/4ca0c6b1d1f924649ebbaaed2cced52860406d6a0fbaa7c6bd050cc3241dddec.jpg)
 
 Imprisoned in the Moon | Art by [Ryan Alexander Lee](https://web.archive.org/web/20160708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)

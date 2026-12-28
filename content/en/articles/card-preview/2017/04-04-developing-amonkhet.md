@@ -100,7 +100,7 @@ We'd known for some time *Amonkhet* planned to be a graveyard-matters set. This 
 
 Aftermath is one of the two mechanics playing in a flashback-like space where you get a second use of your card. From a developmental perspective, we often feel the gameplay of the second use of cards like these should be optimized to be used later in the game when you might start running out of other things to do with cards you've drawn. Each of these aftermath cards effectively has two designs, with the design intent of many of them working best when played quickly in succession. This meant that we placed a greater emphasis on mana costs where players could do the combos offered on these cards on the turns needed by the designs. At the same time, we looked for designs that would still be fun when the effects weren't coming as a one-two punch.
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)
+![](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)
 
 These cards were some of the most enjoyable cards I've had the pleasure to design since arriving at Wizards seven years ago. Doug Beyer and others in creative and R&D really started to make these come together with some playful "\[blank\] to \[blank\]" names. I'm still amused by the one name I came up with that stuck on the green aftermath card. Thanks to Liz Leo for putting together a frame that met our challenging set of asks for the functionality we wanted, specifically in not looking like it offered a choice like split-cards and in offering the possibility for players to orient the cards in graveyards where they could see what it could do next.
 
@@ -192,7 +192,7 @@ Still not there?
 
 What if there are cards that reward you for putting -1/-1 counters on *any* creatures including your own?
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_fz9045jzQI.png)
+![](https://i.ormos.uk/68/e2/68e2d46af774de9240221338e5c4954c5d985da18b365eb7ae765d65d59850af.png)
 
 What if we give you creatures that have effects based on the number of -1/-1 counters on them and you can choose any creatures with or without these effects to put the -1/-1 counters on?
 

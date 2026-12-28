@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-pezzo.jpg)Name:** Sebastian Pozzo 
+**![](https://i.ormos.uk/63/86/638611439ec2dced738b94b2dc2ba2ff82f6a5a4b5b339d500cdc25dbe623c0b.jpg)Name:** Sebastian Pozzo
 
 **Hometown:** Buenos Aires, Argentina 
 
@@ -89,7 +89,7 @@ I had to beat Mardu Master (Lucas Esper Berthoud) by winning Game 2 and Game 3 i
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-salvatto.jpg)Name:** Luis Salvatto 
+**![](https://i.ormos.uk/aa/77/aa77b650bc668788dd91ed8cd2f7c3f9313c777ce575c20903d07be3a6a60575.jpg)Name:** Luis Salvatto
 
 **Hometown:** Buenos Aires, Argentina 
 
@@ -127,7 +127,7 @@ I didn't pay much attention to it yet.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-roman.jpg)Name:** Patricio Roman 
+**![](https://i.ormos.uk/3a/b2/3ab2a2d745b81db08d3e54d559d4f2137637821e48e012b79bc397cfda9d7545.jpg)Name:** Patricio Roman
 
 **Hometown:** Santiago, Chile 
 
@@ -162,7 +162,7 @@ The hugs from all my friends after I made the Top 8.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-casatti.jpg)Name:** Vagner William Casatti 
+**![](https://i.ormos.uk/9d/66/9d66983cac03b4a335ca18fbb3a3bea1f3291cb71975e4c57225e9d02f88e156.jpg)Name:** Vagner William Casatti
 
 **Hometown:** Curitiba, Brazil 
 
@@ -201,7 +201,7 @@ Enjoying all the good times with all my friends.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-santos.jpg)Name:** Carlos Alexandre Dos Santos Esteves ("\_batutinha\_") 
+**![](https://i.ormos.uk/f8/22/f822a5749bf18519e6eb5a15e18cc6160c1db1b70a2666c0d33e6c673fa59243.jpg)Name:** Carlos Alexandre Dos Santos Esteves ("\_batutinha\_")
 
 **Hometown:** Juiz De Fora, Brazil 
 
@@ -238,7 +238,7 @@ Topdecking [Saheeli Rai](https://web.archive.org/web/20170319000000/http://gathe
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-silva.jpg)Name:** Victor, Fernando Silva 
+**![](https://i.ormos.uk/5b/c3/5bc31d5bb6e55ee7b3f0787333013744bc6b10e9890f7a46a74f4818754e76ae.jpg)Name:** Victor, Fernando Silva
 
 **Hometown:** Sao Paulo, Brazil 
 
@@ -266,7 +266,7 @@ Porto Alegre's beach is "very beautiful". *(Editor's note: Wow, two players sayi
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gppoa17/t8-sifuentes.jpg)Name:** Francisco Sifuentes 
+**![](https://i.ormos.uk/17/19/171900ae15278158fb220ba3261dd22ebc7697f370260aa7885e195beb9bef2e.jpg)Name:** Francisco Sifuentes
 
 **Hometown:** Lima, Peru 
 
@@ -301,7 +301,7 @@ When I heard that I made the Top 8 during the Top 8 announcement.
 * * *
 
   
-![](http://media.wizards.com/2017/events/gppoa17/t8-bertolli.jpg)**Name:** Rafael Bertolli Parra 
+![](https://i.ormos.uk/7e/8d/7e8d21d2d1859e804ae982b0a4b288afbe1cf92994bc3d55e184a47c21463083.jpg)**Name:** Rafael Bertolli Parra
 
 **Hometown:** Sao Paulo, Brazil 
 

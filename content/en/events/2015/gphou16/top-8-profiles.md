@@ -54,7 +54,7 @@ render_recovery: []
 ---
 We've seen these players in the feature match area for much of the weekend, but there's only so much you can know about a person from their play. Now check out this article for more about them. 
 
-![](http://media.wizards.com/2016/events/gphou16/t8_radmard.jpg)
+![](https://i.ormos.uk/05/8e/058e32daea1071a156b93bf294d49f1d2ccd99b48c44e7e9c63c9d02c143ba42.jpg)
 
 ### Amir Radmard
 
@@ -78,7 +78,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_lingelbach.jpg)
+![](https://i.ormos.uk/69/64/69640e03d9696367fdf2e5d83acf8701bd1f984ff54fe0ed4a2f4debaa286bd8.jpg)
 
 ### Cody Lingelbach
 
@@ -105,7 +105,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_mosley.jpg)
+![](https://i.ormos.uk/58/18/5818b25777f4d26ca4fcce553bdc179671f22c6366b7fa5b8f3601b8843bb8f3.jpg)
 
 ### Brock Mosley
 
@@ -129,7 +129,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_parker.jpg)
+![](https://i.ormos.uk/29/28/2928704a3539280a2dea033562534c98c038510722b3f2849cd0a079cd932765.jpg)
 
 ### Brock Parker
 
@@ -155,7 +155,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_turtenwald.jpg)
+![](https://i.ormos.uk/b5/9d/b59d508a2511ca7bcdf6463b8e5f5700a34c6c3d26e2f1ce5d5fbde68829e134.jpg)
 
 ### Owen Turtenwald
 
@@ -181,7 +181,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_cuneo.jpg)
+![](https://i.ormos.uk/da/1a/da1a13d441189611e79c240876159adeb8a64cc346e81f951d4355802575d80f.jpg)
 
 ### Andrew Cuneo
 
@@ -208,7 +208,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_sim.jpg)
+![](https://i.ormos.uk/6f/cc/6fccaa58f0051c4a8437534f7cdd3ea565aa13bf54ea7e13dec8caddce91bbf6.jpg)
 
 ### Chapman Sim
 
@@ -236,7 +236,7 @@ We've seen these players in the feature match area for much of the weekend, but 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/t8_jacobson.jpg)
+![](https://i.ormos.uk/b8/4e/b84ed9d83732bc29a14eb0f2266921044f7a0e0407a0878637dcc571dfc98c0f.jpg)
 
 ### Mark Jacobson
 

@@ -56,7 +56,7 @@ After sixteen rounds, eight players remain in the running for the glory, fortune
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Hayne.jpg)
+![](https://i.ormos.uk/1f/3a/1f3a98fdbc88460fcdc9f5db154ab5c678533238b380018355c9fd0417388331.jpg)
 
 **Name:** Alexander Hayne
 
@@ -96,7 +96,7 @@ Hoisting up Steve Rubin when he won Pro Tour *Shadows Over Innistrad*.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Nguyen.jpg)
+![](https://i.ormos.uk/0b/a2/0ba2a01bd90c571fb670f43b0021fd67772a42d324ba50ff8651ece9fb220ef8.jpg)
 
 **Name:** Thien Nguyen
 
@@ -136,7 +136,7 @@ Real Life Ability - The ability to never quit and try even when it’s hard or i
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Zhu.jpg)
+![](https://i.ormos.uk/dd/b6/ddb67813504bbd4e793f95cc0ac7e7c3fc74839b96de75efbd9aa4561317a4fb.jpg)
 
 **Name:** Adrian Zhu
 
@@ -174,7 +174,7 @@ This! It still feels surreal.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Dominguez.jpg)
+![](https://i.ormos.uk/4f/c3/4fc34bf3e2a0ded49e572abfc05c8030d5dffd9ba83b77e0f9f483e7332b045e.jpg)
 
 **Name:** Javier Dominguez
 
@@ -204,7 +204,7 @@ This! It still feels surreal.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-BraunDuin.jpg)
+![](https://i.ormos.uk/42/f8/42f858e8d9e8d213aca43af1072417f1c30d679c6676001405c4164a4d6c29bf.jpg)
 
 **Name:** Brian Braun-Duin
 
@@ -242,7 +242,7 @@ Winning Worlds
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Loveman.jpg)
+![](https://i.ormos.uk/ab/58/ab58e38041e176073df62eeabf8219a6710ae81c86e3601eaa8d2379fa5094ba.jpg)
 
 **Name:** Eli Loveman
 
@@ -270,7 +270,7 @@ Winning Worlds
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Sperling.jpg)
+![](https://i.ormos.uk/66/15/66154025b12229deb3ca2c9b870c6b50500512942c81f1896cdeec9db6291998.jpg)
 
 **Name:** Matt Sperling
 
@@ -304,7 +304,7 @@ This miracle 8th place right now. I’m still dizzy.
 
 * * *
 
-![](http://media.wizards.com/2019/events/2019MC2/Top8-Kvartek.jpg)
+![](https://i.ormos.uk/5f/3a/5f3afb80ca7159c15134662a1da8dd41e279455e916329dac96dd227dd986fbe.jpg)
 
 **Name:** Chris Kvartek
 

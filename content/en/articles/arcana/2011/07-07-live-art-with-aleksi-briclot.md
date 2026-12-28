@@ -92,7 +92,7 @@ But what if you weren't there? And you don't have a couple hours to kill? We've 
 
 At the very end of the video you can see the final art, which you might notice is very different from what Aleksi finished at the GP. At the time, Aleksi estimated that he had eight to ten hours more work to do to get this looking how he wanted it, and those hours of work clearly paid off!
 
-![](http://media.wizards.com/images/magic/daily/arcana/749_finalArt.jpg) 
+![](https://i.ormos.uk/8d/3b/8d3b19c026bcfecf5714ec7f0fd28533c790d23e5e8971394c69ad1e10cdcd82.jpg)
 
   
 

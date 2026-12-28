@@ -54,7 +54,7 @@ And he would get it, becoming the first player of the weekend to level up. With 
 
 And he won't be alone. Joining him will be Christian Calcano, who officially hit Gold with his Top 8 appearance and may have his eyes on Platinum before things are said and done. Also virtually locked are David Ochoa, who moved to 32 points with his 11-4 finish, and Sam Pardee, who sits at 34 points after a 16th-place finish. Both will pass the threshold when they compete in the Pro Tour. 
 
-![](http://media.wizards.com/2014/events/gpdc14/t8_calcano.jpg)
+![](https://i.ormos.uk/ac/de/acde104e44e0b22ef0ecece73f72f913ea29f201bc9e58107e759af5ae6b2043.jpg)
 
 *With his Top 8 appearance in D.C., Christian Calcano accomplished his goal of being able to attend every Pro Tour next season, and may have a chance to reach Platinum by the end of the season.* 
 

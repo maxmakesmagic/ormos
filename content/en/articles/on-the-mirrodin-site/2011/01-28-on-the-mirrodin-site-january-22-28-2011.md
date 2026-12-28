@@ -55,4 +55,4 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 The latest and newest exciting thing on the Mirrodin Site is that the land panoramas are now even wider, to accomodate the new *Mirrodin Besieged* basic lands. [Check 'em out](https://web.archive.org/web/20110531122227/http://www.wizards.com/magic/mirrodin/)!
 
-![](http://media.wizards.com/images/magic/daily/activity/da635_islands.jpg)
+![](https://i.ormos.uk/e1/8e/e18e337da21ac7f8abea654a87aff0d4d5aca7d2ca8b139ecdec56d5c8774725.jpg)

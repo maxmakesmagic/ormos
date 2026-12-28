@@ -88,7 +88,7 @@ While Teferi is the only Planeswalker with four variations of art in the showcas
 
 Ugin is featured in *Core Set 2021*, bringing back [Ugin, the Spirit Dragon](https://web.archive.org/web/20200605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). We were so excited about the showcase treatment that we knew we had to create an Ugin showcase frame as well. Even though Ugin doesn't have additional name-referenced cards like the other five Planeswalkers in *Core Set 2021*, nor a basic land (sorry, [Wastes](https://web.archive.org/web/20200605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wastes)!), featuring Ugin was too good of an opportunity to pass up.
 
-![Showcase Island](https://media.wizards.com/2020/m21/en_ztfyCQysLg.png)
+![Showcase Island](https://i.ormos.uk/8f/6b/8f6b52670dfb553c7cf5f3974641334784ce46427704a4220ad9c7f246acfc60.png)
 
 There was one final piece to add to the showcase set of cards—basic lands! Each of the five monocolor planeswalkers in *Core Set 2021* has their own basic land featuring their home plane. For instance, this Island shows off Teferi's home plane of Dominaria in the showcase frame, and now you can cast all your Teferi spells with style!
 
@@ -96,7 +96,7 @@ These showcase cards can be found in *Core Set 2021* Draft Boosters and Collecto
 
 # Borderless Treatments
 
-![Borderless Ugin, the Spirit Dragon](https://media.wizards.com/2020/m21/en_v8HvBdTA1S.png)![Borderless Grim Tutor](https://media.wizards.com/2020/m21/en_54KptLxJ1h.png)
+![Borderless Ugin, the Spirit Dragon](https://media.wizards.com/2020/m21/en_v8HvBdTA1S.png)![Borderless Grim Tutor](https://i.ormos.uk/49/99/499961761bf40605290b8829e4d32c79f8b05977fe706a7f4cdaabd8d17e3375.png)
 
 Borderless treatments for planeswalker cards were introduced to *Magic* with Mythic Edition for *Guilds of Ravnica* and have been continued in each set since *Throne of Eldraine*. This borderless treatment has become a favorite, and we love the opportunity to bring stunning renditions of each Planeswalker to life. Each of the six Planeswalkers in *Core Set 2021* gets a borderless treatment featuring unique art.
 
@@ -110,7 +110,7 @@ These borderless cards can be found in *Core Set 2021* Draft Boosters and Collec
 
 ![Showcase Teferi, Master of Time](https://media.wizards.com/2020/m21/en_oUXkK8xzpJ.png)![Showcase Teferi, Master of Time 2](https://media.wizards.com/2020/m21/en_mzFc50Sa0z.png)
 
-![Showcase Teferi, Master of Time 3](https://media.wizards.com/2020/m21/en_4H5eT21zkv.png)![Showcase Teferi, Master of Time 4](https://media.wizards.com/2020/m21/en_UbjjRL5BYx.png)
+![Showcase Teferi, Master of Time 3](https://i.ormos.uk/f6/85/f685274743b6417b2cbb80a4e638967849928d6f8ad379a78c8a50846db6e5b0.png)![Showcase Teferi, Master of Time 4](https://media.wizards.com/2020/m21/en_UbjjRL5BYx.png)
 
 As Teferi, Master of Time is the Planeswalker face of *Core Set 2021*, we wanted to add one more element to him to capture his spirit. The teams working on the set were developing Teferi's suite of powers while senior art director Cynthia Sheppard was leading the commissioning of art for the set. She felt that since Teferi would be embodying time manipulation that we could show off Teferi manipulating time by creating multiple versions of art for him.
 
@@ -118,7 +118,7 @@ For Teferi, Master of Time, there are four regular-frame versions, four showcase
 
 # Extended Art
 
-![Extended-Art Sparkhunter Masticore](https://media.wizards.com/2020/m21/en_AfZ2ab0SCi.png)![Rin and Seri, Inseparable Buy-a-Box](https://media.wizards.com/2020/m21/en_5DpJceE68L.png)
+![Extended-Art Sparkhunter Masticore](https://media.wizards.com/2020/m21/en_AfZ2ab0SCi.png)![Rin and Seri, Inseparable Buy-a-Box](https://i.ormos.uk/ba/bb/babbbad06ceb77d58f8b6f24495b3119d1cd868a3fa09bdafd803c1b456fda19.png)
 
 Extended-art treatments continue to be a popular way to show off a little something extra in decks. For each rare or mythic rare that doesn't have a showcase or borderless treatment, we want the Collector Booster to highlight each of those rares with a cool treatment of its own.
 

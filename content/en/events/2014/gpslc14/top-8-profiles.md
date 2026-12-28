@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Shady Badran
 
-![](http://media.wizards.com/2014/events/gpslc14/badran_top8.jpg)
+![](https://i.ormos.uk/29/22/292287c6ca5f86bd8eea2b27a74506a3b9fe14952584d59c22be47b498c7a46c.jpg)
 
 **Age:** 25  
 **Hometown:** Salt Lake City, Utah  
@@ -79,7 +79,7 @@ render_recovery: []
 
 # Chris Woodall
 
-![](http://media.wizards.com/2014/events/gpslc14/woodall_top8.jpg)
+![](https://i.ormos.uk/85/fd/85fde74a7bde64889a9cbf934e53d05256d6827fb876fede2ff1f441ea7ef6d2.jpg)
 
 **Age:** 29  
 **Hometown:** Crandon, Wisconsin  
@@ -104,7 +104,7 @@ render_recovery: []
 
 # Eric Froehlich
 
-![](http://media.wizards.com/2014/events/gpslc14/froehlich_top8.jpg)
+![](https://i.ormos.uk/db/96/db96d44e946a3162617e8d040c83913b98fc18327efdefec0393ffe4678340a0.jpg)
 
 **Age:** 30  
 **Hometown:** Las Vegas, Nevada  
@@ -129,7 +129,7 @@ render_recovery: []
 
 # Nathan Holiday
 
-![](http://media.wizards.com/2014/events/gpslc14/holiday_top8.jpg)
+![](https://i.ormos.uk/6a/40/6a4024778524c5a6e824557bfac555fa470b69ae8bec504ec455f4e6d0823edf.jpg)
 
 **Age:** 23  
 **Hometown:** Santa Cruz, California  
@@ -154,7 +154,7 @@ render_recovery: []
 
 # Brandon Nelson
 
-![](http://media.wizards.com/2014/events/gpslc14/nelson_top8.jpg)
+![](https://i.ormos.uk/a3/38/a338a0e80cd0017181b2446d54043ed1135da7bfc0a33fb5b76b962ead519fcf.jpg)
 
 **Age:** 29  
 **Hometown:** St. Paul, Minnesota  
@@ -179,7 +179,7 @@ render_recovery: []
 
 # Sam Batarseh
 
-![](http://media.wizards.com/2014/events/gpslc14/batarseh_top8.jpg)
+![](https://i.ormos.uk/80/d9/80d92c6f43c25291c1898bfaaf44cea4cd63bbebc35693e2da8d730991a1bdd7.jpg)
 
 **Age:** 33  
 **Hometown:** Salt Lake City, Utah  
@@ -204,7 +204,7 @@ render_recovery: []
 
 # Paul Rietzl
 
-![](http://media.wizards.com/2014/events/gpslc14/rietzl_top8.jpg)
+![](https://i.ormos.uk/f7/ba/f7ba372c324a0e2f2c3f640074413a22814d8b35e3ff627488d98fd6d7242a6b.jpg)
 
 **Age:** 29  
 **Hometown:** Scottsdale, Arizona  
@@ -229,7 +229,7 @@ render_recovery: []
 
 # Jamie Parke
 
-![](http://media.wizards.com/2014/events/gpslc14/parke_top8.jpg)
+![](https://i.ormos.uk/15/83/15832e35d4bd497cf12f2bf81098139ae6a65b14f1c0d8e875548e8be99d9e59.jpg)
 
 **Age:** 32  
 **Hometown:** New York City, New York  

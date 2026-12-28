@@ -98,7 +98,7 @@ That is why two of our three planeswalkers in *Zendikar Rising* use set-specific
 
 **Lotus Cobra**
 
-![Lotus Cobra](https://media.wizards.com/2020/znr/en_94zyrBZ06t.png)
+![Lotus Cobra](https://i.ormos.uk/83/b6/83b662638e390b16d024469ef6ad3ccda67ea7f7442e04d4e66b82cbb0143c48.png)
 
 I don't think any card resulted in more arguments in R&D during original *Zendikar* than this card. It got created easily enough. We were designing landfall cards in design (what would have been the vision design portion of the design in today's model) and were looking for cool effects to use with it. "Add one mana of any color" seemed simple, yet exciting. It got stuck in the file as a rare, and I was pretty confident that it was going to stay there all the way to print.
 

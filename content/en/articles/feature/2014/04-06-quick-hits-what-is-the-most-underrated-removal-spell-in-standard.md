@@ -67,7 +67,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Efro_qh.jpg)
+![](https://i.ormos.uk/5b/52/5b52fc0e99983f07d6a9be3b7cfe2dd981232c2de872f87d6b88a64eebd41cc8.jpg)
 
  
 
@@ -91,7 +91,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/shenhar_qh.jpg)
+![](https://i.ormos.uk/65/55/6555a6c2bbefc8270e4fbb015a009f6a61295236e3bdf03fb5ad0672f63a4cb7.jpg)
 
  
 

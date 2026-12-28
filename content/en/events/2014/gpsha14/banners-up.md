@@ -62,7 +62,7 @@ A picture is worth a thousand words. So this article is around five thousand wor
 
 **The Mardu Horde** is fighting alongside Han Bing! He is playing his win-and-in match now, and he's relying on his [Dragon-Style Twins](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Style+Twins) and [Utter End](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) to bring him there. Sneaky morphs such as [Ruthless Ripper](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) and [Horde Ambusher](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+Ambusher) will aid him in his quest. 
 
-![](http://media.wizards.com/2014/events/gpsha14/Banners-Joe-Soh.jpg)
+![](https://i.ormos.uk/ba/6f/ba6f256e458d9b0ac4ec4e05c8bfd342b3acf0caeff5671f3c20b34c5b0ec8b5.jpg)
 
  *Joe Soh* 
 

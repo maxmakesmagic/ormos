@@ -97,7 +97,7 @@ The venue is at the Kōbe International Exhibition hall. The Port Liner Monorail
 
   
 
-![](http://media.wizards.com/2014/events/gpkob14/kaizyou07.jpg)
+![](https://i.ormos.uk/96/8a/968a9b6dac99c48d9623a562b7860e3f4f4afbaa34282f20535239ebfbf5a2d7.jpg)
 
 *Fans are given out that have schedules of the weekend's activities printed on them.* 
 

@@ -72,7 +72,7 @@ Kuo feigned weakness and held back both of his spirit tokens and [Forge Devil](h
 
 Huang however had the final trump, in the form of [Boonweaver Giant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boonweaver+Giant) tutoring out [Spectra Ward](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward). Having no way to outrace the practically indestructible monster, Kuo scooped up his cards and reached for the sideboard.
 
-![](http://media.wizards.com/2014/events/gptai14/Huang.JPG)
+![](https://i.ormos.uk/db/4e/db4e7f1dc082543f6c27a413a608e3fee5f827dca0e00ffb10e22e2a6cb420f5.jpg)
 
 *Huang wins the first game with [Boonweaver Giant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boonweaver+Giant), tutoring out [Spectra Ward](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward).* 
 

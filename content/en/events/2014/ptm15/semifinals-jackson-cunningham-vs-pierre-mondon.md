@@ -72,7 +72,7 @@ Cunningham got in for three damage with his creatures and continued up the curve
 
 Mondon found Temple of Abandon and tapped his five mana for Vraska, the Unseen. She immediately killed one of the Smiters. Tapped out, he watched as Cunningham killed Vraska with the Elf and did five to the face with the Smiter thanks to the Elf's ability. Mondon had a second Vraska to take care of the second Smiter, and now his Caryatid was untapped to stop the Elf. Cunningham again spent his mana on the Elf's ability to clear out the Caryatid. 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_cunningham.jpg)
+![](https://i.ormos.uk/ba/ba/baba9e6f204a5ac8ab095a23af9fb4feb7cfb141ffeac6aecd51b975d4377f68.jpg)
 
 *Cunningham's White-Green Aggro deck has shown all weekend that Smiters and wurm tokens are still good at beating down.* 
 

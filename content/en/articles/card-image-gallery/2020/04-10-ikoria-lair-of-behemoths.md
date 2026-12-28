@@ -147,7 +147,7 @@ Patagia Tiger
 ![Perimeter Sergeant](https://media.wizards.com/2020/iko/en_oDOOvrZp6e.png)  
 Perimeter Sergeant
 
-![Sanctuary Lockdown](https://media.wizards.com/2020/iko/en_m4mAsWo7f7.png)  
+![Sanctuary Lockdown](https://i.ormos.uk/ab/36/ab36f4b654ab01ad88fc264665ea84ce955a2e833a9b85f3957588b728d73564.png)\
 Sanctuary Lockdown
 
 ![Savai Sabertooth](https://media.wizards.com/2020/iko/en_dGeRWCw0aM.png)  
@@ -593,10 +593,10 @@ Survivors' Bond
 ![Thwart the Enemy](https://media.wizards.com/2020/iko/en_Cyfw1UkZLm.png)  
 Thwart the Enemy
 
-![Titanoth Rex](https://media.wizards.com/2020/iko/en_qoHjvieZ4j.png)  
+![Titanoth Rex](https://i.ormos.uk/4f/ee/4feef7ac39ef9497473af145563ae6ef3b3f0435ca3a795f007190e194dcd706.png)\
 Titanoth Rex
 
-![Vivien, Monsters' Advocate](https://media.wizards.com/2020/iko/en_ZRghg5xsF8.png)  
+![Vivien, Monsters' Advocate](https://i.ormos.uk/e5/71/e57187a15ac4ac1131af0ac12390396b04b16c0bd4cf26281e2bafd75082b4a6.png)\
 Vivien, Monsters' Advocate
 
 ![Wilt](https://media.wizards.com/2020/iko/en_bEukf7HEQ5.png)  
@@ -634,7 +634,7 @@ Emergent Ultimatum
 ![Frondland Felidar](https://media.wizards.com/2020/iko/en_3w1jiwiA6X.png)  
 Frondland Felidar
 
-![General Kudro of Drannith](https://media.wizards.com/2020/iko/en_wSLpNAZQSm.png)  
+![General Kudro of Drannith](https://i.ormos.uk/d3/d6/d3d6f0080a2c73e449d531a5fceeec7c223c8c15f4d116e8fc7941f67b6888b1.png)\
 General Kudro of Drannith
 
 ![General's Enforcer](https://media.wizards.com/2020/iko/en_eynhPzgOrY.png)  
@@ -643,7 +643,7 @@ General's Enforcer
 ![Genesis Ultimatum](https://media.wizards.com/2020/iko/en_RzXRJA1yWw.png)  
 Genesis Ultimatum
 
-![Illuna, Apex of Wishes](https://media.wizards.com/2020/iko/en_67Bpl60YS6.png)  
+![Illuna, Apex of Wishes](https://i.ormos.uk/7a/21/7a21f0c9450e4ad700b63d4ecf465abd8b28a401e9e389435871ed3d99e95969.png)\
 Illuna, Apex of Wishes
 
 ![Inspired Ultimatum](https://media.wizards.com/2020/iko/en_Py4cwsfYyO.png)  
@@ -772,7 +772,7 @@ Umori, the Collector
 ![Yorion, Sky Nomad](https://media.wizards.com/2020/iko/en_XC45Mg2ZdK.png)  
 Yorion, Sky Nomad
 
-![Zirda, the Dawnwaker](https://media.wizards.com/2020/iko/en_zEq39haRya.png)  
+![Zirda, the Dawnwaker](https://i.ormos.uk/82/40/82407c408ca78ef1d1078aa53650bf45d0e3394b884aec7dab23d28dc67ed8c7.png)\
 Zirda, the Dawnwaker
 
 ## COLORLESS

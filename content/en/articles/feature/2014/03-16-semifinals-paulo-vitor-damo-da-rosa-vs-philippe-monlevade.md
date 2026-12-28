@@ -67,7 +67,7 @@ Brazil has always been the dominant force in South American **Magic**, and it ha
 
 Damo da Rosa opted to play his trusty standby, Esper Control, and has had a very impressive run with the deck. He had praised the strength of [Detention Sphere](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) prior to beginning this Semifinal match, and it was very likely that it would come into play in a major way. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/sf_monlevade.jpg)
+![](https://i.ormos.uk/b0/59/b0593dbcfda4b40ba9b912a7191c4a52e2ba59522b3a0850f0d3c453d147be44.jpg)
 
   
 
@@ -79,7 +79,7 @@ Damo da Rosa held the first game in a vice grip from the word go. He had answers
 
 Elspeth did her job, protecting herself with tokens and even dispatching of a [Reaper of the Wilds](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) before Damo da Rosa cleared the board with [Supreme Verdict](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). Now denied any threats at all, Monlevade watched helplessly as Damo da Rosa filled his hand up with [Sphinx's Revelation](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) and took over the game with Elspeth. It only took a few turns for the number of tokens to exceed Monlevade's patience, and he picked up his cards. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/sf_pv.jpg)
+![](https://i.ormos.uk/a6/b1/a6b10cc9e2e64601b840aaed77494d8486c3a3846b6666d5be07a45a8e4d1b71.jpg)
 
   
 

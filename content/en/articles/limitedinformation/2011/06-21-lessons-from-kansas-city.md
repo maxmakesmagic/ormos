@@ -171,7 +171,7 @@ While there's certainly a lot to be said for keeping yourself open, be careful n
 
 When I opened up a Pith Driller in my first *New Phyrexia* draft I didn't think much of it. Don't get me wrong—I knew that it was obviously a good card—but there were maybe a half dozen other cards in the pack that seemed more impressive to me.
 
-![](http://media.wizards.com/images/magic/daily/li/li148_pith.jpg) 
+![](https://i.ormos.uk/2e/ec/2eecdd9f961bf4358ca30fe4c8fb7c7138e444c1cdb1cf3e3f9c5591064a15ae.jpg)
 
   
 

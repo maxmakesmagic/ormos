@@ -56,7 +56,7 @@ We caught up with Huang Hao-Shan during initial *M15* Sealed deckbuilding period
 
 Huang told us that he believed *M15* Sealed to be an aggressive format that is heavily influenced by the bombs that can overwhelm the commons and uncommons in the set. As such, he's very happy about his sealed pool, which features a plethora of two drops backed by several impressive bombs.
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R2_Huang_Sealed.jpg)
+![](https://i.ormos.uk/58/df/58df66b9506b8e5e219c1f7c3b68ab0afd1a693e406aaa1863142e23d7c8c9ac.jpg)
 
 *Huang Hao-Shan talks Neale Talbot through the fine art of Magic 2015 sealed deck.*
 

@@ -87,7 +87,7 @@ He also couldn't get past an ever growing parade of chump blockers. Tan shook hi
 
 Tan could at least bank on the fact that Wilson was down to 2 life and unable to pay [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)'s Phyrexian cost, instead forced to hold up [Noble Hierarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) at virtually all times in case another [Rancor](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) found its way to Tan's hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r13_tan.jpg)
+![](https://i.ormos.uk/98/e7/98e73c3bf2bd0726e59e7fa7ae90b9a1d2e4564fa6a110233641ca7c2dac1cee.jpg)
 
 *Tan's creatures were capable of becoming monstrous, but they still lacked a natural mechanic that would help end games: trample.* 
 

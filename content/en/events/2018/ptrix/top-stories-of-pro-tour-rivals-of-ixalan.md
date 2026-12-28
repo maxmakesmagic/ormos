@@ -78,7 +78,7 @@ The following ones are our picks for the top things to remember from Pro Tour *R
 
 # Two Human Players from Team Connected Company in the Top 8
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-mengucci.jpg)![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-domiguez.jpg)
+![](https://i.ormos.uk/b6/c3/b6c3d3630182cfabaa3034518737c789295ad8f68e5e1d92e7faa6c2bdd6d78c.jpg)![](https://i.ormos.uk/d9/90/d99062037c67b116716696789ed200beb66a303fb6a7807e7dd0e9dc8ce562bf.jpg)
 
 One of the breakout decks from the tournament was Five-Color Humans. Although the tribe has had access to [Champion of the Parish](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and [Thalia's Lieutenant](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) as Modern payoffs for the past two years, the current version of the deck was propelled into existence by *Ixalan*'s [Unclaimed Territory](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unclaimed+Territory) and [Kitesail Freebooter](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter). With the addition of a new land and a disruptive creature, the Human tribe reached a critical mass.
 
@@ -102,11 +102,11 @@ Cracking the first Top 8 is an inkling of greatness to come. If you do it a seco
 
 This weekend, three players made their third Pro Tour Top 8, namely No. 2 Reid Duke, Gerry Thompson, and the previously mentioned No. 18 Andrea Mengucci. These players, among the most passionate *Magic* competitors we know, also have other accolades worthy of mention. Duke was the 2011 *Magic Online* Champion, Thompson won Pro Tour *Amonkhet*, and Mengucci was a World *Magic* Cup Champion. Combined with these milestones, their third Pro Tour Top 8 this weekend could bring all three players one step closer towards being inducted into the Pro Tour Hall of Fame, the ultimate dream for any professional *Magic* player.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-duke.jpg)
+![](https://i.ormos.uk/1a/33/1a3372df79a3ab16c343e1609ae4815d1272ac7942febbcd4eec78284b72738d.jpg)
 
 Reid Duke reached the Top 8 with a deck he had been championing for years: Abzan. He even wrote a complete [article series on all varieties of black midrange decks](https://www.channelfireball.com/tag/reids-guide-to-black-midrange/) in the weeks before the Pro Tour, a great resource to learn more about these decks. "My [Tarmogoyf](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s, my [Dark Confidant](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)s, my [Liliana of the Veil](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)s, those cards just never get unsleeved," Duke said after he clinched his third Top 8 by outmaneuvering Tay Jun Hao in a really close, challenging, and masterfully played Round 15 match. "I've played with these cards so much that they're virtually turning into dust in my hands. This is just the deck that I love and it's really fun to be able to have made it this far, doing things my own way."
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-thompson.jpg)
+![](https://i.ormos.uk/2d/e8/2de8b580ec062ac806dcd5dd53e9dc8d4ebc70e5d3e3ecdb855067314d32a2c9.jpg)
 
 Gerry Thompson made the Top 8 with Mardu Pyromancer, a relatively new addition to Modern that uses [Bedlam Reveler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler) and [Young Pyromancer](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), fueled by [Faithless Looting](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), [Lingering Souls](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), and various other instants and sorceries. "The card is so good," Thompson said when he was asked about [Bedlam Reveler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler). "When the card came out, I was like 'this card has a place in Modern, I just have to figure it out. I tried a bunch of shells, and they didn't pan out too much, but the deck was killing it on *Magic Online*." Thompson saw the potential, picked up the deck for the Pro Tour, and added a third Top 8 to his resume.
 
@@ -128,7 +128,7 @@ Although his tiebreaks did not come close to being good enough for the Top 8, he
 
 # Pascal Vieren's Undefeated Run
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-t8-pascal.jpg)
+![](https://i.ormos.uk/c8/b7/c8b77e639a144aa9c4fb753c2388f0214af7e5a5029d23030c5647c0026bdfb1.jpg)
 
 Pascal Vieren had been absent from the Pro Tour scene for seven years straight before returning with a vengeance in 2016. When his brother Peter clinched the Belgian team captaincy, Pascal figured that he might as well try his best to join his brother by qualifying for the World *Magic* Cup, and "things got a bit out of hand after that." Team Belgium made it to the finals of the 2016 World *Magic* Cup, and Pascal followed up with multiple individual finishes, culminating in a legendary run this weekend here in Bilbao.
 

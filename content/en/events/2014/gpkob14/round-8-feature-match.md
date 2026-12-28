@@ -82,7 +82,7 @@ A bit of fine-tuning from the sideboard for Matsuda and they were off. It starte
 
 Gotou summoned a replacement that hit play as a more respectable 3/4. Matsuda continued to play a reactive game, waiting to deploy his spells. However, he had no answer in hand for what was up Gotou's sleeve: [Ensoul Artifact](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on [Darksteel Citadel](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel). [Terminate](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) took care of [Tarmogoyf](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), but Matsuda took five across the chops. He passed another turn without a play. Again Gotou sent the Ensouled Citadel, and now Matsuda was down to the single digits. Gotou didn't even bother equipping the Plating, preferring to keep his mana open. He just played [Memnite](https://web.archive.org/web/20140823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) and passed.
 
-![](http://media.wizards.com/2014/events/gpkob14/r8_gotou.jpg)
+![](https://i.ormos.uk/36/75/367598350986b2504f798a67dff12b8e947820835917dcaf35397c1565cf26c8.jpg)
 
 *Yuusei Gotou*
 

@@ -60,7 +60,7 @@ Simple enough to understand, right? As you might expect, the devil is in the det
 
 One group who has come close is the super-team of Dave Williams, Matt Sperling and 2014 Hall of Fame class member Paul Rietzl. The trio won a Team Limited event at Grand Prix San Jose in 2012, and they're hoping to add another title here in Portland.
 
-![](http://media.wizards.com/2014/events/gppor14/rietzlteam_4.jpg)
+![](https://i.ormos.uk/e1/d1/e1d10405dc86b94313357020e5e79dcdec6e57d1f4bda67f78bfaed0a3b77b9e.jpg)
 
 *Sperling looks over Williams' shoulder as he considers his next play.* 
 

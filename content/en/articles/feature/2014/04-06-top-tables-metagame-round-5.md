@@ -79,7 +79,7 @@ While it's just a taste of the data – there were many more going into the roun
 
 Was this really what everyone was expecting? We caught up with currently 10th-ranked and 2013 Player of the Year Josh Utter-Leyton for his thoughts. Coming into Phoenix, Utter-Leyton expected "Esper Control and Mono-Black Devotion being the big two – more popular than everything else by a fair margin. The next most popular in order: Blue Devotion, Monsters with or without splashing black, and Burn decks."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/utter-leyton.jpg)
+![](https://i.ormos.uk/ce/79/ce79f97ecb3a156a02d709ea0fedd5d36076dc0183c7842675e8c47ae4726abe.jpg)
 
 *2013 Player of the Year Josh Utter-Leyton is known for his knack at understanding Constructed formats.* 
 

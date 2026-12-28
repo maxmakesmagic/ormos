@@ -132,5 +132,5 @@ Brad Nelson, who had been on many different teams over the years, agreed: "It is
 
 So that's how I would put the history and identity of Team EUreka. Since most of its members have already clinched Gold or Platinum this year and are happy to keep working together, it will likely become a mainstay of the Pro Tour scene. "I had a vision of this happening, but it has happened faster than I had expected," Magnus Lantto said. "And the testing process keeps improving."
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_eureka.jpg)  
+![](https://i.ormos.uk/37/7f/377f855463b83bce7643298a2a78c778081e461914005d53343544e3131b90c4.jpg)\
 *Olle Råde, Magnus Lantto, Oliver Polak-Rottmann, Immanuel Gerschenson, Martin Dang, Fabrizio Anteri, Frank Karsten, Joel Larsson, Martin Müller, Matej Zatlkaj, Thomas Hendriks, Brad Nelson (left to right)*

@@ -56,7 +56,7 @@ Filip Burburan is an artist from Croatia, mostly known for creating rich fairy-t
 
 So yeah, "grotesque" is definitely among his specialties if his fans are to be believed. I sat down with him and asked him a couple of questions so you can all get a little more familiar with the friendly artist.
 
-![](http://media.wizards.com/2014/events/gputr14/20-filip-burburan.jpg)
+![](https://i.ormos.uk/24/a4/24a441c9ccdd929c1b7f95bd62b7ce86c3cadc7a48e1496f8269cd05e0dc5fd6.jpg)
 
 *Filip Burburan came all the way from Croatia to meet the *Magic* Community this weekend!*
 

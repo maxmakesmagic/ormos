@@ -156,7 +156,7 @@ When the December MOPR promos were granted on January 6, players who are qualifi
 
 The above promo was mistakenly flagged for the December MOPR grant and was the version that players received during the January 6 downtime. Unfortunately, due to testing and quality assurance schedules, the advertised version will not be prepared for a promo grant until January 27. We apologize for this inconvenience and are granting qualified players both versions of the promo. The version shown above was granted on Wednesday, January 6, and the previously advertised version will be granted on Wednesday, January 27. Thank you for your understanding and sorry for the confusion!
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_accumulated_knowledge.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_accumulated_knowledge_temp.png)
+![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_accumulated_knowledge.png)![](https://i.ormos.uk/9e/45/9e45553734af654c5d8c08b7f8bfb02c31c2a8c652b459d2ceb7f6a8618bedb2.png)
 
 The *Magic Online* promo being granted on January 27 uses the same art as the above card, but will have the *Magic Online* expansion symbol and a *Magic Online* frame.
 

@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Santiago's Top 8 competitors—including who they are, why they chose their Standard deck, and more—by taking a look through the Top 8 profiles!
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_merjam.jpg)GUILLHERME MERJAM**
+**![](https://i.ormos.uk/0d/77/0d777c935704a24530aa8f2af107110f99a5516e797059ac808b9ca084890c2a.jpg)GUILLHERME MERJAM**
 
 **Age**: 27
 
@@ -88,7 +88,7 @@ Going 5-0 on Day 2.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_kowalski.jpg)GRZEGORZ KOWALSKI**
+**![](https://i.ormos.uk/70/1e/701e23add43e30eb8b973cb58f5aabc76d2148f7a9b4b5ed0a5a53a41d0096bb.jpg)GRZEGORZ KOWALSKI**
 
   
 **Age**: 25
@@ -122,7 +122,7 @@ I met Katherine in a café.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_vega.jpg)DANIEL VEGA**
+**![](https://i.ormos.uk/7f/c5/7fc53ce448cc4a55890830346a77dc7e64457d4b9bbebf3fbe7446b0682e7d52.jpg)DANIEL VEGA**
 
   
 **Age**: 32
@@ -156,7 +156,7 @@ Playing [Confiscation Coup](https://web.archive.org/web/20170521000000/https://g
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_sasso.jpg)MAURO SASSO**
+**![](https://i.ormos.uk/92/f0/92f03da87bac67453c4664876a925f1be46886664fda43ed8414f84addc37871.jpg)MAURO SASSO**
 
   
 **Age**: 19
@@ -190,7 +190,7 @@ Making Top 8 with my friend Javier Luna.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_luna.jpg)JAVIER LUNA**
+**![](https://i.ormos.uk/eb/5b/eb5b15d8a431a0600a0c50f9dbb150cbcc6aa1ee70e29ccaaa87fa9d94fd3bb2.jpg)JAVIER LUNA**
 
   
 **Age**: 35
@@ -224,7 +224,7 @@ Finally making Top 8, and along with my friend Mauro Sasso.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_noorlander.jpg)NIELS NOORLANDER**
+**![](https://i.ormos.uk/8b/7e/8b7eebf7e3b27ce516cd14c88c3a1865a1eb866756cd164bc976b3f6f7f0fc2b.jpg)NIELS NOORLANDER**
 
   
 **Age**: 29
@@ -258,7 +258,7 @@ Playing [Dispel](https://web.archive.org/web/20170521000000/https://gatherer.wiz
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_epstein.jpg)NICOLAS EPSTEIN**
+**![](https://i.ormos.uk/0b/3d/0b3d4d8b5ca929820bd81158ff090ff4b7b507d82e5302dcf1c4674be6ce1689.jpg)NICOLAS EPSTEIN**
 
   
 **Age**: 20
@@ -294,7 +294,7 @@ Traveling with my friends and winning my win-and-in with an unorthodox play: I u
  
 
   
-**![](http://media.wizards.com/2017/events/gpsan17/t8_saez.jpg)IGNACIO SAEZ**
+**![](https://i.ormos.uk/b8/17/b817536e86c86bb4a56bff9f6f857520ae1af0ce339b04699f4aa09d26705223.jpg)IGNACIO SAEZ**
 
   
 **Age**: 28

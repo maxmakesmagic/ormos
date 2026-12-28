@@ -88,7 +88,7 @@ The team with Antonino De Rosa, Gerard Fabiano, and Alex Lieberman pulled out th
 
 "I want it noted that both my teammates wanted to drop," De Rosa said. The others tried to deny it, but I trusted De Rosa. He said of the match that he could only lose to his opponent's [Sagu Mauler](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler). I trsuted that too because when I walked by the table, he pointed to a morph and said, "Do you have that the 6/6 or 7/6 or whatever, that hexproof guy under there? You'd better not!" And in the crucial turns, he didn't. 
 
-![](http://media.wizards.com/2014/events/gpnas14/Duke,%20Jensen,%20and%20Owen%20vs.%20Brown,%20Hwang,%20and%20Tao.JPG)
+![](https://i.ormos.uk/79/c7/79c78f3c4736152320e27e69b12073a086e5080dd149133db8881c107eb8d4cc.jpg)
 
 *Duke, Jensen, and Owen vs. Brown, Hwang, and Tao* 
 

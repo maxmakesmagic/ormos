@@ -82,7 +82,7 @@ With Nam sitting at 10 life, Arai attacked in with his army. During combat, Nam 
 
 The attack knocked Nam down to 3, and Arai finished off the South Korean native with a [Lightning Bolt](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). 
 
-![](http://media.wizards.com/2014/events/gpkob14/r6_arai.jpg)
+![](https://i.ormos.uk/3e/5d/3e5d1f6d09bea74b97755e62506f5de2208217a8a2406a97c4e26b4799baaffc.jpg)
 
 *Kenichiro Arai* 
 

@@ -105,7 +105,7 @@ Separately or together, [Soul Foundry](https://web.archive.org/web/2011032200000
 
 I may or may not have seen an entire deck built around this idea as well.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](http://media.wizards.com/images/magic/daily/sf/sf135_header05a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf135_header05b.jpg)
 
 All right. Stop. Hold on. Let's be honest for a second. The first time most of us saw [Darksteel Colossus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) it wasn't "There's the greatest thing ever for [Tinker](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)!" but "*Holy $#amp;%!*" It's big, bold, and almost everything you want in a creature. You can't kill it (through most mundane means), jumping is useless, and there's nary a creature as big around to even tangle with.
@@ -122,7 +122,7 @@ Granting protection from a color is a good way not just to protect your treasure
 
 These Swords are so much fun to play with that, why yes, I'll take three more please. Thanks!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](http://media.wizards.com/images/magic/daily/sf/sf135_header04a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf135_header04b.jpg)
 
 There are reasons certain spells are "slower" than others. Spells like [Cruel Ultimatum](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum), [Genesis Wave](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave), and [Black Sun's Zenith](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith), and creatures like [Mulldrifter](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Kor Skyfisher](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher), and [Woodfall Primus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) all so amazing things despite not being as quick as some other spells.
@@ -143,7 +143,7 @@ It's a simple idea that seems like a tricky proposition: you may spend one of ev
 
 Even, perhaps, [Darksteel Colossus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)? Yeah. Been there, seen that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](http://media.wizards.com/images/magic/daily/sf/sf135_header03a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf135_header03b.jpg)
 
 It's no secret that [Mimic Vat](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) is as crazy as it looks. Take a dying creature, any dying creature, and you get to make copies of it. While these copies don't stick around—unlike the tokens from [Soul Foundry](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry)—the fact that you can get to mass produce creatures your *opponents* brought to the table is a total gas.
@@ -160,7 +160,7 @@ It's the other member of the mentions that I want to highlight: [Tempered Steel]
 
 [Steel Overseer](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), in ***Magic** 2011*, and [Tempered Steel](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) solved that problem well. And you don't have to take my word for it: [Tempered Steel](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) is so good at making artifact creatures big that it was [featured competitively](/en/events/2010/worlds10/video-deck-tech-steel-artifact-with-jonathan-smithers). Artifact decks have their perfect anthem, and it's the sound of a worked, cooled, and quenched iron alloy.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](http://media.wizards.com/images/magic/daily/sf/sf135_header02a.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf135_header02b.jpg)
 
 Noel DeCordova has been all over [Knowledge Pool](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool). He not only [previewed the card](/en/articles/from-the-lab/2011/01-20-the-ultimate-think-tank) but showed off [what readers like you](/en/articles/from-the-lab/2011/01-27-knowledge-pool-the-mailbag) can do with it! I'm not going to take away anything that's already been done, but something that came up in [a podcast discussion](http://iwantmymtg.wordpress.com/2011/02/11/yo-mtg-taps-episode-56-now-available/) I took part in a few weeks ago was the idea of using [Knowledge Pool](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool) as a way to play in and of itself.
@@ -195,12 +195,12 @@ If [Sword of Body and Mind](https://web.archive.org/web/20110322000000/https://g
 
 But not even a Sword that grants protection from green and black can help you against [Blightsteel Colossus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus). Love it or hate it, the iconic Mirran powerhouse from our first trek to Mirrodin has been corrupted by the bad guys this time around. And unlike its not-so-infectious brother, [Blightsteel Colossus](https://web.archive.org/web/20110322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) can one-hit KO another player.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)\
 ![](http://media.wizards.com/images/magic/daily/sf/sf135_header01.jpg)  
 
 What game-changing cards does the third set of *Scars of Mirrodin* block hold? I don't know! In the meantime, check out the [sweet packaging for the next set](/en/articles/arcana/2011/03-15-action-packaging-2) if you missed it earlier. I for one can't wait for the next set and, if you keep your eyes open, you'll catch a whole lot more in the coming weeks.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf135_footer.jpg)  
+![](https://i.ormos.uk/d5/d1/d5d1fed6d74222566ba54a3b46ba8b16805a49e597d32447dbff45d70114edad.jpg)
 
 When "Action" is revealed and all the cards are shared, that's your time to tell me what the biggest mover and shaker of awesome ways to play will be. And, of course, if you think something else from Mirrodin that should be worth noting, share it on the forums! There's always so much to discover and rediscover everywhere we travel.
 

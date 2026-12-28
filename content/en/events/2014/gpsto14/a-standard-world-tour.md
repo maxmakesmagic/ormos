@@ -56,7 +56,7 @@ This is week three of a four-week Standard world tour. The format took off two w
 
 There are only very few globetrotters who competed in all of the stops so far. I sat down with three of them---Platinum pro Martin Jůza, No. 5 Ivan Floch, and No. 10 Stanislav Cifka---and asked them about their journeys and how their deck choices changed from weekend to weekend.
 
-![](http://media.wizards.com/2014/events/gpsto14/Martin-Juza-in-his-natural-habitat.jpg)
+![](https://i.ormos.uk/d3/5b/d35ba3d0c3453dc6c3a2e6ec90991683f7e03a77abda3d6e07f37a78c6fc7d34.jpg)
 
 *Martin Jůza, in his natural habitat, at a Grand Prix table.*
 

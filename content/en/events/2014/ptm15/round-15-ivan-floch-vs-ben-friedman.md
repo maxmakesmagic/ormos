@@ -84,7 +84,7 @@ Floch thanked Friedman for his honesty before casting Elspeth and making some so
 
 Obzedat started attacking, but Floch found [Sphinx's Revelation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) on the top of his deck and cast it for ten the following turn. The game dragged on from here, but the massive number of cards in Floch's hand were too much for Friedman to overcome. Floch eventually found Elspeth, cast it, and passed the turn. Friedman gave him a confused look. 
 
-![](http://media.wizards.com/2014/events/ptm15/r15_floch.jpg)
+![](https://i.ormos.uk/7f/23/7f235d9ee8d5c6aa443623ddf46ed3590b5673398651f6e341a66116abaed6d4.jpg)
 
  *Floch's [Sphinx's Revelation](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s showed just how powerful they are off the top against Black Devotion.* 
 

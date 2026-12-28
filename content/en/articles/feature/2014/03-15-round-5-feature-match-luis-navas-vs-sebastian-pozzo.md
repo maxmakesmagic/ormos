@@ -67,7 +67,7 @@ Navas's deck of choice for this tournament is Boros Burn, which he felt was a go
 
 "Since I have no byes, and I haven't really had the chance to practice or assemble the cards I really want to play, I decided to play Uw Devotion," Pozzo explained. "I feel that it's stronger against an unknown metagame than my other choice, which was Monoblack Devotion. If I had the time to practice it, I would have loved to play UW Control splashing black."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/pozzo_r5.jpg)
+![](https://i.ormos.uk/af/d5/afd518cd4364567e6effdc6561e5b11577ddea78458aa63e8690541dfbe27639.jpg)
 
 *Sebastian Pozzo is looking for his second straight Buenos Aires Top 8.*
 

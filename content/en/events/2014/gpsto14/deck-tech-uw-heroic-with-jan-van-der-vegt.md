@@ -61,7 +61,7 @@ render_recovery:
 ---
 Most players at Grand Prix Stockholm opted for more traditional strategies, but Jan van der Vegt brought a spicy one to the table: U/W Heroic! Or "Falcon Punch!" as he calls it, in reference to the singleton [Abzan Falconer](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) that can push heroic creatures through a creature stall. 
 
-![](http://media.wizards.com/2014/events/gpsto14/Jan-van-der-Vegt-is-feeling-heroic.jpg)
+![](https://i.ormos.uk/96/37/963738ab58889b0b22ef35d0f04d56c52ec62ac9934ecf7dd951f20c8df546d0.jpg)
 
 *Jan van der Vegt is feeling heroic.* 
 

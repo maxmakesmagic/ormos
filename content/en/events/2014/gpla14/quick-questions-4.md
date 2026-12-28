@@ -74,7 +74,7 @@ Here are the cards some players are fearing the most from their opponents 75 car
 
 ***Matt Sperling** – [Clever Impersonator](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator). (Eric Froehlich chimed in, "Oh, your cards are so good, the only card that can beat you is your card?")* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20EFro.jpg)
+![](https://i.ormos.uk/11/cc/11cc77869e7862a5f86a593abb8130158bdb6e42c428a01924d2e09686e388fd.jpg)
 
 ***Eric Froehlich** – What am I not afraid of?! \[laughs\] How about this: There's no good sideboard cards against Jeskai.* 
 

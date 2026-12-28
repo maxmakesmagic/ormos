@@ -66,7 +66,7 @@ Skarren had the first action of the second game with a second-turn [Returned Pha
 
 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) revealed all but one card from Jensen's hand: Forest, Swamp, Swamp, [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock), and [Lash of the Whip](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip). He discarded the Lash, then sent in his team, losing [Returned Phalanx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Phalanx) to the [Boon Satyr](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr). However, Jensen's unrevealed card was [Pharika's Mender](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Mender), bringing back his dead [Boon Satyr](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r12_skarren.jpg)
+![](https://i.ormos.uk/5c/b9/5cb910d6e4a32992c6c91e211b0c79a40cbedb0dfdc5e76a5622bd596bf8984d.jpg)
 
 *Frank Skarren*
 

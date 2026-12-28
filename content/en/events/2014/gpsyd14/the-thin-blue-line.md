@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Any event like this is only as good as its staff, and the true backbone of any Grand Prix staff are the Judges. Us coverage people are practically nothing compared to them, so I figured it's not fair if my picture is all over the place and their isn't, so we quickly scrambled together as many of them as we could before the start of the round to pose for this one.
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R8_Judges.jpg)
+![](https://i.ormos.uk/f0/62/f0622cfd28fbfec867ba2b43ffb1114f58a865e40398f223f7c2c11297276d76.jpg)
 
 Our Judges this weekend:
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Luis Scott-Vargas needs little introduction. This Hall of Famer has a staggering eleven grand prix top 8s including four wins and five pro tour top 8s including two wins. Despite being one of the most exceptionally skilled *Magic* players in the world, LSV has been having a difficult year. A strong finish here at Grand Prix Chicago would certainly help his Pro Point total and put him in a better position to make Gold, or even Platinum status by the end of the year. 
 
-![](http://media.wizards.com/2014/events/gpchi14/r8_lsv.jpg)
+![](https://i.ormos.uk/f0/8a/f08a9afc544e9f7b38682c94b0dcd0b6ff38351c3ca4378ffadcce656edf13e7.jpg)
 
 *Hall of Famer Luis Scott-Vargas* 
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fourteen rounds the original field of 1,296 players had been reduced to a mere twelve. They defeated all comers and sat down in the feature match area to finally do some drafting. Time to learn more about them!
 
-![](http://media.wizards.com/2015/events/gpflo15/t4_anteri_royde_sajgalik.jpg)  
+![](https://i.ormos.uk/f7/bb/f7bb0dd5876a830a5d4344f64e1a894dfc82793381c1d6a713e8978ae439fe45.jpg)\
 *Left to right: Fabrizio A*nteri, *Daniel Royde and Eduardo Sajgalik*
 
 **Name:** Daniel Royde
@@ -161,7 +161,7 @@ Green/Black Rock. [Den Protector](https://web.archive.org/web/20150517000000/htt
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpflo15/t4_grimmer_steinborn_cohen.jpg)  
+![](https://i.ormos.uk/55/e5/55e5b37cb60550a952f42283501c34fae8635ecd4f4ce2f4005d556a0326a11b.jpg)\
 *Left to right: Jasper Grimmer, Robin Steinborn, Amit Cohen*
 
 **Name:** Amit Cohen
@@ -269,7 +269,7 @@ Red-white with only three white cards. [Pyrotechnics](https://web.archive.org/we
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpflo15/t4_maij_rosada_schaefer.jpg)  
+![](https://i.ormos.uk/a5/20/a52056f90e3972eb02e141c99a74b2292b0093006e0acd503562d1d7840d1707.jpg)\
 *Left to right: Rosario* Maij, *Adrian Rosada and Frank Schaefer*
 
 **Name:** Frank Schäfer
@@ -372,7 +372,7 @@ Adrian Rosada and Frank Schäfer, because it's always fun to play with them rega
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpflo15/t4_marco_matteo_daniel.jpg)  
+![](https://i.ormos.uk/21/b9/21b9c3a7f184b92a3b3a55aa37e545a4661976c19fd5677b8cc88e2213e4de6e.jpg)\
 *Left to right:* Marco Orsini Jones , Matteo Orsini Jones and Dan Gardner
 
 **Name:** Matteo Orsini Jones

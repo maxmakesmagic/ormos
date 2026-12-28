@@ -72,7 +72,7 @@ Hampton kept a hand of [Rush of Battle](https://web.archive.org/web/201411030000
 
 Shenhar thought he was way ahead. He had a [Jeskai Elder](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder), and killed Hampton's [Mardu Warshrieker](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker) to leave him far behind on the board.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_finals_shahar-pv.jpg)
+![](https://i.ormos.uk/7e/4c/7e4c9924de82b525ec141192e5553c78e9f05ee000e077d0d7e4aca69692afb5.jpg)
 
 The pivotal turn came when [Jeskai Elder](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder), [Mardu Skullhunter](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter), and a morph sent Hampton to 5 life. A [Treasure Cruise](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) refueled his hand to boot. Shenhar was at a comfortable 13 life—all Hampton had was a [Valley Dasher](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher).
 

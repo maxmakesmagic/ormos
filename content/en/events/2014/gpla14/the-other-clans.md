@@ -56,7 +56,7 @@ Coming off Pro Tour *Khans of Tarkir*, there was no doubt that Jeskai and Abzan 
 
 As Hall of Fame member Brian Kibler said, players played Abzan and Jeskai because they "knew the decks were safe." Abzan is a morphed version of a Block deck, and Jeskai had a coming out performance at and SCG Open before the Pro Tour. It's not necessarily because the decks are better, but known. Patrick Dickmann told me that some cards "need solid shells to be good."
 
-![](http://media.wizards.com/2014/events/gpla14/Kibler.jpg)
+![](https://i.ormos.uk/82/ca/82cae61646f6303a03a2e9868fa1531979339ac0f63d9bbd99483ff445157eee.jpg)
 
 *Brian Kibler*
 

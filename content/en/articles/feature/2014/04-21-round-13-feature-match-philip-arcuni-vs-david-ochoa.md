@@ -89,7 +89,7 @@ Ochoa led off the second game with a a first-turn Thoughtseize, eliciting a "Sho
 
 ...that is, until a [Madcap Skills](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Skills) came off the top and onto the [Fiendslayer Paladin](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiendslayer+Paladin). It attacked in, dropping Ochoa to 11 and bringing Arcuni to 23. That became 20 when a rat attacked in, with Ochoa keeping back two rats (one made that turn) along with an untapped [Mutavault](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). With the rats becoming a large force, Arcuni's attacks became minimal, at least until [Ajani, Caller of the Pride](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) came down and gave the [Fiendslayer Paladin](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiendslayer+Paladin) double strike and flying. The [Fiendslayer Paladin](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiendslayer+Paladin) was sent in, dropping Ochoa to 1. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r13_ochoa.jpg)
+![](https://i.ormos.uk/73/86/7386938392802ea4145a69b78e6f8ac5b4ec67b42365e442a74f2238bcc7ec9b.jpg)
 
 *David Ochoa* 
 

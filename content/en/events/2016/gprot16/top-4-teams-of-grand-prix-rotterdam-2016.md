@@ -56,7 +56,7 @@ After 14 rounds of *Kaladesh* Team Sealed, with a total of 699 other teams elimi
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gprot16/t4_1.jpg)**  
+**![](https://i.ormos.uk/4e/0a/4e0ad2c73df6d97c4f519a23eed80cd3223380ef75a2e297c890b012158277d8.jpg)**\
 *Left to right: (12) Márcio Carvalho, Javier Dominguez, Luis Salvatto*
 
  
@@ -127,7 +127,7 @@ After 14 rounds of *Kaladesh* Team Sealed, with a total of 699 other teams elimi
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gprot16/t4_2.jpg)**  
+**![](https://i.ormos.uk/71/e3/71e347f1d13e3bd77e2d058b4b1f5800910fa89b387708950edb7ef4873018f6.jpg)**\
 *Left to right: Tomoharu Saito, Raphaël Lévy, Jérémy Dezani*
 
  
@@ -198,7 +198,7 @@ After 14 rounds of *Kaladesh* Team Sealed, with a total of 699 other teams elimi
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gprot16/t4_3.jpg)**  
+**![](https://i.ormos.uk/e6/5b/e65b7f708ec56e6af466b9d5efef9d25477e74e64ea03463bdfeb2e1a98275ea.jpg)**\
 *Left to right: (10) Paulo Vitor Damo da Rosa, Shahar Shenhar, (14) Ondřej Stráský*
 
  
@@ -269,7 +269,7 @@ After 14 rounds of *Kaladesh* Team Sealed, with a total of 699 other teams elimi
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gprot16/t4_4.jpg)**  
+**![](https://i.ormos.uk/bc/f3/bcf3e9bacbbc52813d6a6edf4ba6d1caa5904f37355939d2808b47c5458b23dc.jpg)**\
 *Left to right: Frank Karsten, Brent Vos, Bas Melis*
 
  

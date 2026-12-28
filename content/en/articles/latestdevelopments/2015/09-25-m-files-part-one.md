@@ -67,11 +67,11 @@ It's time once again to return to the M-Files! Frequent readers of this column w
 
 But first, our cast of characters:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)**EVL**—Erik Lauer, the set's lead developer
+![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL**—Erik Lauer, the set's lead developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markrosewater.jpg)**MR**—Mark Rosewater, the set's lead designer
+![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)**MR**—Mark Rosewater, the set's lead designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 
 **SPS**—That's a-me! *Magic* developer
 
@@ -79,31 +79,31 @@ But first, our cast of characters:
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, *Magic* developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, *Magic* designer
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, *Magic* designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, *Magic* developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danemmons.jpg)**DE**—Dan Emmons, former *Magic* designer
+![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)**DE**—Dan Emmons, former *Magic* designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_tomlapille.jpg)**TML**—Tom Lapille, former *Magic* developer
+![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)**TML**—Tom Lapille, former *Magic* developer
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, *Magic* editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA**—Tim Aten, *Magic* editor
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, *Magic* editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF**—Aaron Forsythe, the big boss man
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF**—Aaron Forsythe, the big boss man
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, *Magic* developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID**—Ian Duke, *Magic* developer
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID**—Ian Duke, *Magic* developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)**DH**—David Humpherys, development manager
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DH**—David Humpherys, development manager
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL**—Jackie Lee, *Magic* designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, *Magic* designer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg)**Mago**—Mark Gottlieb, *Magic* designer
+![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**Mago**—Mark Gottlieb, *Magic* designer
 
 ![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)**KD**—Kelly Digges, *Magic* creative designer  
 

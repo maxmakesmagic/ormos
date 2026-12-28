@@ -84,7 +84,7 @@ In Game 1, Blohon kept an opening hand with [Elvish Mystic](https://web.archive.
 
 In Game 2, Blohon once again had a bunch of [Elvish Mystic](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s and [Sylvan Caryatid](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s, but this time he had more than one land, so his ramp creatures actually sped up his game plan. [Hornet Queen](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) came down quickly, and it had a devastating impact on the game: the tokens attacked [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker), then traded for several of Baldvinsson's monsters, and finally went for the throat. The only thing that Blohon had to watch out for was double Crater's Claws, but he made sure to play aggressively and didn't give Baldvinsson much time to draw a lethal burn spell.
 
-![](http://media.wizards.com/2014/events/gpsto14/SF_Einar_Baldvinsson.jpg)
+![](https://i.ormos.uk/e7/83/e783866e8e8df1ba3ccbf36353f4712a3fad168a0c04065f2a0db57a5f7463ba.jpg)
 
 *Einar Balvinsson*
 

@@ -65,7 +65,7 @@ Luis Scott-Vargas is one of the most well-known players in **Magic**'s storied h
 
 His opponent this round is Vidianto Wijaya, winner of Grand Prix Denver 2012. Wijaya managed back-to-back Top 100 finishes at both Pro Tour *Born of the Gods* and *Theros*. In Dublin, he was paired up against Raphael Levy of Team Revolution, who invited him to join the team after their match. Wijaya has proven to be a world-class gaming talent, and he's well on his way to another Top 100 finish this far through the tournament where he sits at 4-1. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r6_lsv_wijaya.jpg)
+![](https://i.ormos.uk/b8/cb/b8cbde614072a22770d4387181d4679f7de8233505806d488e03daee3f01af1d.jpg)
 
  *Hall of Famer Luis Scott-Vargas has an incredible reputation and resume of impressive finishes, but Vidianto Wijaya has some impressive finishes of his own, including a win at Grand Prix Denver 2012.* 
 

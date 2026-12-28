@@ -62,7 +62,7 @@ Game 1 started out slowly as Griffin accelerated his manabase with [Verdant Have
 
 "He's a big boy." replied Griffin.
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_Griffin.jpg)
+![](https://i.ormos.uk/b2/dc/b2dc6fa500a28925ec29b09c93ed3a80adfcec189e1b3d1e7c3a70335a75c74d.jpg)
 
 *Matt Griffin has the big boys on his side.*
 

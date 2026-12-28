@@ -94,7 +94,7 @@ In *Amonkhet*, you saw the exert mechanic. This mechanic appeared on creatures, 
 
 Now, exert is back in *Hour of Devastation* as well—and with a couple new twists we didn't do in *Amonkhet*. Your array of Humans and Minotaurs and so on can exert in some similar (and some new) ways. For example, we've added exert into the costs of some tap abilities, so if your creature works really hard, they can make extraordinary things happen.
 
-![](http://media.wizards.com/2017/hou/en_OqudZpvqrM.png)
+![](https://i.ormos.uk/26/df/26dfeb4b3b43203c6131f1e40960197139099f272c29981a5aba09abf4645e20.png)
 
 So that's all fine and good. But that's not where it ends.
 

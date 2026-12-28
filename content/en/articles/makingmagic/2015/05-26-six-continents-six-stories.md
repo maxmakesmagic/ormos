@@ -148,7 +148,7 @@ Up until the Invitational moved online, this format was played at every Invitati
 
 **5) A skill-testing Limited format**
 
-![](http://media.wizards.com/2015/images/daily/cards_940.jpg)
+![](https://i.ormos.uk/32/0a/320aec9383da4a6cd9998e0891532395357798cf8b3ebd5f43a0eed74023a752.jpg)
 
 Sometimes, this was a straightforward Limited format like Booster Draft or Rochester Draft. But I also used this slot to do things like run less-used Limited formats that demanded a great deal of skill, like Solomon Draft. But because we were playing 5-Color, there wasn't a new format being played at the event and I liked each Invitational to premiere at least one new format.
 
@@ -192,7 +192,7 @@ The very first format played in the finals was Auction of Champions. In the firs
 
 # Story #5 — The True Battle for Mirrodin (a story from Asia)
 
-![](http://media.wizards.com/2015/images/daily/Poison_Incoming.jpg)
+![](https://i.ormos.uk/3c/b3/3cb3f309be14f8bc364d6e3acb956d30e40e9f3da698860b61f69500a61199a9.jpg)
 
 This next story took place at the [2010 World Championships in Chiba, Japan](/en/events/2015/2010wc/finals-theres-no-jace-like-guillaume). I could talk about the Guillaume-on-Guillaume final match. I could talk about how, for the first time ever, the Pro Player of the Year was a tie. But my favorite story from this event wasn't even part of the World Championships itself. It was a promotional event I participated in one evening.
 

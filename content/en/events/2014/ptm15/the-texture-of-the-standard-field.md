@@ -60,7 +60,7 @@ Former player of the year Brad Nelson (nine Grand Prix Top 8s, two Pro Tour Top 
 
 Nelson feels that most strategies hedged greatly against Black Devotion and [Sphinx's Revelation](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks in their sideboards this weekend. Sideboard options against aggressive strategies aren't very popular. In the past, we've seen Black Devotion strategies include four copies of Pharika's Cure and some number of [Drown in Sorrow](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) in their sideboards. This weekend, Nelson is seeing a lot less of that. His general sense of the field is that [Drown in Sorrow](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) is virtually non-existent while Pharika's Cure is mostly being eschewed in favor of more versatile cards like [Doom Blade](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) or other cards that are also strong against decks like Jund or Red/Green Monsters. As a result, Nelson feels that aggressive strategies are the best positioned decks for this Pro Tour Standard format.
 
-![](http://media.wizards.com/2014/events/ptm15/nelson_feature.jpg)
+![](https://i.ormos.uk/bf/dd/bfdd48dfde2da9756d6d60559204df3ade840f73f48d183b24f011e7e98c38b3.jpg)
 
 *Brad Nelson feels that Pro Tour *Magic 2015* is the event that will reward the aggressors, with sideboard slots meant to battle aggro being eschewed for more general options.* 
 

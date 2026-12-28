@@ -98,7 +98,7 @@ Jůza had other plans. And added a [Summit Prowler](https://web.archive.org/web/
 
 Nakamura thought for a long time before finally deciding to just attack for 2 with his morph, putting Jůza at 10, hoping to surprise his Czech friend with a second [Dragonscale Boon](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) on his turn.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm13_juza.jpg)
+![](https://i.ormos.uk/32/e5/32e50a7e0fcd08682d399adeb240a01d512c21e3a360a70dbf53c4056e93b380.jpg)
 
 *Martin Jůza*
 

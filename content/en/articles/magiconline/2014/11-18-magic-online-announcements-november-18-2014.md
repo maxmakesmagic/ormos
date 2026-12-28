@@ -65,7 +65,7 @@ render_recovery: []
 ---
 What Is the *Magic Online* Weekly Announcements Blog?
 
-![](http://media.wizards.com/2015/mtgo/announcement_image.jpg)
+![](https://i.ormos.uk/6e/4a/6e4a7a020ca50c43233f51a0b066f9f7456faed9cbb7fb16e2fad2f3d308ec0b.jpg)
 
 Every Tuesday, we round up all of the biggest *Magic Online* news for the Weekly Announcements Blog.  
  Check in weekly for the latest updates!
@@ -114,7 +114,7 @@ The December MOCS and MOPR seasons run from November 26, 2014 through January 5,
 [**Magic Online Player Rewards Program**](https://web.archive.org/web/20141118000000/http://magic.wizards.com/en/game-info/products/magic-online/2014-magic-online-player-rewards)  
  The December MOPR period runs November 26, 2014, through January 5, 2015. Here are the promo cards:
 
-<table><tbody><tr><td><img src="http://media.wizards.com/2015/mtgo/card_promo_nekusar_the_mindrazer.png"><div>&#10;			<ul><li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=376426"><strong>Nekusar, the Mindrazer</strong></a></li>&#10;				<li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=376426">Event Participation Promo</a></li>&#10;			</ul></div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/bc/3f/bc3faac54428a828505425b761e7f89489f59535c14e9ee70b1e35c237153205.png"><div>&#10;			<ul><li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383404"><strong>Stoke the Flames</strong></a></li>&#10;				<li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383404">Store Activity Promo</a></li>&#10;			</ul></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/24/69/2469a2ffddde2eca0f83cf5467ccc324b8116dd3bd57fad56716745ea8da8120.png"><div>&#10;			<ul><li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=376426"><strong>Nekusar, the Mindrazer</strong></a></li>&#10;				<li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=376426">Event Participation Promo</a></li>&#10;			</ul></div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/bc/3f/bc3faac54428a828505425b761e7f89489f59535c14e9ee70b1e35c237153205.png"><div>&#10;			<ul><li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383404"><strong>Stoke the Flames</strong></a></li>&#10;				<li><a href="https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383404">Store Activity Promo</a></li>&#10;			</ul></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 *Theros* 4-3-2-2 Queues Leave *Magic Online*
 

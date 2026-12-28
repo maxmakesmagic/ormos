@@ -56,7 +56,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_glogowski.jpg)
+![](https://i.ormos.uk/ae/74/ae74bb0e015650b3f6b191dcaa69c621fe10df86f4da79452ada26c74ac83878.jpg)
 
 ### Piotr Głogowski
 
@@ -85,7 +85,7 @@ I think my decklist is fine and I wouldn't change anything. Maybe I'll try somet
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_gatica.jpg)
+![](https://i.ormos.uk/ae/e9/aee91fdeeb8d39f9208274bcc9be33abcdbb55e34f61ccfd6edaa85a860e5790.jpg)
 
 ### Miguel Gatica
 
@@ -115,7 +115,7 @@ I'd probably cut the two [Ancient Grudge](https://web.archive.org/web/2014121400
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_sajgalik.jpg)
+![](https://i.ormos.uk/81/5b/815b876f41b5b89eae9d3dd575a2e2bd6b7fb71cc9f20b62eba018aaf7ec9b46.jpg)
 
 ### Eduardo Sajgalik
 
@@ -145,7 +145,7 @@ No more changes. [Slaughter](https://web.archive.org/web/20141214000000/https://
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_lantto.jpg)
+![](https://i.ormos.uk/26/54/2654d9371811254e368f70be56cb399157acf9033094defcf4ede6476f30cbc6.jpg)
 
 ### Magnus Lantto
 
@@ -175,7 +175,7 @@ None to the main deck, possibly more cards against Affinity in the sideboard. Af
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_deltour.jpg)
+![](https://i.ormos.uk/2c/01/2c01bb37bf783ba6df655e79c85c5a201bd4050d7f993194ee0b0f5f5267ab0e.jpg)
 
 ### Louis Deltour
 
@@ -205,7 +205,7 @@ A few sideboard tweaks maybe. The [Gifts Ungiven](https://web.archive.org/web/20
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_bellini.jpg)
+![](https://i.ormos.uk/98/0a/980a2d20bdd57eb442f35a8fef17ed8fcdd526fb9ef1439bf932d4b7091c5709.jpg)
 
 ### Niccolo Bellini
 
@@ -235,7 +235,7 @@ Maybe splash red to add [Slaughter](https://web.archive.org/web/20141214000000/h
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_parazzoli.jpg)
+![](https://i.ormos.uk/46/cd/46cde33447c27057ba3e716618fb23840e759ec1520e6be83cd0ae30c21360cb.jpg)
 
 ### Dario Parazzoli
 
@@ -265,7 +265,7 @@ Maybe some sideboard cards.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpmil15/t8_salvidio.jpg)
+![](https://i.ormos.uk/6f/fb/6ffb6c470512dff2757adac1e91b8ef0f950683b2117b56a9d2e051f24ec752f.jpg)
 
 ### Lucantonio Salvidio
 

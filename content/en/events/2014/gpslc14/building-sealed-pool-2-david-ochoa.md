@@ -97,7 +97,7 @@ He removed the artifacts [Sacred Armory](https://web.archive.org/web/20140907000
 
 He went back and forth on each iteration of potential cuts, then added Witch's Familiar to the pile. "We don't really need it," he said, but reconsidered, "but it does block [Accursed Spirit](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accursed+Spirit)." He was considering every angle, and every specific possible card. [Sacred Armory](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Armory) turned out to be the mystery. He wasn't sure quite how it would function in the deck. But based on feel, it looked like he'd decided he was fine with the gamble. Laying out the pros of [Selfless Cathar](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Cathar) he added, "Cathar is troublesome in Black-White. You can threaten to do lots of damage out of nowhere." Oddly enough, this sealed Cathar's fate out of the deck. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Ochoa%20with%20Two%20Thumbs.jpg)
+![](https://i.ormos.uk/48/7c/487c4a270b79e75523188017c2a944267d05ec2ecb511cea1d80c48425c28596.jpg)
 
   
 

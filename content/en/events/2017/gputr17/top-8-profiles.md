@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Utrecht’s Top 8 competitors—including who they are, why they chose their Standard deck, and more—by taking a look through the Top 8 profiles!
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_vuillot.jpg)SAMUEL VUILLOT** 
+**![](https://i.ormos.uk/a8/d8/a8d8108509ef0e90969e9813c3112871f882f3217880ea0e794dd5eba30a6de4.jpg)SAMUEL VUILLOT**
 
 **Age**: 27
 
@@ -84,7 +84,7 @@ Mardu Vehicles with [Walking Ballista](https://web.archive.org/web/2017022600000
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_campanino.jpg)FABRIZIO CAMPANINO** 
+**![](https://i.ormos.uk/30/8b/308b8d0c200c21fa6c0f85cceaa2670e8719d97ad3e43e5050ac30dea143a733.jpg)FABRIZIO CAMPANINO**
 
 **Age**: 27
 
@@ -113,7 +113,7 @@ Mardu Ballista because it is the more solid Mardu version.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_habert.jpg)ALEXANDRE HABERT** 
+**![](https://i.ormos.uk/dc/2a/dc2a59295f73e3cdda6eb9b140e1d5212e018ea06f05e1ed3d10572eebe5ff5b.jpg)ALEXANDRE HABERT**
 
 **Age**: 24, 25 in a few days
 
@@ -142,7 +142,7 @@ Mardu Vehicles with 4 [Walking Ballista](https://web.archive.org/web/20170226000
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_traarbach.jpg)CHARLY TRAARBACH** 
+**![](https://i.ormos.uk/f7/80/f780e2256d1c78f52b78f78f65a474446e8e241b178d02fd41c3dcd790ee1eea.jpg)CHARLY TRAARBACH**
 
 **Age**: 30
 
@@ -171,7 +171,7 @@ Mardu Vehicles, just a sick punishing deck. And I was playing it for weeks alrea
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_brucker.jpg)DAVID BRUCKER** 
+**![](https://i.ormos.uk/70/5c/705c7212e04adbaa84339ba80a9bb6c662a538b9ba9ec023b8aa3c3611d29184.jpg)DAVID BRUCKER**
 
 **Age**: 34
 
@@ -200,7 +200,7 @@ Snek ([Winding Constrictor](https://web.archive.org/web/20170226000000/http://ga
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_nielsen.jpg)KASPER NIELSEN** 
+**![](https://i.ormos.uk/79/53/7953ebd7a21a75d60aa30493cd8af48f4f9cf28a2ee47fa7266f2cb02140bb0b.jpg)KASPER NIELSEN**
 
 **Age**: 29
 
@@ -258,7 +258,7 @@ The snake ([Winding Constrictor](https://web.archive.org/web/20170226000000/http
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gputr17/t8_akbulut.jpg)BERK AKBULUT** 
+**![](https://i.ormos.uk/2d/40/2d402f5a40a5c7b7d07f675d3d1270b224dbd93e2da3f5d5b377d4e2aeda1214.jpg)BERK AKBULUT**
 
 **Age**: 33
 

@@ -58,7 +58,7 @@ Looking around the room at more than 1300 players, all slinging spells in the la
 
 More than that, he added, it's a reflection of the massive growth we've seen over the past few years. There has been an explosion in interest in the game, with hundreds of new players getting involved. Most of that interest has come at the grass roots level, driven by fun limited formats and entertaining products geared towards casual play like the Commander pre-constructed decks.
 
-![](http://media.wizards.com/2014/events/gpott14/DSCN0503.JPG)
+![](https://i.ormos.uk/4a/8c/4a8c9ebe6294d9e1a5265d3e7c5c78663831b7cc3745d0aa7407b6f1d77effb4.jpg)
 
 Until only a few years ago, local players had no option but to travel to play in competitive events like Pro Tour Qualifiers, and it wasn't uncommon to have carloads of people whizzing along the highways to Toronto, Montreal, Syracuse, Rochester, Boston and parts in between.
 

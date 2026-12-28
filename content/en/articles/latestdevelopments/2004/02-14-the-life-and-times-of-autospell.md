@@ -92,7 +92,7 @@ Enough digression. Knowing that I am competing with [Nate Heiss](/en/articles/bu
 
 I’m going to take this opportunity to tie up some loose ends from articles that appeared on this site a few months ago. Must be my repressed editor personality struggling to break free. The required reading before we begin is Paul Barclay’s “[Talking About the Weather](/en/articles/latestdevelopments/2003/06-06-talking-about-the-weather)” (especially the part about [Grip of Chaos](https://web.archive.org/web/20040214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos)) and Mark Rosewater’s “[Someday my Imprints Will Come](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come).”
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_briantinsman.jpg)
+![](https://i.ormos.uk/2f/fe/2ffe74724be18ddb2b57c3dbc7c58741b852c9719be0112abbe6164083e86dc9.jpg)
 
 This story starts during the development of the *Scourge* set in the summer of 2002. Brian Tinsman had designed a card called “Blindness” that was driving the rules team insane. The card was a red enchantment that was meant to force all players to choose all their targets for spells and abilities at random. But no one could come up with acceptable wording for that effect, so the development team made the decision to pull the card from the set.
 

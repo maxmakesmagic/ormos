@@ -81,7 +81,7 @@ However, Manfield's experience served him well with the archetype, and he was ab
 
 Platinum pro David Ochoa is looking to make up for a relatively unexciting first half of the season, and each solid Grand Prix finish will aid him in his pursuit of platinum for yet another year. His opponent, Joey Keep, was looking to add another early exit to Ochoa's rough season. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r9_ochoa.jpg)
+![](https://i.ormos.uk/bf/55/bf555037dc55706e9e45bbbeaef3cb2e46c0216d5e9987970069c0b6b0f84505.jpg)
 
 *David Ochoa* 
 
@@ -93,7 +93,7 @@ However, Ochoa's Black/red-splash Devotion was able to defeat Keep and his Naya 
 
 No. 10 Ranked Player Josh Utter-Leyton has a unique take on Black Devotion this weekend, with [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) making an appearance over [Gray Merchant of Asphodel](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). Like his friend and teammate David Ochoa, Utter-Leyton has also had a relatively uneventful first-half of the 2013-2014 season, and a solid Grand Prix finish here in Phoenix would be warmly welcomed. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r9_wrapter.jpg)
+![](https://i.ormos.uk/f4/16/f416f8c8f9b5e311de02e71e408da687225e46b5b9fadf594d40c8629082ed20.jpg)
 
 *No. 10 Ranked Player Josh Utter-Leyton* 
 

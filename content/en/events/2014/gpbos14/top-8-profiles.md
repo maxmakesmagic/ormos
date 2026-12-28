@@ -55,7 +55,7 @@ render_recovery: []
 Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competitors? Take a look at their profiles below!
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Jones.jpg)
+![](https://i.ormos.uk/d0/26/d0268f361439e0a5d001fc531488f05af9604ecf124211f7bd2d65fbf6d8f05e.jpg)
 
 ### Nathan Jones
 
@@ -81,7 +81,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  Not being able to lose since Round 3.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Hovanec.jpg)
+![](https://i.ormos.uk/b7/98/b798760694808df2327bf00c7b02cf527388b507165291d6cad01c0514c456e9.jpg)
 
 ### Wes Hovanec
 
@@ -107,7 +107,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  The Magic wasn't very difficult. Convincing my friends the deck is good was impossible. Collective represent.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Dagen.jpg)
+![](https://i.ormos.uk/d9/2c/d92c6db4d064bae853014c884e66417617fa157554b47973eb6c8a3fb4c8055c.jpg)
 
 ### Pierre Dagen
 
@@ -133,7 +133,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  Seeing Timothee lose his win-and-in with the same deck.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Boswell.jpg)
+![](https://i.ormos.uk/be/31/be31746eeeb7008f7274632e8a84bed525ebaecbb6da0fec0cc2f548ef27c860.jpg)
 
 ### Andrew Boswell
 
@@ -159,7 +159,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  Sleep, nutrition and hydration.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Tobiasch.jpg)
+![](https://i.ormos.uk/5b/b5/5bb5d9489503c89db5a3873aa4f9f359b14e05c2a3137695778f756c444e7913.jpg)
 
 ### Marc Tobiasch
 
@@ -185,7 +185,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  Being on the draw all but one match with a Remand control deck. Also, staying focused: Thanks, jet lag!
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Dolar.jpg)
+![](https://i.ormos.uk/59/6b/596be82838a5d1e24f2a80d57b59e52a47da42e730bbb5bd89cdb2dba8ca8865.jpg)
 
 ### Robin Dolar
 
@@ -211,7 +211,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  Getting the cards. I forgot my Modern cards at home and had to borrow the whole deck. I almost played Pod.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Napoli.jpg)
+![](https://i.ormos.uk/b1/c8/b1c82c1f319977077c32d4e73556435e8a8e282fd51f63c040568db74fa39bbd.jpg)
 
 ### Phillip Napoli
 
@@ -237,7 +237,7 @@ Want to learn a little more about the Grand Prix Boston-Worcester Top 8 competit
  The impending drive home/work tomorrow.
 
   
-![](http://media.wizards.com/2014/events/gpbos14/t8_Bertoncini.jpg)
+![](https://i.ormos.uk/75/c3/75c386411ef9548be36825ac5fa2cf00898868ffa60723224241b68bf7b330b8.jpg)
 
 ### Alex Bertoncini
 

@@ -75,7 +75,7 @@ This particular match featured one of the most consistent decks in the format, t
 
 Aguado won the incredibly important die roll, winning the right to goldfish first. His draw was incredibly potent, featuring a first-turn [Slippery Bogle](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) and plenty of pants for it to wear. [Rancor](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and an [Ethereal Armor](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor) allowed it to attack for 5 on his second turn, and it wasn't going to stop there. The next turn, it picked up an [Unflinching Courage](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), attacking for 9. Hayne had done nothing but play three lands before the third attack finished him off. The game took all of four minutes and thirty seconds, and a good portion of that was honestly wasted time. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r16_aguado.jpg)
+![](https://i.ormos.uk/42/ae/42ae61b6b31115603828deb30ecfb306304c4600bc37d56272a6ee3f375c3931.jpg)
 
  *Not pictured: a very, very, VERY big [Slippery Bogle](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle).* 
 

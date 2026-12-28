@@ -60,7 +60,7 @@ But what brings Cheung to Taipei this weekend? I'm sure somebody would have let 
 
 And Cheung's not alone. Travelling with him for this weekend are Dean Villanueva from Melbourne, Australia, and Simon Harnden, originally from New Zealand and now also living in Melbourne. I asked if they were chasing Pro Points, too. "Nah," Harnden explained. "Flights were cheap and we love GPs!"
 
-![](http://media.wizards.com/2014/events/gptai14/01_R7_Australians.jpg)
+![](https://i.ormos.uk/1b/56/1b562ee0566395f3d8106b03101bc57d8ae1d5cedf4a7c4fbac400e4342f7dc9.jpg)
 
 *Justin Cheung shadowed by Dean Villanueva on the left, and Simon Harnden on the right.* 
 

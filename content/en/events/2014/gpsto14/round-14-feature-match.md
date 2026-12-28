@@ -82,7 +82,7 @@ Various creatures and removal spells traded, including three copies of [Butcher 
 
 **Max Sjöblom 1-1 Matej Zatlkaj**
 
-![](http://media.wizards.com/2014/events/gpsto14/fm14_zatlkaj.jpg)
+![](https://i.ormos.uk/1d/67/1d672cea8919f515d091df3579cf1807016de3e26f3070cb887d59bb1c633ca4.jpg)
 
 *Matej Zatlkaj*
 

@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_buitenhuis.jpg)Josh Buitenhuis
+### ![](https://i.ormos.uk/fe/6a/fe6a4aa680b187ba3682e08a92b99050e38c3244022bbbab05c1276e4f9a1150.jpg)Josh Buitenhuis
 
 **Age:** 19
 
@@ -81,7 +81,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_sheng.jpg)Michael Sheng
+### ![](https://i.ormos.uk/33/28/33286d51257587a49d989716444179bcaf148ee23605b79dfb839c74c2537f13.jpg)Michael Sheng
 
 **Age:** 25
 
@@ -106,7 +106,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_potter.jpg)Doug Potter
+### ![](https://i.ormos.uk/2c/1e/2c1ea7fc0ddbe3b6b8de8d0ddbbcfd72b889114edbdb7ec2b8b9a3a001243ab5.jpg)Doug Potter
 
 **Age:** 29
 
@@ -131,7 +131,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_tiu.jpg)Oliver Tiu
+### ![](https://i.ormos.uk/df/74/df7418045dca89974d2b8121dbffd1d8538b6feddc2e924aaefef8c2ddc06f78.jpg)Oliver Tiu
 
 **Age:** 18
 
@@ -156,7 +156,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_lambardi.jpg)Robert Lombardi
+### ![](https://i.ormos.uk/c7/76/c7766ab9070397607311086bf18cee4e84a741bed53e0cafb62179799790354f.jpg)Robert Lombardi
 
 **Age:** 34
 
@@ -181,7 +181,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_tetley.jpg)Brett Tetley
+### ![](https://i.ormos.uk/1d/50/1d5084cbc745437c330324250838960150d479b8ad2530e8b1601ff54ece7772.jpg)Brett Tetley
 
 **Age:** 33
 
@@ -206,7 +206,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_stern.jpg)Jon Stern
+### ![](https://i.ormos.uk/7e/fb/7efb1b177b80e8b3a77ecf5580882175667c70990c7a5d15ae04b595f161fdde.jpg)Jon Stern
 
 **Age:** 38
 
@@ -231,7 +231,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Toront
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gptor16/t8_robinson.jpg)Bradley Robinson
+### ![](https://i.ormos.uk/b5/24/b5249230ca6cabef61645568c2b9610502cd9bd7f187baafa5d59263a59ed802.jpg)Bradley Robinson
 
 **Age:** 28
 

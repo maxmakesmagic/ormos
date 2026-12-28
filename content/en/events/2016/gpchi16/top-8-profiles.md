@@ -58,7 +58,7 @@ Learn more about Grand Prix Chiba's Top 8 competitors—including who they are, 
 
 ### Kentaro Yamamoto
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_yamamoto.jpg)
+![](https://i.ormos.uk/1a/f9/1af9a0214672ef148aaed51d5d6e26c23dcc7f322148d00868b66c7d8345e3ca.jpg)
 
 **Age:** 32  
 **Occupation:** Team Cygames Pro Player  
@@ -87,7 +87,7 @@ Learn more about Grand Prix Chiba's Top 8 competitors—including who they are, 
 
 ### Atsuki Kihara
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_kihara.jpg)
+![](https://i.ormos.uk/d1/cf/d1cf4d89db83a56eac1b51606f218c1c08c8dc52cafbc626118796c1639218ba.jpg)
 
 **Age:** 24  
 **Hometown:** Tokyo  
@@ -115,7 +115,7 @@ What deck did you play?
 
 ### Yuuya Watanabe
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_watanabe.jpg)
+![](https://i.ormos.uk/33/89/338958de4c5af501ad714da308e47a1771597d0661abe62ad7c45e1bd185b7b8.jpg)
 
 **Age:** 27  
 **Occupation:** Team Cygames Pro Player  
@@ -144,7 +144,7 @@ What deck did you play?
 
 ### Keisuke Sato
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_sato.jpg)
+![](https://i.ormos.uk/3d/8f/3d8ff5c4f3cec4ee5b9b4af11f1d80e926882a2434978cd362e9623500f776d4.jpg)
 
 **Age:** 27  
 **Occupation:** System Engineer  
@@ -173,7 +173,7 @@ What deck did you play?
 
 ### Kouichi Miyabe
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_miyabe.jpg)
+![](https://i.ormos.uk/22/8d/228de21bd8e03a2e3315c8db53f95d58f957bbd81b8ba642c69cf32c2731f5ca.jpg)
 
 **Age:** 34  
 **Occupation:** Employee  
@@ -202,7 +202,7 @@ What deck did you play?
 
 ### Ryo Takahashi
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_takahashi.jpg)
+![](https://i.ormos.uk/0e/08/0e0840b707fd97f39b0e689660357c5dc4897f193b6114bf8bcec26103bee997.jpg)
 
 **Age:** 24  
 **Hometown:** Mie-Ken  
@@ -230,7 +230,7 @@ What deck did you play?
 
 ### Akira Honma
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_honma.jpg)
+![](https://i.ormos.uk/eb/27/eb27cfb0728c6fb241d9734afc6f308edeea0ddf0cfb892d2304271f2d5ae836.jpg)
 
 **Age:** 29  
 **Occupation:** Employee  
@@ -259,7 +259,7 @@ What deck did you play?
 
 ### Liu Jin
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_liu.jpg)
+![](https://i.ormos.uk/31/d7/31d7e2e679436a70a0543d92c99c47aed83290943ec3f713d9f4686d88230d26.jpg)
 
 **Age:** 28  
 **Hometown:** Tianjin, China  

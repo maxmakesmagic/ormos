@@ -71,7 +71,7 @@ Takimura drafted a double [Hot Soup](https://web.archive.org/web/20140727000000/
 
 But Steven Setya won his match, too, so he was also now 10-0 and in his eyes, considered the throne contested. Until Takimura handily dispatched Setya's White-Black deck 2-0 to move to 11-0, that is.
 
-![](http://media.wizards.com/2014/events/gptai14/02_R12_KotH_02.jpg)
+![](https://i.ormos.uk/fd/b2/fdb24f6bba99c81eb4c20f5bec917eaabfc6318f7a5cecaee3e26c75e955c522.jpg)
 
 *Kazuyuki Takimura quickly beat Steven Setya 2-0.* 
 

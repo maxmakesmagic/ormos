@@ -65,15 +65,15 @@ Each of the five clans of Tarkir represents an aspect of the dragon: endurance, 
 
 For the Abzan Houses, it's the dragon's scale; for the Jeskai Way, the eye. The Sultai Brood use the fang, the Mardu Horde the wings, and the Temur Frontier the claws. Cards tied to the clans will have the symbols watermarked on them, so now seems like a good time to familiarize ourselves with each of the clan symbols and how they relate to the wedges.
 
-![](http://media.wizards.com/images/magic/daily/arcana/clans_abzan.jpg)
+![](https://i.ormos.uk/97/68/976829daa68145b6bf403c14d8e8823528a485cac2c11998e697ef136780eaae.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/clans_jeskai.jpg)
+![](https://i.ormos.uk/7a/a8/7aa81e326f3103934f18f0831a6e24314ead5a1c26fc248fd3bf15c11a1d9323.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/clans_sultai.jpg)
+![](https://i.ormos.uk/e5/ca/e5cad442a2ca3f2cb87b69eddcfcb059d79e7bea4e21bceaef5f0835a21b96eb.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/clans_mardu.jpg)
+![](https://i.ormos.uk/c6/c4/c6c4d177fece48b321aecf3bd45c34b990ac269b7f112789573a23a380892215.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/clans_temur.jpg)
+![](https://i.ormos.uk/c1/1a/c11a5e91b8b7613f211941514f59888b44d99c502d6164a13203925106c06a07.jpg)
 
 And what's a wedge, you might ask? Well, we [discussed it quite a bit last week](/en/articles/arcana/2014/08-27-wedges-by-the-numbers), but if you missed it, maybe this will help.
 

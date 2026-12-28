@@ -56,7 +56,7 @@ Louisiana native, Tom "The Boss" Ross, got his first taste of Pro Tour success m
 
 I had the opportunity to sit down with The Boss to discuss his perspective on the current Legacy format, improving as a player, and *Magic* in general. 
 
-![](http://media.wizards.com/2014/events/gpnj14/DSCN0342.JPG)
+![](https://i.ormos.uk/87/3e/873ec3d1c65e18cba84e58125ebc966448f062a0730bfc1234b660d9810d577b.jpg)
 
 *Tom Ross* 
 

@@ -593,7 +593,7 @@ Rebound *(If you cast this spell from your hand, exile it as it resolves. At the
 
 * * *
 
-![Etchings of the Chosen](https://media.wizards.com/2019/mh1/en_RqvVP10kkR.png)
+![Etchings of the Chosen](https://i.ormos.uk/0a/50/0a5020c96b40125880fb712517a43747edd3e68860c7be79a4450e29b4d3190e.png)
 
 Etchings of the Chosen  
 1WB  
@@ -1214,7 +1214,7 @@ Destroy target creature.
 
 * * *
 
-![Morophon, the Boundless](https://media.wizards.com/2019/mh1/en_skzbNgJr7v.png)
+![Morophon, the Boundless](https://i.ormos.uk/dd/10/dd1078b547d654d9252da755915d699921b650d0313e4337557eece9cafd5af4.png)
 
 Morophon, the Boundless  
 7  
@@ -1565,7 +1565,7 @@ When Seasoned Pyromancer enters the battlefield, discard two cards, then draw tw
 
 * * *
 
-![Serra the Benevolent](https://media.wizards.com/2019/mh1/en_BKuWVDcRZ1.png)
+![Serra the Benevolent](https://i.ormos.uk/da/3d/da3dd169d3160be268880207e54eebf9a0f7e5299f752bb59801e7798a943507.png)
 
 Serra the Benevolent  
 2WW  
@@ -1835,7 +1835,7 @@ Return target creature to its owner's hand. Then that creature's controller may 
 
 * * *
 
-![Sword of Sinew and Steel](https://media.wizards.com/2019/mh1/en_w7NHMOnYaC.png)
+![Sword of Sinew and Steel](https://i.ormos.uk/d0/3e/d03e67d309e77b20f95162b7d75a12859f903f3e741b14cb785e9c1e58b79b83.png)
 
 Sword of Sinew and Steel  
 3  
@@ -1895,7 +1895,7 @@ Retrace *(You may cast this card from your graveyard by discarding a land card i
 
 * * *
 
-![Thundering Djinn](https://media.wizards.com/2019/mh1/en_EzatIk5qK3.png)
+![Thundering Djinn](https://i.ormos.uk/15/c3/15c3acd1c499d8e4dd7d323cb95f554691ec628d4818042ac98de0edf4575b9c.png)
 
 Thundering Djinn  
 3UR  
@@ -2223,7 +2223,7 @@ Legendary Planeswalker — Wrenn
 
 * * *
 
-![Yawgmoth, Thran Physician](https://media.wizards.com/2019/mh1/en_93qH8xL9KI.png)
+![Yawgmoth, Thran Physician](https://i.ormos.uk/a7/3f/a73ff185a3beb5bb721306ff9071f8ecca6b606c0a7d2a3210bd88060c140a20.png)
 
 Yawgmoth, Thran Physician  
 2BB  

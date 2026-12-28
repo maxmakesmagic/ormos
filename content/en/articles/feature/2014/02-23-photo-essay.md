@@ -61,7 +61,7 @@ archive_source:
   sha256: 1fa445bdcead24e87ff6e776251ef54a2e08be0c52c0882da6466c83fd7f38cd
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/photo1.jpg)
+![](https://i.ormos.uk/2c/51/2c51b0be13350d747db3f62627d4201fbd72b3cfa4bde77df9f41c54c84dddb6.jpg)
 
  *Pro Tour *Born of the Gods* is taking place at the Museum of Arts and Sciences which, aside from being an awesome display of architecture, is particularly gorgeous at night.* 
 

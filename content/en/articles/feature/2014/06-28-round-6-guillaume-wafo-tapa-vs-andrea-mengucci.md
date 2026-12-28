@@ -87,7 +87,7 @@ Finally, [Archetype of Finality](https://web.archive.org/web/20140628000000/http
 
 Guillaume Wafo-Tapa 1-1 Andrea Mengucci
 
-![](http://media.wizards.com/2014/events/gpmil14/fm6_wafo-tapa.jpg)
+![](https://i.ormos.uk/29/d9/29d91c6fd055d7e1d99463b1e0a4ce623503a40d403d07609fa2a45f31feeb73.jpg)
 
 *Guillaume Wafo-Tapa*
 

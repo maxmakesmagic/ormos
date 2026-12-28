@@ -65,7 +65,7 @@ Neither Frank Skarren nor Adam Mancuso is playing in his first Grand Prix, and b
 
 Both players came out swinging (literally and figuratively), moving through their first turns very quickly with small creatures and big effects. After a few points of life tick down for each player, bigger threats hit the table in the form of giant Snakes. Both players were able to build a board of sturdy threats and threaten big damage, but neither could break the game of chicken until Mancuso decided it was time to get into the red zone with more large guys than Skarren could block. The game ended as quickly as it began, with Mancuso dropping [Feral Invocation](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) on an unblocked fatty to push through lethal damage.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/t401.JPG)
+![](https://i.ormos.uk/5a/b0/5ab010ba820ab358a66d12f8b7c455482e1c87507afcdf493fbc94d891955ded.jpg)
 
  
 
@@ -73,7 +73,7 @@ With Skarren on the play, both players opted to skip the small stuff in game 2, 
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/t402.JPG)
+![](https://i.ormos.uk/9a/d3/9ad3e4c4d281086fd57544639ce30bd8e6cd5dc4cff7346d08f16899c8741690.jpg)
 
  
 
@@ -81,7 +81,7 @@ Mancuso's angle with this deck is to bring strong combat tricks to already solid
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/t403.JPG)
+![](https://i.ormos.uk/cf/8a/cf8a1697ff44534d3545f9013801396777d3383dd56f38540064a287474b165a.jpg)
 
  
 

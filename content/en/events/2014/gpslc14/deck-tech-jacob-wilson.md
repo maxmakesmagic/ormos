@@ -67,7 +67,7 @@ In case you missed the Vancouver resident on the stream dismantling his opponent
 
 The 4/4 flying angel for three mana is undoubtedly powerful, but the restriction can be difficult to manage if you don't build around it. Well Jacob did. As well he should have—he has three copiesof the blue flyer. To help facilitate timely casting, Wilson has seven one-drops. This includes three Crowd's Favor (he drafted four, but chose three as the right number), which allows him to cast [Illusory Angel](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Angel) turn three.
 
-![](http://media.wizards.com/2014/events/gpslc14/Jacob%20Wilson.jpg)
+![](https://i.ormos.uk/f6/48/f648b2c4abfdd5255a31113de81654d235314f935e4dfc1cdc2befe0629d0bb8.jpg)
 
  
 

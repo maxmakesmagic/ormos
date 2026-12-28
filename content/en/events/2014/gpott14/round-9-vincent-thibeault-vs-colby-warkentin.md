@@ -82,7 +82,7 @@ The match started leisurely, both players setting up with nonbasics to get all t
 
 He checked his plan, and decided to go ahead with it. He pumped his Deathdealer to a 4/4, turning on [Savage Punch](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) for his [Unyielding Krumar](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unyielding+Krumar) on Thibeault's morph. Thibeault unmorphed [War Behemoth](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Behemoth) for the save. Warkentin sent his attackers and traded the Krumar for the damaged Behemoth, pumping his Deathdealer to knock Thibeault to twelve.
 
-![](http://media.wizards.com/2014/events/gpott14/r9Thibeault.JPG)
+![](https://i.ormos.uk/4c/a7/4ca729f8ee54ffe2c7c14c85980de713c42c2eb92628fb83f2953972af28376b.jpg)
 
 *Vincent Thibeault*
 

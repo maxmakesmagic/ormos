@@ -85,7 +85,7 @@ Hello, and welcome back to the Lab. This week, I find myself torn between two si
 
 There are a couple reasons why I'm backing the home team. I just mentioned the primary one: they're the home team. No one likes to lose on their home turf. In my competitive sporting experience (...you'd be surprised) I always hated losing at home the most. Losing away from your home field still stung, but at least I could always booby trap my opponent's locker room and escape. Losing at home, though, was extra demoralizing. I'm not sure if that metaphor directly applies, although I bet [Ezuri](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri) is one hell of a center midfielder. ([Koth](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth)'s the stopper back, and [Thrun](https://web.archive.org/web/20110224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun)'s the rock solid keeper.) The point is, this game's for all the marbles.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl131_rally.jpg)  
+![](https://i.ormos.uk/b3/f7/b3f70a6808eaf28fc666ecdf02924b4ab7d28c61b1c049659cf84d328b85b455.jpg)
 
 The other reason I'm backing the Mirrans is my love of the underdog. The Phyrexians stroll in, all powerful and legendary and whatnot, makin' themselves at home, thinkin' they can push the Mirrans aroun'? The underdog within my heart compels me to root for the Mirrans.
 

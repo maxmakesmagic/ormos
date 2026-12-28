@@ -1061,7 +1061,7 @@ Legendary Creature — Chimera
 
 * * *
 
-![Gor Muldrak, Amphinologist](https://media.wizards.com/2020/cmr/en_R4E8fErEvp.png)
+![Gor Muldrak, Amphinologist](https://i.ormos.uk/82/5b/825bc6d91510badc82f17751651ee683f2882289d909871cff62214dd9bb3c7b.png)
 
 Gor Muldrak, Amphinologist  
 {1}{G}{U}  
@@ -1228,7 +1228,7 @@ If damage would be dealt to Jared Carthalion while you're the monarch, prevent t
 
 * * *
 
-![Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_H0eOxLWERK.png)
+![Jeska, Thrice Reborn](https://i.ormos.uk/6f/b3/6fb32bab449b54450d971aed101ca5dae96ce08d35d70f78d9b280562bef06b6.png)
 
 Jeska, Thrice Reborn  
 {2}{R}  
@@ -1814,7 +1814,7 @@ Choose one. If you control a commander as you cast this spell, you may choose bo
 
 * * *
 
-![Sengir, the Dark Baron](https://media.wizards.com/2020/cmr/en_IR0pmQmKyj.png)
+![Sengir, the Dark Baron](https://i.ormos.uk/6e/d4/6ed40f4937136ae7aec2a097b0a7a6493c8883630cf6ed8d889f95c22a1f0820.png)
 
 Sengir, the Dark Baron  
 {4}{B}{B}  
@@ -2069,7 +2069,7 @@ Target opponent gains control of target creature. *(If an attacking or blocking 
 
 * * *
 
-![Yurlok of Scorch Thrash](https://media.wizards.com/2020/cmr/en_5Yxoa7Aqm1.png)
+![Yurlok of Scorch Thrash](https://i.ormos.uk/0c/85/0c8559464a98b83366460a43be2a73a5dc217651477429bb1b20bb5d2ebc1205.png)
 
 Yurlok of Scorch Thrash  
 {1}{B}{R}{G}  

@@ -60,7 +60,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Riku Kumagai
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_3Kumagai.jpg)
+![](https://i.ormos.uk/f5/95/f5959ef8bde7593ed1bdf7c253cb2b4c3559cf65ed14f99cd54b0709bbe819c2.jpg)
 
 **Age:** Secret  
 **Occupation:** Secret  
@@ -85,7 +85,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Kazushige Suzuki
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_8Suzuki.jpg)
+![](https://i.ormos.uk/b7/e1/b7e1bc51420cde18f1cc9e25cc4d1c7844d87021ce5a85ed09ec02e1e8276ac9.jpg)
 
 **Age:** 24  
 **Occupation:** Student  
@@ -110,7 +110,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Takuma Morofuji
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_4Morofuji.jpg)
+![](https://i.ormos.uk/a4/fc/a4fc7bad2eb8e4066b992989a23998a837d6e5eb27d7828f5d1695872df61e10.jpg)
 
 **Age:** 35  
 **Occupation:** Office worker  
@@ -135,7 +135,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Carlos Ballester
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_7Carlos.jpg)
+![](https://i.ormos.uk/07/de/07de2f7019dcc5f32772fb61664dae90a7b036730b619c9264a82ce7563234cf.jpg)
 
 **Age:** Secret  
 **Occupation:** Computer Engineer and Traveler!  
@@ -160,7 +160,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Kazuki Yada
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_1Yada.jpg)
+![](https://i.ormos.uk/10/db/10dba3b4dcb9d697b54483d90a9c7154754b07de7d5a127bc7f09f53f3d1330a.jpg)
 
 **Age:** 23  
 **Occupation:** Graduate Student  
@@ -185,7 +185,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Takaya Saito
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_2Saito.jpg)
+![](https://i.ormos.uk/eb/8e/eb8ed1df446378eef4e5ae23b88daceadea4a9c9d7bfaefad7f8f8e3055ef5d6.jpg)
 
 **Age:** 29  
 **Occupation:** Office worker  
@@ -210,7 +210,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Eng Chu Heng
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_5Eng.jpg)
+![](https://i.ormos.uk/0e/bd/0ebd7ab98f4f5fab411ab7d5815ac0795c4ef17a2ec288d381b23e95ec93d50a.jpg)
 
 **Age:** 24  
 **Occupation:** Self-Employed  
@@ -235,7 +235,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Kensuke Kato
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_6Kato.jpg)
+![](https://i.ormos.uk/37/44/3744c4073fc457825d180bc2c459e35be76757adb48208395c7909b07882b604.jpg)
 
 **Age:** 31  
 **Occupation:** Office worker  

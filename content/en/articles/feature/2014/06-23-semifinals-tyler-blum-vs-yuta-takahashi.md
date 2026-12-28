@@ -95,7 +95,7 @@ In the final game, Takahashi once again opened with discard, aiming a [Duress](h
 
 Little did he know how prophetic that statement would prove to be, as Takahashi drew into not one, but two copies of the powerful engine over the next few turns. Between the Connections and assaults from [Mutavault](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), Takahashi's life fell away, but [Gray Merchant of Asphodel](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) put him up from 4 to 10. Blum finally found a Connections of his own the following turn, but control of the match had slipped away from him. Still, with his own Connections online, he began to slowly inch back into a lead, and a Gray Merchant of his own helped cement that. At 3, Takahashi was forced to cast [Devour Flesh](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) on his own Gray Merchant to gain four life, trading that in for more cards soon after. He drew enough removal spells to get rid of everything but one [Mutavault](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) on Blum's side, but he was perilously low on life. 
 
-![](http://media.wizards.com/2014/events/gpchi14/sf_takahashi.jpg)
+![](https://i.ormos.uk/07/74/077413902a83f1c29e4b16ec823096cb5826f768738e8efa3ad45069cd653ecb.jpg)
 
 *Yuta Takahashi* 
 

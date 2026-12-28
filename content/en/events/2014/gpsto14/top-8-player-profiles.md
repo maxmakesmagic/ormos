@@ -55,7 +55,7 @@ render_recovery: []
 These are the eight players who came out on top after 15 rounds of Standard play. It's time to get to know them a little better...
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_zatlkaj.jpg)
+![](https://i.ormos.uk/ec/58/ec589cc814584666d5b0f66908a9dc48c69fdb9188677ce10d0ecd33a9199727.jpg)
 
 ### Matej Zatlkaj
 
@@ -84,7 +84,7 @@ Maybe a couple tweaks in the sideboard.
 Growing a beard this big. (I dunno.) 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_baldvinsson.jpg)
+![](https://i.ormos.uk/72/3e/723ea3b0c4cbe5b973455dbbd94959d3cf2fbee492c9f4356a919bbfb9550f99.jpg)
 
 ### Einar Agust Baldvinsson
 
@@ -113,7 +113,7 @@ Maybe 1x [Magma Spray](https://web.archive.org/web/20141026000000/http://gathere
 Being a father of 3 adorable kids. 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_cirigliano.jpg)
+![](https://i.ormos.uk/68/47/684741960a3fcab16f05334d98ea4e50397b1a2b8906e8b638262b24a685d87a.jpg)
 
 ### Matteo Cirigliano
 
@@ -142,7 +142,7 @@ The sideboard is just a pile.
 Being honest. 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_seibold.jpg)
+![](https://i.ormos.uk/0a/a7/0aa76014175198ff3d2f43fc74ac8a29635cf623067683b582555c71b8de05f5.jpg)
 
 ### Christian Seibold
 
@@ -171,7 +171,7 @@ Maybe adding Ashioks to the sideboard; good against G/B Devotion and other decks
 Having the best wife on this planet. 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_pasgaard.jpg)
+![](https://i.ormos.uk/9d/00/9d00f6a7873823370fc3a021c30361cb8d83e00a4e2af1a8fb0263fced16766b.jpg)
 
 ### Alexander Pasgaard
 
@@ -200,7 +200,7 @@ I really don't know. The deck needs more answers to [Whip of Erebos](https://web
 Too deep. 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_blohon.jpg)
+![](https://i.ormos.uk/6c/e5/6ce545f4fccd0a69a21d491a789955d8f4e563a6f741edc6e32be4a648f617f2.jpg)
 
 ### Lukas Blohon
 
@@ -229,7 +229,7 @@ Maybe cut one [Eidolon of Blossoms](https://web.archive.org/web/20141026000000/h
 Being friends with MKM Trader “Piratus” who let me borrow me all the cards. Thanks! 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_rodrigues.jpg)
+![](https://i.ormos.uk/05/38/0538a318289161a0bfd40f93303d6f1c1ea6e7b847fb783cf8fa57c3ae25c9ff.jpg)
 
 ### Thiago Rodrigues
 
@@ -258,7 +258,7 @@ Probably play an [Erebos, God of the Dead](https://web.archive.org/web/201410260
 Meeting my wife! 
 
   
-![](http://media.wizards.com/2014/events/gpsto14/t8_rosi.jpg)
+![](https://i.ormos.uk/b9/9e/b99e6fa7be5da122e1dc971d19a793e253f3e01e10c3587e083c90d649f44541.jpg)
 
 ### Giovanni Rosi
 

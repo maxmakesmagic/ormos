@@ -58,7 +58,7 @@ Learn more about Grand Prix Buenos Aires's Top 8 competitors by taking a look th
 
 ### Fabio Ancelmo
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-ancelmo.jpg)
+![](https://i.ormos.uk/e5/38/e538ac958198f2ea2aaacd3e8fa011a3ad5bf6108ce7a995d3939ba436ca5131.jpg)
 
 **Hometown/Hogar:** Brasilia, Brazil
 
@@ -83,7 +83,7 @@ Learn more about Grand Prix Buenos Aires's Top 8 competitors by taking a look th
 
 ### Marcos Paulo de Jesus Freitas
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-dejesus.jpg)
+![](https://i.ormos.uk/57/36/5736c80bcd87f73800e069bea57ae79150884e476f00c638e7d7f52e04879d76.jpg)
 
 **Hometown/Hogar:** Rio de Janeiro, Brazil
 
@@ -109,7 +109,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Renzo Chiappa
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-chiappa.jpg)
+![](https://i.ormos.uk/77/85/778522aebd4f48b49b7b55f696648dadda3919a4d7d434b29a035e03227e83b3.jpg)
 
 **Hometown/Hogar:** Mar del Plata, Buenos Aires, Argentina
 
@@ -134,7 +134,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Thales Santos Navarro
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-navaro.jpg)
+![](https://i.ormos.uk/a6/91/a6912cea79467014c6086fdf5fbe3ca636f11aff9a1a5a285142315ab253063c.jpg)
 
 **Hometown/Hogar:** Ribeirão Pires, SP, Brazil
 
@@ -159,7 +159,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Nicolas De Nicola
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-denicola.jpg)
+![](https://i.ormos.uk/cc/86/cc86ce01b67bc87236efab6c20bff4d685ca27fa8fa97817f8967bfc5f6bf06c.jpg)
 
 **Hometown/Hogar:** Buenos Aires, Argentina
 
@@ -181,7 +181,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Pascal Maynard
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-maynard.jpg)
+![](https://i.ormos.uk/6b/ca/6bca25d9207615f56e1ce8f04548962216d8a3f6ebe307a35cfd77c9eb1343ce.jpg)
 
 **Hometown/Hogar:** Quebec City, Quebec, Canada
 
@@ -205,7 +205,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Rodrigo Soto Sanchez
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-soto.jpg)
+![](https://i.ormos.uk/d8/59/d859322ea75013b483579a7a4b77862fbf125c24348b3eafeaf49c16661e9b78.jpg)
 
 **Hometown/Hogar:** Santiago, Chile
 
@@ -230,7 +230,7 @@ Top 64 and Top 32 some Grand Prix events.
 
 ### Facundo Conde
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_t8-conde.jpg)
+![](https://i.ormos.uk/01/a5/01a50c913c8136a6e79ce8de58146f70c19c7e8bf48abb77e9aeeed3e2da54e8.jpg)
 
 **Hometown/Hogar:** Rosatio, Santa Fe, Argentina
 

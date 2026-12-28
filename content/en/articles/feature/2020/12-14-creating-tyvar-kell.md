@@ -93,7 +93,7 @@ Hi everyone, I'm Gerritt Turner, senior narrative designer for *Magic*: *The Gat
 
 **CS**: Tyvar's playfulness and cheery boastfulness sets him apart from other elves, bucking trends of seriousness and inscrutability they demonstrate in most traditional fantasy. He's the kind of charismatic storyteller with whom anyone would want to share a horn of ale. Visually, there are some hallmarks of classic elves: long hair and ornate costuming. But like his personality, his unique features are loud and over the top. From his muscular frame to his bright auburn hair and tattoos, his quirky appearance says "look at me!"
 
-![Tyvar Kell](https://media.wizards.com/2020/images/daily/9RLrF3fswQ_icon.jpg)
+![Tyvar Kell](https://i.ormos.uk/cb/58/cb589a7cf445d6a298766fe03060b4a161be3c44a8002be333de11486c8f55f8.jpg)
 
 Tyvar Kell | Art by: [Chris Rallis](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 9a601763105bdee5b9d05a253cf2adb0419777355117361383c4b9bd1218d1f0
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/tf2_lau2.jpg)
+![](https://i.ormos.uk/b5/a7/b5a7d9d2e8083310d4c74d6cd69adb0ded63b152adf19ca3aa6e92f7799bf503.jpg)
 
 America’s Michael Jacob played an energetic counterpoint to his opponent, Australia’s Brandon Lau. They were fighting it out in Standard: Jacob with the tournament’s second most popular deck (and worst kept secret,) Black-White Heights. Lau was playing a midrange / control build of Red-White Heights that his teammate and newly crowned Rookie of the Year Aaron Nicastri had played to a 6-0 record in the Individual portion. According to Nicastri, the matchup was firmly in Lau’s favor.
 
@@ -75,7 +75,7 @@ Lau played Windbrisk Heights, hiding [Murderous Redcap](https://web.archive.org/
 
 Jacob thought out loud, “What’s the worst thing for me here? [Siege-Gang Commander](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)?” Lau turned on his [Mutavault](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and hit. [Mogg Fanatic](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) absorbed 3, but Jacob fwas perilously low on life.
 
-![](http://media.wizards.com/2015/events/wc08/tf2_jacob.jpg)
+![](https://i.ormos.uk/6b/52/6b529912e8e6645ddd5e055705faac01b61b165f0764a32d4797bc8142dd31c2.jpg)
 
 True to Jacob’s prediction, [Siege-Gang Commander](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) was waiting from Lau. He put it out. Jacob considered his options, and decided to attack again with his team. All three were blocked, and the Commander and token took down one of the Scullers. This freed up [Ajani Vengeant](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant), and with seven mana on board, Lau was able to play him and the Finks after killing the second Sculler.
 
@@ -99,7 +99,7 @@ Brandon Lau 1, Michael Jacob 1
 
 Now it was Jacob’s turn to mulligan—first to six, then stopping at five. Then, however, the match was paused to wait on the result of their teammates’ Legacy match. If Australia won that match, Jacob and Lau would be the decider.
 
-![](http://media.wizards.com/2015/events/wc08/tf2_watch.jpg)
+![](https://i.ormos.uk/71/3c/713cd66c1d42f34b0b0ece8f3c99eb8a2833b5a9fbd50d6242a9497ea245b6ae.jpg)
 
 All eyes turned toward the Legacy matchup, which was shaping up to be a real grind ....
 

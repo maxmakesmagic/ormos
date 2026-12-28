@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Want to learn a little more about the Pro Tour *Khans of Tarkir* Top 8 competitors? You can find their player profiles below!
 
-![](http://media.wizards.com/2014/events/ptktk/mclaren.jpg)
+![](https://i.ormos.uk/c4/5a/c45a918b0f255d480c59dea2ad8087375801d1b6acf37041096ee44e1b99009a.jpg)
 
 # Shaun McLaren
 
@@ -79,7 +79,7 @@ Want to learn a little more about the Pro Tour *Khans of Tarkir* Top 8 competito
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/lax.jpg)
+![](https://i.ormos.uk/97/29/97291ee2902a8bd1623ec84f4d7def454f22285e2e604558ccaf179997f02929.jpg)
 
 # Ari Lax
 
@@ -104,7 +104,7 @@ Want to learn a little more about the Pro Tour *Khans of Tarkir* Top 8 competito
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Lee.jpg)
+![](https://i.ormos.uk/c2/ae/c2ae776b3ce8b732a8cb7ee97600073f91eaa0e5145c2d68dab257a1710fcb52.jpg)
 
 # Lee Shi Tian
 
@@ -131,7 +131,7 @@ Chan Sze Hang helped testing out the mana base. The deck wouldn't work without a
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Sigrist.jpg)
+![](https://i.ormos.uk/bd/79/bd792537cd26a5f271636e35e6747f889cb7d72b57b4b2afcb6ef6ab5e173f49.jpg)
 
 # Mike Sigrist
 
@@ -156,7 +156,7 @@ Chan Sze Hang helped testing out the mana base. The deck wouldn't work without a
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Strasky.jpg)
+![](https://i.ormos.uk/17/e4/17e4456039b06549eb3e761859cc9841dc985d6b0c3524b0655aeb4c399c8b3d.jpg)
 
 # Ondrej Strasky
 
@@ -181,7 +181,7 @@ Chan Sze Hang helped testing out the mana base. The deck wouldn't work without a
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Floch.jpg)
+![](https://i.ormos.uk/73/d8/73d840da52f39ec596d32604c367db516d84146a4acc82c19b31dc09dbac4a9d.jpg)
 
 # Ivan Floch
 
@@ -206,7 +206,7 @@ Chan Sze Hang helped testing out the mana base. The deck wouldn't work without a
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Watanabe.jpg)
+![](https://i.ormos.uk/c4/91/c4915d90149d2d510dd332b874ffd580870bb17e672169390d5ce1f52af524c2.jpg)
 
 # Yuuya Watanabe
 
@@ -231,7 +231,7 @@ Chan Sze Hang helped testing out the mana base. The deck wouldn't work without a
 
 * * *
 
-![](http://media.wizards.com/2014/events/ptktk/Saporito.jpg)
+![](https://i.ormos.uk/2d/5c/2d5c8fe19c8eb0304f818b2f321577b261c8b2d477bf90d8c6fc112dd4a6855d.jpg)
 
 # Thiago Saporito
 

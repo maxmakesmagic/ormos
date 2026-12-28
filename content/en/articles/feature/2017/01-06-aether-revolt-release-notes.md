@@ -534,7 +534,7 @@ Dawnfeather Eagle
 
 * * *
 
-![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_epZvDpt604.png)
+![](https://i.ormos.uk/11/1f/111fb9b00d9142834c91f7f318f812bf5b7ef2cc9982524e7f71c2f744b59ea7.png)
 
 Decommission  
  2W  

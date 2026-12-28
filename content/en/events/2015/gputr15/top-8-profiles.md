@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fifteen rounds but eight players remained in the running for the title of champion of Grand Prix Utrecht 2015, to be enshrined among the stars of Modern Masters Weekend. It's about time to get to know them a little better, don't you think?
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_ahlstrom.jpg)Name:** Christian Åhlström
+**![](https://i.ormos.uk/84/b7/84b73e32f07a3ee4ff6be40af6b1eb57541b857e6f6ce43f0e8e8f8e568048eb.jpg)Name:** Christian Åhlström
 
 **Age:** 24
 
@@ -284,7 +284,7 @@ Definitely my first two Italian nationals back in 2001 and 2002. The first one w
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_rosengren.jpg)Name:** Lars Rosengren
+**![](https://i.ormos.uk/df/3d/df3d969b048933bfbb000686127fd581228c2ef8d9de968f8f0b451d264d5af2.jpg)Name:** Lars Rosengren
 
 **Age:** 29
 

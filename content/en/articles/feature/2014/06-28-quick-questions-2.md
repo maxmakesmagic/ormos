@@ -67,7 +67,7 @@ What's the best card in your deck?
 
 ***Andrea Mengucci:** – [Doomwake Giant](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant). I'm playing a deck with 10 enchantments and [Kruphix's Insight](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%27s+Insight) in it!* 
 
-![](http://media.wizards.com/2014/events/gpmil14/QQLippi.jpg)
+![](https://i.ormos.uk/45/b1/45b17d1539a184e7b805c767754ed643c4ac9baa9e745e2c159928c536cf3bdf.jpg)
 
 ***Alessandro Lippi:** – [Fleecemane Lion](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). Many decks lack fast removal and once it's monstrous it's unkillable.* 
 

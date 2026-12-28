@@ -48,7 +48,7 @@ After fifteen rounds of Standard, with a total of 1,161 others eliminated, only 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_pinto.jpg)
+![](https://i.ormos.uk/df/ca/dfca516db4070a9c2c1601c4db7994afac7ea45da825ec30ce37198a23ce175a.jpg)
 
 **Name:** Goncalo Pinto
 
@@ -76,7 +76,7 @@ I tested a lot for Legacy and didn't practice any Standard, so on Friday I and M
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_southworth.jpg)
+![](https://i.ormos.uk/45/fc/45fcff03b6d76a88c8ef5593cfe58f8702bd7dfa26740df92ea227c31389b7b5.jpg)
 
 **Name:** Luke Southworth
 
@@ -104,7 +104,7 @@ Black-Red Aggro, because [Heart of Kiran](https://web.archive.org/web/2018051300
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_brown.jpg)
+![](https://i.ormos.uk/e1/72/e1722fdd3a5c81d25d364b1183d7987c36998692884dc985fb464c3f4fb80ede.jpg)
 
 **Name:** Matt Brown
 
@@ -132,7 +132,7 @@ Not [The Eldest Reborn](https://web.archive.org/web/20180513000000/https://gathe
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_busson.jpg)
+![](https://i.ormos.uk/19/aa/19aa31b5a5da9d2e41751b41058bf8472ee714a2ed0ecc9d1520a8a70e31c06e.jpg)
 
 **Name:** Etienne Busson
 
@@ -160,7 +160,7 @@ Black-Green Constrictor because I felt there would be a lot of Vehicles decks an
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_nilsson.jpg)
+![](https://i.ormos.uk/ec/35/ec35c54c28d1165078df1309e8a630bc4b09da27738474d0628be5d6a5fef69b.jpg)
 
 **Name:** Rasmus Nilsson
 
@@ -188,7 +188,7 @@ Don't know.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_juza.jpg)
+![](https://i.ormos.uk/f1/f0/f1f0447e720c81fc7f014fadf4cbf198208234219645e66448a06b4600d7b221.jpg)
 
 **Name:** Martin Jůza
 
@@ -216,7 +216,7 @@ Black-red because you get to play a lot of powerful cards. I also didn't really 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_lahonen.jpg)
+![](https://i.ormos.uk/c9/70/c97032651d9f4042cefce12ca5a10a93be05c469fa9396ae8d2f5c53cc489d7b.jpg)
 
 **Name:** Leo Lahonen
 
@@ -244,7 +244,7 @@ White-Blue Control. It seemed very streong and sweet in our testing.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-standard/gpbir18_t8_nielsen.jpg)
+![](https://i.ormos.uk/0f/8e/0f8eecde9b646e7651005f82ac66deabe9de33bea30bd62be60436ba8b1a48b4.jpg)
 
 **Name:** Simon Nielsen
 

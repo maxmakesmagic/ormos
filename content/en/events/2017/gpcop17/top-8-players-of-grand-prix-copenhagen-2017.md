@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fifteen rounds of Modern, with a total of 1,807 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
- **![](http://media.wizards.com/2017/events/gpcop17/t8_rizzi.jpg)  
+ **![](https://i.ormos.uk/01/86/0186ee1a28101431750cf5f500a592439efdae9a6cd33d5808f1f20eed288fef.jpg)\
  Name:** Mattia Rizzi 
 
 **Age:** 23 
@@ -82,7 +82,7 @@ Grixis [Death's Shadow](https://web.archive.org/web/20170528000000/http://gather
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_steinecke.jpg)Name:** Michael Steinecke 
+**![](https://i.ormos.uk/09/77/09776fcb9ad9b3d5436a64c5380e213e081dbb965e0e92796376938445252317.jpg)Name:** Michael Steinecke
 
 **Age:** 33 
 
@@ -109,7 +109,7 @@ Competing at the 2013 World *Magic* Cup.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_lefrancois.jpg)Name:** Remi Le Francois 
+**![](https://i.ormos.uk/1a/b0/1ab043df27b73e60eaf31f0d49970eb398c458756179076898e39793b57808a6.jpg)Name:** Remi Le Francois
 
 **Age:** 24 
 
@@ -136,7 +136,7 @@ Probably [Lightning Axe](https://web.archive.org/web/20170528000000/http://gathe
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_halonen.jpg)Name:** Teemu Halonen 
+**![](https://i.ormos.uk/72/63/726320134c9f257e84a951103996e81fa1cf875412abe3da57573495ecb33af9.jpg)Name:** Teemu Halonen
 
 **Age:** 25 
 
@@ -163,7 +163,7 @@ Titan Shift. Had experience with the deck and all the cards for it.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_muller.jpg)Name:** Martin Müller 
+**![](https://i.ormos.uk/cc/d8/ccd888da3d0d2574a0e256f31d066cbc7f90bfe20663ba9a513cd21b010ab4e1.jpg)Name:** Martin Müller
 
 **Age:** 19 
 
@@ -190,7 +190,7 @@ Blue-Red Storm. It's a great deck and I wanted to play a deck that did its own t
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_ortizros.jpg)Name:** Cristian Ortiz Ros 
+**![](https://i.ormos.uk/c4/38/c438b32f26c4afb62961dbbee1d7870b287d968cb3b1ee1f3ee53c03ea075124.jpg)Name:** Cristian Ortiz Ros
 
 **Age:** 23 
 
@@ -217,7 +217,7 @@ Grand Prix Lille 2016 Top 32.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpcop17/t8_stroh.jpg)Name:** Kim Ströh 
+**![](https://i.ormos.uk/12/79/1279df2db8902d4b1b25691c84daca2b5ab8dc12a2b9e858270f80cd92875d31.jpg)Name:** Kim Ströh
 
 **Age:** 30 
 
@@ -243,7 +243,7 @@ Lantern Control. It's a good deck with a lot of good matchups preboard. People d
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpcop17/t8_gei%C3%9Fler.jpg)  
+ **![](https://i.ormos.uk/65/d7/65d7ec6c134f3bbc30e812cebd84e09066160953203c55d15b7975af89c2d7a5.jpg)\
  Name:** Gunnar Geißler 
 
 **Age:** 41 

@@ -55,7 +55,7 @@ render_recovery: []
 Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing demonstrates that better than the stacked Top 8 here in Louisville. World Champion Brian Braun-Duin led the way as the top seed, but No. 5 Reid Duke, Pro Tour champion Craig Wescoe and five other talented competitors also advanced to the Top 8 of Grand Prix Louisville.
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-napier.jpg)Name:** Cody Napier
+**![](https://i.ormos.uk/1b/2f/1b2f9877fa38c75d87b03f677b98e4598689ea55bc712e074d193f7f9faf3844.jpg)Name:** Cody Napier
 
 **Age:** 26
 
@@ -76,7 +76,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-wescoe.jpg)Name:** Craig Wescoe
+**![](https://i.ormos.uk/72/c1/72c1aec01340d87d46d6d1747ff64e2a1cb0b044883d46509a3f9be0d3eb35cf.jpg)Name:** Craig Wescoe
 
 **Age:** 34
 
@@ -97,7 +97,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-bbd.jpg)Name:** Brian Braun-Duin
+**![](https://i.ormos.uk/d2/5c/d25c0a4e334a2ea3d711ed931b9ed8c28ac3e3cfd211d7d61cc4c2d233b64f65.jpg)Name:** Brian Braun-Duin
 
 **Age:** 30
 
@@ -118,7 +118,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-barton.jpg)Name:** Nate Barton
+**![](https://i.ormos.uk/65/65/6565f8078422d486f00f81e37d230bb76aefe212821e4e42513d2da36a92fcb8.jpg)Name:** Nate Barton
 
 **Age:** 26
 
@@ -139,7 +139,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-hinkle.jpg)Name:** Charles Hinkle
+**![](https://i.ormos.uk/e1/c6/e1c696d8b7920c6ef9d44e70909db1624e305b886a6ad09f8d5d76e8b749fb57.jpg)Name:** Charles Hinkle
 
 **Age:** 30
 
@@ -158,7 +158,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-sullano.jpg)Name:** Andrew Sullano
+**![](https://i.ormos.uk/8b/d8/8bd8bb0944a386bf860bbf78ef07bae0e3050377a184707bcaed66d59e026326.jpg)Name:** Andrew Sullano
 
 **Age:** 24
 
@@ -179,7 +179,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-majors.jpg)Name:** Michael Majors
+**![](https://i.ormos.uk/5b/90/5b90508af3f03b8568c41b1c46538183311faabfc0f9020fe8432e72299ec9eb.jpg)Name:** Michael Majors
 
 **Age:** 25
 
@@ -200,7 +200,7 @@ Legacy is seen as one of the most skill-testing formats in *Magic*, and nothing 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplou17/t8-duke.jpg)Name:** Reid Duke
+**![](https://i.ormos.uk/e8/f9/e8f9dd45bb2dcb0c102b7eb52911f986a4f2fd341840f0438aa8b25ca12adace.jpg)Name:** Reid Duke
 
 **Age:** 27
 

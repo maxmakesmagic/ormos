@@ -60,7 +60,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Tzu-Ching Kuo
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Kuo-Tzu-Ching.jpg)
+![](https://i.ormos.uk/06/e3/06e31b5bc157a98fb51ac3d182543356d3fbdcd629760aaa2ddf47c81b50bdd6.jpg)
 
 **City:** Taipei  
 **Age:** 33  
@@ -80,7 +80,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Lee Shi Tian
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Lee-Shi-Tian.jpg)
+![](https://i.ormos.uk/4a/8f/4a8f10c8a0c785b916d5841948d04091a5177638db8236f5f56cfe5a9b5c9e6a.jpg)
 
 **City:** Hong Kong  
 **Age:** 27  
@@ -100,7 +100,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Dae-Hoon Won
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Won-Dae-Hoon.jpg)
+![](https://i.ormos.uk/7a/64/7a6426393e18ab09b897b26abbcb8cc03bdf92a6b510e1e1751ca996b53b03f6.jpg)
 
 **City:** Seoul  
 **Age:** 35  
@@ -120,7 +120,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Martin Jůza
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Martin-Juza.jpg)
+![](https://i.ormos.uk/63/d3/63d3a6e45a626dc9add4215a3db5dbb7bd4a592a75a6167f13511bf4721b040b.jpg)
 
 **City:** Plzen  
 **Age:** 27  
@@ -140,7 +140,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Mihara Makihito
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Makihito-Mihara.jpg)
+![](https://i.ormos.uk/d7/43/d7438b8f333d97e45ccd5b9cc4af709a96d60dfc17af9f7298ca1eb001fc498d.jpg)
 
 **City:** Chiba-Ken  
 **Age:** 32  
@@ -160,7 +160,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Joseph Sclauzero
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Sclauzero-Joseph.jpg)
+![](https://i.ormos.uk/f5/55/f5558dd5c8e4a26e9a563dd0dbd2831ecaeb80a80880000a3e1a4632295a7393.jpg)
 
 **City:** Adelaide  
 **Age:** 23  
@@ -180,7 +180,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Christian Calcano
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Christian-Calcano.jpg)
+![](https://i.ormos.uk/d4/b2/d4b2280df053da9a0223c43c08355bbc5290b399e632ec3aa5c43e01e26b79b1.jpg)
 
 **City:** New York  
 **Age:** 26  
@@ -201,7 +201,7 @@ After sixteen rounds of Modern, only eight players remained in the running for t
 
 ### Arnulfo Taghoy Jr.
 
-![](http://media.wizards.com/2014/events/gpman15/T8-Taghoy-Arnulfo-Jr.jpg)
+![](https://i.ormos.uk/94/20/942082630a6bca858efd5b9d9aac1e44060e6f6dbc58614ec4c24cc6a833b313.jpg)
 
 **City:** Davao City  
 **Age:** 22  

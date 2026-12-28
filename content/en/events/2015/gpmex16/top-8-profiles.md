@@ -58,7 +58,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Rodrigo Goncalves Dos Santos
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_santos.jpg)
+![](https://i.ormos.uk/2d/fc/2dfc77dca35ec302db4bdbef8b8ef3134c75adf1537fd173280ea0fb27f16aea.jpg)
 
 **Hometown:** Brazil  
 **Age:** 29  
@@ -81,7 +81,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Tomoharu Saito
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_saito.jpg)
+![](https://i.ormos.uk/49/9a/499a293df2533bed96a8f0c8722a1efdfc9e282b46c809bd148486d2465631e0.jpg)
 
 **Hometown:** Narita, Chiba (love)  
 **Age:** 32  
@@ -104,7 +104,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Martin Dang
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_dang.jpg)
+![](https://i.ormos.uk/22/e8/22e884a12a3a2e74dcf88af9cc44fceec81bd9ab95884d72e24c96ecfad0e0c8.jpg)
 
 **Hometown:** Aarhus, Denmark  
 **Age:** 34  
@@ -127,7 +127,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Robert Wallerstein
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_wallerstein.jpg)
+![](https://i.ormos.uk/5d/60/5d60f7ba7603e068ba7f5b03c31e906764f4fc00fe8b36deeb0e3cf16d36f261.jpg)
 
 **Hometown:** Akron, Ohio  
 **Age:** 30  
@@ -173,7 +173,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Leonardo Ivan Ruiz Rivera
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_rivera.jpg)
+![](https://i.ormos.uk/b5/2a/b52a982f7b750d1e40418033291c7e7690619d127adc01a802a8f987229f217c.jpg)
 
 **Hometown:** San Luis Potosi  
 **Age:** 24  
@@ -196,7 +196,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Cristian Velasco
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_velasco.jpg)
+![](https://i.ormos.uk/f9/86/f986ff942ca22d97dfac42e61f3685122b9ecf8e61d6f7c019e6db46ab03b900.jpg)
 
 **Hometown:** Mexico City  
 **Age:** 28  
@@ -218,7 +218,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Fabrizio Anteri
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_fabrizio.jpg)
+![](https://i.ormos.uk/46/68/46680313ff44c371b170cc7071658c0b5c2540efdd71775acb1ceb512765a572.jpg)
 
 **Hometown:** London, United Kingdom  
 **Age:** 25  

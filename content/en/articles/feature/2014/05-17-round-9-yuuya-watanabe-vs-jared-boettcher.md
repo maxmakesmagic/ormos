@@ -79,7 +79,7 @@ It can't, however, compare to his competition across the table this round, a man
 
 No. 8 Ranked Player Yuuya Watanabe is one of Japan's brightest stars and one of the game's most impressive Pros. He has a whopping 20 Grand Prix Top 8s, including an astounding seven wins, as well as two Pro Tour Top 8s and a lifetime winning percentage of nearly 65 percent – good for ninth best in the field. In fact, his lifetime win percentage in drafts – 66.8 percent – is the highest among competitors here this weekend. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r9_boettcher_watanabe.jpg)
+![](https://i.ormos.uk/f1/55/f15549de70a8efb10b575ac4fcfdd08bd943a9a26a1d43542c48853b8ab7ec5b.jpg)
 
 *Jared Boetchher's career is short but very impressive. However, it's hard to match up most player's careers with No. 8 Ranked Player Yuuya Watanabe.* 
 
@@ -103,7 +103,7 @@ True to form, Boettcher came out fast while Watanabe developed his board. [Renow
 
 But Boettcher wasn't done yet. A [Setessan Oathsworn](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Oathsworn) and the Weaver led Watanabe to trade [Chorus of the Tides](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides) for a trick, and Boettcher continued to push forward with a second [Swordwise Centaur](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur). Watanabe traded [Prescient Chimera](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera) for another trick, but he was well behind on board despite seeming content to throw away his creatures to get Boettcher's combat tricks out of his hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r9_boettcher.jpg)
+![](https://i.ormos.uk/e0/f7/e0f75d4d07a611e85337be2895c5df8c61f1c198d7981e54ca588a2e8ef5779e.jpg)
 
 *Boettcher gets his early beats in, hoping to sink Watanabe before the Japanese pro's deck goes online.* 
 

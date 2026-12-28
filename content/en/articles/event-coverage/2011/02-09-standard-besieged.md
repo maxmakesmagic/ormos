@@ -253,7 +253,7 @@ So once you have a [Blightsteel Colossus](https://web.archive.org/web/2011020900
 
 mr\_thompsom's deck has a light discard and countermagic suite to "protect the queen." You only need one hit to win the game, and typically two will be enough even when the opponent has a blocker.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_blight.jpg)
+![](https://i.ormos.uk/fb/07/fb07bbb5a8812bb107359ba2f1c3e4350ab3bc86a33b6eb6f735b6afc97cbaf8.jpg)
 
 Additional options:
 

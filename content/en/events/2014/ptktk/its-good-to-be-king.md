@@ -78,7 +78,7 @@ Unfortunately for Turtenwald, the man who would be King, he was paired down aga
 
 And with that, Yuuya Watanabe, who held the King of the Hill title three seperate times only to lose it the very next round, heads into the Top 8 as the King of the Hill.
 
-![](http://media.wizards.com/2014/events/ptktk/Watanabe.jpg)
+![](https://i.ormos.uk/c4/91/c4915d90149d2d510dd332b874ffd580870bb17e672169390d5ce1f52af524c2.jpg)
 
 *Through two days of competition, Yuuya Watanabe is your King of the Hill!*
 

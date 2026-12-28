@@ -103,7 +103,7 @@ Game 3
 
 The early game was characterized by trades: [Lightning Strike](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) versus [Golden Hind](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind), [Swordwise Centaur](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) versus [Stonewise Fortifier](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewise+Fortifier). But soon, cushioned with 4 extra life, Dickmann went on offense with his [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+of+the+Golden+Grove). Initially, the race did not look like it would favor him definitely, though it certainly did once he bestowed [Nylea's Emissary](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) on [Agent of Horizons](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons).
 
-![](http://media.wizards.com/2014/events/gpmil14/fm10_dickmann.jpg)
+![](https://i.ormos.uk/3f/27/3f27ca3b9274a25b8ba7430ef4f53e42a86968c5a7e74e6fbbd2997672694f84.jpg)
 
 *Patrick Dickman*
 

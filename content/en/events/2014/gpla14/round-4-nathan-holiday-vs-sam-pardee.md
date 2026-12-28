@@ -56,7 +56,7 @@ render_recovery: []
 
 Both players have hoisted a Grand Prix trophy before (Holiday won Grand Prix San Diego 2013, while Pardee won Grand Prix Portland 2013) so they were certainly not new to the spotlight, but something that was new was Pardee's giant pink hat. 
 
-![](http://media.wizards.com/2014/events/gpla14/Sam%20Pardee.JPG)
+![](https://i.ormos.uk/0c/5c/0c5cde7ab2621ec9ebe6437fc7cd751811c3e172a9b003b83722a14135734c8e.jpg)
 
 *Sam Pardee* 
 

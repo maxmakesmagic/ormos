@@ -504,7 +504,7 @@ So what about hands that *aren't* just about mana development?
 
 These hands are all about pattern recognition. For example, many Necropotence players would only keep hands that had either Necropotence or Demonic Consultation (i.e. virtual Necropotence) in the opening hand. Necropotence was a special case: it would undo any aggressive mulligans at no mana cost.
 
-![](http://media.wizards.com/images/magic/daily/td/td104_necro.jpg) 
+![](https://i.ormos.uk/03/64/0364cdf9d7bb2d41c47197491c14b0d4b6458bc0f73c57c3d3bbea93dbdf1c22.jpg)
 
   
 

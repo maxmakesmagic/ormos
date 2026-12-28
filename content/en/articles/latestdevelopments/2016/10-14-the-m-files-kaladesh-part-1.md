@@ -69,21 +69,21 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ## Click to Reveal
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID**—Ian Duke, development co-lead for *Kaladesh*
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID**—Ian Duke, development co-lead for *Kaladesh*
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markrosewater.jpg)**MR**—Mark Rosewater, design co-lead for *Kaladesh*
+![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)**MR**—Mark Rosewater, design co-lead for *Kaladesh*
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, design co-lead for *Kaladesh*
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 
 **SPS**—Sam Stoddard, developer. That's-a me!
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)**DH**—Dave Humpherys, developer
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DH**—Dave Humpherys, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK**—Matt Tabak, editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg)**MJG**—Mark Globus, product architect
+![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG**—Mark Globus, product architect
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ**—Mons Johnson, designer for *Duel Masters*
 
@@ -93,21 +93,21 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL**—Jackie Lee, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)**AF**—Aaron Forsythe, The Big Boss Man (senior director)
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF**—Aaron Forsythe, The Big Boss Man (senior director)
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, developer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV**—Gavin Verhey, designer
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, designer
 
 ![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT**—Melissa DeTora, playtester
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)**KEN**—Ken Nagle, editor
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, editor
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL**—Del Laugel, editor
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_timaten.jpg)**TJA**—Tim Aten, editor (former)
+![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, editor (former)
 
 ![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, designer
 

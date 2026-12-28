@@ -148,7 +148,7 @@ For more information on the deck, you should really read [his description and pr
 
 ![](http://media.wizards.com/2017/dw466ytu5_akh/en_HEAfjmoHs0.png)![](http://media.wizards.com/2017/dw466ytu5_akh/en_dFbQKUv9sF.png)
 
-![](http://media.wizards.com/2017/dw466ytu5_akh/en_vbAlnqwftr.png)
+![](https://i.ormos.uk/8a/9b/8a9b53e1eea46783598165d6311a849f58e9f3f369c3cbf8af4aa77583782ad2.png)
 
 <section class="archive-deck" data-deck id="zvi_mowshowitzs_empty_hand_of_the_gods">
 <h2>Zvi Mowshowitz's Empty Hand of the Gods</h2>

@@ -61,7 +61,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/wescoe.jpg)
+![](https://i.ormos.uk/bb/7d/bb7d122ccfaf66a072a06effeb471bf312595b9b150e4641cc1cb553efb1154e.jpg)
 
 ### Craig Wescoe
 
@@ -107,7 +107,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/castellon.jpg)
+![](https://i.ormos.uk/b9/7c/b97ca01d2612fc346424d75f8c767748ce5e207ef6f1f9864d7068387b675195.jpg)
 
 ### Rob Castellon
 
@@ -205,7 +205,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/shrout.jpg)
+![](https://i.ormos.uk/74/c7/74c73a90f5432bb2ebaece1dae547c017d03ce339cc0b01993948d2c0623a08c.jpg)
 
 ### Andrew Shrout
 
@@ -260,7 +260,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/utter-leyton.jpg)
+![](https://i.ormos.uk/6f/a6/6fa6f15b71097f146a59702665761d3dd3421f7b4499372ce7189f828a18fcc6.jpg)
 
 ### Josh Utter-Leyton
 
@@ -311,7 +311,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/matej.jpg)
+![](https://i.ormos.uk/00/da/00da95b9ecd69e4a2508977bb8299c0b20a948bab4b774373c56d94fb6f2c04c.jpg)
 
 ### Matej Zatlkaj
 
@@ -361,7 +361,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/ochoa.jpg)
+![](https://i.ormos.uk/e1/ab/e1ab64fb8e4665c1a0686fd25ddd7fef6fdc7e54bae1e28d6b8d715dce1fd526.jpg)
 
 ### Dusty Ochoa
 
@@ -411,7 +411,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/prost.jpg)
+![](https://i.ormos.uk/7f/06/7f06cd7e8ffff1867d170afcc1bb8c620cfc872318d6ab7b5d7de339782ddc1f.jpg)
 
 ### Andrejs Prost
 

@@ -62,7 +62,7 @@ The match started out as uneven as possible with two very lopsided games. Nagy c
 
 "Four lands, all colors and Sidisi, no way I was not keeping that hand," commented Tamás Nagy after the game.
 
-![](http://media.wizards.com/2014/events/gpstr14/Juza-vs-Nagy.jpg)
+![](https://i.ormos.uk/2d/33/2d331b62b46e624afd92b4c866d32946fac24ad09365e326bd81cd0874405b4c.jpg)
 
 *Martin Jůza and Tamás Nagy*
 

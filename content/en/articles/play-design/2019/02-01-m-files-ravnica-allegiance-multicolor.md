@@ -69,25 +69,25 @@ Click below to find out who's talkin':
 ## Cast of Commenters
 
 **![Jules Robins](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg) JDR** – Jules Robins, designer  
-**![Sam Stoddard](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg) SPS** – Sam Stoddard, lead set designer  
-**![Ken Nagle](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) KEN** – Ken Nagle, set designer  
+**![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg) SPS** – Sam Stoddard, lead set designer\
+**![Ken Nagle](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
 **![Glenn Jones](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg) GJ** – Glenn Jones, editor  
 **![Tom Ross](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) TOMR** – Tom Ross, former play designer  
 **![Eli Shiffrin](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
 **![Andrew Brown](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
 **![Melissa DeTora](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
-**![Del Laugel](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg) DEL** – Del Laugel, editor  
-**![Ian Duke](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg) ID** – Ian Duke, play design lead  
+**![Del Laugel](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, editor\
+**![Ian Duke](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, play design lead\
 **![Donald Smith, Jr.](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
-**![Aaron Forsythe](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg) AF** – Aaron Forsythe, senior director of R&D  
+**![Aaron Forsythe](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, senior director of R&D\
 **![Ethan Fleischer](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, designer  
 **![Adam Prosak](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
 **![Bryan Hawley](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BRH** – Bryan Hawley, play design manager  
 **![Allen Wu](http://media.wizards.com/2019/images/daily/Authorpic_Allen-Wu.jpg) AW** – Allen Wu, former play designer  
-**![Mark Globus](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markglobus.jpg) MJG** – Mark Globus, director of product design  
+**![Mark Globus](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg) MJG** – Mark Globus, director of product design\
 **![Alli Medwin](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, digital liaison  
 **![Michael Majors](http://media.wizards.com/2019/images/daily/Authorpic_Michael-Majors.jpg) MMAJ** – Michael Majors, play designer  
-**![Dave Humpherys](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg) DGH** – Dave Humpherys, set designer  
+**![Dave Humpherys](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humpherys, set designer\
 **![Mons Johnson](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
 **![Mark Heggen](https://media.wizards.com/2018/images/daily/authorpic_markheggen.jpg) MH** – Mark Heggen, product architect  
 **![Dan Musser](http://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg) DMUS** – Dan Musser, play designer

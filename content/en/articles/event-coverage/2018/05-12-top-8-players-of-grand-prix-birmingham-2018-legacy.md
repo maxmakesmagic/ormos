@@ -76,7 +76,7 @@ Grixis Delver—couldn't find a good deck to beat it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_santos.jpg)
+![](https://i.ormos.uk/7e/f8/7ef8781e03edb1be96da9d6ec95cca6c5218e08b20a37515442d4990057cca2d.jpg)
 
 **Name:** Bernardo Santos
 
@@ -102,7 +102,7 @@ Grixis Delver. I like how it plays well against everything and I think it's very
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_degruyter.jpg)
+![](https://i.ormos.uk/da/53/da5366b858cb362707c893f44e3a20dbbf567bf05aa7e5e03b8d4d1a27c8126b.jpg)
 
 **Name:** Johan De Gruyter
 
@@ -130,7 +130,7 @@ Steel Stompy. I chose this deck because it's tons of fun and it has a good match
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_andersen.jpg)
+![](https://i.ormos.uk/ef/96/ef96e3bab2e0b0e94d99a53dc9bb52a08a8a7528cd854ba337bcf9ccb8c8bb13.jpg)
 
 **Name:** Janus Andersen
 

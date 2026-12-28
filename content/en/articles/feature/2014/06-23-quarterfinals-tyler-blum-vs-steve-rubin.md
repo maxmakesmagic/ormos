@@ -73,7 +73,7 @@ The players took their seats packing two different versions of the format staple
 
 After both players kept, Blum started out his first two turns Thoughtseizing an [Underworld Connections](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) and a [Bile Blight](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) putting Rubin in an early hole. A few turns later, with a [Desecration Demon](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) and [Mutavault](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) on board, Blum attacked Rubin down to 8 before resolving a [Pack Rat](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). Blum's [Desecration Demon](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) hit the bin thanks to a removal spell, but with no more cards in hand and no creatures in play, Rubin had his back against the wall. A [Desecration Demon](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) of his own a few turns later finally gave him a way to at least try and play defense. 
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_rubin.jpg)
+![](https://i.ormos.uk/30/bd/30bd17a62aae15a8ea87c5c8a080ffa034dabf1f587efdcd3a921217d560d8a4.jpg)
 
 *Steve Rubin* 
 

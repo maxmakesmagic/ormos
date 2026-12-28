@@ -56,7 +56,7 @@ Learn more about the Top 8 competitors of Pro Tour *Battle for Zendikar* by read
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_turtenwald.jpg)Owen Turtenwald
+### ![](https://i.ormos.uk/d8/ae/d8ae56029be25116c72850cbd10bf7c8e6a6eef6c00f708128d925f24d51e423.jpg)Owen Turtenwald
 
 **Age:** 26 
 
@@ -80,7 +80,7 @@ ChannelFireball, the Pantheon.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_chin2.jpg)Ricky Chin
+### ![](https://i.ormos.uk/9a/22/9a22ef6a9bda795da0b00746873cfebcab5aebc6250a8c3205af10dbdab8054c.jpg)Ricky Chin
 
 **Age:** 27 
 
@@ -114,7 +114,7 @@ It would be the best thing that's ever happened in my *Magic* career. All the ti
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_damodarosa.jpg)Paulo Vitor Damo Da Rosa
+### ![](https://i.ormos.uk/f5/54/f55453ca39195d9b73b04392735b221e0313792c31cd134626f39b5d9a006eb0.jpg)Paulo Vitor Damo Da Rosa
 
 **Age:** 28 
 
@@ -146,7 +146,7 @@ It'd show me I can still compete at the highest level.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_muller.jpg)Martin Müller
+### ![](https://i.ormos.uk/c9/2d/c92d1f1d3d4eca61503d4f36601730528c6ffb686ee0eb4334d7d9480b614ee2.jpg)Martin Müller
 
 **Age:** 18 
 
@@ -172,7 +172,7 @@ It'd show me I can still compete at the highest level.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_takimura.jpg)Kazuyuki Takimura
+### ![](https://i.ormos.uk/46/ae/46ae0e93963807f98544721b1cff8c3e2e8a0e74382db5ea14552c547ba04bf0.jpg)Kazuyuki Takimura
 
 **Age:** 31 
 
@@ -198,7 +198,7 @@ It'd show me I can still compete at the highest level.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_finkel.jpg)Jon Finkel
+### ![](https://i.ormos.uk/96/65/96653f754f497fee7b6c1248eb37dcaad5c7f79651fb11756d09a21cd9984acc.jpg)Jon Finkel
 
 **Age:** 37 
 
@@ -232,7 +232,7 @@ I'd have more than half the Pro Tour wins Kai Budde has.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_tamada.jpg)Ryoichi Tamada
+### ![](https://i.ormos.uk/49/14/4914db01988ddea8de4950e2a6fd9a5e0cd9605123f33dc6240edf1234b7a4c2.jpg)Ryoichi Tamada
 
 **Age:** 30 
 
@@ -266,7 +266,7 @@ Happy.
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/ptbfz/t8_dean.jpg)Paul Dean
+### ![](https://i.ormos.uk/b6/c4/b6c45cbae794904d2b37615d32044e8e3fa70dd913d386e830eb9c15a10aa69a.jpg)Paul Dean
 
 **Age:** 26 
 

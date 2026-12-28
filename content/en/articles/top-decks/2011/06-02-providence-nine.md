@@ -753,7 +753,7 @@ What Kubilis may have missed in terms of expected disruption, he made up for wit
 
 Again we see a list with just three copies of Force of Will.
 
-![](http://media.wizards.com/images/magic/daily/td/td145_misstep.jpg) 
+![](https://i.ormos.uk/25/7a/257ac4a6823f641927bc40df0ff3aff2f04f8066bd9c5ddd92dcbec2ed506641.jpg)
 
   
 

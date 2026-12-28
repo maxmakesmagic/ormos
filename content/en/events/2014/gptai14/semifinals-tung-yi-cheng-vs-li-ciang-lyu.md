@@ -72,7 +72,7 @@ Lyu wasted no time playing lands of his own, and a [Witch's Familiar](https://we
 
 Cheng played a [Child of Night](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night), and immediately sent it in with a [Hammerhand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammerhand), but Lyu came back over the top with a [Rotfeaster Maggot](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotfeaster+Maggot), a Child of his own, and a [Rummaging Goblin](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin). Cheng summoned [Kurkesh, Onakke Ancient](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kurkesh%2C+Onakke+Ancient) and the game ground to a halt.
 
-![](http://media.wizards.com/2014/events/gptai14/T4_Lyu.jpg)
+![](https://i.ormos.uk/1e/c8/1ec8bbb1307cd7f208173d71d572caa4089b1479aa47a9956e023660c0a2531f.jpg)
 
 *Li Ciang Lyu rummages up a better game plan.* 
 

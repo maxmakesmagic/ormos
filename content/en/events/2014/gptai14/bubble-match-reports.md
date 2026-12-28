@@ -54,7 +54,7 @@ render_recovery: []
 ---
 While many players in the room have already secured seats in Day 2, some others aren't so lucky. In fact, many are struggling to win their bubble match so that they may return tomorrow. With over 800 players here at Taipei, only the Top 128 will advance.
 
-![](http://media.wizards.com/2014/events/gptai14/1.JPG)
+![](https://i.ormos.uk/a2/b0/a2b044f3a87952ff18a86017cecb37037b0f1bd580379bf37679e182c3b9113e.jpg)
 
  
 

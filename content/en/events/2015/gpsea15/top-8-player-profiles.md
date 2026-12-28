@@ -58,7 +58,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Andrejs Prost
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_prost.jpg)
+![](https://i.ormos.uk/2c/aa/2caad849ee59af40c76b04f3fa727a6818810edf28890fb4495213884c7f13ab.jpg)
 
 **Hometown:** Anchorage, AK  
 **Age:** 23  
@@ -83,7 +83,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Jarvis Yu
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_yu.jpg)
+![](https://i.ormos.uk/41/82/4182e235e0996d3811dd76aea287b4d3578784e3bea6d306f1dacf0d5faaaf88.jpg)
 
 **Hometown:** Rockville, MD  
 **Age:** 30  
@@ -108,7 +108,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Brian DeMars
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_demars.jpg)
+![](https://i.ormos.uk/3e/07/3e07d740e3274f2c2fa0e51d33ad3ac1e55e0c70956a194c29819acd8205aa09.jpg)
 
 **Hometown:** Detroit, MI  
 **Age:** 31  
@@ -133,7 +133,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Chase Hansen
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_hansen.jpg)
+![](https://i.ormos.uk/69/2e/692e8b0b327c686b3101ad676190df7536a3c69697127bffadfbfb86d7e9aea4.jpg)
 
 **Hometown:** Snohomish, WA  
 **Age:** 24  
@@ -158,7 +158,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Gary Wong
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_wong.jpg)
+![](https://i.ormos.uk/72/a3/72a311a96d775e496b2f2a59ca24a6e1ba5ebac51b421c211436f5cc0857ed65.jpg)
 
 **Hometown:** Glendale, AZ  
 **Age:** 27  
@@ -183,7 +183,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Martin Goldman-Kirst
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_goldman-kirst.jpg)
+![](https://i.ormos.uk/2c/49/2c498a9e8eeaa054845e31e24b0784b51dc45869931e9b9f3fffa2036235a8d5.jpg)
 
 **Hometown:** Seattle, WA  
 **Age:** 25  
@@ -208,7 +208,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Xin Sui
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_xui.jpg)
+![](https://i.ormos.uk/92/76/92764f1712ae9e1854c63babf7823f91c2f2ea9550c87ea710dc594f6f35e5e9.jpg)
 
 **Hometown:** Beijing, China  
 **Age:** 23  
@@ -233,7 +233,7 @@ Learn more about Grand Prix Seattle-Tacoma's Top 8 competitors by taking a look 
 
 ### Christian Calcano
 
-![](http://media.wizards.com/2015/events/gpsea15/top8_calcano.jpg)
+![](https://i.ormos.uk/dd/00/dd006b15f2045ce3e5ce20653fd6e6d3e38bcf86015ed5db3f61ca6a71e30b8f.jpg)
 
 **Hometown:** New York, NY  
 **Age:** 26  

@@ -58,7 +58,7 @@ After 15 rounds of Standard, with a total of 2,144 others eliminated, only eight
 
 ### Bill Chronopoulos
 
-![](http://media.wizards.com/2015/events/gplon15/t8_chronopoulos.jpg)
+![](https://i.ormos.uk/bf/bc/bfbc42a8ec1e410d7047db6edd585632c105a6c95f7aec6258913795eca4424e.jpg)
 
 **Age:** 28
 
@@ -86,7 +86,7 @@ It's secret. There's a World Magic Cup Qualifier coming next weekend for my frie
 
 ### Erik Skinstad
 
-![](http://media.wizards.com/2015/events/gplon15/t8_skinstad.jpg)
+![](https://i.ormos.uk/cf/fc/cffc8027bd93a258fa1abe49a0c3eca3ac0d2e13fb9af70af20acb0aff5e9b04.jpg)
 
 **Age:** 34
 
@@ -114,7 +114,7 @@ Maybe fit a Wind Storm in the sideboard.
 
 ### Martin Jůza
 
-![](http://media.wizards.com/2015/events/gplon15/t8_juza.jpg)
+![](https://i.ormos.uk/13/d6/13d6c6dfd09662de8f76763c9e27ca063259261e3d4bffbeb559bab9e7ad9083.jpg)
 
 **Age:** 28
 
@@ -142,7 +142,7 @@ I would cut [Arbor Colossus](https://web.archive.org/web/20150816000000/https://
 
 ### Piotr Wald
 
-![](http://media.wizards.com/2015/events/gplon15/t8_wald.jpg)
+![](https://i.ormos.uk/f2/0d/f20d06ba2791ff43db531cf42571d956b02dce2f0d097b39a79c9c3898884039.jpg)
 
 **Age:** 21
 
@@ -170,7 +170,7 @@ Not sure if any are necessary.
 
 ### Fabrizio Anteri
 
-![](http://media.wizards.com/2015/events/gplon15/t8_anteri.jpg)
+![](https://i.ormos.uk/6b/e8/6be8d7899154b12aac09bd6fc67243092527c710d19c39205dd8b6cffb9a8dc2.jpg)
 
 **Age:** 25
 
@@ -198,7 +198,7 @@ Depending on the metagame there could be an extra Sorin in the 75 or some [Wingm
 
 ### Daniel Fior
 
-![](http://media.wizards.com/2015/events/gplon15/t8_fior.jpg)
+![](https://i.ormos.uk/7c/6c/7c6cf88db56b6c28f5958e52baa9117c1c6e89fd12baa975c7e1bccd3645a176.jpg)
 
 **Age:** 29
 
@@ -226,7 +226,7 @@ All of them.
 
 ### Marco Cammilluzzi
 
-![](http://media.wizards.com/2015/events/gplon15/t8_cammilluzzi.jpg)
+![](https://i.ormos.uk/f3/d2/f3d29aa582ecb721a8b19035750353e53c22a0eeaafaac59bb3689134df632fb.jpg)
 
 **Age:** 29
 
@@ -254,7 +254,7 @@ We will see …
 
 ### Matteo Moure
 
-![](http://media.wizards.com/2015/events/gplon15/t8_moure.jpg)
+![](https://i.ormos.uk/20/d4/20d4afa3435e165482658a1366b2803c76208f144ba635c2692384be167a95f0.jpg)
 
 **Age:** 25
 

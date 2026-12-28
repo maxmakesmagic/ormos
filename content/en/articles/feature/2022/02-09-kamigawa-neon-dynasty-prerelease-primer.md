@@ -159,7 +159,7 @@ You're all set to take the plunge into the plane of Kamigawa. Now it's time to o
 
 What does a Prerelease pack for *Kamigawa: Neon Dynasty* look like? Well, it's a little something like this:
 
-![NEO Prerelease Pack](https://media.wizards.com/2022/images/daily/en_Y9Nwy23Dje.png)
+![NEO Prerelease Pack](https://i.ormos.uk/a3/a9/a3a905884011f2c3b21bc10313403c906f4976c79fac3410907c7a42ec98cce1.png)
 
 Each Prerelease Pack contains:
 

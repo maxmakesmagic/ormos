@@ -60,7 +60,7 @@ archive_source:
   sha256: 058cc9a8427cbfb3b76e39c8114bb841af7fafa23f09100cd3ebeb8bc6898697
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/IW20160720_large.png)](https://i.ormos.uk/33/a0/33a00dbe0afdfa36d0ff61a59da2836cfe6c0aeb53cf3279ac13c96ac99822ca.png)
+[![](https://i.ormos.uk/33/a0/33a00dbe0afdfa36d0ff61a59da2836cfe6c0aeb53cf3279ac13c96ac99822ca.png)](https://i.ormos.uk/33/a0/33a00dbe0afdfa36d0ff61a59da2836cfe6c0aeb53cf3279ac13c96ac99822ca.png)
 
 A couple thoughts I had as I succumbed to the effects of the *Eldritch Moon*:
 

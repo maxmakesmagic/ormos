@@ -104,7 +104,7 @@ Without further ado, let's meet the inductees: Steven O'Mahoney-Schwartz, Anton 
 
 It is with no small amount of joy that I type what was once the longest name in the DCI database. Steven O'Mahoney-Schwartz has been on the ballot since the Hall of Fame was created and has come up just short of ring-fitting on multiple ballots. I have known him since he was a teenager, years before he played in the Junior division of that first Pro Tour held in New York, and he was a cornerstone of the early New York **Magic** community.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_usnat2001.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steven O'Mahoney-Schwartz</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/66/01/6601e8d2eef90a717e4459e33b29531fc2d03f4a6f8ddd1a421d5cf74944d5c7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steven O'Mahoney-Schwartz</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -116,7 +116,7 @@ Despite vocal support from some high-profile **Magic** writers, when this year's
 
 Steve expects to play in at least a couple Pro Tours a year now that he is qualified again by virtue of his Hall of Fame status. He admitted that preparing for his recent wedding and other real-life concerns over the past year have left little time to play **Magic**, and that perhaps some rust had set in that would make adding a fourth Pro Tour Top 8 to his resume a little challenging—at least for the immediate future.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_2hg.jpg">&#10;      </div>&#10;      <div>&#10;        <i>O'Mahoney-Schwartz and his GP Boston partner Matt Wang.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/db/13/db13915f5388da528db4c5fdb016cc8f6de03985d9b2592d29d02a8744f59b55.jpg">&#10;      </div>&#10;      <div>&#10;        <i>O'Mahoney-Schwartz and his GP Boston partner Matt Wang.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I haven't played Constructed **Magic** in many many years," said O'Mahoney-Schwartz, who most recently won the Two-Headed Giant [Grand Prix Boston](/en/events/2007/gpmas07/giants-battle-on-eastern-shores) teamed with Matt Wang. "There's lots of opportunity for me to draft in NYC, and I'm confident that I can pick it up quickly. With all the Pro Tours being split formats now I think being so far behind in being prepared for Constructed will hold me back."
 
@@ -128,7 +128,7 @@ Steve would join the ranks of the Masters by the third Pro Tour, but did not bec
 
 "After coming so close to winning a PT at PT Mainz I had really tried to step up my game and work even harder on my drafting," recalled Steven. "The payoff of finally winning was very sweet. It was still the prime playing time of all my friends, and having my brother and friends there to cheer me on and then celebrate with me made it so much more memorable for me. I was in a state of shock after winning and I think my brother Dan was even more excited than I was."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_ptcharleston06.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A 2006 appearance of Team Antarctica (left to right, Steven O'Mahoney-Schwartz, Jon Finkel, Dan O'Mahoney-Schwartz).</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cd/6a/cd6abe346b2ffd02fa1e4a638b8c72fc3f53083c16efafcac5d897282815cb76.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A 2006 appearance of Team Antarctica (left to right, Steven O'Mahoney-Schwartz, Jon Finkel, Dan O'Mahoney-Schwartz).</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -146,7 +146,7 @@ Despite his involvement and success with **Magic**, he could never have imagined
 
 "I always knew that **Magic** had a lot of life as a competitive game, but I would never have guessed how big and established an institution the Pro Tour has grown into," said Steven. "Being enshrined in the Hall of Fame is a validation of a very big and influential part of my life. I haven't played in a Pro Tour in a while, but the friends I made have lasted a lifetime. Along with going to college and getting married, playing **Magic** is a Top 3 influence on where I am in life."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_worlds2001.jpg) 
+![](https://i.ormos.uk/f0/69/f069cfcc9f1f32b46fe5d89545db2833b57116d89f2b1b17327e811395ecf5ed.jpg)
 
   
 
@@ -160,7 +160,7 @@ As O'Mahoney-Schwartz's career was winding down in the United States, Anton Jons
 
 "I always thought my chances this year would be pretty good, especially with the way the voting last year went and me doing regular content for StarCityGames.com," explained Anton. "Also, once people started posting their ballots on social media I became pretty confident since most I read had me on the list. This all leads up to a really weird feeling when I actually got the call that I had made it in. One part of me had already accepted that I would be voted in, while the other was still processing just how absurd it is to be voted into a Hall of Fame—any Hall of Fame."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_houston02.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/46/7d/467dbf28fb871d940e7208a6713b97e27348acd1d12debaa959139f890cfd1dc.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -176,7 +176,7 @@ Anton earned the chance to compete in Tokyo through a PTQ, and Thorén—the ins
 
 "We actually had a PTQ in Umeå—one of the few we ever had—and I remember that I wanted to borrow cards for a deck from Jens," Anton explained. "Only problem was that like four or five guys had borrowed cards from him before I even knew about the PTQ, so I was stuck playing some Stompy deck. This was Extended and Necro/Donate was legal, so Stompy didn't seem optimal to me, but the deck had already qualified two Swedes and somehow the little green men got me there too."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_worlds02.jpg) 
+![](https://i.ormos.uk/ef/d2/efd2a59eab892b0cab103bc53023ac6905e9155b4aed0f02f348ad5af9a3c912.jpg)
 
   
 
@@ -192,7 +192,7 @@ He got back to the Pro Tour the following season in [New Orleans](https://web.ar
 
 Anton became known as one of the all-time great Limited players, picking up the mantle from Steve OMS, and was one of three players who all appeared in the same two Limited Top 8s during the same season. Anton now joins Mike Turian and Nicolai Herzog in the Hall of Fame.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_qf2Jonsson.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A second-place finish at Grand Prix Gothenburg in 2010 reminded everyone of Anton's mastery of the game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/32/21/322126e19d64ad37238241b37f957f84cd37bb69eabfa2261b7cf3b2caf8132b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A second-place finish at Grand Prix Gothenburg in 2010 reminded everyone of Anton's mastery of the game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -212,7 +212,7 @@ To the surprise of exactly no one, the leading vote-getter in his first year of 
 
 "I thought that if I didn't get in this year, I never would," said an extremely relieved Nakamura. "When I learned I had been inducted, I guess I felt relieved more than anything else. It didn't help that all my friends were giving me a hard time over it."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw156_shuhei_poy.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bb/6b/bb6b6422314d2cc958a2253d8eda2b95d6172a7c9eefec03dfc5ac762b4d0da4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -226,7 +226,7 @@ Looking back on his first trip to the Pro Tour, Shuhei saw himself playing durin
 
 "I didn't make Day Two. This was when Japanese didn't do well at all on the Pro Tour. I wasn't disappointed or upset," Nakamura recalled of playing at [Pro Tour San Diego 2002](https://web.archive.org/web/20110819000000/http://www.wizards.com/sideboard/event.asp?event=PTSD02). "What I took home from that first Pro Tour was the feeling that it was an obstacle I wanted to someday overcome. One other thing I remember from that first Pro Tour was that I met someone I thought was really, really good―Eugene Harvey. Although now that I think about it, that was right around the time he debuted on the Tour as well."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_fm5Shuhei.jpg) 
+![](https://i.ormos.uk/a8/9f/a89fbad8884a5c01905556a03b0d693c5b9eb4ae5e512a88d1216c6a5e0bb78e.jpg)
 
   
 

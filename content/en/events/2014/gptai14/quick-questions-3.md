@@ -78,7 +78,7 @@ What’s the best color combination in *Magic 2015* sealed?
 
 ***Nam Sung Wook:** – White-Red.* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Chew.jpg)
+![](https://i.ormos.uk/88/05/88059489f32f3c9f81a3964c871694cd9b405b95eeb432ba9d2e0a253daddf8f.jpg)
 
 ***Kelvin Chew :** – Red-Green.* 
 

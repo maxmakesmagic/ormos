@@ -81,7 +81,7 @@ Cifka, for the most part, agreed that the match-up could swing on any number of 
 
 "The match-up is pretty good, but I'm on the draw, and I don't think I have any good match-ups in the Top 8 on the draw," Cifka said.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_cifka_utterleyton.jpg)
+![](https://i.ormos.uk/11/a3/11a37a1570daf93bb8f30ca4a4386ecf3c4146c535aa5f003602dfeccc8b0252.jpg)
 
 *No. 14 Ranked Player Stanislav Cifka was aiming for a second Pro Tour trophy with White-Red Heroic. No. 13 Ranked Player Josh Utter-Leyton, on the other hand, was hoping to win his first title after four previous appearances in the Top 8.* 
 

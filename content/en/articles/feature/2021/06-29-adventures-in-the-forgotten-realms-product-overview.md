@@ -175,7 +175,7 @@ Bundles are ideal if you want some exciting bonuses to go with your booster pack
 
 # Gift Bundle
 
-![AFR Gift Bundle graphic](https://media.wizards.com/2021/images/daily/en_wufy32ffye.png)
+![AFR Gift Bundle graphic](https://i.ormos.uk/9a/4e/9a4e187c090325916263fd195e3c375c4691f5ce9c585b0dac1339c7a935148c.png)
 
 Bundles are also great gifts for the *Magic* players in your life. In August, the *Adventures in the Forgotten Realms* Gift Bundle will release. It contains everything you can find in the standard Bundle, plus an *Adventures in the Forgotten Realms* Collector Booster! The Gift Bundle also contains a different oversized d20 than the standard Bundle—the dice are the same size, but different colors.
 

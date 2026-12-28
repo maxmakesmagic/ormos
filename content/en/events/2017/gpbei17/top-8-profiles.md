@@ -58,7 +58,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Wu Xuan
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8WuXuan.jpg)
+![](https://i.ormos.uk/20/c9/20c92814d3036705355bcd56d4b68512f86b3bd3e5476afc1ea92efaae79cdf4.jpg)
 
 **Hometown:** China  
 **Age:** 33  
@@ -84,7 +84,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Yi Shimin
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8ZhiYimin.jpg)
+![](https://i.ormos.uk/45/fb/45fbbc62d5031d2ed411b6ce631794b8d7219dd03861362202b9713c6c6d7daf.jpg)
 
 **Hometown:** Shanghai, China  
 **Age:** 26  
@@ -110,7 +110,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Kelvin Chew
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8KelvinChew.jpg)
+![](https://i.ormos.uk/1a/c6/1ac6dd4bd61cdfb102b499cbea69c20532637e4cb771d74f3b431b8b2e367fe9.jpg)
 
 **Hometown:** Singapore  
 **Age:** 30  
@@ -136,7 +136,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Tomoharu Saito
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8TomoharuSaito.jpg)
+![](https://i.ormos.uk/f7/b9/f7b9e30ce02ea399a8718ae797f565b5b61ffe8640a6d3f71535809074b73a99.jpg)
 
 **Hometown:** Takadanobaba, Tokyo  
 **Age:** 33  
@@ -162,7 +162,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Riku Kumagai
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8RikuKumagai.jpg)
+![](https://i.ormos.uk/58/68/58683be182ccb4d2edbfd15d6a1cba5d73e236aabaa37ffb73fce1670e2a6915.jpg)
 
 **Hometown:** Sendai, Japan  
 **Age:** 26  
@@ -188,7 +188,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Keita Kawasaki
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8KeitaKawasaki.jpg)
+![](https://i.ormos.uk/39/95/3995f3b21281975f5c08f8f471033acc8b1cfb6fcdeeab7b6261f0668b9fcf38.jpg)
 
 **Hometown:** Osaka, Japan  
 **Age:** 31  
@@ -214,7 +214,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Riki Kamo
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8KamoRiki.jpg)
+![](https://i.ormos.uk/51/33/5133922acf0a5b74a2c76e369e995ef40b8a05a362fea41a8201043ef53e67b5.jpg)
 
 **Hometown:** Tokyo, Japan  
 **Age:** 28  
@@ -240,7 +240,7 @@ Learn more about Grand Prix Beijing's Top 8 competitors by taking a look through
 
 ### Takuma Morifuji
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8MorofujiTakuma.jpg)
+![](https://i.ormos.uk/c5/6f/c56f5d020c8499720daaef386e6f6fa08a155a0b296cf63f17d95f84e61d28d0.jpg)
 
 **Hometown:** Fukuoka, Japan  
 **Age:** 36  

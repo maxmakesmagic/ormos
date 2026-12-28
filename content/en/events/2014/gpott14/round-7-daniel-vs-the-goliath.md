@@ -102,7 +102,7 @@ Game Two started the same way Game One did – the same way so many *Khans of Ta
 
 Sheils's first morph is answered by an [Avalanche Tusker](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Tusker) from Higgs which in turn gets the boarded in [Suspension Field](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field) which is followed by a Riverwind Aerialists from Higgs and Game Two starts to look like it's going to be a very grindy affair.
 
-![](http://media.wizards.com/2014/events/gpott14/Shiels.JPG)
+![](https://i.ormos.uk/44/c1/44c1f414cc910a21f3769266e608b9fe48f907b8be0ca902f36f9784213be89c.jpg)
 
  
 

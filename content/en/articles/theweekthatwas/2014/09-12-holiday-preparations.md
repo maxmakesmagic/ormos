@@ -53,7 +53,7 @@ render_recovery: []
 ---
 It may seem a little weird to be talking with the 7th-place finisher from the previous weekend's Grand Prix as opposed to perhaps the winner, but I am sure we will be discussing [GP Salt Lake City](/en/articles/event-coverage/undated/grand-prix-salt-lake-city-2014-coverage-events) winner Brandon Nelson in a couple of weeks in the context of Player of the Month. In the meantime, I wanted to shine the spotlight on the aforementioned 7th-place finisher, Nathan Holiday, who racked up his fourth Grand Prix Top 8 in just two seasons. He finds himself heading into the new Pro Tour season with three invitations secured and high hopes that he can take his game to the next level, starting in just a couple of weeks at Pro Tour *Khans of Tarkir*.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/finals_holiday.jpg)
+![](https://i.ormos.uk/b4/16/b416b6e7f53c11f73c7c4ec2cbe646afa14ad68814e501c98fd8009e18531e57.jpg)
 
 *Nathan Holiday in the Grand Prix Phoenix finals*
 

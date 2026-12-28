@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8chang1.jpg)
+![](https://i.ormos.uk/c6/28/c62813c0d40c366f0e3f0e36fd037887d7e9f879e6b9d2cec9a7008b3cf8369c.jpg)
 
 ### Roland Chang
 
@@ -80,7 +80,7 @@ It would make me incredibly happy to see things come full circle after taking a 
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8moreno1.jpg)
+![](https://i.ormos.uk/f6/af/f6af8cc0bbcab1e25e7fac36533c4284f0f3d2b6804d8063e9849a26c87c04c1.jpg)
 
 ### Dario Moreno
 
@@ -107,7 +107,7 @@ It would be my first tournament win. I've never done it before.
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8griffin1.jpg)
+![](https://i.ormos.uk/f7/ec/f7ec5bdaf9c5f5ace44b0ac7291ae866259fc0f1b054f416d99b5a0a309f5b19.jpg)
 
 ### Christian Griffin
 
@@ -134,7 +134,7 @@ I would never let Richard Johnson live it down.
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8corvese1.jpg)
+![](https://i.ormos.uk/c5/97/c5979f2cea05b97507044ff22c7ddeb1852ff4d38d4c0efa3473e8a5823f4c2c.jpg)
 
 ### Harry Corvese
 
@@ -161,7 +161,7 @@ I have always wanted to break into Vintage and this would be a great start! I se
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8glackin1.jpg)
+![](https://i.ormos.uk/2e/26/2e2606ca237d0e2aaae2c745ec640a4ec9f00e8b11acc8ef6eedcce16ac7ac2f.jpg)
 
 ### Ryan Glackin
 
@@ -188,7 +188,7 @@ Keeping this beautiful painting in the state of Pennsylvania. Promotion to "full
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8eberhart1.jpg)
+![](https://i.ormos.uk/6f/a9/6fa95355783d5d93f482d1116d517ae644a992049fe9a48bc2d4cff294f0eb21.jpg)
 
 ### Ryan Eberhart
 
@@ -215,7 +215,7 @@ It would mean I need someone to help me pick out a good place for the painting. 
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8tocco1.jpg)
+![](https://i.ormos.uk/19/7f/197f5f6c711fd351220b29caa945f8fa512bc0d28e65939afc3d2aaeebbbd07e.jpg)
 
 ### Mark Tocco
 
@@ -242,7 +242,7 @@ I don't have to sell my possessions to pay rent. Also Greg Fenton is a wondrous 
   
 
   
-![](http://media.wizards.com/2014/events/eternalweekend14/t8tran1.jpg)
+![](https://i.ormos.uk/84/92/8492813d469d2856e4095e9f78abf0242fd22cea5a7885dd9fd6568165602dd8.jpg)
 
 ### Nam Tran
 

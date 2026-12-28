@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Making the Top 8 at a Pro Tour is a life changing experience. Most of these players have devoted a huge portion of their lives to the game. Today represents a culmination of a lifetime's work. *Magic* may be a personal endeavor during the tournament, but the process beforehand takes a village. Without any doubt, many of these players' closest relationships are a result of the game. I asked some of the Top 8 competitors' friends and peers if they wanted to say something about seeing these players in the Top 8. 
 
-![](http://media.wizards.com/2014/events/ptm15/t8_jensen.jpg)
+![](https://i.ormos.uk/1b/f6/1bf6317b708932773e157ca2970049c4d7f44c1b97763a10678ec2a18304cd55.jpg)
 
   
 
@@ -62,7 +62,7 @@ Gerry Thompson on No. 20 Ranked Player William Jensen:
 
 "Every time Huey does well, it validates all of those that were on board for his Hall of Fame bid from the beginning. We had faith in you, and you're making good on that."
 
-![](http://media.wizards.com/2014/events/ptm15/t8_cunningham.jpg)
+![](https://i.ormos.uk/92/f9/92f96facce7e534b5064d69591db60f427534e489eb2e42c3a459743797a8500.jpg)
 
   
 
@@ -70,7 +70,7 @@ Jeff [Cunning](https://web.archive.org/web/20140804000000/https://gatherer.wizar
 
 "Jackson, I never expected you to have so much composure under so much pressure. I'm so proud and impressed."
 
-![](http://media.wizards.com/2014/events/ptm15/t8_floch.jpg)
+![](https://i.ormos.uk/ce/72/ce7258c7485d06eeb9a61a1b39f5b0920e6a16e533b4c990c8546c8e821c7c3d.jpg)
 
   
 
@@ -78,7 +78,7 @@ Matej Zatlkaj on Ivan Floch:
 
 "Ivan, you were able to get the monkey off your back and prove what you're capable of. You've always been one of the best players on the Pro Tour, and it's about time everyone else knows that."
 
-![](http://media.wizards.com/2014/events/ptm15/t8_cox.jpg)
+![](https://i.ormos.uk/32/49/3249a4cbfee8d10ff3d2289e64adb565aa1405fa658e8bc790455ec2ab169ed6.jpg)
 
   
 
@@ -86,7 +86,7 @@ Orrin Beasley on Pat Cox:
 
 "Pat, this is huge. It makes me wish I could have been there. It inspires me to get back on the Pro Tour so we can play together again. Watching you succeed is always as good or better than succeeding myself. It means so much, proving not just to others but yourself that the first \[Pro Tour Top 8\] wasn't a fluke."
 
-![](http://media.wizards.com/2014/events/ptm15/t8_sperling.jpg)
+![](https://i.ormos.uk/8d/04/8d04235a9a91cf2699600657ea7925749150521a91bc4935004384652bd08fe1.jpg)
 
   
 
@@ -94,7 +94,7 @@ Tom Martell (Sperling's boss) on Matt Sperling:
 
 "Matt, congratulations, I'm so proud of you. Why don't you go ahead and take Monday morning off?"
 
-![](http://media.wizards.com/2014/events/ptm15/t8_ichikawa.jpg)
+![](https://i.ormos.uk/12/c7/12c7aa5833708cba0f50f6b45ad68a0409ac837d8f90a9f0e14bbc7efc13ebbf.jpg)
 
   
 
@@ -102,7 +102,7 @@ Takeshi Okawa on Yuuki Ichikawa:
 
 "Yuuki, you were 2 - 3 at the last Pro Tour and you won the rest of your matches to make Top 8. This time, you were 2 - 3 again and, again, you won the rest of your matches to make Top 8. No one can ever count you out of the running. There is nothing that's not within your range."
 
-![](http://media.wizards.com/2014/events/ptm15/t8_turtenwald.jpg)
+![](https://i.ormos.uk/5e/44/5e443621ff339915f06c338fdaf6a9d87916396c0083ab18fe3506e91ceddba7.jpg)
 
   
 

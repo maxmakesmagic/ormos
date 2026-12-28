@@ -55,7 +55,7 @@ render_recovery: []
 After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand Prix Portland is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by taking a look through the Top 8 profiles.
 
   
-![](http://media.wizards.com/2014/events/gppor14/scottvargas_froehlich_cheon.jpg)
+![](https://i.ormos.uk/12/72/1272e323dc6eb1432bb1f4da314eee3c1da58986b25a067e85bc32768b739679.jpg)
 
 # Luis Scott-Vargas
 

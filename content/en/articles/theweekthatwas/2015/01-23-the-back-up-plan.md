@@ -70,7 +70,7 @@ Cash prizes, an extended look inside Wizards HQ, and hanging out with the people
 
 "Honestly, when I enter a Grand Prix, all I think about is making Day Two," said four-time Pro Tour Top 8 competitor and European GP commentator Marijn Lybaert, who qualified for the Championship during Grand Prix Moscow. "On Day One I'll never think: 'Even if I lose, there's still a SSS waiting for me tomorrow.' But when I do happen to scrub out on Day One, it's nice to have a back-up plan."
 
-![](http://media.wizards.com/2015/images/daily/Player_Lybaert.jpg)
+![](https://i.ormos.uk/21/f8/21f8ebc4a6dc755df8b580daad7a04600ddd08d114ff2e34b3d47f2a344e1fc7.jpg)
 
 *Marijn Lybaert*
 
@@ -84,7 +84,7 @@ With most of the players he would normally work with for an event focusing their
 
 Another player heading to Seattle is Adrian Sullivan. It is unlikely that anyone else in the event has been playing the game for as long as Sullivan—it is unlikely that there are many people working at Wizards of the Coast who have been at it as long as him. Despite all that experience, Sullivan still didn't know exactly what to expect from the new Sealed Draft format that will be utilized for the first three rounds of play on Saturday.
 
-![](http://media.wizards.com/2015/images/daily/Player_Sullivan.jpg)
+![](https://i.ormos.uk/70/ac/70ac6cfe48c89d6f2db30fa0f8530203a0de701e204ea59782ee35838903026b.jpg)
 
 *Adrian Sullivan*
 

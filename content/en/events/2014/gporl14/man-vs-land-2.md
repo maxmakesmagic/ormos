@@ -61,7 +61,7 @@ render_recovery:
 ---
 It's Sunday morning, and time to start diving into the new *Khans of Tarkir* draft format. There can be few better places to start than with Matt Costa. Already with an outstanding career resume that includes five Grand Prix Top 8s, a title at Grand Prix Baltimore 2012, and a Pro Tour Top 8 at the last Pro Tour held in Honolulu (*Dark Ascension* 2012), Costa is held in such high regard by his peers that he found himself as a regular on the stellar Pantheon playtest team of Pros. 
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_costa.jpg)
+![](https://i.ormos.uk/a6/3a/a63af2feeaf2a1dd28efe5492fa57f33a07b32b0adc4f0cd79dbc734eb96e814.jpg)
 
   
 

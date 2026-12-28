@@ -56,7 +56,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_mines.jpg)**David Mines
+### **![](https://i.ormos.uk/f1/da/f1dae66bf93313e614d9ebc5b12f595d069aa9bf812548560882fe33fc6c0b96.jpg)**David Mines
 
 **Hometown:** Brisbane
 
@@ -72,7 +72,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_cameron.jpg)**Maitland Cameron
+### **![](https://i.ormos.uk/9b/85/9b85404cf15c373dfa1d8922f2083571b4812c59339de1c1040325fc8371b4d8.jpg)**Maitland Cameron
 
 **Hometown:** Melbourne
 
@@ -88,7 +88,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_ichikawa.jpg)**Yuuki Ichikawa
+### **![](https://i.ormos.uk/71/ff/71ff84bf29bdd37caa0e3f62aacf68920710cf6c3154a67be2912e020709857d.jpg)**Yuuki Ichikawa
 
 **Hometown:** Japan
 
@@ -104,7 +104,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_thomson-gregg.jpg)**Louis Thomson-Gregg
+### **![](https://i.ormos.uk/11/21/1121a39e9f82370b9d06ec54aacc82a0699fbc4e24f47b6bb39caaf7f5438fd6.jpg)**Louis Thomson-Gregg
 
 **Hometown:** Wellington, New Zealand
 
@@ -120,7 +120,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_cousens.jpg)**Chris Cousens
+### **![](https://i.ormos.uk/74/38/7438ec9fd03ef077332695e54c53c7261e81612863ebaca049469dcb4e450654.jpg)**Chris Cousens
 
 **Hometown:** Melvegas (Melbourne)
 
@@ -136,7 +136,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_yamamoto.jpg)**Kentaro Yamamoto
+### **![](https://i.ormos.uk/56/09/560977f84df7fa3b94854d2c0edfb2fae8ecd80055ee02538ee7f5045575927b.jpg)**Kentaro Yamamoto
 
 **Hometown:** Japan
 
@@ -152,7 +152,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_lee.jpg)**Lee Shi Tian
+### **![](https://i.ormos.uk/9a/39/9a39a4260bf932691d63279aa1a3f11e0b294fa750921077b85cb02e2379b9d8.jpg)**Lee Shi Tian
 
 **Hometown:** Hong Kong
 
@@ -168,7 +168,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Melbou
 
 * * *
 
-### **![](http://media.wizards.com/2016/events/gpmel16/t8_chung.jpg)**Jason Chung
+### **![](https://i.ormos.uk/f8/e0/f8e08480bae2eaadc53b4f8b99c524dd90517b661ca3f213848504b491dfbdf0.jpg)**Jason Chung
 
 **Hometown:** Auckland, New Zealand, and on twitter @sqlut
 

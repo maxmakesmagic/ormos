@@ -64,7 +64,7 @@ When he came to Stockholm, however, he saw the Mardu deck everywhere and again d
 
 Mackl added, "There are so many little details to explore too. For example, most players at first didn't realize how good [Nullify](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify) is in the current format. Countering [Courser of Kruphix](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) or [Sidisi, Brood Tyrant](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) is just so much better than killing them, even if you kill them immediately on the spot. (Though Sidisi doesn't generate a token in either case.) There is a lot of area yet unexplored. The coming weeks will be so much fun."
 
-![](http://media.wizards.com/2014/events/gpsto14/honolulu_la_stockholm.jpg)
+![](https://i.ormos.uk/b8/99/b8991c2070adbfe0325997e6b6958e5144e40db13296832c865dceca778b5384.jpg)
 
 *Valentin Mackl and Patrick Dickmann*
 

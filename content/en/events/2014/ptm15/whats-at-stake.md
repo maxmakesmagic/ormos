@@ -89,7 +89,7 @@ The Rookie of the Year spot is about locked up by Jared Boettcher. He'll have a 
 
 The Latin America race is looking good for Willy Edel, well out front with 38 points plus whatever he earns this weekend. The battle for the second slot is mostly between Paulo Vitor Damo da Rosa with 27 points and Marcelino Freeman with 22. Freeman needing to gain 5 points on PV means he'll need a Top 25 at least, depending on PV's record. There's also dark horse Miguel Angel Rodriguez at ten points, who could stage a huge upset with a Top 8 finish.
 
-![](http://media.wizards.com/2014/events/ptm15/lee_wc.jpg)
+![](https://i.ormos.uk/36/83/3683a79686e5224e4cfa4619d92758161a457ab9435253d63250a7d93d1888d0.jpg)
 
 *Lee Shi Tian leads the race in APAC for a World Championship slot.*
 

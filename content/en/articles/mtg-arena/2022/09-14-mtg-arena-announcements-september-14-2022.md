@@ -104,7 +104,7 @@ The stage has been set, and [the top players to qualify for Arena Championship 1
 
 # Sleeper Agents Awaken Tomorrow!
 
-![Sheoldred, the Apocalypse stained-glass art](https://media.wizards.com/2022/images/daily/m6c6atxs8wj.jpg)
+![Sheoldred, the Apocalypse stained-glass art](https://i.ormos.uk/7c/12/7c12199a72ea9242f6b9bdf4b7e6b6e9ff6b8b4c1601bdedded422a90c62798e.jpg)
 
 Phyrexian sleeper agents are everywhere—even among the cards in your hand! Face the fear and paranoia of the Phyrexian assault in [the Sleeper Agents event](https://web.archive.org/web/20220914000000/https://magic.wizards.com/en/archive/earn-stained-glass-card-styles-sleeper-agents-event) beginning tomorrow, September 15, at 8 a.m. PT (15:00 UTC) until it ends on Saturday, September 24, at 8 a.m. PT (15:00 UTC).
 

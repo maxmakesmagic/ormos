@@ -72,7 +72,7 @@ I'm not a [mad scientist](/en/articles/from-the-lab/2011/09-08-what-is-the-lab).
 
 *Innistrad* is upon us. Horrors, and wonders, lurk within.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf161_endlessRanks.jpg)
+![](https://i.ormos.uk/66/12/661298d14e5a1e778d9c8e79ffe05a12819dfc2eeccc70150777f7a7bfa3a293.jpg)
 
 Endless Ranks of the Dead | Art by [Ryan Yee](https://web.archive.org/web/20110920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Yee%22%5D)
 

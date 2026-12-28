@@ -66,7 +66,7 @@ Parke, too, was on a similar strategy. With copies of [Triplicate Spirits](https
 
 Nelson began with the one-two combo of [Soulmender](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulmender) into Ajani's Pridemate, threatening to make a 4/4 on the attack the next turn. He did so, and began delivering the beats. Parke was undaunted, playing one of the best white spells in the format: [Triplicate Spirits](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits). Using it to cast [Devouring Light](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light) on the massive Pridemate, Nelson responded in kind by calling on his own trio of flying Spirits. 
 
-![](http://media.wizards.com/2014/events/gpslc14/parke_qf.jpg)
+![](https://i.ormos.uk/06/f1/06f1337c106e268e48fc2b5a8d747c367a52817ef14bafc8c18046c688ba0274.jpg)
 
   
 

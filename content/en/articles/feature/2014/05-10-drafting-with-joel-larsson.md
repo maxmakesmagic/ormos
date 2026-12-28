@@ -67,7 +67,7 @@ In the meantime, Joel is in the enviable position of being at 8-1 going into day
 
 With *Journey into Nyx* still a fairly new set, Joel has not yet drafted with the set a great deal, but that doesn't mean to say he's not done preparation. Something of a theorizer, Larsson had supplemented his modest draft numbers with a substantial amount of team talk about the format, and how the new set had adjusted existing strategies/pick orders. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/larsson.jpg)
+![](https://i.ormos.uk/6f/ee/6fee5e28f39b6c7427d769c9734838a2407571fb6f6a0958694aef82e903526d.jpg)
 
 *Joel Larsson* 
 

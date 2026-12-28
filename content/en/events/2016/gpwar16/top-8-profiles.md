@@ -57,7 +57,7 @@ After 15 rounds of Standard, with a total of 1,105 others eliminated, only eight
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_kaklauskas.jpg)Name:** Gabrielius Kaklauskas
+**![](https://i.ormos.uk/ab/12/ab126382311e9b702ab69bb813b864ed0dc76187505199c1b53e2ea819469033.jpg)Name:** Gabrielius Kaklauskas
 
 **Age:** 27
 
@@ -84,7 +84,7 @@ Lands.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_stark.jpg)Name:** Ben Stark
+**![](https://i.ormos.uk/72/80/7280ab4d3ed01073a70db71c8a5a0205e7e3407a50888c82e350c48bfe70c05b.jpg)Name:** Ben Stark
 
 **Age:** 33
 
@@ -111,7 +111,7 @@ No changes—ran pretty smooth.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_panchartek.jpg)Name:** Zbysek Panchartek
+**![](https://i.ormos.uk/9a/9c/9a9c2384146b87500b55f13c56d81f573ab2e54bfc65796e3b88f8ad73470fa8.jpg)Name:** Zbysek Panchartek
 
 **Age:** 29
 
@@ -136,7 +136,7 @@ Ishkanah, the Spider Mother.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_molle.jpg)Name:** Niels Molle
+**![](https://i.ormos.uk/d5/45/d54562f660a1a1713684ce43bf31279908a9607bfb5655dec2be1292272ff08d.jpg)Name:** Niels Molle
 
 **Age:** 29
 
@@ -163,7 +163,7 @@ Play more [Pick the Brain](https://web.archive.org/web/20161030000000/https://ga
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_stihle.jpg)Name:** Julien Stihle
+**![](https://i.ormos.uk/55/6a/556ab89e4ec356e85458537e4697801be0809369327d6c20982b489bb7c6aed4.jpg)Name:** Julien Stihle
 
 **Age:** 27
 
@@ -190,7 +190,7 @@ I would add [Transgress the Mind](https://web.archive.org/web/20161030000000/htt
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_riabokon.jpg)Name:** Oleksii Riabokon
+**![](https://i.ormos.uk/6c/84/6c844c87e8cb4bd808d125f32bbcedda56ba4b472ff51bbe19b2b65954069f1f.jpg)Name:** Oleksii Riabokon
 
 **Age:** 28
 
@@ -217,7 +217,7 @@ No changes.
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8ganz.jpg)Name:** Andreas Ganz
+**![](https://i.ormos.uk/b6/39/b639d1e5d2a6cac373b9db63d66e5bb7ead5e1fed922ae2c8311fab7fbc38269.jpg)Name:** Andreas Ganz
 
 **Age:** 31
 
@@ -244,7 +244,7 @@ I think the sideboard could use some retooling, I could see only running three [
 * * *
 
   
-**![](http://media.wizards.com/2016/events/gpwar16/t8_moure.jpg)Name:** Matteo Moure
+**![](https://i.ormos.uk/13/dc/13dc03ee69ab740ab547aee8a58f8d7cf3fe60ba8d45650f5b642f52fa899f33.jpg)Name:** Matteo Moure
 
 **Age:** 26
 

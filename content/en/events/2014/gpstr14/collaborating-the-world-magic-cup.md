@@ -60,7 +60,7 @@ Since the neighboring countries have worked together in the past, and most of th
 
 "We played team sealed against The Netherlands all weekend. And now everyone is here in Strasbourg. Most of us are going back to Belgium and then we all go to Nice on Thursday", Vanderhallen says.
 
-![](http://media.wizards.com/2014/events/gpstr14/Belgians.jpg)
+![](https://i.ormos.uk/de/d4/ded454fa3d0ac3449401f9b3749444f9974777bf2c8351ee8d765e97bfa838ce.jpg)
 
  
 

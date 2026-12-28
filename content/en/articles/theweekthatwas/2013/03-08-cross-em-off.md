@@ -96,7 +96,7 @@ Thompson, known largely for his mastery of Constructed formats, kicked off Day T
 
 Thompson, who was playing Reckoner Control in Standard, came into the Tournament Center for a [Deck Tech](/en/events/2013/ptgtc13/video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson) with just one round left—a mere handshake away from making the Top 8. He was reluctant to make the assumption that he was locked for the Top 8 and, as it turns out, there was some behind-the-scenes drama in play. His final round opponent was Owen Turtenwald, who was considering the implications of playing his final round to jockey for Top 8 position with none other than Jon Finkel spurring him on.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_thompson_boros.jpg) 
+![](https://i.ormos.uk/f2/a2/f2a27de514b269496ee2a925492a239e7e16c72e185701b556130865bd19a511.jpg)
 
   
 
@@ -130,7 +130,7 @@ Heading into Day Two, Turtenwald tried to take the tournament one leg at a time.
 
 Similarly to Thompson, Turtenwald was working with a different team than he had in the past. During his Player of the Year run, he had been a key figure on Team ChannelFireball but stopped working with them soon thereafter. His new testing team actually manages to out-Hall of Fame his old one with the likes of Jon Finkel, Zvi Mowshowitz, Gabriel Nassif, Patrick Chapin, Kai Budde, and Jelger Wiegersma, along with Sam Black, Tom Martell, Reid Duke, and many more making up the all-star roster that was Team SCG.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_turtenwald_playing.jpg) 
+![](https://i.ormos.uk/dd/56/dd5659d9e21b380b08dc2ea158a4ce6e08574e17622856e8146390fb35b1713c.jpg)
 
   
 
@@ -156,7 +156,7 @@ When the Planeswalker Points program was implemented, DeTora found herself being
 
 "The PWP thing was not my idea, actually. James Searles realized that he could qualify for [Honolulu](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) if he went to the rest of the GPs for the year. I wasn't really interested, but he asked me to go with him anyway. I had just lost my job so I actually had nothing to do, so I agreed," said DeTora, who rapidly found her game returning from event to event. "I was really rusty at [GP Milan](/en/events/2011/gpmil11/innistrad-in-italy-sees-ricci-run-rampant). I made a lot of stupid mistakes. I was able to learn quickly from them and I could feel my play improving as the weeks went on. I felt like I played really well in [Santiago](/en/events/2011/gpsan11/ghoulcallers-chants-of-victory-in-chile-for-pinto), and I Top 4ed. After that tournament, I had the fire again. I started traveling to most US GPs, had a few money finishes, and won a PTQ for [Barcelona](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory). I only got 17 points on the year, though, so I wasn't qualified for anything else until the special invite. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_detora_closeup.jpg) 
+![](https://i.ormos.uk/ed/c6/edc6d55a57ec1315b03993ce8366cfec1fa81047ca49113f3349517d5a00f120.jpg)
 
   
 
@@ -168,7 +168,7 @@ For the tournament, she worked with Hall of Famer Raphael Levy and a number of u
 
 I have known DeTora for a long time, going back to my days as a tournament organizer when she was a regular at my PTQs, and I know that she wants to recognized for her accomplishments as a **Magic** player and not as a "female **Magic** player," but there is no denying her place in history and we discussed what it meant for her to be playing on Sunday. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_detora_playing.jpg) 
+![](https://i.ormos.uk/44/98/4498b08139d0bb810f262f097a2b80027c0284276d0c6941cd05af3f0c9dbfdd.jpg)
 
   
 

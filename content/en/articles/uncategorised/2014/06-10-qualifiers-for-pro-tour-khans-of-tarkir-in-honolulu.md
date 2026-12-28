@@ -129,7 +129,7 @@ Prizes
 *   Top 8 playoff participants receive an exclusive Pro Tour Qualifier Top 8 playmat.
 *   Other prizes are determined by the organizer of each event. Contact the organizer for additional details.
 
-![](http://media.wizards.com/images/magic/promotional/PTQ_KTK_playmat.jpg)
+![](https://i.ormos.uk/be/20/be20a39adb7293357642566b0ecdb9f68f31e47f7b485ed8c0ed23191c42bb58.jpg)
 
 Players who have general questions about the **Magic: The Gathering** trading card game, Wizards of the Coast LLC, the Wizards Play Network, or any **Magic: The Gathering** Organized Play program should contact Wizards of the Coast as follows:
 

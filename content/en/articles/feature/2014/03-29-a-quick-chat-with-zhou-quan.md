@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Zhou Quan is pretty well-known in Mainland China. In fact, he is the defending champion of this event, having won Grand Prix Beijing 2013 less than a year ago. Swimming past a pool of nearly 900 players, he successfully defended the trophy by beating Nonthakorn Kositaporn of Thailand in the finals, with the aid of [Gift of Orzhova](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Orzhova). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/quan13.jpg)
+![](https://i.ormos.uk/0b/03/0b035587e32870f0cc4eac9e2f864decc53634553bf69735d2b42dcf6380423e.jpg)
 
 *Zhou Quan, winner of Grand Prix Beijing 2013* 
 

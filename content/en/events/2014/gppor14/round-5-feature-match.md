@@ -71,7 +71,7 @@ The match-up between Manfield and Scovazzo went lightning fast, as the second ga
   
  Skarren's first game did not start off strong for him, as his double-Forest draw left him stalled on mana as well as the ability to cast any of his white spells. Garraud, in the meantime, built up a board to point where finding white mana wouldn't save Skarren, as an [Inspired Charge](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspired+Charge) from Garraud sealed the deal before Skarren would rebound. 
 
-![](http://media.wizards.com/2014/events/gppor14/r5_fennellteam.jpg)
+![](https://i.ormos.uk/0e/32/0e32c2403a276ecdc918b7302c98942966af2fdd5eacc7b6174ef8008c4afb51.jpg)
 
 *Left to right: No. 18 Ranked Player Chris Fennell, Seth Manfield, Frank Skarren* 
 

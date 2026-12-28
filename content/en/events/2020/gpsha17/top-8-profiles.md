@@ -118,7 +118,7 @@ Happy birthday to Azusa Nakano, my idol!
 
 ### Song Huachao
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_SongHuaChao.jpg)
+![](https://i.ormos.uk/06/f9/06f9c6e2e6a72a95e95f073560c5074b5782868ce434df7c39fb376bf337729a.jpg)
 
 **City, Country:** Beijing, China
 
@@ -178,7 +178,7 @@ Making Top 8 with Yam Wing Chun, who is also part of HBD.
 
 ### Yam Wing Chun
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_YamWingChun.jpg)
+![](https://i.ormos.uk/82/1b/821b4b555dc1054d1bf3c0c17f8115db713e615a9687328565132513c95b09c3.jpg)
 
 **City, Country:** Hong Kong
 
@@ -268,7 +268,7 @@ Getting lost in Shanghai but eventually managing to find my way to the hotel. Th
 
 ### Hironao Tanaka
 
-![](http://media.wizards.com/2017/events/gpsha17/T8_HironaoTanaka.jpg)
+![](https://i.ormos.uk/98/a5/98a5f433aee38f7539817a65132f745464d9aedd426a74d1b7756c4f43f40afa.jpg)
 
 **City, Country:** Kobe, Japan
 

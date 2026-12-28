@@ -74,7 +74,7 @@ render_recovery: []
 
 ***Jacob Wilson, Pro Tour Born of the Gods Finalist**: Splinter Twin. Black-Green decks are going to be popular this weekend, and have a good matchup against it.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Alexander_HayneQQ.jpg)
+![](https://i.ormos.uk/3a/e2/3ae2154ae5fae5c48dae648b6530a76bedd7c12dbc722df0be082da1495c79be.jpg)
 
 ***Alexander Hayne, Pro Tour Avacyn Restored Champion**: Bogles. The deck doesn't have what it takes to make it through fifteen rounds and dodge all the hate.* 
 

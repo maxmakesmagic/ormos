@@ -80,7 +80,7 @@ Dickmann overloaded [Cyclonic Rift](https://web.archive.org/web/20140809000000/h
 
 **(23) Patrick Dickmann 1-1 Christian Seibold**
 
-![](http://media.wizards.com/2014/events/gputr14/fm7_dickmann.jpg)
+![](https://i.ormos.uk/0c/49/0c4910ed0049e55989db1f86e073309be74597ba42995b43e3cd7c85ac7d9cf6.jpg)
 
 *Patrick Dickmann* 
 

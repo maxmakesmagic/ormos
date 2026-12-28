@@ -99,7 +99,7 @@ The third turn brought bad tidings for Alkio, as Lee tapped all of his lands. Th
 
 This was a devastating turn of events for Alkio, as it meant that he would now need multiple [Deceiver Exarch](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch)s/[Pestermite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)s to go off. It also meant that he was going to be hard pressed to find a window to cast [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), as he simply can't cast it while Lee has mana untapped. Even [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker), falls thrall to the [Shackles](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shackles). It was a nearly impossible situation for Alkio to be in, yet he soldiered on, looking for some way out of his predicament.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_lee1.jpg)
+![](https://i.ormos.uk/1d/fa/1dfa06b0383f254e479a8d06d89ad6335cb2f7fbb0373a7071fc6c758694262d.jpg)
 
 *Lee has the start he wants, and he's intent on letting up on the pressure he is applying.* 
 

@@ -150,7 +150,7 @@ Lee Shi Tian's Jund deck was well equipped for the mirror match with [Primeval B
 
 In the finals of the World Championship, Shahar Shenhar was down two games to nil in a terrible matchup. Most players might seem dejected or aloof at the prospect of winning three games in a row in that spot. Shenhar never faltered. Each turn of each game was thoughtfully engineered to maximize his chances. Reid stumbled a bit with awkward draws and Shahar was able to create a winning race three times in a row to be crowned the 2013 **Magic: The Gathering** World Champion. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr259_trophy.jpg)
+![](https://i.ormos.uk/0d/e8/0de8e154898dc8ee8a741d38e19fc91749f9964f74b67964f383daac5570d6c6.jpg)
 
 *2013 **Magic** World Champion Shahar Shenhar*
 
@@ -168,7 +168,7 @@ I'm a sucker for a good comeback story. Just a few years ago, Brian Kibler was P
 
 One of my favorite coverage moments from the weekend was an interview with Ben Stark after the first draft. Stark, widely considered the best Limited player in the world, was asked why he's so free with information about Limited formats. Stark went on a rant about **Magic** only being fun when you're playing against someone who knows what he or she is doing. By sharing the lessons you learn with friends and listening when they share their own lessons, instead of waiting for your turn to speak, you gain a tremendous advantage over time. You have the ability to learn from your mistakes and the mistakes of your friends—take advantage of it! 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr259_stark.jpg)
+![](https://i.ormos.uk/43/2b/432bf897552df841b79c6fa4604cef9c8dca87b1cad32536715ad90684b4e3d2.jpg)
 
 *Hall of Fame Elect Ben Stark*
 
@@ -182,7 +182,7 @@ Craig Wescoe and Brian Kibler showed up to Standard last week with exactly the d
 
 It's important to remember who is the aggressor and the defender in a specific game. You may be accustomed to always attacking, but every game is different. It's important to always be aware of which player has inevitability. If it's you, then you can play safe and just hold on. If it's your opponent, then you need to close as fast as you can. This was most apparent in a feature match between Willy Edel and Reid Duke, where Willy Edel stole a game under tremendous Rebel pressure by doing the math and winning a tight race.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr259_featurematch.jpg)
+![](https://i.ormos.uk/34/3b/343bb4771cf4e2cff71bf08f78c378ce69be9f8d1b5958577849bb672a02a3c9.jpg)
 
 *Edel at 2013 Player World Championshipk*
 

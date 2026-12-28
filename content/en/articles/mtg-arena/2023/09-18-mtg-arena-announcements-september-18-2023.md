@@ -106,7 +106,7 @@ MagicCon: Las Vegas is also host to the [*Magic* World Championship XXIX](https:
 
 ## Time Is Running Out to Claim Bonus XP During September
 
-[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://i.ormos.uk/a7/16/a7164518b6a36cd925b785d629c8e218840e04d206c10bce3bc8cc6a24049312.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 The end of September is in sight, but there's still time to claim 1,000 bonus XP for playing in *Magic* events at a local Wizards Play Network game stores! You can max out with 4,000 XP by playing in four events, too.
 

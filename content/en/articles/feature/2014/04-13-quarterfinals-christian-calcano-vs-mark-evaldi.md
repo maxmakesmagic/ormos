@@ -67,7 +67,7 @@ Evaldi's red-white deck has a relatively aggressive curve, so Calcano's option t
 
 As expected, both players opened in the manner that is characteristic of their decks, with Evaldi building a nice board position with a pair of low-curve creatures. Calcano countered with a Hundred-handed One that was immediately [Chained to the Rocks](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks). A [Setessan Battle Priest](https://web.archive.org/web/20140413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Battle+Priest) carrying 3 auras has quickly pulled Calcano back into the game, and helped him stabilize as Evaldi failed to add more to the board.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/t801.JPG)
+![](https://i.ormos.uk/04/c3/04c39022c9afb7879018bc0132c764ecb042667150912aac5624e075892bea6d.jpg)
 
  
 

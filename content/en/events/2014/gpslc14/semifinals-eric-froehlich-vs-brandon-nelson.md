@@ -86,7 +86,7 @@ Nelson moved all in on his next attack, sacrificing [Selfless Cathar](https://we
 
 Froehlich began the third game as Nelson typically had so far, with Heliod's Pilgrim for [Spectra Ward](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward). Nelson, meanwhile, moved slower with Ajani's Pridemate – sans life gain – and [Midnight Guard](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard). [Triplicate Spirits](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) was one way for Nelson to apply pressure, which he followed the next turn with [Spectra Ward](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward) on [Midnight Guard](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Guard). 
 
-![](http://media.wizards.com/2014/events/gpslc14/froehlich_sf.jpg)
+![](https://i.ormos.uk/b4/db/b4db6cab56fb63cb0b385f6ef2c879d9d79b5e98567c0e2e1c0f97608425a71f.jpg)
 
  *With a hand flourish and wave, 17th-ranked Eric Froehlich found an answer to [Spectra Ward](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward). His missing Plains was never found, however.* 
 

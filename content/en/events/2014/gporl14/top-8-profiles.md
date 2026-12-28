@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Ian Farnung
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Ian.jpg)
+![](https://i.ormos.uk/b9/cf/b9cf7dbdd5b4e124c803b818a015d2349e7201abae555ae5645e61aa8c6de657.jpg)
 
 **Age:** 26  
 **Hometown:** Chicago, IL  
@@ -86,7 +86,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Artur Villela
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Artur.jpg)
+![](https://i.ormos.uk/88/b3/88b33c14202a8c7c19c71cea4dff97b377fe9afd3d3b3c84981dfde099e64314.jpg)
 
 **Age:** 32  
 **Hometown:** Juiz de Fora, Brazil  
@@ -114,7 +114,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Sol Malka
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Sol.jpg)
+![](https://i.ormos.uk/94/ac/94acca86a8c16edd220d10fdabf601f16c8b5c4d6637a61abd3ae7a689e8219f.jpg)
 
 **Age:** 40  
 **Hometown:** Born in Hollywood, FL; residing in Atlanta, GA for 17 years.  
@@ -142,7 +142,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Eugene Hwang
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Eugene.jpg)
+![](https://i.ormos.uk/42/26/4226fab5747d8ea01816258c97b3a27372fd61effd0cab2762aa36dd7e5076c5.jpg)
 
 **Age:** 29  
 **Hometown:** Los Angeles, CA  
@@ -170,7 +170,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Pierre-Christophe Mondon
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Pierre.jpg)
+![](https://i.ormos.uk/93/32/93326f51616b8d86e3226a18bcb9db38a9c9b31043c61e19f12d7541fda25f83.jpg)
 
 **Age:** 30  
 **Hometown:** Columbus, Ohio  
@@ -198,7 +198,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Harry Corvese
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Harry.jpg)
+![](https://i.ormos.uk/05/28/0528e57218db7fc31837c3751c387b53c8edb8a32c8f34d2fccd3e19c3364b42.jpg)
 
 **Age:** 26  
 **Hometown:** Ligonier, PA  
@@ -226,7 +226,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Melissa DeTora
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Melissa.jpg)
+![](https://i.ormos.uk/61/2e/612e0a280d4a287e9d2bed36d503e4d55e24b0ac0c40bec099b87670d4690f44.jpg)
 
 **Age:**  
 **Hometown:** Providence, RI  
@@ -251,7 +251,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 # Frank Lepore
 
-![](http://media.wizards.com/2014/events/gporl14/Top%208%20-%20Frank.jpg)
+![](https://i.ormos.uk/85/cd/85cde50915bb93599d73471fada3dbbf71ea6026323306d3b8b892ef3f66f127.jpg)
 
 **Age:**  
 **Hometown:** St. Pete, FL  

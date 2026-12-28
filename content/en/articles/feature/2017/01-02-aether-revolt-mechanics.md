@@ -87,7 +87,7 @@ As the people see their ingenuity, hard work, and even loved ones disappearing u
 
 Revolt can take several different forms. Sometimes it appears as a bonus on an instant or sorcery spell. Some creatures have revolt abilities that let them enter the battlefield with +1/+1 counters or produce different effects when they enter the battlefield. You'll see many kinds of revolt abilities. In fact, you'll see them...right...about...now.
 
-![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_epZvDpt604.png)![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_xQ9Xa8bISL.png)![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_gMPlwjT573.png)
+![](https://i.ormos.uk/11/1f/111fb9b00d9142834c91f7f318f812bf5b7ef2cc9982524e7f71c2f744b59ea7.png)![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_xQ9Xa8bISL.png)![](http://media.wizards.com/2016/c1lRLirbrl_AER/en_gMPlwjT573.png)
 
 Revolt abilities simply look back throughout the current turn and see if a permanent left the battlefield while under your control. It doesn't matter where that permanent went or even who owns it. Did a creature die while under your control? Revolt! Was an enchantment under your control returned to its owner's hand? Revolt! Did you sacrifice a Clue token? Revolt! It doesn't really take much to incite the people of Kaladesh, apparently.
 

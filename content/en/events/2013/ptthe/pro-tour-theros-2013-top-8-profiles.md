@@ -61,7 +61,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/wafotapa.jpg)
+![](https://i.ormos.uk/fd/f7/fdf70172d2b9c58dfb8c2fb45f67c63e8739930c7189c6a468ed9b91f809f861.jpg)
 
  
 
@@ -190,7 +190,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/rietzl.jpg)
+![](https://i.ormos.uk/77/e3/77e3d35981f75f23e14a15fbf3d6960be25ed641ae55f125bdbf61432dadfa43.jpg)
 
  
 
@@ -282,7 +282,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/mihara.jpg)
+![](https://i.ormos.uk/68/6f/686f73dfadacea89eaf3f9e4b5da2c65354a5257fcf14cdbd83388a0f74d24a8.jpg)
 
  
 
@@ -328,7 +328,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/yamomoto.jpg)
+![](https://i.ormos.uk/c9/d5/c9d5085161998dca0e3c27670481071c07c907bcfc79f19be3491fdab99e0b4c.jpg)
 
  
 
@@ -373,7 +373,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/dezani.jpg)
+![](https://i.ormos.uk/2d/22/2d22a25ec08493c8a61907688372ebc86f8e626e50d078e887a94dbc300d7507.jpg)
 
  
 

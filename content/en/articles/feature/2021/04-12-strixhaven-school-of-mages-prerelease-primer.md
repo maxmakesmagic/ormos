@@ -220,7 +220,7 @@ Interested in more tips? Here are a few more things to keep in mind for deck bui
 
 The Strixhaven's Mystical Archive contains all kinds of spells from across the Multiverse—and so, too, do the booster packs! One fun wrinkle to *Strixhaven* is that each pack contains a Mystical Archive card. These look a bit different—and are quite often iconic cards:
 
-![Counterspell](https://media.wizards.com/2021/stx/en_AZJIJyruAw.png)![MA Swords to Plowshares](https://media.wizards.com/2021/stx/en_GvGcna4vRF.png)
+![Counterspell](https://media.wizards.com/2021/stx/en_AZJIJyruAw.png)![MA Swords to Plowshares](https://i.ormos.uk/d1/f9/d1f9a18e62f9bb46d0aef9053a6341f0d7c66e08e58622bea657fe64ee30c1d6.png)
 
 These are entirely playable in Limited, so as you're opening them up you can absolutely use them! There are 63 in all. Outside of Limited they're legal in any format they would otherwise already be legal in.
 
@@ -254,7 +254,7 @@ While you're at your store to pick up Prerelease Packs, you can also buy other t
 
 *Strixhaven* also releases alongside *Commander (2021 Edition)*, which includes five Commander decks! Be sure to talk with your store about these as well.
 
-![C21 Decks](https://media.wizards.com/2021/images/daily/en_AJahyDseeD.png)
+![C21 Decks](https://i.ormos.uk/36/8f/368f3677fcaf6ca455842b6da5c77a69c4d7dc4b23a535234f8c46ab1a18224f.png)
 
 # The Mechanics of *Strixhaven*
 

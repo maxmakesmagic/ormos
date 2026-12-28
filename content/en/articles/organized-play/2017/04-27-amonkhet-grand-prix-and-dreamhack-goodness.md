@@ -123,7 +123,7 @@ Details for how teams can obtain these playmats differ for each event, so we str
 
 And finally, I'm excited to reveal the artwork for the T-shirt that you'll be able to obtain from prize walls at Grand Prix taking place in May and June.
 
-![](http://media.wizards.com/2017/images/daily/BB20170427_Front.jpg)
+![](https://i.ormos.uk/bd/eb/bdeb0b1c90a3b92b922ba22d4281d6b3ed3e01466fb97d4032be4547c28eaf99.jpg)
 
 ![](http://media.wizards.com/2017/images/daily/BB20170427_Back.jpg)
 

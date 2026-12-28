@@ -75,7 +75,7 @@ Onward to our first subject:
 
 # SET BOOSTERS
 
-![Set Booster Display](https://media.wizards.com/2021/images/daily/en_PkTepMkUuV.png)
+![Set Booster Display](https://i.ormos.uk/13/a9/13a988bd1b616d044c509e368af2e748de325b381dd398641651b0e588666a02.png)
 
 Our first lesson will be on Set Boosters (and yes, this will be on the test). Set Boosters are designed for those times where you just want to kick back and crack open a pack of cards. They're quite fun to flip through and contain all sorts of surprises. In each 12-card booster, you'll find:
 
@@ -90,7 +90,7 @@ Plus, you get a delightful art card, 1 in 20 of which feature a foil-stamped log
 
 Mystical Archive cards, named for both their anagogical and Athenaeum-like nature, are presented in two varieties:
 
-![Swords to Plowshares](https://media.wizards.com/2021/stx/en_GvGcna4vRF.png)![Swords to Plowshares](https://media.wizards.com/2021/stx/jp_wrxgPxYWTm.png)
+![Swords to Plowshares](https://i.ormos.uk/d1/f9/d1f9a18e62f9bb46d0aef9053a6341f0d7c66e08e58622bea657fe64ee30c1d6.png)![Swords to Plowshares](https://media.wizards.com/2021/stx/jp_wrxgPxYWTm.png)
 
 The global versions (pictured on the left, above) are available in all Set Boosters in all languages. In Japanese-language Set and Draft Boosters, however, 50% contain a card with a unique frame and gorgeous art by a Japanese artist. If you are outside of Japan, fear not. Japanese-language boosters will be available worldwide, and you're also guaranteed one or more of the variant Japanese Archive cards in Collector Boosters of any language.
 
@@ -111,7 +111,7 @@ Witherbloom students who misbehave in class are sent to
 
 # DRAFT BOOSTERS
 
-![Draft Booster Display](https://media.wizards.com/2021/images/daily/en_I132zfi1gq.png)
+![Draft Booster Display](https://i.ormos.uk/35/d7/35d796c25cae4997c46d5c4c6b6ca6994fdd2cc474a3d27722964befff36255a.png)
 
 Ah, Draft Boosters. The booster from which all other boosters descended. The progenitor of packs. As always, these are our most straightforward offering—perfect for any draft or sealed entertainment you may desire. Here's what you can expect to find:
 
@@ -137,7 +137,7 @@ You're unlikely to find one of these species among the students of Silverquill:
 
 # COLLECTOR BOOSTERS
 
-![Collector Boosters](https://media.wizards.com/2021/images/daily/en_AUq37sd9aS.png)
+![Collector Boosters](https://i.ormos.uk/25/80/2580bcf3bb869e63b0905f027e6f98e4b8274281847df16423798e54dbf532fa.png)
 
 Collector Boosters are the best way to obtain many of the most thrilling cards in *Strixhaven*. Their contents are as follows:
 
@@ -193,7 +193,7 @@ Dean Nassari of Prismari notoriously turned in the following performance for the
 
 # COMMANDER DECKS
 
-![Commander Decks](https://media.wizards.com/2021/images/daily/en_AJahyDseeD.png)
+![Commander Decks](https://i.ormos.uk/36/8f/368f3677fcaf6ca455842b6da5c77a69c4d7dc4b23a535234f8c46ab1a18224f.png)
 
 Much like *Ikoria: Lair of Behemoths* last year, the major Commander release of 2021 is tied to *Strixhaven*. That means five distinct decks, one for each college. In these decks, you'll find a total of 81 new cards; the most new cards of any Commander set, ever. Each deck has 16 unique new cards and 1 new land card that appears throughout. You'll also find what we're calling a display commander. While the oversized commanders of yore were exciting, they were perhaps. . .unwieldy. To that end, the display commander is the size of a card, so it fits in any deck box. Picture a regular card, printed on thick cardboard with a lovely foil-etched treatment. Please note the display commander is not a tournament-legal card, but feel free to use it as a nice stand-in when in the command zone or on the battlefield! In each deck, you'll find:
 
@@ -211,7 +211,7 @@ Please write a short essay about your favorite spell in the Multiverse and Tweet
 
 # BUNDLES
 
-![STX Bundle](https://media.wizards.com/2021/images/daily/en_PsMMh0tLby.png)
+![STX Bundle](https://i.ormos.uk/74/0c/740c75855e627a90f416e7a72708f8a25a3dddb82684a40abfe0a01a5690546f.png)
 
 Finally, we have the Bundle. Bundles are ideal for players who want a large quantity of cards with some exciting bonuses. They also make a fine gift for the other *Magic* fans in your life. In each Bundle, you'll find:
 

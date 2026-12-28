@@ -58,7 +58,7 @@ After sixteen rounds, eight players remain in the running for glory, fortune, an
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/mok.jpg)
+![](https://i.ormos.uk/fa/b1/fab161bc14b0fb7268719da6474a60560ffc9f998f1cd06a30bdc11941602387.jpg)
 
 **Name**: Wilson Mok
 
@@ -86,7 +86,7 @@ After sixteen rounds, eight players remain in the running for glory, fortune, an
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/bernat.jpg)
+![](https://i.ormos.uk/75/e4/75e4248d759560c184d5e8c804e3b491824c7a6fd0c8de65b68e6eab4b52e564.jpg)
 
 **Name**: Michael Bernat
 
@@ -112,7 +112,7 @@ After sixteen rounds, eight players remain in the running for glory, fortune, an
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/nielsen.jpg)
+![](https://i.ormos.uk/d1/64/d16440fec4863aa779c98aff965e664f322423cba9d9340bea9e9384935d53a6.jpg)
 
 **Name**: Kasper Nielsen
 
@@ -148,7 +148,7 @@ My boss (my dad) to tell him I will need more free time to travel.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/watanabe.jpg)
+![](https://i.ormos.uk/83/bd/83bdb77b13dbfcd6343757c50b84dd425f53e2f008e9146ea82514c5358f7338.jpg)
 
 **Name**: Yuuya Watanabe
 
@@ -178,7 +178,7 @@ My boss (my dad) to tell him I will need more free time to travel.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/tay.jpg)
+![](https://i.ormos.uk/6e/82/6e82a6bf78f6a7594116c19e2a0e575741013e797944b59cba1119947a7dc7db.jpg)
 
 **Name**: Tay Jun Hao
 
@@ -208,7 +208,7 @@ My boss (my dad) to tell him I will need more free time to travel.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/dezani.jpg)
+![](https://i.ormos.uk/a3/40/a340c326f67b0dc0598dfcf0453edd272812863046f6de144513850ab2358aae.jpg)
 
 **Name**: Jérémy Dezani
 
@@ -238,7 +238,7 @@ My boss (my dad) to tell him I will need more free time to travel.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/scottvargas.jpg)
+![](https://i.ormos.uk/e8/01/e8019a4b82ea18daacd964557239ac7271036c4ee376df6f0a5f6f5ad0e8a803.jpg)
 
 **Name**: Luis Scott-Vargas
 
@@ -276,7 +276,7 @@ United Airlines
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptgrn/elenbogen.jpg)
+![](https://i.ormos.uk/40/3f/403fed3f133bfa44f01742e6c653b2b062e358ebcc4a34eb7c1786125a69fd5b.jpg)
 
 **Name**: Andrew Elenbogen
 

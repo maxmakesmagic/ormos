@@ -875,7 +875,7 @@ Kozilek, Butcher of Truth
 ![Ulamog, the Infinite Gyre](https://media.wizards.com/2018/uma/en_pttvSoT5hm.png)  
 Ulamog, the Infinite Gyre
 
-![Snapcaster Mage](https://media.wizards.com/2018/uma/en_kuHMqSYMVf.png)  
+![Snapcaster Mage](https://i.ormos.uk/fe/8d/fe8d12549b41fc80dca4b779f80e5a5aa65f2dbe79884ccac7f5d7e6b6f25bd7.png)\
 Snapcaster Mage
 
 ![Temporal Manipulation](https://media.wizards.com/2018/uma/en_D8KL683V5l.png)  
@@ -890,7 +890,7 @@ Demonic Tutor
 ![Goryo's Vengeance](https://media.wizards.com/2018/uma/en_rSLkdPYChn.png)  
 Goryo's Vengeance
 
-![Liliana of the Veil](https://media.wizards.com/2018/uma/en_M19CU6Uoed.png)  
+![Liliana of the Veil](https://i.ormos.uk/92/6f/926fdc4d70e1a990790c426cf34f8996c32754e8aac89d9f164f8f221c6f8f99.png)\
 Liliana of the Veil
 
 ![Mikaeus, the Unhallowed](https://media.wizards.com/2018/uma/en_0Aii2QN5ok.png)  
@@ -905,7 +905,7 @@ Tasigur, the Golden Fang
 ![Balefire Dragon](https://media.wizards.com/2018/uma/en_X619Z8tAH9.png)  
 Balefire Dragon
 
-![Through the Breach](https://media.wizards.com/2018/uma/en_hoFTyfjNxS.png)  
+![Through the Breach](https://i.ormos.uk/25/5e/255e3a49588fd02889478ae60c791e08c6d6907ae5180b7e4aa31740af404ed8.png)\
 Through the Breach
 
 ![Eternal Witness](https://media.wizards.com/2018/uma/en_TRxgqVCLKA.png)  
@@ -917,7 +917,7 @@ Life from the Loam
 ![Noble Hierarch](https://media.wizards.com/2018/uma/en_4zz2Vz3dyd.png)  
 Noble Hierarch
 
-![Tarmogoyf](https://media.wizards.com/2018/uma/en_2G92JblwhT.png)  
+![Tarmogoyf](https://i.ormos.uk/48/25/4825db3d8204392870a0d2ab6f77c63c71a15066110a3db458f1c5e9d74d4124.png)\
 Tarmogoyf
 
 ![Vengevine](https://media.wizards.com/2018/uma/en_urrVm39DFD.png)  
@@ -968,7 +968,7 @@ Creeping Tar Pit
 ![Dark Depths](https://media.wizards.com/2018/uma/en_Otu5de0XRg.png)  
 Dark Depths
 
-![Karakas](https://media.wizards.com/2018/uma/en_tcxte7vHjB.png)  
+![Karakas](https://i.ormos.uk/b5/80/b58065ac5dab33d4c3087b1f9294f6cd832fb691dfb2f472263c8122b7591346.png)\
 Karakas
 
 ![Lavaclaw Reaches](https://media.wizards.com/2018/uma/en_kLuP2OQbvU.png)  

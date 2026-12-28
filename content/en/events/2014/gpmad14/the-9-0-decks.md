@@ -63,7 +63,7 @@ render_recovery:
 
 Looking over their lists, two things become clear: Firstly, we still don't see [Jeskai Ascendancy](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) at the very top of the field. Secondly, the format is wide open! Among the top decks we can find the most expected deck just once, a Blue-Red Delver (with a splash of white) piloted by (5) Ivan Floch, as well as old favorites like [Splinter Twin](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), [Scapeshift](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). [Slippery Bogle](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle)s, and Zoo. 
 
-![](http://media.wizards.com/2014/events/gpmad14/9-0-players.jpg)
+![](https://i.ormos.uk/60/a9/60a95f6f9536e8b14b3891d61e70371e1de136f6c6804e9004cbfa08a360a97a.jpg)
 
 *After this round, only 3 players will remain with a perfect record!* 
 

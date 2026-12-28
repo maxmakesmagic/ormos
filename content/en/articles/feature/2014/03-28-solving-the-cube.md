@@ -69,7 +69,7 @@ For Pro Tour *Born of the Gods* Semifinalist Anssi Alkio, the choice was clear: 
 
 "I haven't drafted that much," Alkio admitted when asked how much he prepared for the Cube Draft format, noting that he only got about twenty Cube Drafts under his belt before this event. "Fabian \[a user from **Magic Online**\] said on some forums I read that Mono-Red was the best deck and that he never lost wit it, so I started drafting Mono-Red exclusively online. I think my win percentage is around 85-90% in the 10-15 drafts I did."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/anssi_draft.jpg)  
+![](https://i.ormos.uk/a3/e8/a3e81b7f0a6560d8356e1110b6ae686edfe06ea571a7718084202fb16d1952b3.jpg)\
 *Anssi Alkio's take on the Cube Draft format was that red far exceeded anything else you could be doing when it comes to winning matches.* 
 
 Sometimes, the direct approach is the best one. In a format fueled by expensive spells and some truly brutal plays, it was Alkio's opinion that red was king, and that whatever your opponent is doing matters a lot less when you can just kill them before their expensive spells can be cast.
@@ -80,7 +80,7 @@ Not even [Jace, the Mind Sculptor](https://web.archive.org/web/20140328000000/ht
 
 Another player who advocates Mono-Red as a strategy is two-time Grand Prix champion Seth Manfield. However, in his pod, he was unable to build that deck, with David Kaufmann instead moving into the archetype. "Mono-Red is my number one preference, but I wasn't really seeing that deck from my seat," he said. With his preference not available, what was Manfield's option? "I just wanted to stay open, taking fetch lands and stuff that would let me be flexible to taking good playable cards for any color combination I go into. I'm fine with going into a three-color deck with a lot of mana fixing."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/manfield_draft.jpg)  
+![](https://i.ormos.uk/6f/97/6f9713fd625d946a49720646a13980ea6c58fb1732f40676f8f74045eeeb08f1.jpg)\
 *When Seth Manfield couldn't go into Mono-Red, he looked to the Cube's lands to ensure he could cast any cheap removal and card drawing that would wind up in his draft pile.* 
 
 And that is exactly what Manfield did. He first-picked [Lightning Bolt](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but as red quickly dried up, his third pick [Windswept Heath](https://web.archive.org/web/20140328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) started him on the path to remaining open. "At this point I knew I wasn't going to be Mono-Red," he said. "I knew I was going to be a three-color deck, so I started taking fetch lands and dual lands very high, and the removal and card advantage followed."
@@ -89,7 +89,7 @@ Both removal and card advantage are key for this strategy, and Manfield needed c
 
 2013 World **Magic** Cup Top 8 competitor and Estonian Hannes Kerem also has a preference for aggressive mono-color strategies, but his color of choice isn't red. It's either white or black. "I want to be either mono-white or mono-black..." he said. "...and I first picked a white card."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/mocs13/kerem_draft.jpg)  
+![](https://i.ormos.uk/8f/4e/8f4e6377cb5bce96ee4fd1a144b2c5d722d45926d1914af6d7883b913a370024.jpg)\
 *Hannes Kerem also values consistent aggressive strategies, but opts to stick with white or black instead of red.* 
 
 As he said, when he led off with a white creature, his draft became centralized around the color, his deck chock full of aggressive white creatures and cheap disruption. His reason for preferring white is due to its low curve. "They have five or six creatures with a mana cost of one and two power," he said.

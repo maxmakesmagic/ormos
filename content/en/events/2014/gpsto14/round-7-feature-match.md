@@ -84,7 +84,7 @@ The earlier attacks and his own lands had already brought Ramquist to 8 at this 
 
 The final game began with a mulligan for Ramquist. It continued with another mulligan for Ramquist. He looked at his five cards—[Elvish Mystic](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), [Ashcloud Phoenix](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix), [Crater's Claws](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws), [Stubborn Denial](https://web.archive.org/web/20141025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial), Mountain—and went to four.
 
-![](http://media.wizards.com/2014/events/gpsto14/fm7_mackl.jpg)
+![](https://i.ormos.uk/1c/54/1c541f59a9c0f7c53d70d5550eeaeb496cb05446a240eb08feea1cf18df46337.jpg)
 
 *Valentin Mackl*
 

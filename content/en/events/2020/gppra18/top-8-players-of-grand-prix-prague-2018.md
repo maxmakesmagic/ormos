@@ -56,7 +56,7 @@ After fifteen rounds of Modern, with a total of 1,991 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_santos.jpg)
+![](https://i.ormos.uk/da/c3/dac37b8117e67cb8e4283e69ca645266d686f79a6a610b26403f1d9a8ce55a8d.jpg)
 
 **Name:** Bernardo Santos
 
@@ -84,7 +84,7 @@ Humans because I think it has game against everything in an open Modern field. I
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_pletinckx.jpg)
+![](https://i.ormos.uk/af/71/af719faced50f7fa08e67bd9eef507af4bf02e385cc7e1d1cca374845c709480.jpg)
 
 **Name:** Kenneth Pletinckx
 
@@ -112,7 +112,7 @@ Infect. I saw the metagame get faster, so I wanted to play the fastest thing.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_schmit.jpg)
+![](https://i.ormos.uk/b8/05/b80517e0c297d8afc991c7c45af0d7a6ab3dfd4eebfa20de3d58b8f407986105.jpg)
 
 **Name:** Claude Schmit
 
@@ -140,7 +140,7 @@ A few money finishes at GPs.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_strasky.jpg)
+![](https://i.ormos.uk/ee/30/ee30feeef397ae68ee2d2a705c72d5cfb8c356598571039b3e1f800e08b0cc57.jpg)
 
 **Name:** Ondřej Stráský
 
@@ -168,7 +168,7 @@ All equally strong cards, hard to pick one.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_dominguez.jpg)
+![](https://i.ormos.uk/05/33/05334fd7b9bc8cb531350c25103bcf784ea668c37f94bd6ea94b01d7e42f21cc.jpg)
 
 **Name:** Javier Dominguez
 
@@ -196,7 +196,7 @@ Jeskai Control. I played it over White-Blue because I couldn't win without red c
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_pispa.jpg)
+![](https://i.ormos.uk/af/cc/afcc7542d71d4075aedad04d4f474fe32989b38017d06600664ca6d5ef80b6d4.jpg)
 
 **Name:** Lauri Pispa
 
@@ -224,7 +224,7 @@ Nothing in particular. Some I didn't even bring in throughout the whole tourname
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_mery.jpg)
+![](https://i.ormos.uk/61/3b/613bf898ff69bd7d4713323025823f17c389be75cb809cc8cca9bff813135bc8.jpg)
 
 **Name:** Theau Mery
 
@@ -252,7 +252,7 @@ Humans, because it's broken. I'm convinced something should be banned. Until the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gppra18/t8_haram.jpg)
+![](https://i.ormos.uk/5d/e9/5de96326da7ea41442b69e8afd82ea78d60b4f2b8c122f3749d6f57609d9bcc6.jpg)
 
 **Name:** Joakim Haram
 

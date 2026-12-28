@@ -72,7 +72,7 @@ At this point the game turned; Huang sacrificed the [Generator Servant](https://
 
 Huang and Hayne fight over board control, but for every Warforge Golem Huang played, Hayne had removal. Hayne eventually dished out [Hot Soup](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hot+Soup) and though the creatures he equipped it to were small, the endless supply was too much for Haung to keep up with. A [Lightning Strike](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) to the dome is enough for Hayne to seal Game 1. Huang shook his head - what just happened? 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R6_Hayne.jpg)
+![](https://i.ormos.uk/05/b6/05b6bd7e30c3296395c18997accd29236e7029ed06a70f55e5b0a37d56a724c8.jpg)
 
  *Alexander Hayne has put [Hot Soup](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hot+Soup) on the menu!* 
 

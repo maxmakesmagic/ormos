@@ -67,64 +67,64 @@ We're back for another episode of The M Files—this time finishing up *Khans of
 
 But first, as always, our cast of characters:
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_eriklauer.jpg)  
+![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)\
 **EVL:** Erik Lauer—head developer and lead developer of *Khans of Tarkir*
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_markrosewater.jpg)  
+![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)\
  MR: Mark Rosewater—head designer and lead designer of *Khans of Tarkir*
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_aaronforsythe.jpg)  
+![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)\
 **AF:** Aaron Forsythe—senior director for *Magic*
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_benhayes.jpg)  
+![](https://i.ormos.uk/a2/de/a2de2be32832ed87f46667ab3a3f163734724710b773497b2812a0b05c61c658.jpg)\
 **BH:** Ben Hayes—developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danemmons.jpg)  
+![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)\
 **DE:** Dan Emmons—former *Magic* designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_davehumphreys.jpg)  
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)\
 **DH:** Dave Humphreys—development manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ethanfleischer.jpg)  
+![](https://i.ormos.uk/71/7e/717ec8ea013fe26416594283aa203c8c086fe7db5bfeb02641f7c432994f20bb.jpg)\
 **EEF:** Ethan Fleischer—*Magic* designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_maxmccall.jpg)  
+![](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg)\
 **Max:** Max McCall—former *Magic* digital developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)  
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)\
 **ID:** Ian Duke—*Magic* developer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg)  
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)\
 **Ken:** Ken Nagle—*Magic* designer, lover of fatties
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)  
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)\
 **SPS:** Sam Stoddard—*Magic* developer; also, that's a-me!
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_tomlapille.jpg)  
+![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)\
 **TML:** Tom LaPille—*Magic Online* digital designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_shawnmain.jpg)  
+![](https://i.ormos.uk/f8/3b/f83b7c2d164a18a665378b13e7adec05a979b390fc07e360fae3fdfa6f560cab.jpg)\
 **SM:** Shawn Main—*Magic* designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dougbeyer.jpg)  
+![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)\
 **DB:** Doug Beyer—*Magic* senior creative designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)  
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)\
 **TABAK:** Matt Tabak—he is the Rules
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg)  
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)\
 **Del:** Del Laugel—editing manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_stevewarner.jpg)  
+![](https://i.ormos.uk/47/08/47081b2fb575627719501cd2b19c0a3c18f386ccd401dc3aa65b271d35cb6db2.jpg)\
 **SW:** Steve Warner—former *Duel Masters*/*Kaijudo* and *Magic* playtester
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_monsjohnson.jpg)  
+![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)\
 **MJ:** Mons Johnson—*Duel Masters*/*Kaijudo* developer and *Magic* playtester
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)  
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)\
 **GSV:** Gavin Verhey—*Magic* experience designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_danhelland.jpg)  
+![](https://i.ormos.uk/95/14/951499aa2166025f23f1dadec10c5b834d7d69f4f919392cdf310c9250e80713.jpg)\
 **DOH:** Dan Helland—design coordinator
 
 And back to the file:

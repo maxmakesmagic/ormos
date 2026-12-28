@@ -68,7 +68,7 @@ Ulanov's mono-red deck features heavy hitters like [Monastery Swiftspear](https:
 
 Scheid had a great hand with [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) and [Sylvan Caryatid](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), while Ulanov did not curve out as well: He had [Monastery Swiftspear](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) on turn one and merely a [Dragon Mantle](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) and a shrug on turn two, missing his second land drop. 
 
-![](http://media.wizards.com/2014/events/gpla14/Denis%20Ulanov.JPG)
+![](https://i.ormos.uk/3a/fd/3afdf7019f06918b210df8e67e688fc75a24e5102f5cf9dcc5cd2c5ec39068a2.jpg)
 
   
 

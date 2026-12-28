@@ -62,7 +62,7 @@ Let's take a look into how this match played out.
 
 Utter-Leyton's mono-black deck, featuring [Ob Nixilis, Unshackled](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled), aimed to race Hunsaker's [Grindclock](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindclock). After an 0-2 loss to the former Player of the Year, Hunsaker confirmed to his teammates.. "[Grindclock](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindclock) is not good," he said.
 
-![](http://media.wizards.com/2014/events/gppor14/r11_hunsaker.jpg)
+![](https://i.ormos.uk/92/ab/92abb15b8f063c7b7022ad9b696342bbb4fc4fa3a3c4ea43e0ff4e9518694e26.jpg)
 
 *Left to right: Rob Hunsaker, Adam Ruprecht, and Brendan Goold.*
 

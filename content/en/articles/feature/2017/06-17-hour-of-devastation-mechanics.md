@@ -90,7 +90,7 @@ All good things come to an end. And so it goes with the world of Amonkhet. As pr
 
 Mummies were an accepted part of everyday life in the city of Naktamun. The last set's embalm ability gave your creatures a second life, as it were. The new ability *eternalize* is similar. Creatures with eternalize can be reborn as Zombies. But we're not talking about simple mindless servants this time around. These are Bolas's Eternals: a lethal undead fighting force that has transcended their mortal capabilities.
 
-![](http://media.wizards.com/2017/hou/en_0nhPN8uzVc.png)
+![](https://i.ormos.uk/d7/e5/d7e5b14f6f7aa1c581fd61f3f48c86ffefed1a92f8f9140823a1ce175497b1b6.png)
 
 Like embalm, eternalize is an activated ability you can activate if the creature card with eternalize is in your graveyard. To do this, pay the eternalize cost and exile the card with eternalize from your graveyard. You can do this any time you could cast a sorcery, which means during your main phase when nothing else is happening. Just like with embalm, the eternalize ability isn't casting a spell. Things that counter spells won't work against eternalize.
 
@@ -108,7 +108,7 @@ These tokens are optional play accessories. If you don't have the right token or
 
 The God-Pharaoh's legions are destructive, vicious, and just generally the sorts of folks you wouldn't invite to a party. But perhaps you're just going to the wrong parties. In any case, if a minion of Bolas is attacking you, it's a sure bet something bad is going to happen. The new ability *afflict* ensures just that.
 
-![](http://media.wizards.com/2017/hou/en_oG3JO3ErST.png)
+![](https://i.ormos.uk/2c/ae/2caebdfbfa030f378556a702c96a8fb3d0d8e554d5632dc2cb9b16538b265b3f.png)
 
 Khenra Eternal attacking puts your opponent in an uncomfortable position. If they don't block it, it gets through to deal combat damage. If they do block it, they're losing 1 life anyway. Different creatures with afflict have different afflict numbers and cause the loss of different amounts of life. It doesn't matter how many creatures block a creature with afflict; afflict triggers only once per combat at most.
 
@@ -122,7 +122,7 @@ Exert returns in *Hour of Devastation* on cards that can be exerted as they atta
 
 On cards like this, the decision to exert the creature or not is made as you declare attackers. But *Hour of Devastation* introduces a new twist on exert. On some cards in the set, exerting the creature will appear as a cost in an activated ability.
 
-![](http://media.wizards.com/2017/hou/en_OqudZpvqrM.png)
+![](https://i.ormos.uk/26/df/26dfeb4b3b43203c6131f1e40960197139099f272c29981a5aba09abf4645e20.png)
 
 On cards like Oasis Ritualist, the decision to exert the creature or not is made as you activate its last ability. Some cards have abilities that trigger whenever you exert any creature, not just themselves. These abilities will trigger no matter if the creature is being exerted as it attacks or to activate one of its abilities.
 
@@ -136,7 +136,7 @@ There was a smattering of Deserts in the *Amonkhet* set, and if you thought they
 
 Desert doesn't mean anything by itself, but there are cards throughout the set that will reward you for either controlling a Desert or having a Desert card in your graveyard.
 
-![](http://media.wizards.com/2017/hou/en_hv4QCuB2vq.png)
+![](https://i.ormos.uk/b6/da/b6dabf5ef08a119fd659aa1352cc3c446d26c5348eee4bcf3defc6b1045693ce.png)
 
 Caring about your graveyard is nice so you don't have to fret about cycling your Deserts in the early game. With the right combination of Deserts and cards that care about them, your opponents will quickly be buried beneath the sands.
 

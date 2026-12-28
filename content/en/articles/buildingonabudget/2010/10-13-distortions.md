@@ -297,7 +297,7 @@ I like to shuffle my whole sideboard into my deck and take out fifteen cards. Th
 
 I haven't built a deck with a transformational sideboard in quite some time. I'm happy I get to share something like this with my readers. The transformational sideboard is a classic high-level deck-construction trick. When building decks, it's important to think about other decks that attack from different angles that happen to share a good number of cards with the deck you're currently building. You have a huge advantage in Games 2 and 3, as long as the cards that beat the two decks are different. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab112_hulk.jpg) 
+![](https://i.ormos.uk/81/a9/81a990d838919ce3429dc6b059617964d4613b5e77eef3b3c5fa3b9345329c1e.jpg)
 
   
 

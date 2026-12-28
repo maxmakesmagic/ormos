@@ -126,7 +126,7 @@ The Play Design team is still in the process of shaping our removal spells aroun
 
 Last week the Play Design Team welcomed its newest member, Allen Wu. Prior to accepting a contract to join Play Design, Allen primarily played casually on *Magic Online*, but he qualified for and played in six Pro Tours over the last two years. Pro Tour *Ixalan* would have been his seventh. He managed to make Day Two of each Pro Tour he played and cashed half of them. His biggest *Magic* accomplishment is qualifying for his first three Pro Tours via *Magic Online* PTQ. He started playing in second grade (around *Invasion* block), his favorite format is 1v1 Commander online, his favorite card is [Vendilion Clique](https://web.archive.org/web/20170915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), and his favorite decks are Affinity and Legacy Death and Taxes. Allen took a leave of absence from his master's program in management and statistics at Stanford to join R&D for the next year and hopes to offer a unique perspective to Play Design.
 
-![](https://media.wizards.com/2017/images/daily/PD20170915_Wu.jpg)
+![](https://i.ormos.uk/d0/ee/d0eeb875bb86c504d7d1b0d116bcec28151e4744ade693347cd90abf19208bc0.jpg)
 
 Now that the full [*Ixalan* Card Image Gallery](/en/articles/card-image-gallery/2017/09-15-ixalan) is out, be sure to check out the cards to see how the Standard metagame might shift around the new threats and answers!
 

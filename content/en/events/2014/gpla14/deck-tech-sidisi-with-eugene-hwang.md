@@ -61,7 +61,7 @@ render_recovery:
 ---
 Eugene Hwang, a 29-year old data analyst from Los Angeles, has been playing *Magic* since he was 10, but as far as really competitive *Magic* goes, he's only been playing since last year. And what a year it was. He decided to fly to Grand Prix Providence on a whim, yet he finished in the Top 16 right away. This fueled his competitive drive. He's gone to 15 Grand Prix tournaments in the last year, and that experience paid off in Orlando two weeks ago with a Grand Prix trophy. Today, the rising talent will do his best to claim another. 
 
-![](http://media.wizards.com/2014/events/gpla14/Eugene%20Hwang%20and%20the%20marquee%20cards%20of%20his%20deck.JPG)
+![](https://i.ormos.uk/78/95/78956ca86424a8082b5ce9eb0d1f786a57b5198f087c9589ae60e7ae30f9257d.jpg)
 
 *Eugene Hwang and the marquee cards of his deck.* 
 

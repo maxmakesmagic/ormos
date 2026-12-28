@@ -64,7 +64,7 @@ Yu's [Disowned Ancestor](https://web.archive.org/web/20141005000000/http://gathe
 
 Yu produced [Abzan Guide](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide), only to be copied by Han's [Clever Impersonator](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator). [Rite of the Serpent](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+the+Serpent) dealt with the duplicate and attacked with his original, putting him ahead in the damage race and eventually going all the way. 
 
-![](http://media.wizards.com/2014/events/gpsha14/SF-Yu-Yin.jpg)
+![](https://i.ormos.uk/89/d7/89d7b06893b98074fa3840ce7a4719e4c129b906bd49068b646840f15b186a8a.jpg)
 
  *Yu's [Abzan Guide](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) goes all the way!* 
 

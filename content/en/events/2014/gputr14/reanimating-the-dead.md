@@ -85,7 +85,7 @@ According to him, the best cards in the deck are [Angel of Serenity](https://web
 
 "No one expects this deck and most decks in the field are aiming to go for a Midrange approach while I can wrap things up much earlier than them."
 
-![](http://media.wizards.com/2014/events/gputr14/spenner-up-close.jpg)
+![](https://i.ormos.uk/18/07/18075638d4ad6924b7cd6c44c29fdfe63536da63035c6f8b78ef7bc85d8ecc46.jpg)
 
 *Dennis Spenner's favorite card from his deck!* 
 

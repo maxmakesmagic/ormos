@@ -203,7 +203,7 @@ The *Innistrad: Midnight Hunt* Bundle also includes traditional foil and non-foi
 
 ![VOW key art](https://media.wizards.com/2021/images/daily/kokKXZC5j1.jpg)
 
-![VOW Set Symbol](https://media.wizards.com/2021/images/daily/en_UytDste86D.png)
+![VOW Set Symbol](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
 **Hashtags**: #MTGCrimson and #MTGInnistrad
 

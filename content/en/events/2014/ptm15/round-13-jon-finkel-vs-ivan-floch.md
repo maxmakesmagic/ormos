@@ -74,7 +74,7 @@ Floch won the roll but was soon under fire from a turn two [Pack Rat](https://we
 
 Floch untapped and thought for a moment. He tapped his four land and brought out [Jace, Architect of Thought](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and used his minus ability. Finkel split two lands off from [Planar Cleansing](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing). Floch had a full grip of seven cards but took the lands anyway, playing one and pitching another from his hand. Things continued to deteriorate as Finkel resolved [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) and played a second [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). His Rats took down Jace and did three to Floch for good measure. Floch untapped and played [Planar Cleansing](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Cleansing). 
 
-![](http://media.wizards.com/2014/events/ptm15/r13_finkel.jpg)
+![](https://i.ormos.uk/f9/33/f9331c30ca733379ab8bc6a92c0ebc8043a651992084de99937affb420229090.jpg)
 
 *Finkel's White-Black Mindrage applies early pressure but also has brutal late game threats.* 
 

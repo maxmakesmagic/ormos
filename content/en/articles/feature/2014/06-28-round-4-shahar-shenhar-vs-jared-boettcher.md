@@ -65,7 +65,7 @@ render_recovery: []
 
 World Champion and 14th-ranked Shahar Shenhar is one the youngest yet most successful player in the history of the game, racking up multiple Grand Prix titles and earning a reputation for excellence on the Pro Tour. His World Championship win last year came at the age of 19. Young by any standards, but without argument among the game's greatest players.
 
-![](http://media.wizards.com/2014/events/gpdc14/r4_shenhar.jpg)
+![](https://i.ormos.uk/1c/b8/1cb82dbbb12cc78e1c25645f05c27309f03af6d52a9f474261f055800c5ccb6c.jpg)
 
 *No. 15 Ranked Player Jared Boettcher* 
 

@@ -148,7 +148,7 @@ This is a planeswalker card where the art goes all the way to the border. We use
 
 **Extended-Art Frames**
 
-![Liliana of the Veil](https://media.wizards.com/2018/uma/en_M19CU6Uoed.png)![Emrakul, the Aeons Torn](https://media.wizards.com/2018/uma/en_Ml5tJ36UHp.png)![Noble Hierarch](https://media.wizards.com/2018/uma/en_4zz2Vz3dyd.png)
+![Liliana of the Veil](https://i.ormos.uk/92/6f/926fdc4d70e1a990790c426cf34f8996c32754e8aac89d9f164f8f221c6f8f99.png)![Emrakul, the Aeons Torn](https://media.wizards.com/2018/uma/en_Ml5tJ36UHp.png)![Noble Hierarch](https://media.wizards.com/2018/uma/en_4zz2Vz3dyd.png)
 
 Next up, the extended-art frame. This is where we take the art on a card and run it all the way to the edge of the card on the left and right side. This was the treatment we used on the box toppers for *Ultimate Masters*. Starting with *Throne of Eldraine*, some rares and mythic rares in certain boosters will have the extended-art frame. (The third section is going to go in depth about all the details.) The art on the extended-art frames is the same as on the normal versions of the cards, just with a different aspect ratio. The rules text is identical.
 

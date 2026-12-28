@@ -69,14 +69,14 @@ render_recovery: []
 
  ***Huang Hao-Shan:** "R/W or B/R if I don't draft [Triplicate Spirits](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_JacobWilson.jpg)
+![](https://i.ormos.uk/2b/94/2b94ba3b15de23f2986c78396cc132c1aaced0aa7ee46a50811d85fcc5031f97.jpg)
 
  ***Jacob Wilson:** "U/R. Lots of Artifact synergy, and the type of aggressive deck I like."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_MaitlandCameron.jpg)
+![](https://i.ormos.uk/0d/32/0d32801d01920f1a3d8ec71cd340b52016270fa8285c8e98e5ce372e9b3fb203.jpg)
 
  ***Maitland Cameron:** "B/G. I'm looking to play [Undergrowth Scavenger](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undergrowth+Scavenger)s."* 
 

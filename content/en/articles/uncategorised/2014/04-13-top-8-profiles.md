@@ -61,7 +61,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/huey.JPG)
+![](https://i.ormos.uk/ab/39/ab39ee737b5044cb369c6d390dd82536f78313d166de016276a0f33ae86d8d56.jpg)
 
  **William Jensen** **Age:** 31  
 **Hometown:** Las Vegas, Nevada  
@@ -95,7 +95,7 @@ render_recovery: []
  Extinguish all Hope 
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/reid.JPG)
+![](https://i.ormos.uk/ab/c5/abc55e0a0bbe59ba17934ee32624a7fc1c8c718fcea1c4709d87ac8d744bee11.jpg)
 
 Reid Duke**Age:** 24 **Hometown:** Sugarloaf, NY **Occupation:** MTG 
 
@@ -126,7 +126,7 @@ Reid Duke**Age:** 24 **Hometown:** Sugarloaf, NY **Occupation:** MTG
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/adam.JPG)
+![](https://i.ormos.uk/f3/ca/f3ca4dcaf0bf2384794db90c1958143580e4c39ceb17f0cba13182c8734a4098.jpg)
 
 Adam Mancuso**Age:** 24 **Hometown:** Santa Monica, CA **Occupation:** Student 
 
@@ -157,7 +157,7 @@ Adam Mancuso**Age:** 24 **Hometown:** Santa Monica, CA **Occupation:** Student
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/mark.JPG)
+![](https://i.ormos.uk/76/d7/76d76765823352d810cc1129450cacbc2580027743455d3d8b77478b18030dbe.jpg)
 
 Mark Evaldi**Age:** 28 **Hometown:** Stroupsburg, Pa. **Occupation:** Waiter/bartender 
 
@@ -188,7 +188,7 @@ Mark Evaldi**Age:** 28 **Hometown:** Stroupsburg, Pa. **Occupation:** Waiter/bar
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/mondon.JPG)
+![](https://i.ormos.uk/b8/05/b805dbc7cb3dc265d3b2d55eeef22a731981067f01c21663d2a28455036067dc.jpg)
 
 Pierre Mondon**Age:** 30 **Hometown:** Cols, OH. Currently live in Kansas City, Kansas **Occupation:** Student 
 
@@ -219,7 +219,7 @@ Pierre Mondon**Age:** 30 **Hometown:** Cols, OH. Currently live in Kansas City, 
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/calcano.JPG)
+![](https://i.ormos.uk/a0/04/a00402865633367dc69eab0f01ab66f65f3ff016d15fd4fad82d78a99c8bfaee.jpg)
 
 Christian Calcano**Age:** 25 **Hometown:** New York, NY **Occupation:** Tom Ma and Adam Reiser Fan Club 
 
@@ -250,7 +250,7 @@ Christian Calcano**Age:** 25 **Hometown:** New York, NY **Occupation:** Tom Ma a
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/goldstein.JPG)
+![](https://i.ormos.uk/4d/68/4d68ec7f833dd11d9daf959f6f45d5b1c3b815185d72b004661f965103306049.jpg)
 
 Danny Goldstein**Age:** 25 **Hometown:** Columbia, MD **Occupation:** Head Magician at Drop Zone Games 
 
@@ -281,7 +281,7 @@ Danny Goldstein**Age:** 25 **Hometown:** Columbia, MD **Occupation:** Head Magic
  
 
   
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphi14/skarren.JPG)
+![](https://i.ormos.uk/fa/be/fabec6f50fd85412518e0af8e92c44d2e1df6da3f1eb2462cbb56255716ded0a.jpg)
 
 Frank Skarren**Age:** 23 **Hometown:** Merrick, NY **Occupation:** SCG Writer, Data Entry 
 

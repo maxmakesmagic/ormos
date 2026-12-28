@@ -67,7 +67,7 @@ Naturally, we wanted to hear more about draft strategies that actively interacte
 
 As we circled around our featured draft at the start of Day Two, our eyes were on Mike Sigrist and 11th-ranked Yuuya Watanabe, who were our two remaining undefeated players, but drafting just down-stream from there was Ari Lax, who at that point had only a single loss to his name. As we pieced together the draft viewer afterwards, it became abundantly clear Lax had assembled something special. I mean, he was playing both [Savage Knuckleblade](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) and [Zurgo Helmsmasher](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Helmsmasher) for a start. 
 
-![](http://media.wizards.com/2014/events/ptktk/5color_lax.jpg)
+![](https://i.ormos.uk/6b/51/6b51d7812fb2b8258106b6fec8480f71abaac343091ab5b1d8d2b8dc732b79df.jpg)
 
 *Ari Lax displays the stars of his deck. It's like one of those comedy movies about completely mismatched twins.* 
 

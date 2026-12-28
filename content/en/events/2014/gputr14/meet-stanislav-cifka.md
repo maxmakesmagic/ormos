@@ -60,7 +60,7 @@ My first question for him was why he picked Utrecht rather than staying for anot
 
 "I prefer Constructed more and I wanted to go home in between events. The other guys I tested with stayed over in Vegas and after 2 weeks in the States, I felt like it was time to return home."
 
-![](http://media.wizards.com/2014/events/gputr14/stanislav-cifka.jpg)
+![](https://i.ormos.uk/92/28/92284af18803f446b1b870502903109efeaff0605ffb73e6042c5fc8f4ecd94e.jpg)
 
 *Stanislav Cifka just finished yet another impressive season!* 
 

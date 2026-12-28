@@ -96,7 +96,7 @@ Just like on Day One, DeTora drafted a black deck, this time paired with red. As
 
 DeTora won the die roll, giving her the early advantage in this matchup of aggressive decks. She showed her willingness to push that advantage when she took out Bohny's [Deathbellow Raider](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider) with [Lightning Strike](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) to connect with [Fleshmad Steed](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshmad+Steed). This forced Bohny to trade off his [Archetype of Aggression](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archetype+of+Aggression) to stem the bleeding. With no creatures in play, Bohny was holding a hand of lands. He had to pass on consecutive turns, drawing into [Ordeal of Purphoros](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros) and God's Willing, lacking targets. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r10_detora.jpg)
+![](https://i.ormos.uk/fa/1c/fa1c847d28698e4674f58bad3aee85f78f0ae89f3dfa18da89d75c517042e472.jpg)
 
  *DeTora's black-red deck comes out of the gates quickly, just as you'd expect from the color combination of minotaurs.* 
 

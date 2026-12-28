@@ -139,7 +139,7 @@ The MOCS 2015 July Season runs from June 24, 2015, through July 29, 2015. The pr
 
 The June MOPR period runs from June 24, 2015, through July 29, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_ojutais_command.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_path_to_exile.png)
+![](https://i.ormos.uk/fc/a5/fca5d96886dbb691c75d91c23529b720dfd880efd1ad95389a3ccef60b2c07af.png)![](https://i.ormos.uk/6e/3a/6e3a42b149391b1ab501cfa4fd80e57113cbc155254629ee4da7b404709c0131.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command">Ojutai's Command</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile">Path to Exile</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

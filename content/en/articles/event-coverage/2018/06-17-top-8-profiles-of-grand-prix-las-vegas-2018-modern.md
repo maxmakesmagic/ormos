@@ -48,7 +48,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_kassis.jpg)
+![](https://i.ormos.uk/46/67/4667c2014c29d9a614c0d4435e5a45317d985c585fd802cd44a0af92b91a90cb.jpg)
 
 **Name:** Eli Kassis
 
@@ -77,7 +77,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_tierney.jpg)
+![](https://i.ormos.uk/03/b7/03b7d1c3e8e6607f3d6aa707dfd336878f84f367985e5eefc5ec301abafa9fd5.jpg)
 
 **Name:** Patrick Tierney
 
@@ -106,7 +106,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_nass.jpg)
+![](https://i.ormos.uk/9c/10/9c108a0406877b0a52a9ca48b777f8b977b287289eb3616095a88ea9edf6ef30.jpg)
 
 **Name:** Matt Nass
 
@@ -135,7 +135,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_juza.jpg)
+![](https://i.ormos.uk/d5/d0/d5d0bed63876a046633704ab6b2ee1107db412e4936678a512e5f9732f9291dd.jpg)
 
 **Name:** Martin Jůza
 
@@ -164,7 +164,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_ramsey.jpg)
+![](https://i.ormos.uk/c5/0b/c50b18152fb588a1407984efa9a1f7b43286e7686936cd632b3939f7ba8c2911.jpg)
 
 **Name:** Yuri Ramsey
 
@@ -193,7 +193,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_mick.jpg)
+![](https://i.ormos.uk/8a/7c/8a7ce1ff8c0fc9f740a8c2b4f7a210dc58b1132c65b3c174908347c3b41faf5e.jpg)
 
 **Name:** Max Mick
 
@@ -222,7 +222,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_friedman.jpg)
+![](https://i.ormos.uk/1a/31/1a314cef0058a0b1ebf60b6551a85f949a67555e4966cf721305d4476621eff2.jpg)
 
 **Name:** Ben Friedman
 
@@ -251,7 +251,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gpvegas18_renaud.jpg)
+![](https://i.ormos.uk/7e/8d/7e8de0a2ceaeca0916041fa50be82c9ccfc66f1ba4f28f2daed36d3ba6ac6e31.jpg)
 
 **Name:** Luke Renaud
 

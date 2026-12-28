@@ -53,7 +53,7 @@ archive_source:
 render_recovery: []
 ---
   
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Wescoe.jpg)Name**: Craig Wescoe
+**![](https://i.ormos.uk/d7/94/d794a7179f730786de5e9738ddbaa2af187eb180a734d454785599c3908c056c.jpg)Name**: Craig Wescoe
 
 **Age:** 32
 
@@ -142,7 +142,7 @@ Avengers: Age of Ultron
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Magalhaes.jpg)Name**: Edgar Magalhaes
+**![](https://i.ormos.uk/af/54/af548987607a066aaf96b6c8e5c5ad24b71037230720cfabd66c4f58dd722dd9.jpg)Name**: Edgar Magalhaes
 
 **Age:** 20
 
@@ -172,7 +172,7 @@ Pitch Perfect 2
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/GPToronto2015_T8Feingersh.jpg)Name**: Ben Feingersh
+**![](https://i.ormos.uk/89/ab/89abe86f3d26f367a78be55d755e7dc89298f85fd4a409e1599831e0874593cd.jpg)Name**: Ben Feingersh
 
 **Age:** 24
 

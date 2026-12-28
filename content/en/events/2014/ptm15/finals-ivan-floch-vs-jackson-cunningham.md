@@ -136,7 +136,7 @@ Cunningham attacked all-in again, using [Ajani's Presence](https://web.archive.o
 
 Ivan Floch defeated Jackson Cunningham, 3-2, to become the champion of Pro Tour *Magic 2015*!
 
-![](http://media.wizards.com/2014/events/ptm15/floch_winner.jpg)
+![](https://i.ormos.uk/e9/04/e904dc1fa977236033bc0d67dfc229e3d9432af6dc7de8fbe48491cb79970d88.jpg)
 
 *Congratulations to Ivan Floch, Pro Tour *Magic 2015* Champion!* 
 

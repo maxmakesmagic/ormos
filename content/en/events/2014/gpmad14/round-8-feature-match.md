@@ -86,7 +86,7 @@ The first three turns here were simply beautiful to watch. Floch led with [Delve
 
 Floch thought long and hard about how to best navigate the rest of his second turn. He did some math and finally cast two [Serum Visions](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), putting his number of graveyard cards at five and putting his opponent squarely between a rock and hard place. Fernandez could now either use [Lightning Helix](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) to shoot down [Insectile Aberration](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insectile+Aberration) or crack [Relic of Progenitus](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) to prevent the [Treasure Cruise](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) he already knew was lurking in Floch's hand. He went with [Lightning Helix](https://web.archive.org/web/20141115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix).
 
-![](http://media.wizards.com/2014/events/gpmad14/fm8_floch.jpg)
+![](https://i.ormos.uk/61/bc/61bc98e75802695715f7051dc60bf27bae717eb12ed75f6254e626bf5a1ae394.jpg)
 
 *Ivan Floch*
 

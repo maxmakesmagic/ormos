@@ -80,7 +80,7 @@ Things didn't always start off easy for Nam though. "*Mirage* was when I first l
 
 Through hard work and diligent practice, Nam quickly grasped the fundamental concepts of the game and started to immerse himself in higher level play. First Friday Night *Magic* sessions, Grand Prix Trials and Nationals Qualifiers. Eventually, he made it to the Top 4 of South Korean Nationals. This granted him the chance of a lifetime to attend his very first Premier Event, the World Championships in 2008. It was the very same one that saw Antti Malin and Team USA (Michael Jacob, Sam Black and Paul Cheon) being crowned champions.
 
-![](http://media.wizards.com/2014/events/gptai14/Worlds2008.jpg)
+![](https://i.ormos.uk/4f/97/4f975dc9ca23392358a81e3ea9c3bda43acac90bbea86cf8c499dc3b6b0d541e.jpg)
 
  
 
@@ -96,7 +96,7 @@ However, things started to fall apart quickly in Day 2 and 3 and Nam was unable 
 
 Since South Korea has never had the chance to host a Grand Prix, he started to explore the option of traveling overseas and his first breakthrough came during Grand Prix Melbourne in 2014, where he brought home the champion trophy with his trusty Mono Black Devotion deck. In his words, he loved that deck because [Thoughtseize](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Pack Rat](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) sometimes gets you "easy wins".
 
-![](http://media.wizards.com/2014/events/gptai14/GP_Melbourne.jpg)
+![](https://i.ormos.uk/72/b1/72b1baf4162412b734188eb729836ca2c4db85df8cf21ce1f7f0e58aac7eae77.jpg)
 
 *Nam Sung Wook, Grand Prix Melbourne 2014 Champion.* 
 

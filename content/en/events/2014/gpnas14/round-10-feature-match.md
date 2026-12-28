@@ -72,7 +72,7 @@ The second started the same. Black opened with a [Jeskai Banner](https://web.arc
 
 But just like the second game started the same, so too it ended. Black barely stabilized enough to land, then attack with, a [Narset, Enlightened Master](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master). It grabbed a [Force Away](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) (that was subsequently returned with two [Warden of the Eye](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye)), and then on Black's self-admitted "Let's-attack-and-see-what-happens" turn, attacking with his team, Narset flipped up a [Jeskai Charm](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) and a [Flying Crane Technique](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique). 
 
-![](http://media.wizards.com/2014/events/gpnas14/R10%20Craig%20Wescoe,%20%2817%29%20Alex%20Hayne,%20Frank%20Skarren.JPG)
+![](https://i.ormos.uk/b2/9f/b29f5bcc61959e54c6122cee3f0c66a5a7c5fef1f0dcededd307efade3080c22.jpg)
 
 *Craig Wescoe, (17) Alex Hayne, Frank Skarren* 
 

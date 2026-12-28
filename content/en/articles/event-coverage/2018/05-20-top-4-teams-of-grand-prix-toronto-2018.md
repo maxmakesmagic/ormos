@@ -50,7 +50,7 @@ After fourteen rounds of Swiss, four teams emerged ahead of the rest. Here are y
 
 # Team McLaughlin/Harabas/Siow
 
-![](http://media.wizards.com/2018/events/gptor18-teams/T4_McLaughlin-Harabas-Siow.jpg)
+![](https://i.ormos.uk/26/39/2639ef09fbc35a853c09f6017c43369d5fcac32dd422a11a2ab03abee5506261.jpg)
 
 **Name:** Morgan McLaughlin
 
@@ -142,7 +142,7 @@ Chris and Morgan are great. Basement is great. Protein Qure is TBD.
 
 # Team Crotts/Blum/Smith
 
-![](http://media.wizards.com/2018/events/gptor18-teams/T4_Crotts-Blum-Smith.jpg)
+![](https://i.ormos.uk/6b/e0/6be00cb1c2a4f69cc3b91f888632301f055054a5b2010af918b23033e81c2f86.jpg)
 
 **Name:** Jennifer Crotts
 
@@ -236,7 +236,7 @@ I’m very likely to get Silver.
 
 # Team Tiu/Tomajko/Walker
 
-![](http://media.wizards.com/2018/events/gptor18-teams/T4_Tiu-Tomajko-Walker.jpg)
+![](https://i.ormos.uk/32/60/32600ea747e0d2712632d8f55245f0ae046759c63cc5cda751e206c6c61de54e.jpg)
 
 **Name:** Oliver Tiu
 
@@ -328,7 +328,7 @@ More points!!!!
 
 # Team Nelson/Manfield/Braun-Duin
 
-![](http://media.wizards.com/2018/events/gptor18-teams/T4_Nelson-Manfield-Braun-Duin.jpg)
+![](https://i.ormos.uk/30/04/30044f178c0bb9125f946464c47189dff39438b36ce6c4cfba5718775c4a6c07.jpg)
 
 **Name:** Brad Nelson
 

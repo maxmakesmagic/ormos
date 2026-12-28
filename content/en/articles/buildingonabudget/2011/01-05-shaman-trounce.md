@@ -227,7 +227,7 @@ I drew another Mountain, played it, cast both Rage Forgers, and attacked. I deal
 
 Sideboarding: -4 Leaf-Crowned Elder, +3 Cunning Sparkmage, +1 Vithian Stinger
 
-![](http://media.wizards.com/images/magic/daily/boab/game2.jpg) 
+![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab124_clique.jpg)
@@ -238,7 +238,7 @@ My opponent cast a Vendilion Clique during my draw step and made me discard the 
 
 I cast a Goblin Ruinblaster with kicker, destroying a Creeping Tar Pit. My opponent untapped, took a point, and made a token, and passed the turn. I shot the token and his face on his end step. I drew a Forest, played it, and cast Cunning Sparkmage. My opponent went for a Mana Leak, but I had the mana to pay for it. I attacked with my Wolves and passed the turn. My opponent made a Faerie and drew for the turn before conceding. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -257,7 +257,7 @@ Sideboarding:
  -4 Bloodbraid Elf, -1 Cunning Sparkmage, +4 Guttural Response, +1 Kitchen Finks  
  It may seem crazy to take the Bloodbraids out, but the bodies are somewhat irrelevant against Wall of Omens, and flipping into the Guttural Responses is usually subpar. I like this sideboarding configuration. 
 
-![](http://media.wizards.com/images/magic/daily/boab/game2.jpg) 
+![](https://i.ormos.uk/d8/a0/d8a05e1e41aba7a9bdd6f9d071fc211f7d31a9e8b526cd6780626873bbf89484.jpg)
 
   
  ![](http://media.wizards.com/images/magic/daily/boab/boab124_day.jpg)
@@ -266,7 +266,7 @@ I shipped my first hand and kept Flamekin Harbinger, Bosk Banneret, Leaf-Crowned
 
 I revealed Goblin Ruinblaster, cast it for free, paid the kicker, destroyed my opponent's Valakut, cast Rage Forger, and attacked for 9. My opponent drew and passed the turn. I revealed a Flamekin Harbinger off of the Leaf-crowned Elder and searched for a Rage Forger. I drew the Rage Forger and cast it. My opponent showed me an awkward hand with a lot of Cryptic Commands to go with his one blue mana source. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 

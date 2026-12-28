@@ -77,7 +77,7 @@ Watanabe had no intent of winning that way though, as he activated both his [Mut
 
 Since Watanabe was at 9 life himself, he declined to attack with [Mutavault](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), because his opponent's [Searing Blood](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) would potentially put him in danger zone. Playing it safe, he decided to spend two turns attacking with [Desecration Demon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) instead.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/f_watanabe.JPG)
+![](https://i.ormos.uk/5e/62/5e6237835dd76a76326bd99f8cf511fad04f54f29bcde2306b0f43d71469e82a.jpg)
 
 *Yuuya Watanabe does the math and plays it safe to win Game One.*
 
@@ -95,7 +95,7 @@ Watanabe wasted no time using double [Duress](https://web.archive.org/web/201403
 
 Watanabe cushioned his life total with a pair of [Gray Merchant of Asphodel](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel), but without other permanents in play, that only gained him a measly 6 life. Twelve life was not a lot when the duo of [Chandra's Phoenix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) was dealing four a turn. The final kick was delivered by [Boros Charm](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/f_pu.JPG)
+![](https://i.ormos.uk/ca/35/ca358a2cdcc46c8ef77bac86cb5dd3adba2745f7916e70eb45c96a3cc97b100e.jpg)
 
  
 

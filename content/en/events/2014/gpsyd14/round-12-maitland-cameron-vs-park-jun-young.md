@@ -66,7 +66,7 @@ Game one was truly a match of mirrors, as Park summoned a [small blue bird](http
 
 In Game 2 both players found themselves mired in swamps until Park released the flood waters and again summoned another [cluster of coral](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383216). Cameron made short work of the tourist attraction with using a [hired assassin](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383440), but Park's [grave-digging henchman](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383260) proved to have a green thumb and brought the coastal reef system back to life. Park himself, however, turned his back on his minion's environmental conservation practices by transforming a swamp into [caustic tar](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383202). Cameron responded by hiring an entire Research Faculty that transformed his opponent's creatures into [little blue amphibians](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383351) and stomping on them. However, this was not enough to prevent the polluting effects of Park's tar pit from eventually drowning Cameron.
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_R12_Park.jpg)
+![](https://i.ormos.uk/53/41/5341e63ff56b47d9c176c2db0c26f0de3523390ff7147bb0011ba3d4286ed0a2.jpg)
 
 *Park Jun Young digs a grave for Cameron.* 
 

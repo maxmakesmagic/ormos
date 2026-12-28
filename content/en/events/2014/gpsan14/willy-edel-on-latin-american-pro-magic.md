@@ -54,7 +54,7 @@ render_recovery: []
 ---
 I sat down with Brazil's unofficial Pro ambassador Willy Edel to talk about Pro *Magic* in Latin America. If you've ever seen an interview with him, or had the good fortune to meet him in person, you know just how passionate he is when it comes to the game we all love. He's also been around forever, and has seen the development of Latin American *Magic* first-hand.
 
-![](http://media.wizards.com/2014/events/gpsan14/Willy-Edel_portrait_2013.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd41fb593c988acd871a2c3d6c333531c40534816cf07cd64e3fff65d4bbae.jpg)
 
 *Willy Edel*
 

@@ -199,7 +199,7 @@ Having now qualified for two Pro Tours in less than a year, Cucunato believes he
 
 "I know it's not easy, and I know I can't go to a 3,000-person event and expect to come away with Pro Points. But I'm a competitor, and I want to play competitive *Magic*. If the season unfolds in a way that means I can hit Silver in the Pro Players Club, I would love to do it. The baseline for this Pro Tour is to make Day Two, the next hurdle is to cash the event, and the hurdle is 11-5 to requalify for Pro Tour *Shadows over Innistrad* in Madrid."
 
-![](http://media.wizards.com/2016/images/daily/ML20160201_Cucunato.jpg)  
+![](https://i.ormos.uk/32/a2/32a2d61f27b3cdd7d2693f9e38963a1f79616bb3e22c1eb3009ac6cb6bd84479.jpg)\
 *Rob Cucunato*
 
 * * *

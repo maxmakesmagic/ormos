@@ -131,7 +131,7 @@ Imperial Lancer
 ![Inspiring Cleric](https://media.wizards.com/2017/xln/en_yeX1wyGxk4.png)  
 Inspiring Cleric
 
-![Ixalan’s Binding](https://media.wizards.com/2017/xln/en_u9Gm7DRdGS.png)  
+![Ixalan’s Binding](https://i.ormos.uk/bf/95/bf95fd69ac0b5db7b3b96b82ce0a5d30891c3f4549173f10d5d4cb485346087c.png)\
 Ixalan’s Binding
 
 ![Kinjalli’s Caller](https://media.wizards.com/2017/xln/en_eWnx2KRQWO.png)  
@@ -462,7 +462,7 @@ Vanquish the Weak
 ![Vicious Conquistador](https://media.wizards.com/2017/xln/en_mKVmSqQzLF.png)  
 Vicious Conquistador
 
-![Vraska’s Contempt](https://media.wizards.com/2017/xln/en_lrdJDXzb6a.png)  
+![Vraska’s Contempt](https://i.ormos.uk/35/11/3511c258ce3308e3f27fcb82a48082fdb397671d4b165ad134317bd8cc56999c.png)\
 Vraska’s Contempt
 
 ![Walk the Plank](https://media.wizards.com/2017/xln/en_WBcn4m7YSm.png)  
@@ -756,7 +756,7 @@ Marauding Looter
 ![Raging Swordtooth](https://media.wizards.com/2017/xln/en_dOEsObctKc.png)  
 Raging Swordtooth
 
-![Regisaur Alpha](https://media.wizards.com/2017/xln/en_lhJCu0xjCy.png)  
+![Regisaur Alpha](https://i.ormos.uk/d6/01/d6015f9b9a0f5ec542d3423e9cfe72afffc3dbb43a1da50ccdbc8140f1cb0371.png)\
 Regisaur Alpha
 
 ![Shapers of Nature](https://media.wizards.com/2017/xln/en_dih805xL65.png)  

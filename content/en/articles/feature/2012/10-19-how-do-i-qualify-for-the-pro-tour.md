@@ -195,7 +195,7 @@ Platinum level players are the game's best and brightest, the current Platinum r
 
 For sixteen players at this event their career could easily have begun at a WMC Qualifier at their local WPN store. Three players from each participating country earned their berths at such a qualifier. Then each of the national teams were flown to GenCon to play in an international competition that culled the field down to Sunday's Top 4 teams. Next year's World *Magic* Cup is being held in Amsterdam!
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw217_world_cup.jpg)
+![](https://i.ormos.uk/86/14/8614c287c83d20c916a08cea13cd7a25981fa2428ce16b4bc9f31d3946044dfb.jpg)
 
 ### Previous Pro Tour Top 25
 

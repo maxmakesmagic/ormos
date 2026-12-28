@@ -47,7 +47,7 @@ render_recovery: []
 Learn more about Grand Prix Las Vegas Limited's 2017 Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_herr.jpg)Name:** Paul Herr
+**![](https://i.ormos.uk/b8/6f/b86f2dbb2f016d55db628b608b865da0b8430e97576f69588e30d30fb61587e8.jpg)Name:** Paul Herr
 
 **Age:** 32
 
@@ -84,7 +84,7 @@ Oketra
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_pardee.jpg)Name:** Sam Pardee
+**![](https://i.ormos.uk/80/d3/80d39ad835521cc88c7d9e188fcb464e563e41f1d74924a902cdfd107a8bf184.jpg)Name:** Sam Pardee
 
 **Age:** 27
 
@@ -121,7 +121,7 @@ The Locust God
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_cuneo.jpg)Name:** Andrew Cuneo
+**![](https://i.ormos.uk/88/e0/88e047131e0d308becdc0ec3ea6bcfcbf8ddd261fdb37f0654d7c72b2574a981.jpg)Name:** Andrew Cuneo
 
 **Age:** 42
 
@@ -154,7 +154,7 @@ The Scorpion God
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_rubin.jpg)Name:** Steve Rubin
+**![](https://i.ormos.uk/09/b8/09b8e748fc104fe327e6766f3f44221a141ea634411e306f589eafcd7ad1cb7a.jpg)Name:** Steve Rubin
 
 **Age:** 25
 
@@ -189,7 +189,7 @@ Top 8ing a Vegas Grand Prix at X-2, lucky!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_sigrist.jpg)Name:** Mike Sigrist
+**![](https://i.ormos.uk/31/c2/31c2eb3d1daa065d9d1795e533eb0926c8dc25ae3157afaa8b805864403313b1.jpg)Name:** Mike Sigrist
 
 **Age:** 34
 
@@ -224,7 +224,7 @@ Gifts of Paradise. Enables me to play all my double-pipped bombs.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_zhang.jpg)Name:** Bolun Zhang
+**![](https://i.ormos.uk/9e/2f/9e2f62650ab2fc6e455f3ca8833a6f1dc83df0984169c6409b39ba74afe3b15f.jpg)Name:** Bolun Zhang
 
 **Age: 22**
 
@@ -255,7 +255,7 @@ The Blue one? \[[Kefnet the Mindful](https://web.archive.org/web/20170617000000/
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_chen.jpg)Name:** Tzu-Mainn Chen
+**![](https://i.ormos.uk/d3/11/d3118cd50c096c67163d08f045f406fa4784b6171a492bcbc0435433b81fb174.jpg)Name:** Tzu-Mainn Chen
 
 **Age:** 38
 
@@ -294,7 +294,7 @@ I dunno, but I’m a big fan of the hippos in the set.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_lim_saporito.jpg)Name:** Thiago Saporito
+**![](https://i.ormos.uk/c2/9a/c29acc154d76c6557c1f67123cff1bd3922d16329712c11fb3c37f62dcedf905.jpg)Name:** Thiago Saporito
 
 **Age:** 23
 

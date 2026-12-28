@@ -56,7 +56,7 @@ Game 1
 
 Luo curved out perfectly, putting a duo of [Welkin Tern](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern)s, [Aeronaut Tinkerer](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeronaut+Tinkerer) and [Razorfoot Griffin](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorfoot+Griffin) on the board. Kazuyuki tried to defend with [Raise the Alarm](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm), [Sungrace Pegasus](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sungrace+Pegasus) and [Wall of Essence](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Essence), after destroying [Rogue's Gloves](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Gloves) with [Solemn Offering](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Offering).
 
-![](http://media.wizards.com/2014/events/gptai14/QF_Luo.jpg)
+![](https://i.ormos.uk/f6/2d/f62d70f18b69d06027d39804dd930373ca534d42b65209602cbb457ab4d1688d.jpg)
 
 *Luo assembles a formidable team of flyers.* 
 

@@ -58,7 +58,7 @@ While it looked like the tie-breakers might get messy before the cut to top 8 th
 
 Pack 1, pick 1, Huang settled on a [Spirit Bonds](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) over an [Ulcerate](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate). Afterwards Huang admitted that while [Ulcerate](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate) is one of the best removal cards available, [Spirit Bonds](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) is capable of much more. 
 
-![](http://media.wizards.com/2014/events/gptai14/T8_Draft.jpg)
+![](https://i.ormos.uk/de/b6/deb60970260303879282008190f25b211514d3eab31d5e2097ba9165153eabde.jpg)
 
  *Hao-Shan Huang has his eyes on the trophy.* 
 

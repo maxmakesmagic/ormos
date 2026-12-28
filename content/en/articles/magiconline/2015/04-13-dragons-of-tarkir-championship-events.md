@@ -73,7 +73,7 @@ Some might say (a Dragonlord might say) that Constructed is more of a celebratio
 
 Regardless of whether you're pro-Dragon or—somehow—not, good luck on your journey to the *Dragons of Tarkir* Championship!
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-13-2015_img1.Jpg)
+![](https://i.ormos.uk/94/77/947780e24331a419ef64d993e843050f40c4692495339b213db0142030475f6c.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Karl%20Kopinski%22])
 
@@ -95,7 +95,7 @@ Regardless of whether you're pro-Dragon or—somehow—not, good luck on your jo
 
 # Dragons of Tarkir Participation Promo Cards
 
-![](http://media.wizards.com/2015/mtgo/card_promo_scaleguard_sentinels.png)  
+![](https://i.ormos.uk/cd/16/cd1646f9daa61b99e8eb4807d27006ea06f1207cac2bd5b4b074e6b972dbaad1.png)\
 [Scaleguard Sentinels](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaleguard+Sentinels)
 
 Participate in any of the below events to earn a [Scaleguard Sentinels](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaleguard+Sentinels) promo:  
@@ -103,7 +103,7 @@ Participate in any of the below events to earn a [Scaleguard Sentinels](https://
 [*Dragons of Tarkir* Limited Championship Qualifier](#ltdqualifier)  
 [*Dragons of Tarkir* Standard Championship Qualifier](#strdqualifier)
 
-![](http://media.wizards.com/2015/mtgo/card_promo_thunderbreak_regent.png)  
+![](https://i.ormos.uk/62/46/62462bd9dad952c433ceb05b26e6caea29af3376e9ae2f0416c42f685e0962cc.png)\
 [Thunderbreak Regent](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent)
 
 Participate in any of the below events to earn a [Thunderbreak Regent](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) promo:  

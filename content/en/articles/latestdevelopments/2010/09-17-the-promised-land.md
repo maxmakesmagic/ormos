@@ -203,7 +203,7 @@ By now, it shouldn't be a surprise to you that *Scars of Mirrodin* would have a 
 
 I think of these lands as the evil twin to ***Magic** 2010*'s cycle. Glacial Fortress and friends are willing to pretend that they're just better versions of basic lands, but only if you've got a basic land of the right kind out already. For slower or more controlling decks, that's almost all the time. But what if your deck isn't slow or controlling? What if you want to cast Goblin Guide on the first turn and get your attack on? What if you want to start ramping right away with Birds of Paradise? Rootbound Crag just isn't interested in helping you if you have that problem. *Scars of Mirrodin*'s lands, however, are willing to do just that.
 
-![](http://media.wizards.com/images/magic/daily/ld/bvrtxdcfusjivyc.jpg) 
+![](https://i.ormos.uk/62/66/62661ad6ae22db75206f8e954f652b3db1f742a1c261f0df5e59472452b3185a.jpg)
 
   
 

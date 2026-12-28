@@ -58,7 +58,7 @@ render_recovery: []
 
 ### Kentaro Yamamoto
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-yamamoto.jpg)
+![](https://i.ormos.uk/97/72/9772f18ecd8de2868545d99e71ba85db0a13637b912cf48e953f86804aada0a6.jpg)
 
 **Age:** 30
 
@@ -84,7 +84,7 @@ render_recovery: []
 
 ### Stephen Neal
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-neal.jpg)
+![](https://i.ormos.uk/a8/af/a8af10d438ab60b71e0a5b9a3e212becddba7c16aa9a16216f1b0e6fbd60b9c6.jpg)
 
 **Age:** 29
 
@@ -110,7 +110,7 @@ render_recovery: []
 
 ### Patrick Cox
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-cox.jpg)
+![](https://i.ormos.uk/fd/26/fd2606c704c55fe05608d3c93d93aa886eac63e5e83a2146e5bf4c7ed557a695.jpg)
 
 **Age:** 31
 
@@ -136,7 +136,7 @@ render_recovery: []
 
 ### Stephen Berrios
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-berrios.jpg)
+![](https://i.ormos.uk/b7/25/b7258b6d960c20efd2a5e653c761276e17c9e2af1273a475d39058799beb115e.jpg)
 
 **Age:** 30
 
@@ -170,7 +170,7 @@ Hi mom!
 
 ### Paul Jackson
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-jackson.jpg)
+![](https://i.ormos.uk/64/a5/64a5201412fe2a5f9c7bc58b1c07af0a86f3d83836b1c068df8b543e7e333cf9.jpg)
 
 **Age:** 24
 
@@ -196,7 +196,7 @@ Hi mom!
 
 ### Matthew Sperling
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-sperling.jpg)
+![](https://i.ormos.uk/cc/01/cc01840d2b9da200dc536e7330d2f49c24364838b5763a092b5ed54d5c3fe772.jpg)
 
 **Age:** 32
 
@@ -230,7 +230,7 @@ It would mean that some Worlds testing would happen at my bachelor party, which 
 
 ### Joel Larsson
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-larsson.jpg)
+![](https://i.ormos.uk/e5/24/e524429a345f66e854e9cd06a9105958cbaf5942d3b27b68dd46b9aabdf73ed7.jpg)
 
 **Age:** 23
 
@@ -264,7 +264,7 @@ Everything and then some!!
 
 ### Mike Sigrist
 
-![](http://media.wizards.com/2015/events/ptori/ptori_t8-sigrist.jpg)
+![](https://i.ormos.uk/3a/cb/3acb3db56dad1663aaee77d36cef0d015f85829d685126b5ebd1b52b177064db.jpg)
 
 **Age:** 32
 

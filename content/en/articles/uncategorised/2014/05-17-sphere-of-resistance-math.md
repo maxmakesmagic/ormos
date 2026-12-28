@@ -100,7 +100,7 @@ Given the popularity of three color decks this weekend – including Red-Green E
 
 As it turns out, aggressive strategies are a little short on power as a result of sticking to one or two colors. Since they're a little less powerful, they're also a step slower and prone to flooding here and there.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/lsv.jpg)
+![](https://i.ormos.uk/6d/c2/6dc203e7feb8301a276325130e0789d54e10a48710aad559db4900f673a097be.jpg)
 
 *While Hall of Famer Luis Scott-Vargas believes that the two-color decks just don't have the card quality to match up against the more expensive cards in this format, he is well aware that they can steal games due to the slower three-color deck's slow mana bases.* 
 

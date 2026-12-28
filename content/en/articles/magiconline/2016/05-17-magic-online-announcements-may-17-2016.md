@@ -138,7 +138,7 @@ Full *Time Spiral* block Flashback Drafts begin Wednesday, May 18, after the dow
 
 The May MOPR period runs from May 25, 2016, through June 29, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_sylvan_scrying.png)![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_goblin_dark-dwellers.png)
+![](https://i.ormos.uk/e1/3d/e13d445c5fd9b8556ae1dd59ccc040503a73f1b183b2a8920ce6662950850093.png)![](https://i.ormos.uk/ce/07/ce07b9a923b895219a0d2157a319d93478b2fbe4814fce011591ec48e21cd952.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying">Sylvan Scrying</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers">Goblin Dark-Dwellers</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -146,7 +146,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the May MOPR promos, like this [Ravenous Bloodseeker](https://web.archive.org/web/20160517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Bloodseeker).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_ravenous_bloodseeker.png)
+![](https://i.ormos.uk/54/a8/54a84dbbb4ecb0447ec7ddce8854a950ffa756520d0fb4e5f8bc576344cd5c2d.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as for making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160517000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 

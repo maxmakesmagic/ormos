@@ -58,7 +58,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Shawn McNeace
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_ShawnMcneace.jpg)
+![](https://i.ormos.uk/18/39/1839445ea30c9dd39d08e60f8081a3e442658a4a0888c3dbbc42442ead898339.jpg)
 
 **Hometown:** Okinawa, Japan  
 **Age:** 29  
@@ -81,7 +81,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Sean Li
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_SeanLi.jpg)
+![](https://i.ormos.uk/34/24/342403d90cb916deece7982c27fc3e6b05a85483d20f86ef72d4ae5036d3c65d.jpg)
 
 **Hometown:** Cambridge, UK  
 **Age:** 23  
@@ -102,7 +102,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Ryota Takeuchi
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_RyotaTakeuchi.jpg)
+![](https://i.ormos.uk/2a/90/2a90056ff88ca09f821bc11c406413df11a921e87a763885e86bbb658f94c526.jpg)
 
 **Hometown:** Shizuoka, Japan  
 **Age:** 24  
@@ -125,7 +125,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Kazuaki Fujimura
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_KazuakiFujimura.jpg)
+![](https://i.ormos.uk/05/cf/05cf04db18c3f58f6ac602507fee30f44bd02fe87e6c641a044480f0dc48f5a8.jpg)
 
 **Hometown:** Osaka, Japan  
 **Age:** 25  
@@ -145,7 +145,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Ikuya Asai
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_IkuyaAsai.jpg)
+![](https://i.ormos.uk/ff/02/ff02c616fb371a6f13af1b4eef69320b905c0ffce97ea66d109194fa7530fe3b.jpg)
 
 **Hometown:** Aichi, Japan  
 **Age:** 29 
@@ -165,7 +165,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Tomonori Hirami
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_TomonoriHirami.jpg)
+![](https://i.ormos.uk/9d/07/9d0790efe4d0d5c86e7787c15b709ddc27c59d873e9aa2421ada97a0ea6bf828.jpg)
 
 **Hometown:** Osaka, Japan  
 **Age:** 26  
@@ -186,7 +186,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Park Jun Young
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_ParkJunYoung.jpg)
+![](https://i.ormos.uk/a1/46/a146d98336a9cd200ba6983f10da0d3e2aaca99ea53c73192496b611e2326a00.jpg)
 
 **Hometown:** Seoul, South Korea  
 **Age:** 30  
@@ -209,7 +209,7 @@ Learn more about Grand Prix Nagoya's Top 8 competitors by taking a look through 
 
 ### Satoshi Haji
 
-![](http://media.wizards.com/2016/events/gpnag16/TOP8_SatoshiHaji.jpg)
+![](https://i.ormos.uk/8b/9d/8b9d01291133994accdc8721e3f6f1c18ace5d1a5cc5db83793308624834f03e.jpg)
 
 **Hometown:** Aichi, Japan  
 **Age:** 26 

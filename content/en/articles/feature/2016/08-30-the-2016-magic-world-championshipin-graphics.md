@@ -61,4 +61,4 @@ archive_source:
   sha256: 957234073ce53b330bdb9071075198a997fa596c2281d690ae0d616883c7d529
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/FEAT20160830_WC.jpg)](https://i.ormos.uk/3e/24/3e2475eb4d737fec7f3409ee6974f1b0ef3c60c362f22081ae115a1d0293e86e.jpg)
+[![](https://i.ormos.uk/3e/24/3e2475eb4d737fec7f3409ee6974f1b0ef3c60c362f22081ae115a1d0293e86e.jpg)](https://i.ormos.uk/3e/24/3e2475eb4d737fec7f3409ee6974f1b0ef3c60c362f22081ae115a1d0293e86e.jpg)

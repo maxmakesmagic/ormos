@@ -63,7 +63,7 @@ Who is Tomoharu Saito? The short answer: He's one of Japan's most dominant playe
 
 Saito's first pack offered one of the strongest cards in the format, the enemy eviscerating [Soul of Shandalar](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar). Saito quickly followed it up with a mix of red and white cards, including two [Heliod's Pilgrim](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Pilgrim), with a mind to drafting some of the strong auras the format has to offer.
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_R10_SaitoDraft.jpg)
+![](https://i.ormos.uk/21/a9/21a9b729e4261ad2cf91bfc8af168c5033679a7e9e18406b7ccf4278303f903e.jpg)
 
 *Tomoharu Saito drafting upstream of Korea's Park Jun-Young.*
 

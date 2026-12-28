@@ -62,7 +62,7 @@ But over the last several weeks De Rosa has immersed himself in Standard, testin
 
 “I want to get back on the Pro Tour. I went to Memphis to try to do that, and that's why I'm here now,” he said. De Rosa's last appearance was at 2012's Pro Tour *Return to Ravnica* in 2012, to which he had punched his ticket by way of a PTQ win. That had followed a heartbreaking finish at Pro Tour *Avacyn Restored* earlier in the year, in which—sitting at 29th place heading into the last round—a win wasn't quite enough to boost him to the Top-25 finish that would have put him back on the train.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_derosa.jpg)  
+![](https://i.ormos.uk/bd/2e/bd2eac27293f3d09ea1bd05c2a79c1c3970761743fa7514181ed5377f4cde10d.jpg)\
 *(left to right) Antonino DeRosa alongside his buddy Gerard Fabiano*
 
 His dedication to the game now redoubled, he's determined to battle his way back. To do that, he's adopted a unique approach to the Standard format. “A lot of people worry about what deck to play and I think it doesn't matter one bit—every deck is awesome,” he said with a grin. “That tends to be the case in multicolored formats, because all the cards are more individually powerful since they are gold.”

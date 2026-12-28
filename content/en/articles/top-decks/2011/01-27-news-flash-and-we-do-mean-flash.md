@@ -806,7 +806,7 @@ So what gives?
 
 The Atlanta Top 8 was rounded out by Jody Keith's White-Blue Control deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td127_sun.jpg)  
+![](https://i.ormos.uk/50/d0/50d06a2fc3b1e894cc5af6d5fad9ae3ca9bf6a2f5fdd77e7965ac34ad5a91c15.jpg)
 
 With [Sun Titan](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) as a finisher, I was surprised to see only one copy of [Jace Beleren](https://web.archive.org/web/20110127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), and for that matter, in the sideboard. Jody's main line planeswalker action was from big Jace, three starting.
 

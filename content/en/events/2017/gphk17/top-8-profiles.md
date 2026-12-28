@@ -61,7 +61,7 @@ The Top 8 of Grand Prix Hong Kong was represented by players from six different 
 
 ### Farand Lee
 
-![](http://media.wizards.com/2017/events/gphk17/T8_1FarandLee.jpg)
+![](https://i.ormos.uk/73/32/7332014e45f638527b34795018394cb02e14397df46331abda01221d9f908ccb.jpg)
 
 **City, Country:** Vancouver, Canada
 
@@ -87,7 +87,7 @@ Accomplishing my goal of making Day 2 for this week.
 
 ### Jacob Hart
 
-![](http://media.wizards.com/2017/events/gphk17/T8_2JacobHart.jpg)
+![](https://i.ormos.uk/ec/a2/eca2dd12093d7ffeca3b9806bad25c020133d911da00430dfc687dc1416f7e09.jpg)
 
 **City, Country:** Albury, Australia
 
@@ -113,7 +113,7 @@ Nobody played [Charging Monstrosaur](https://web.archive.org/web/20171029000000/
 
 ### Vinod Prabhu
 
-![](http://media.wizards.com/2017/events/gphk17/T8_3VinodPrabhu.jpg)
+![](https://i.ormos.uk/87/3a/873a07e1adf1b7dd24641ad6d6480f03efe3aaf94c6a97537de21d8c01815b7e.jpg)
 
 **City, Country:** Ho Chi Minh City, Vietnam
 
@@ -139,7 +139,7 @@ Getting the opportunity to represent Vietnam in the Top 8 of a Grand Prix!
 
 ### Lee Shi Tian
 
-![](http://media.wizards.com/2017/events/gphk17/T8_4LeeShiTian.jpg)
+![](https://i.ormos.uk/a6/82/a682ff179851713268a91b5f397b88c1239f0a03e605d7f08c130d303dc8bb99.jpg)
 
 **City, Country:** Hong Kong
 
@@ -165,7 +165,7 @@ I was a victim of Settle the Wreck two rounds in a row during Day 1.
 
 ### Tay Jun Hao
 
-![](http://media.wizards.com/2017/events/gphk17/T8_5TayJunHao.jpg)
+![](https://i.ormos.uk/53/2a/532a84f6f87ff7d9c8a0f838341d7c3cedc4c742f6c845e1c528021f34fbc95b.jpg)
 
 **City, Country:** Singapore
 
@@ -191,7 +191,7 @@ Going 9 - 0 in Day 1 for the very first time!
 
 ### Hoi Chick
 
-![](http://media.wizards.com/2017/events/gphk17/T8_6HoiChick.jpg)
+![](https://i.ormos.uk/e1/82/e182b87899fcb4fbfd55921f4662cdfcced60ed6eac7940163306f460de73b31.jpg)
 
 **City, Country:** Hong Kong
 
@@ -217,7 +217,7 @@ I'm really happy to make Top 8 and I want to say thank you to my teammates from 
 
 ### Kazuyuki Takimura
 
-![](http://media.wizards.com/2017/events/gphk17/T8_7KazuyukiTakimura.jpg)
+![](https://i.ormos.uk/b8/a5/b8a5c0c15136dd47e2d2c99c0044aca0df922448d69531e3ca4b7e61557f3891.jpg)
 
 **City, Country:** Tokyo, Japan
 
@@ -243,7 +243,7 @@ I discussed how to draft this format with my roommate, Sato Rei (and made Top 8 
 
 ### Sato Rei
 
-![](http://media.wizards.com/2017/events/gphk17/T8_8SatoRei.jpg)
+![](https://i.ormos.uk/77/11/77119c5b7f4851009ca4f5e1f5e020514d9591bf140da605e7bb3b341d774444.jpg)
 
 **City, Country:** Kanagawa, Japan
 

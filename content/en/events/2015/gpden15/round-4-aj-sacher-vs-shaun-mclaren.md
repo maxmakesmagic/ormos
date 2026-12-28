@@ -84,7 +84,7 @@ But AJ never needed the Whip. Despite two Rhinos in his yard, he raw-dogged the 
 
 This early loss bode poorly for McLaren, as AJ's sideboard was tuned to shore up his weak points against this commonly played deck.
 
-![](http://media.wizards.com/2014/events/gpden15/R4%20Feature%20-%20Shaun%20McLaren.jpg)
+![](https://i.ormos.uk/a8/10/a81064b5f652132925ed9d15c873afe238964626eb41c2c3efaa5f7f3586755a.jpg)
 
 *No. 3 Ranked Player Shaun McLaren* 
 

@@ -58,7 +58,7 @@ After fifteen rounds of Standard, with a total of 918 others eliminated, only ei
 
 ### Simon Nielsen
 
-![](http://media.wizards.com/2017/events/gptur17/t8_nielsen.jpg)
+![](https://i.ormos.uk/f3/2c/f32ca5edbadbcaa5e0dd9741da5b72fdaaa9ebd8c61f32931a7b79dbf2d2e16c.jpg)
 
 **Age:** 23
 
@@ -86,7 +86,7 @@ I honestly didn't really use my sideboard. Nine of the cards I never brought in.
 
 ### Andrea Sonzogni
 
-![](http://media.wizards.com/2017/events/gptur17/t8_sonzogni.jpg)
+![](https://i.ormos.uk/dc/06/dc065579de2390c60c34e3bc633d16c01e0b9fd56c47547738406d3de2af0025.jpg)
 
 **Age:** 27
 
@@ -114,7 +114,7 @@ The best card in my sideboard is [Regal Caracal](https://web.archive.org/web/201
 
 ### Robin Dolar
 
-![](http://media.wizards.com/2017/events/gptur17/t8_dolar.jpg)
+![](https://i.ormos.uk/c0/4f/c04f41a3752a1004cc3ab39c2b0629ad5d2ae588a80a04a181767e96a23b0c1c.jpg)
 
 **Age:** 28
 
@@ -142,7 +142,7 @@ Blue-Black Control. It is well positioned against decks which aren't mono-red.
 
 ### Alain Bardini
 
-![](http://media.wizards.com/2017/events/gptur17/t8_bardini.jpg)
+![](https://i.ormos.uk/bb/cb/bbcbe6234dd180af843751297728b22da117b9cfdb96ecc9647ebcb8c7b9264d.jpg)
 
 **Age:** 33
 
@@ -170,7 +170,7 @@ Red-White Vehicles, because I got some good results with it on *Magic Online* an
 
 ### Leon van der Linden
 
-![](http://media.wizards.com/2017/events/gptur17/t8_vanderlinden.jpg)
+![](https://i.ormos.uk/91/08/9108a4f68319fc92239f33e97a77354192bcf57d22cec1c60beab82577cb883e.jpg)
 
 **Age:** 30
 
@@ -198,7 +198,7 @@ Mardu Vehicles, played it a lot and feel comfortable with it.
 
 ### Dario Parazzoli
 
-![](http://media.wizards.com/2017/events/gptur17/t8_parazzoli.jpg)
+![](https://i.ormos.uk/d2/46/d2465512a13a02a738510a20c688890f1bd80c931b2d266e4852e830c6014b71.jpg)
 
 **Age:** 39
 
@@ -226,7 +226,7 @@ Mono-Black Zombies, metagame choice.
 
 ### Marius Heuser
 
-![](http://media.wizards.com/2017/events/gptur17/t8_heuser.jpg)
+![](https://i.ormos.uk/6f/9c/6f9c0353cb277656e626e0c5e77635a157ffe20fef7ca7394af9ad0c76a1853f.jpg)
 
 **Age:** 30
 
@@ -254,7 +254,7 @@ Chandra. She gives the deck another angle.
 
 ### Christian Hauck
 
-![](http://media.wizards.com/2017/events/gptur17/t8_hauck.jpg)
+![](https://i.ormos.uk/5a/d6/5ad61a9b20bd10729356c12c78e211aaba63d59a358909ab75fb91e99e986b03.jpg)
 
 **Age:** 32
 

@@ -67,7 +67,7 @@ It's this idea that Block Constructed is exploring the unknown – a brewer's pa
 
 "I disagree with that statement," said Conley Woods, known brewer and one of the big names of team TCGPlayer. "I think Block is extremely straightforward, with the exception being formats with very good mana and formats with interesting non-linears," referring to non-linear mechanics– that is things not like constellation or heroic – in development speak. "The last really interesting one was *Zendikar* block – with fetch-lands and good mana you could do anything in the format. If you look at *Shards of Alara*, block literally every player had [Bloodbraid Elf](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) in their deck," Woods explained with some exaggeration for effect. "*Scars of Mirrodin* was [Tempered Steel](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) and [Puresteel Paladin](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) – everything was artifact and extremely linear." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/woods.jpg)
+![](https://i.ormos.uk/5b/e6/5be68d3454938163f98e17fc8f3642a47b907808701e090e400f48b543f4e75e.jpg)
 
 *Conley Woods, brewer extraordinaire, feels Block Constructed is less of a brewer's paradise, instead rewarding those who know how to tweak their deck to the correct 75 cards.* 
 

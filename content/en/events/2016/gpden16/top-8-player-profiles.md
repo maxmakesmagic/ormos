@@ -56,7 +56,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-severa.jpg)**
+**![](https://i.ormos.uk/5b/56/5b564f8a7875ace9a71ccb05ceceb7becde57586e738dbbb45c3cadce9a94f70.jpg)**
 
 **Name:** Matt Severa  
 **Age:** 37  
@@ -78,7 +78,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-hull.jpg)**
+**![](https://i.ormos.uk/06/da/06daa7ec34346a42072a2e5b06aec1b8c0aaf320d86c869b9abb6d494f2dc04e.jpg)**
 
 **Name:** Ben Hull  
 **Age:** 34  
@@ -100,7 +100,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-snyder.jpg)**
+**![](https://i.ormos.uk/4d/f0/4df04f9ef7da2bb7b6c5bd428dec861caca7b7c60f1ea83a931426aad07cfa08.jpg)**
 
 **Name:** Michael Snyder  
 **Age:** 30  
@@ -122,7 +122,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-rubin.jpg)**
+**![](https://i.ormos.uk/86/92/86920d908412a5d2404b1ddcefb1faeed8e27da00aab7dc292e68beee8204e2b.jpg)**
 
 **Name:** Steve Rubin  
 **Age:** 24  
@@ -144,7 +144,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-wolbers.jpg)**
+**![](https://i.ormos.uk/13/a1/13a1f42d8603620e776af8fe5f6cab53cc8e0f22c5f1f46d4b8aebccb2475141.jpg)**
 
 **Name:** Andrew Wolbers  
 **Age:** 27  
@@ -166,7 +166,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-pisano.jpg)**
+**![](https://i.ormos.uk/3e/48/3e48c9596f78072a2947a0da971789e014c228f355f91e4db7af00be05208885.jpg)**
 
 **Name:** Rob Pisano  
 **Age:** 32  
@@ -188,7 +188,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-manfield.jpg)**
+**![](https://i.ormos.uk/99/64/9964c5c7282b70de058181b1394e6795c724c24f7a9eeef889d2e50304dcfcee.jpg)**
 
 **Name:** Seth Manfield  
 **Age:** 26  
@@ -210,7 +210,7 @@ The Top 8 competitors at Grand Prix Denver ranged from first-time Pro Tour quali
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpden16/t8-nagro.jpg)**
+**![](https://i.ormos.uk/fa/7a/fa7a649a6b466ff971991975da65e9c463cbe684772d5f143b1a4036ccd72ab7.jpg)**
 
 **Name:** Jacob Nagro  
 **Age:** 21  

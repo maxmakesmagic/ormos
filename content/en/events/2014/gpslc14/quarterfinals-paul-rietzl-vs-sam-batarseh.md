@@ -86,7 +86,7 @@ Batarseh's deck was built for speed, powering out early attackers with cards lik
 
 Batarseh's [Borderland Marauder](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Marauder) led the way early in the second game, and after [Inferno Fist](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Fist) dropped onto it Rietzl's life total plummeted. [Invasive Species](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Species) joined the fray, leaving Rietzl's Welkin tern woefully behind in the race and unable to block. 
 
-![](http://media.wizards.com/2014/events/gpslc14/batarseh_qf.jpg)
+![](https://i.ormos.uk/61/d8/61d8ee5871104befb77436b174cf318c703269abd23ae5a71a5d8f917d8942d6.jpg)
 
 *Batarseh's blistering attacks left Rietzl's life total burned out.* 
 

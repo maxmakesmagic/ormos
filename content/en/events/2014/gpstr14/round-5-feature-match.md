@@ -76,7 +76,7 @@ Now it was Patarca's turn to make the first move with [Wetland Sambar](https://w
 
 However, before long, Patarca ran out of steam and never even drew another creature. Meanwhile, Floch took control of the battlefield with [Thousand Winds](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand+Winds) and a morph that later turned out to be [Snowhorn Rider](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider).
 
-![](http://media.wizards.com/2014/events/gpstr14/fm5_floch.jpg)
+![](https://i.ormos.uk/a5/cd/a5cdf25b3658de770f15b1039d71152e371c85f75e979462805d1c0905c0d7c2.jpg)
 
 *Ivan Floch*
 

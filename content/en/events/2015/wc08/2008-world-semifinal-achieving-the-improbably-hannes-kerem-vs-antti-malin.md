@@ -54,7 +54,7 @@ render_recovery: []
 ---
 **Game 1**  
   
-![](http://media.wizards.com/2015/events/wc08/sf2_malin2.jpg)
+![](https://i.ormos.uk/ff/3f/ff3f50f716de854da266bda04db219f4efb2b827f0d8a43662e7255d44fdb5df.jpg)
 
 Hannes Kerem had already dispatched one Faeries player as he sat down with his Kithkin deck to match wits with Antti Malin, the last of five Fae champions in the Top 8. As a member of the Estonian National Team he had not done so well in the team portion of Worlds, but thanks to his Top 8 performance, he was hot on the heels of Australian Aaron Nicastri for the title of Rookie of the Year. He even had a blazing start for the first game with a [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) and [Knight of Meadowgrain](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Meadowgrain). Malin, the more seasoned Top 8 competitor of the two, fired back with a [Spellstutter Sprite](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) to counter his opponent’s second attempt at [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny), though he was helpless as Kerem played a second one-drop in the same turn in the form of [Burrenton Forge-Tender](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burrenton+Forge-Tender).
 
@@ -72,7 +72,7 @@ Hannes Kerem 1, Antti Malin 0
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/sf2_kerem.jpg)
+![](https://i.ormos.uk/31/c5/31c5e6df967f413989d788a29b53660810d4551b0ddf30165cfc02b2931556c3.jpg)
 
 [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) was the first play from the Faeries deck in the second bout of the match, while Hannes Kerem continued a trend in the Top 8 of opening on Goldmeadow Stalwart into Knight of Meadowgrain. Malin used an [Agony Warp](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp) to kill the 2/2 Knight and Fog an attack from the Stalwart while slowly accruing a Faerie Rogue army of his own.
 
@@ -88,7 +88,7 @@ Hannes Kerem 2, Antti Malin 0
 
 **Game 3**
 
-![](http://media.wizards.com/2015/events/wc08/sf2_malin1.jpg)
+![](https://i.ormos.uk/b5/7b/b57b2e1dd158f5b3a9254342479a855bbf8828fd9c304239969366976fbf97a8.jpg)
 
 Hannes Kerem kicked the third game of the match off with a mulligan, a welcome beginning for Antti Malin who, in an 0-2 hole and playing for his tournament life, needed all the help he could get. “How bad?” he inquired of his opponent.
 
@@ -122,7 +122,7 @@ Hannes Kerem 2, Antti Malin 2
 
 **Game 5**
 
-![](http://media.wizards.com/2015/events/wc08/sf2_kerem_malin.jpg)
+![](https://i.ormos.uk/fe/d8/fed814f24112ff9744f00cd58cc94856441a84e2019e91da50b0277e74d23536.jpg)
 
 The final game of the match started off with a mulligan for Kerem, who opened on a [Figure of Destiny](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny). The 1/1 quickly became a 4/4 and dropped Malin to 13 after Malin had played a second-turn [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), which contributed to his decreasing life total. The Faerie Rogues served to chump the 4/4 Figure over the early turns, keeping Malin at a healthy -1 life each upkeep instead of -4 from the rampaging Kithkin Spirit Warrior.
 
@@ -132,7 +132,7 @@ When Kerem tried to increase the size of his clock with a [Ranger of Eos](https:
 
 Antti Malin was on the verge of the improbable, coming back against a bad matchup in an 0-2 hole. An attack for 8 forced Kerem to trade his [Wizened Cenn](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) for [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and fall to 9. He paid full price for a Goldmeadow Stalwart, which was allowed into play, then had to watch his last-prayer [Oblivion Ring](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) get countered by Spellstutter Sprite. The next attack took Kerem to 1, and with Malin at 7, Hannes was left with no outs.
 
-![](http://media.wizards.com/2015/events/wc08/sf2_shake.jpg)
+![](https://i.ormos.uk/7a/a6/7aa6fff791fc3dba138310418ef1c12f4067fd8163de25e2fcde41ca8b88a3c0.jpg)
 
 Antti Malin defeats Hannes Kerem 3-2 and advances to the Finals!
 

@@ -71,7 +71,7 @@ But nothing has held him quite like *Magic*.
 
 "We all got hooked. Not too much later \[*Unlimited Edition*\] came out, and we all bought our own starters. We would play with all the cards we owned and played for ante. We thought we were competitive, but no one knew what was good. \[Moxen\] were traded for basic lands. I lost a [Black Lotus](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) to ante. And that's how we played for a long time."
 
-![Adrian Sullivan](http://media.wizards.com/2017/images/daily/FEAT20170612_Sullivan.jpg)
+![Adrian Sullivan](https://i.ormos.uk/0c/a3/0ca312839520f0f25afdcb7e37ae2e162a408be78a39e81693a9e30cd59533bb.jpg)
 
 *Adrian Sullivan*
 

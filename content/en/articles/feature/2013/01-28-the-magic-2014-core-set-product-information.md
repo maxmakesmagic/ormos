@@ -99,11 +99,11 @@ The ***Magic** 2014 Core Set* features 249 black-bordered cards, including rando
 
 ### Intro Packs
 
-[![Lightforce](http://media.wizards.com/images/magic/daily/arcana/m14ip_ac16qt25wr.jpg)  
- Lightforce](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck1 "Click to view Lightforce.") [![Psychic Labyrinth](http://media.wizards.com/images/magic/daily/arcana/m14ip_jm70uo89ii.jpg)  
-Psychic Labyrinth](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck2 "Click to view Psychic Labyrinth.")[![Death Reaper](http://media.wizards.com/images/magic/daily/arcana/m14ip_lr59ti68yu.jpg)  
-Death Reaper](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck3 "Click to view Death Reaper.")[![Fire Surge](http://media.wizards.com/images/magic/daily/arcana/m14ip_cp30eo49ri.jpg)  
-Fire Surge](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck4 "Click to view Fire Surge.")[![Bestial Strength](http://media.wizards.com/images/magic/daily/arcana/m14ip_gh58tu67yy.jpg)  
+[![Lightforce](https://i.ormos.uk/23/dd/23dd0396499d8014285a670e54aad4a044831ae77c41382774b524285d4de3fd.jpg)\
+ Lightforce](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck1 "Click to view Lightforce.") [![Psychic Labyrinth](https://i.ormos.uk/d8/46/d846b5745ba2cabb07ad47edb2dcbea32f1032cf8997d15ab07127c4763b148c.jpg)\
+Psychic Labyrinth](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck2 "Click to view Psychic Labyrinth.")[![Death Reaper](https://i.ormos.uk/6c/bf/6cbf92694ecfdf4a421e5a868861d240e679f4ac895d14055e20c40318dcf81b.jpg)\
+Death Reaper](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck3 "Click to view Death Reaper.")[![Fire Surge](https://i.ormos.uk/f8/24/f82426d5d420e3ee9ad2207b3371d117cf77c1ce46a44759b20d16abaef35673.jpg)\
+Fire Surge](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck4 "Click to view Fire Surge.")[![Bestial Strength](https://i.ormos.uk/c5/a9/c5a9047189ad9d3920f36c2a2dafcb9f0581ac61503ab8563386e7f024dbc5ba.jpg)\
 Bestial Strength](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/intropacks#deck5 "Click to view Bestial Strength.")
 
 Ignite Your Spark

@@ -65,7 +65,7 @@ In his Top 8 profile, Robert Jurkovič claimed that he has "only" been the 2010 
 
 The first game had quickly turned into a race between Dezani's [Sylvan Caryatid](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) that helped him accelerate into big creatures against Robert Jurkovič's good curve of [Agent of Horizons](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons), [Horizon Chimera](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Chimera) and [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-huge-field.jpg)  
+![](https://i.ormos.uk/5e/fc/5efcb84f2c35fe33e5bb57e73531f7add8afed098f1cdf3a6608cb3daf70071e.jpg)\
  *Despite being on the draw, Dezani was the first to recruit some huge creatures thanks to [Sylvan Caryatid](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)!* 
 
   
@@ -76,7 +76,7 @@ That changed when Jurkovič found his own accelerator: [Prophet of Kruphix](http
 
 [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) went in for the third time; it was now a 5/5 creature. Jurkovič cast [Meletis Charlatan](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meletis+Charlatan) when the attack was declared (which was possible thanks to [Prophet of Kruphix](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix)). Together with [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper), it double blocked the attacker. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-double-block.jpg)  
+![](https://i.ormos.uk/2d/88/2d88c727786ecd76965c00dc2f2d82e648c36050fc3612c4b279817ae3abab25.jpg)\
  *Jurkovič didn't mind losing 2 creatures for the price of one!* 
 
   
@@ -104,7 +104,7 @@ This time it would be Jérémy Dezani going first and he had a much more aggress
 
 Dezani was clearly curious and he also seemed fearless, attacking with both of his creatures. [Feral Invocation](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation) was the Instant of Jurkovič's choice, but a [Pharika's Cure](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) from Dezani's hand was a great answer! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/05-cure.jpg)  
+![](https://i.ormos.uk/1c/e3/1ce3d7c7a36baa9afdf1a12a87e46b67e94a3ca6a817f46e5a1e8bb40c940f28.jpg)\
  *This chain would get even bigger in just a second!* 
 
   
@@ -117,7 +117,7 @@ Dezani enchanted his [Marshmist Titan](https://web.archive.org/web/2014032300000
 
 Jurkovič was now busy looking for answers; [Fate Foretold](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fate+Foretold) helped him find it, he went in with [Nylea's Emissary](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Emissary) and he then played [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/06-dezani-unloading.jpg)  
+![](https://i.ormos.uk/61/bb/61bb4a5a7a88e1ab514b25b1824085394c36d2a33851eecccc5625f3f9a7ef95.jpg)\
  *Dezani decided that it was now the perfect time to unload his hand!* 
 
   
@@ -138,7 +138,7 @@ In the last game, both players found creatures with matching stats; Jurkovič se
 
 Jurkovič attacked with [Pheres-Band Tromper](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Tromper) and Dezani blocked with the identically matched creature, causing both to bite the dust. He then added [Agent of Horizons](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons) so he finally had a more reliable way to deal damage no matter what Dezani would throw in his way. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/07-agent-attack.jpg)  
+![](https://i.ormos.uk/c3/43/c343342c171de7f6dab5aee4378add9cce3c75532979a5f1a0ec0bf3d32e9e48.jpg)\
  *Jurkovičfinally found a key to pick the lock of Dezani's defenses!* 
 
   
@@ -149,7 +149,7 @@ Dezani added a [Marshmist Titan](https://web.archive.org/web/20140323000000/http
 
 Dezani knew that Jurkovič's multi colored creature would most likely turn the tide in Jurkovič's favor if it only had enough time to provide his opponent with lots of extra mana. A [Time to Feed](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Feed) was supposed to take care of it, but [Crypsis](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypsis) was the perfect answer from Jurkovič! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/08-crypsis.jpg)  
+![](https://i.ormos.uk/71/97/7197f53d2fc58fde6964976fdf07212fbb566c1bd09eab585e588dc319f944b8.jpg)\
  *A timely Crypsis from Jurkovič saved his all important [Prophet of Kruphix](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix)!* 
 
   
@@ -158,7 +158,7 @@ At the start of Jurkovič's turn, a [Pharika's Cure](https://web.archive.org/web
 
 [Erebos's Emissary](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary) enchanted the Titan the following turn and it dealt 7 damage to Jurkovič. He didn't have anything to stop the attack and when he just drew another land and passed play right away again, it became somewhat apparent to Dezani that his opponent was only holding on to two more lands in his hand! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/09-attack.jpg)  
+![](https://i.ormos.uk/19/f9/19f90d8dfefdb84ca5acf7e09b190ffcc6597214c0072aedb4a88a80cc506537.jpg)\
  *All the extra mana in the world wouldn't help Jurkovič who waited for his deck to provide him with a creature!* 
 
   

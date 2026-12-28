@@ -47,7 +47,7 @@ render_recovery: []
 How were their Sealed decks? How did their drafts turn out? Learn more about the Top 8 competitors of Grand Prix Washington DC 2014 competitors in the profiles below!
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_john.jpg)
+![](https://i.ormos.uk/ac/69/ac6981cd4fdd0c14a0ff267b740e5a6111ab4ac462c647da0d2e754f92d181c7.jpg)
 
 ### Alex John
 
@@ -72,7 +72,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
 [Akroan Mastiff](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Mastiff) and Hunter's Prowess won me pretty much all my rounds. Woof. Woof.
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_league.jpg)
+![](https://i.ormos.uk/ae/64/ae64c409fcedc073c73f3827f387020c419a17c552d5c928d2c7d529fed2b44a.jpg)
 
 ### Charles League
 
@@ -97,7 +97,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
 [Fleetfeather Cockatrice](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfeather+Cockatrice) and [Scourge of Fleets](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Fleets) were amazing in Sealed. Ajani's Presence was good in both drafts.
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_jensen.jpg)
+![](https://i.ormos.uk/9d/8b/9d8b25ec5e620b4c37469fbe5634e62b3e82cc2e797d1383b998e4c3a65805c3.jpg)
 
 ### William "Huey" Jensen
 
@@ -122,7 +122,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
  Sealed: a vast assortment of black removal. Draft 1: two copies of [Tymaret, the Murder King](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King). Draft 2: [Shipwreck Singer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer).
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_fulk.jpg)
+![](https://i.ormos.uk/9d/a4/9da4edf6d724fd02a1fbf352cb50cd765638801b9d38a8ae1f1252bc0b4a4b89.jpg)
 
 ### David Fulk
 
@@ -147,7 +147,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
  Sealed: [Grim Guardian](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Guardian) and [Dictate of Erebos](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Erebos). Draft 1: Nothing; it was a bad deck. Draft 2: [Nullify](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify) and [Prescient Chimera](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera).
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_sigrist.jpg)
+![](https://i.ormos.uk/62/ea/62eab0319792ebbf610ba1d7cd1e43118152b1beef8e5b193fe3767321dd2926.jpg)
 
 ### Mike Sigrist
 
@@ -172,7 +172,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
  Fleecemain Lion and [Colossal Heroics](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Heroics) in Sealed: The best creature and the best trick. [Hour of Need](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need) was my best card in the first draft; [Wingsteed Rider](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) in the second.
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_watanabe.jpg)
+![](https://i.ormos.uk/a4/3f/a43fe1fca2998e1617ef40a2b4831699545b9f21fb90a5046f11c9208702608d.jpg)
 
 ### Yuuya Watanabe
 
@@ -197,7 +197,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
 [Golden Hind](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind). It works all the time.
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_calcano.jpg)
+![](https://i.ormos.uk/ac/de/acde104e44e0b22ef0ecece73f72f913ea29f201bc9e58107e759af5ae6b2043.jpg)
 
 ### Christian Calcano
 
@@ -222,7 +222,7 @@ How were their Sealed decks? How did their drafts turn out? Learn more about th
  Sealed - [Courser of Kruphix](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) for sure. The card advantage and life gain is too good in Sealed. Draft - [Fearsome Temper](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Temper) in the first deck led to explosive draws. [Bladetusk Boar](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar) in the second deck because he's overpowered.
 
   
-![](http://media.wizards.com/2014/events/gpdc14/t8_yam.jpg)
+![](https://i.ormos.uk/1b/fb/1bfbc57f9930c3bb1913638fe586b820118c07c95fa948850f20c6ab93cb19e4.jpg)
 
 ### Yam Wing Chun
 

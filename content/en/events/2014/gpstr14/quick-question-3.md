@@ -54,31 +54,31 @@ render_recovery: []
 ---
 We asked a couple of the best players in the room to pick a winner for the upcoming World Championship. Here's what they said:
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_dickmann.jpg)
+![](https://i.ormos.uk/fb/86/fb86c2c6decb9911ee7f151a410b9b38921ed2abc8670b12a39a51f28376dfd5.jpg)
 
 ***Patrick Dickmann:** I'm rooting for Jérémy Dezani. A good friend and a funny guy.* 
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_edel.jpg)
+![](https://i.ormos.uk/ae/ff/aeff18fe5e105e4b1009e2129815e1f482590f7da3bf8831f06cf20486ee6231.jpg)
 
 ***Willy Edel:** Someone from South America or Asia. I don't think a European or American player will win. If I had to pick someone who's not me, it'd be Lee Shi Tian.* 
 
  
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_damodarosa.jpg)
+![](https://i.ormos.uk/a2/1e/a21ee5b557af1f519f2405e939f636078f29b5e9ebdc08093b9aadb83cda1971.jpg)
 
 ***Paulo Vitor Damo da Rosa:** Hopefully me!* 
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_shenhar.jpg)
+![](https://i.ormos.uk/15/d5/15d520ae63a472f44856f4bd9c32a64d66b28da2d5d8bf8a2b0294632a71cf9c.jpg)
 
 ***Shahar Shenhar:** I will. Not just this year but next year too. We'll have to see about 2016."* 
 
  
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_anteri.jpg)
+![](https://i.ormos.uk/bd/49/bd49157aebf44c862c8247334aeb86c73dda809b4502791e9de6eeb39f64757c.jpg)
 
 ***Fabrizio Anteri:** I like Ivan Floch.* 
 
-![](http://media.wizards.com/2014/events/gpstr14/qq_juza.jpg)
+![](https://i.ormos.uk/3c/54/3c549b7c63e6d48bc0ce0d2e238dc6a9c8ec6aa7db7e1f1fd63fbdd4c2e40f1d.jpg)
 
 ***Martin Jůza:** Paulo \[Vitor Damo da Rosa\].* 
 

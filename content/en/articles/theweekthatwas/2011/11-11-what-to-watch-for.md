@@ -121,7 +121,7 @@ Paulo Vitor Damo da Rosa, much like LSV, has done pretty much everything there i
 
 Paulo has three Top 8s at the Grand Prix level this season, including his win in Singapore, a surprising Legacy Top 8 in Providence, and his recent finish in Santiago. He seems to get a Pro Tour Top 8 just about every season and has fallen short of that mark thus far this year with "only" two Top 64 finishes to show for 2011. He is 13 points off the lead, so he will need to make up a little ground in San Diego and post something similar to his Worlds finish from last season to close that gap. Keep in mind that his next Top 8 will pull him into a tie with Darwin Kastle on the lifetime list, with only the likes of Gabriel Nassif, Kai Budde, and Jon Finkel having more than that.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_shuhei_poy.jpg)  
+![](https://i.ormos.uk/bb/6b/bb6b6422314d2cc958a2253d8eda2b95d6172a7c9eefec03dfc5ac762b4d0da4.jpg)
 
 Somehow Hall of Famer elect Shuhei Nakamura has only one Grand Prix Top 8 this season and zero Pro Tour Top 8s. Yet he is sitting just 13 points off the lead heading into this stretch run, a run that will see him inducted into the Hall of Fame on a weekend he could potentially win his second Player of the Year title. It seems crazy that with just a Top 64 PT finish and one GP Top 8 he could be in the thick of yet another Player of the Year race, but he has continually finished with two and three points in GP forays that have seem him go back and forth from Europe, to Asia, to South America, back to Asia, and finally on to North America. If anyone on the leaderboard is due for a hot streak, it is the incoming Hall of Famer. It would be a crazy way to end Worlds.
 

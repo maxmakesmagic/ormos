@@ -63,7 +63,7 @@ There is some [Jeskai Ascendancy](https://web.archive.org/web/20141116000000/htt
 
 Both players made it to Day 2 and when I spoke to them, Joao Choca was 9-1. The big change in their list is, they cut [Noble Hierarch](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) and added [Fatestitcher](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher). "We also changed a lot of the card draw, basically replaced all the Wisps in the original build," Sajgalik added. In their version, [Fatestitcher](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher) is put into the graveyard with the help of [Faithless Looting](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), [Thought Scour](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour), [Ideas Unbound](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ideas+Unbound), or [Jeskai Ascendancy](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) itself, of course, and then acts as a mana creature with haste that costs one blue mana. 
 
-![](http://media.wizards.com/2014/events/gpmad14/dt_sajgalik_choca.jpg)
+![](https://i.ormos.uk/e6/f7/e6f7f0d9c1498f4fbb8548036dc765b64f51bd0eb4251d90cbcaff4ba1b77e0b.jpg)
 
 *Eduardo Sajgalik and Joao Choca* 
 

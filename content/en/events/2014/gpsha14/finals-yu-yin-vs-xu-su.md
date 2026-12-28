@@ -70,7 +70,7 @@ This gave Yu a second Spirit token. All this while, Yu was holding [Abzan Charm]
 
 Sure enough, Xu tried a second copy of [Savage Punch](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch), and Yu responded by exiling [Snowhorn Rider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider). Yu was waiting for this blowout. Eventually, the pair of tokens finished Xu off.
 
-![](http://media.wizards.com/2014/events/gpsha14/Finals-Yu-Yin.jpg)
+![](https://i.ormos.uk/f6/e9/f6e9889fd890ebd7f675188be0c9ed921ea53a716abd007c934a6f73addd3163.jpg)
 
 *Yu sandbags [Abzan Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) and lays in wait.* 
 

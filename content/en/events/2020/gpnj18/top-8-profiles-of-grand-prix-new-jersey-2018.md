@@ -52,7 +52,7 @@ archive_source:
   sha256: 8928458775fbabcf554f06286eb53e3956e023c0bebdcee62329bc0ae10b8ed2
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpnj18/t8_nelson.jpg)
+![](https://i.ormos.uk/7d/76/7d7679c6f340c4cef360e3c0fe7a5c7da85a6ad393fab58f89bb2704344f6a63.jpg)
 
 **Name:** Brad Nelson
 
@@ -92,7 +92,7 @@ I am Legion.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_sirhan.jpg)
+![](https://i.ormos.uk/44/bf/44bf65bb6e9b3c34e9f6aa91e232ac3c34bbdf20554af9967c464caaf4ece4a6.jpg)
 
 **Name:** Nizar Sarhan
 
@@ -128,7 +128,7 @@ Boros, because I’m assertive and composed.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_kulik.jpg)
+![](https://i.ormos.uk/57/18/57189c1abb6f4c46441cb644ed6d082926a53ec2e9930d18e65ef94565d1b951.jpg)
 
 **Name:** Lirek Kulik
 
@@ -166,7 +166,7 @@ Dimir. And Azorius.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_turgeon.jpg)
+![](https://i.ormos.uk/b3/f0/b3f0eb7ecd1a2c9846f4225ee82eaff4f6e13b749d07496300e6155095372269.jpg)
 
 **Name:** Zac Turgeon
 
@@ -204,7 +204,7 @@ Orzhov.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_sajgalik.jpg)
+![](https://i.ormos.uk/47/4f/474f609e309244c1c65b6fd095ccea6a2e3e501d8e2485e86268a3f047bfd0da.jpg)
 
 **Name:** Eduardo Sajgalik
 
@@ -250,7 +250,7 @@ Simic. Of course!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_kassis.jpg)
+![](https://i.ormos.uk/a8/c1/a8c17c7fe9e47bcf06c82e6f74c7b10245e67f0bcf8835d8a1927f828cb595ef.jpg)
 
 **Name:** Eli Kassis
 
@@ -288,7 +288,7 @@ Izzet, favorite colors.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_pastore.jpg)
+![](https://i.ormos.uk/31/0d/310d09e2953c10cc15769d43fe7e34211e175c74d17b146bbec0b558622b29ac.jpg)
 
 **Name:** Kellen Pastore
 
@@ -328,7 +328,7 @@ One of the white ones. I like community. Not Orzhov.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpnj18/t8_gonzalez.jpg)
+![](https://i.ormos.uk/ba/c2/bac28062e517f1b571b99c8677d15830f22bc6c0d297dbd5ea71f90ac0a8eae8.jpg)
 
 **Name:** Fernando David Gonzalez
 

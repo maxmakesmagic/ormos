@@ -61,7 +61,7 @@ render_recovery:
 ---
 There are a handful of players the caliber of Paul Rietzl. The Pro Tour Hall of Fame elect, multiple Grand Prix and Pro Tour Top 8 player – winning Pro Tour Amsterdam in 2010 and Grand Prix San Jose (with his teammates Matt Sperling and David Williams) and Mexico City in 2012 – is undoubtedly one of the game's greats. With his career and successes spanning both Limited and Constructed formats, his understanding and approach to the game is insightful and entertaining.
 
-![](http://media.wizards.com/2014/events/gpslc14/rietzl_d2.jpg)
+![](https://i.ormos.uk/c3/9f/c39f8b4eef2fd48df11409ab0f3381079f6ba9ede5d7cca7a7ee503f68c1eec8.jpg)
 
 *Pro Tour Hall of Fame elect and 13th-ranked Paul Rietzl is one of the game's greatest players.* 
 

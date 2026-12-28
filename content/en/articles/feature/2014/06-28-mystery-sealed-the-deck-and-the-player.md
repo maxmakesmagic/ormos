@@ -128,7 +128,7 @@ The Deck
 
 The Player? None other than Pro Tour *Journey into Nyx* top 8 competitor and tournament report rapper [Jamie Parke](http://www.youtube.com/watch?v=KVxS5cvSZmk). The New York resident turned out to be touring Europe with his newly retired father. Other than visiting the beautiful lakes of the area, he decided to stop by for a shot at a few extra Pro Points and the chance to kiss *Theros* Block farewell here in Milan.
 
-![](http://media.wizards.com/2014/events/gpmil14/Jamie-Parke.jpg)
+![](https://i.ormos.uk/a8/69/a869c19513d4839fbc6ec107a13b57e9a243299702a55f76ec8dd2cc5c3f629d.jpg)
 
 Among the 50 or so Sealed Deck pools I have encountered the last few weeks on *Magic Online* and here in Milan Parke's turned out to be one of the more interesting. The first, and really only color he could rule out was Blue, which only had a few playable cards in total. But after that is was trickier. White had a good curve of creatures starting at casting cost two, along with two copies of the ever so powerful [Hopeful Eidolon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon).
 

@@ -71,7 +71,7 @@ Juza needs a result this weekend a bit more than Stark does, having just fallen 
 
 Stark, meanwhile, already has the Hall of Fame, a (so far) strong season, and the inside track to the season's most prestigious tournament. He was doing just fine.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r1_juza_stark.jpg)
+![](https://i.ormos.uk/25/0b/250b1c8f469fc2cb29d6951d2696fe341754056ac9d811984e865dac093812d9.jpg)
 
 *No. 4 Ranked Player Ben Stark and Martin Juza are ready for a first-round match between teammates.* 
 

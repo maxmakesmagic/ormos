@@ -66,7 +66,7 @@ render_recovery: []
 
 ***Anthony "Ranggor" Hallett:** "[Generator Servant](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant). Won the day so many times with [Elvish Mystic](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) to bring out a turn four [Siege Dragon](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Dragon)."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_MaitlandCameron.jpg)
+![](https://i.ormos.uk/0d/32/0d32801d01920f1a3d8ec71cd340b52016270fa8285c8e98e5ce372e9b3fb203.jpg)
 
 ***Maitland Cameron:** "Triple [Triplicate Spirits](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)."* 
 

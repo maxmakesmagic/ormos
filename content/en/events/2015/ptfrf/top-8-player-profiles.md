@@ -56,7 +56,7 @@ Meet the eight players who battled their way to the Sunday playoff rounds of Pro
 
 # Eric Froehlich
 
-**![](http://media.wizards.com/2015/events/ptfrf/top8_froehlich.jpg)**
+**![](https://i.ormos.uk/38/6a/386a2c179193ad7a830a22c81800edc73d834a75d67a43bd4a2c5e72f6d4648a.jpg)**
 
 **Age:** 30
 
@@ -100,7 +100,7 @@ They haven’t invented words to express that quite yet.
 
 # Antonio Del Moral León
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_leon.jpg)
+![](https://i.ormos.uk/1a/2c/1a2c56f3362082ec547ea293b1dfa50f99a804bbf633515d9000d6229afa24a4.jpg)
 
 **Age:** 20
 
@@ -140,7 +140,7 @@ A lot of satisfaction due to the effort.
 
 # Jelger Wiegersma
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_wiegersma.jpg)
+![](https://i.ormos.uk/e0/b9/e0b98d08b976d1c8e2c0fb67749a90e94e0d894da3ac999e323ae2cd405222b3.jpg)
 
 **Age:** 32
 
@@ -182,7 +182,7 @@ Winning an individual Pro Tour has always been the one big accomplishment missin
 
 # Seth Manfield
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_manfield.jpg)
+![](https://i.ormos.uk/be/01/be0107015cab32fb3a8d6d90471d934cbad55b9b9a6e44859099b60e62161e2d.jpg)
 
 **Age:** 24
 
@@ -222,7 +222,7 @@ I have always dreamed about winning a Pro Tour. The first step is the Top 8. Now
 
 # Justin Cohen
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_cohen.jpg)
+![](https://i.ormos.uk/ee/65/ee65abb3ca0db392d828c95139eb49a1a4789576aa0eef1a97b102790d52e411.jpg)
 
 **Age:** 29
 
@@ -262,7 +262,7 @@ I don’t have to get a job.
 
 # Jacob Wilson
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_wilson.jpg)
+![](https://i.ormos.uk/b1/0e/b10e59cd03b2ac9b75eb742779bc9986174e369bfeb4f0739ab3af4b4e572914.jpg)
 
 **Age:** 19
 
@@ -304,7 +304,7 @@ It would be validating all the effort I have put in.
 
 # Lee Shi Tian
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_tian.jpg)
+![](https://i.ormos.uk/c1/66/c166a1565a0861bc98be489380a02333ff5b9640122b7dc694a84b8338c9b0b5.jpg)
 
 **Age:** 27
 
@@ -349,7 +349,7 @@ A dream coming true—which is hard for a Hong Kong-er.
 
 # Jesse Hampton
 
-![](http://media.wizards.com/2015/events/ptfrf/top8_hampton.jpg)
+![](https://i.ormos.uk/a9/41/a941ca48de06f14bf7eee9de12883e72803dc1c30558533d0e9e460aac20ac5b.jpg)
 
 **Age:** 25
 

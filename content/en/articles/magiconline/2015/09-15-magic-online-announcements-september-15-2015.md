@@ -277,7 +277,7 @@ The MOCS 2015 October Season runs from September 30, 2015, through October 28, 2
 
 The September MOPR period runs from September 30, 2015, through October 28, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_scythe_leopard.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_ultimate_price.png)
+![](https://i.ormos.uk/d8/d0/d8d06cf584db0cff1af716e50bb38804b9f191a55d3c44b8ed8702b73cca4bd0.png)![](https://i.ormos.uk/9a/fd/9afd9fd387dc95fc30b5debd670593a9ec2c9c10ea7648450a75a307e55bfc38.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard">Scythe Leopard</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price">Ultimate Price</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

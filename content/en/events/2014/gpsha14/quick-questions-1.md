@@ -58,7 +58,7 @@ Do you play or draw in Sealed, and how many lands is correct?
 
 ***Lee Shi Tian:** Play. 17.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Tiago-Chan.jpg)
+![](https://i.ormos.uk/0b/90/0b9027ceddae5bb7c519ec90e37aa9a5ea1568fd468bd11cf9eb63b25469f722.jpg)
 
 ***Tiago Chan:** Play. 18.* 
 

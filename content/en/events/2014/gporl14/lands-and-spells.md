@@ -217,7 +217,7 @@ In all honesty, Ascalon wasn't far behind when it comes to incredible power:
 
 The deciding game was about as anarchic as you might expect. Highlights include Lax wiping the board entirely with [Duneblast](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) (he had no creatures, and was forced to blow up the world to get back into the game), with Ascalon ripping his fourth color Mountain to power out [Butcher of the Horde](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde). That stayed on the battlefield for less time than ice cream in a sauna, and Lax was able to take control with a simply vast [Hooded Hydra](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Hydra).
 
-![](http://media.wizards.com/2014/events/gporl14/Lax%20%28left%29%20and%20Ascalon%20%28right%29.JPG)
+![](https://i.ormos.uk/7e/06/7e061d05f950a3338cf93fecfb0c221b213243d6801dbfb00dc6ee5accdeb7e2.jpg)
 
  
 

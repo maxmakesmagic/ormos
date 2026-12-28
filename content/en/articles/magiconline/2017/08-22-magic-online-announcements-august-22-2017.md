@@ -122,7 +122,7 @@ Keep your eyes peeled this Wednesday for the decklists and other details regardi
 
 You heard it right, Vintage Leagues will soon be available on *Magic Online*! Check out Lee Sharpe's article [here](/en/articles/magiconline/2017/08-22-vintage-leagues-begin-august-30) for all of the exciting details!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

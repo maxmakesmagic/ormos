@@ -90,7 +90,7 @@ In a match that could be as grindy as this one, Chapin spied the first bit of ad
 
 As we passed into the mid-game, things started speeding up. [Fleecemane Lion](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) made a brief appearance on the battlefield before dying a hero's death to [Hero's Downfall](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). [Brimaz, King of Oreskos](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) showed up as well and started attacking. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/f_chapin1.jpg)
+![](https://i.ormos.uk/34/58/34589d14710f2c1ff1ce270bdda8bc9b1c29152f45056dd66e4ac6c40c5f8078.jpg)
 
 *Chapin's cats provide plenty of early game oomph.* 
 

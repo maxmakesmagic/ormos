@@ -87,7 +87,7 @@ And now, we fondly present the full-art tokens of *Commander Legends*!
 
 ![Angel](https://media.wizards.com/2020/cmr/en_sTFCwBr6fG.png)![Soldier](https://media.wizards.com/2020/cmr/en_osnA6sXQAQ.png)![Spirit](https://media.wizards.com/2020/cmr/en_ydD5zzVFJy.png)
 
-![Salamander Warrior](https://media.wizards.com/2020/cmr/en_hBhTCjX7kI.png)![Thrull](https://media.wizards.com/2020/cmr/en_BIWrPsAvAR.png)![Zombie](https://media.wizards.com/2020/cmr/en_awAuwqn3O7.png)
+![Salamander Warrior](https://i.ormos.uk/aa/47/aa471e4b932b4296a7a8ae3e617df82ea7798e475330b22d08163251a751b9e3.png)![Thrull](https://media.wizards.com/2020/cmr/en_BIWrPsAvAR.png)![Zombie](https://media.wizards.com/2020/cmr/en_awAuwqn3O7.png)
 
 ![Dragon](https://media.wizards.com/2020/cmr/en_2oDelQhkFu.png)![Elf Warrior](https://media.wizards.com/2020/cmr/en_oBmDoonE15.png)![Golem](https://media.wizards.com/2020/cmr/en_qgtC0N8hOe.png)
 

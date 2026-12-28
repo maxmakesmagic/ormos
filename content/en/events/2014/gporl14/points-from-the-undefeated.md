@@ -58,7 +58,7 @@ Going into the round there were seven players playing for a possible 8-0-1 recor
 
 In the battles to achieve a truly astonishing 9-0 Day 1 finish, five emerged from the smoldering battlefield: all three of Gabriel Rogasner, Jason Southworth, and Dominic Ceresani rallying the Mardu to their cause; Ian Farnung outlasting with the Abzan; and Daniel Reyes with an aggressive Jeskai crew.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_ceresani-mardu.jpg)
+![](https://i.ormos.uk/29/bd/29bd17cfadc555f785dfb213f5b85787e296b5131a806abc82a2c7f57f04b6d2.jpg)
 
 *Dominic Ceresani could both go wide with [Bloodsoaked Champion](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion), multiple copies of [Ponyback Brigade](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade), and a [Trumpet Blast](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trumpet+Blast); or set up a turn of the tides with [Act of Treason](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) and [Deflecting Palm](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflecting+Palm).* 
 

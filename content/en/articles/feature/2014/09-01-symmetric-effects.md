@@ -145,7 +145,7 @@ Symmetry in *Khans of Tarkir*
 
 With that background on symmetric effects, I'm thrilled to share with you an exclusive preview card from *Khans of Tarkir*!
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mjpwadzslx.png)
+![](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)
 
 You can tell from the first three words that this is going to be a big one. "Destroy all creatures" is a game-breaking effect that can be worth playing at virtually any mana cost. As it happens, End Hostilities is efficiently costed at only five mana, and even has another important ability to boot: "and all permanents attached to creatures." This means Equipment, Auras with bestow, and other Auras attached to creatures (these would normally die along with the creatures, but it could come up that they're still destroyed if the creature is indestructible or gets regenerated). Talk about blowing up the world!
 

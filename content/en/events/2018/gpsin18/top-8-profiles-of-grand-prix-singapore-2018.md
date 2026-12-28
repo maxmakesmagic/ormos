@@ -56,7 +56,7 @@ After fifteen rounds of Swiss, who were the eight players who rose to the top?
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Tamada.jpg)
+![](https://i.ormos.uk/26/60/266013f7309f063312a7c2e7bbd960145c3d03c843d99f93ffdc99c9a99e61c9.jpg)
 
 **Name:** Ryoichi Tamada
 
@@ -86,7 +86,7 @@ Nicol Bolas, the Arisen
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Ichikawa.jpg)
+![](https://i.ormos.uk/61/d9/61d9f86de31f8482c6a9f9f5b108c106e6f12dca8996f33367eadf85a489d24f.jpg)
 
 **Name:** Yuuki Ichikawa
 
@@ -116,7 +116,7 @@ Vivien Reid
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Sato.jpg)
+![](https://i.ormos.uk/6c/45/6c45ecf63e0653b732558474f5af003094397bb3bfa51023aa04c7e2b32bf5b7.jpg)
 
 **Name:** Rei Sato
 
@@ -146,7 +146,7 @@ Chromium, the Mutable
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Kowalski.jpg)
+![](https://i.ormos.uk/7a/e1/7ae1173ca1561549a34dc0f9a8a4758138f842c7d7a7fe2e77ff4b1313ce511c.jpg)
 
 **Name:** Grzegorz Kowalski
 
@@ -176,7 +176,7 @@ I didn't check out the card gallery yet!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Okamoto.jpg)
+![](https://i.ormos.uk/cc/bb/ccbb0eb3631478deab8c429b94205bd4f4877fc800b8deb9d6fc6578d2b770ef.jpg)
 
 **Name:** Ryo Okamoto
 
@@ -206,7 +206,7 @@ Bone Dragon!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Chan.jpg)
+![](https://i.ormos.uk/9f/2e/9f2e391fc3c192abbddce65b7d5a73be051f0bd5722137f62e320bdbd1e8a379.jpg)
 
 **Name:** Andy Chan
 
@@ -236,7 +236,7 @@ Viashino Pyromancer.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Li.jpg)
+![](https://i.ormos.uk/4b/c6/4bc6275e474254dbcdd9ea8e635938aa1412eb4734effe2aa4dee5e7dad26d9f.jpg)
 
 **Name:** Li Jingyang
 
@@ -266,7 +266,7 @@ Nicol Bolas, the Arisen
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Top8_Ohki.jpg)
+![](https://i.ormos.uk/f8/6c/f86c4b77676523cb372c3a714501cb3c527378125c7cdf62283a869e68bc7ad5.jpg)
 
 **Name:** Tatsuhiko Ohki
 

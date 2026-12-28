@@ -132,13 +132,13 @@ Last week, Brandon Kreines introduced the [*Magic Online* Feedback Program](/en/
 
 The MOCS 2015 November Season runs from October 28, 2015, through November 25, 2015. The promo card is:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOCS_griselbrand.png)
+![](https://i.ormos.uk/ca/c8/cac8a839b702040900f138fa0cbc1f92e25c7cd0f18ade17abee013c35fe960d.png)
 
 [Griselbrand](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand)
 
 The November MOPR period runs from October 28, 2015, through November 25, 2015. Here are the promo cards:
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_ruinous_path.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_roast.png)
+![](https://i.ormos.uk/4f/86/4f862ee9f2a8a5f88d31a18048fe0f37cbd62a865badae3d405c947dafacbcbb.png)![](https://i.ormos.uk/39/b9/39b990b62b995b47dad76022692910ec98cbacb114bf0ab3cba43ceafedb2e37.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path">Ruinous Path</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast">Roast</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

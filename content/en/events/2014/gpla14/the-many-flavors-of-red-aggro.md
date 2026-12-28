@@ -56,7 +56,7 @@ Red Aggro hasn't gotten too much love lately. The field is clouded with midrange
 
 There are three distinct red decks. There's the White-Red (or Mono-Red) Heroic-based strategy that looks to abuse synergies like Soldier creature types (thanks [Obelisk of Urd](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd)), or Heroic triggers. There's the "Boss Sligh" Mono-Red Aggro deck, based on Tom Ross's build that goes for the "sligh" mentality of perfect creature/burn curve. Then there's Brad Nelson's White-Red Aggro "MAC" that can play as midrange, aggro, or control depending on the match-up and whether you're on the draw or the play \[hence M.A.C.\]. Each version has its champions. 
 
-![](http://media.wizards.com/2014/events/gpla14/Eric%20Pei.jpg)
+![](https://i.ormos.uk/0d/61/0d61f5655fa60b480647cf781a77190371333bfb7d24a64937de5b37503b00f2.jpg)
 
 *Eric Pei* 
 

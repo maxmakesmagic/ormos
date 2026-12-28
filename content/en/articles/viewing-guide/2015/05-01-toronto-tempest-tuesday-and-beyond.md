@@ -162,7 +162,7 @@ Tune in on Monday, and enjoy the ride through the Way Back Machine!
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/SSL_icon.jpg)
+![](https://i.ormos.uk/2b/f5/2bf5e9dca71a6e5aa52db00d2c244941f4101a943b9543883df43ef047db89df.jpg)
 
 And on Tuesday, catch Week 2 of the Standard Super League, hosted by Randy Buehler and Luis Scott-Vargas!
 

@@ -70,7 +70,7 @@ Subsequently, Seibold lost [Mardu Skullhunter](https://web.archive.org/web/20141
 
 Pierre Dagen 1-0 Christian Seibold
 
-![](http://media.wizards.com/2014/events/gpstr14/fm10_dagen.jpg)
+![](https://i.ormos.uk/8b/89/8b89f88e2abbd34e25ea29b3d04f5b7119e632bd5f380e87da9a30c776393b67.jpg)
 
 *Pierre Dagen*
 

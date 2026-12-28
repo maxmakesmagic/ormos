@@ -66,7 +66,7 @@ One match for all the marbles. Both players have been here before and emerged vi
 
 Manfield passed on his first hand, but stuck with his six. Oliver didn't have his [Secret Plans](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secret+Plans) on turn two, so the first action of the game was his morph the following turn. Manfield made [Bloodfire Expert](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert). Olvier hit for two, then froze the Expert with [Crippling Chill](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) on Manfield's upkeep. Manfield played [Hordeling Outburst](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) and passed.
 
-![](http://media.wizards.com/2014/events/gpott14/finalsmanfield.JPG)
+![](https://i.ormos.uk/49/4e/494e00a953c3cb932599970c630632cf60852b09410d3cf7ef84631dd39a6436.jpg)
 
 *Seth Manfield*
 

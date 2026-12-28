@@ -82,7 +82,7 @@ It does not seem that long ago that I was interviewing him after his Pro Tour de
 
 That victory was good enough to get Shahar within 10 points of the Rookie of the Year lead by season's end, but more importantly it opened the eyes of some players who had known him growing up in the Northern California *Magic* scene. One of those players was future two-time Pro Tour Top 8 competitor Jacob Wilson.
 
-![](http://media.wizards.com/2015/images/daily/2015_wilson_newinlineA.png)
+![](https://i.ormos.uk/ee/09/ee09969ae0c54585913febff2090ab73714fca0f08edb235258a9bd2fbc27561.png)
 
 *Jacob Wilson*
 
@@ -94,7 +94,7 @@ Another person who had a front row seat to the early career of Shenhar was Hall 
 
 Shenhar would eventually join forces with LSV as a member of Team ChannelFireball, playing alongside all the Hall of Famers on that legendary team. Despite being the young upstart, he impressed his teammates with his maturity, willingness to absorb knowledge, and his blossoming mastery of the game. Just last season, he finished second at the Team Grand Prix alongside Tom Martell and Hall of Famer Paulo Vitor Damo da Rosa, who explained what makes the young man such a formidable Pro:
 
-![](http://media.wizards.com/2015/images/daily/2015_pvddr_newinlineA.png)
+![](https://i.ormos.uk/c7/2d/c72dd3c877726a501e897b645db0483007c1b6805ecd54bdd82d994592907fa1.png)
 
 *Paolo Vitor Damo da Rosa*
 
@@ -110,7 +110,7 @@ Another player from Northern California who has a long history with Shenhar is f
 
 Hall of Famer-elect Eric Froehlich recalled that there was something of an adjustment that the younger player had to make when surrounded by older, more experienced players:
 
-![](http://media.wizards.com/2015/images/daily/2015_Froehlich_newinlineA.png)
+![](https://i.ormos.uk/05/2c/052c68c10fb1969093b99d7981d744d11a07e282cbd4eda76976e96b34a17645.png)
 
 *Eric Froehlich*
 

@@ -60,7 +60,7 @@ Without fail, Duke is looking forward and battling. At the World Championship, D
 
 The grin Duke wore was half the tale. "I felt good at the end of the tournament," he said. "Naturally, 7-7 is not what I was hoping for going in. It's amazing how the same record can feel so different whenever you have a weak start and a strong finish or a strong start and a weak finish. My performance at Worlds wouldn't have changed my drive for the rest of the year: Unless I had gotten first, my thought was to get right back to Worlds again. A Top 8 here would be the first step on my chance for qualifying again."
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D2-dukeRd13.jpg)
+![](https://i.ormos.uk/88/c7/88c79256fcb15938fac17480442becfbda5743af1d3e0d6b484ab9ae4040cbfe.jpg)
 
 *Fifth-ranked Reid Duke had a lot on his mind rallying to regain his position from entering the day undefeated.* 
 
@@ -100,7 +100,7 @@ Eventually, Kim chose the first morph Duke played which was revealed to be a Sid
 
 Rakshasa's Secret forced Duke to discard down half of his hand, sending [Icy Blast](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Blast) and a second [Wetland Sambar](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wetland+Sambar) away. When Duke used [Savage Punch](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Punch) to hit Kim's morph, it was revealed to be [Ruthless Ripper](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) as Kim shared his [Dead Drop](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Drop) to unmorph it. After resolving [Bitter Revelation](https://web.archive.org/web/20141214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation), Kim used the Drop to clear out Duke's battlefield. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D2-kimRd13.jpg)
+![](https://i.ormos.uk/cc/aa/ccaa28cd4811a332f822e217fa58c76535750c9c516e5c8f281cebfec8cb9f63.jpg)
 
 *Jason Kim worked hard to keep his dream of Pro Tour qualification alive.* 
 

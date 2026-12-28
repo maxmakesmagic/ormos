@@ -58,7 +58,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Joe Lavrenz
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_lavrenz2.jpg)
+![](https://i.ormos.uk/e2/09/e2091f73d27aee98970888238966f7cfdacb855788bca7badacf028b52696ed1.jpg)
 
 **Age:** 35
 
@@ -80,7 +80,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Paul Rietzl
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_rietzl.jpg)
+![](https://i.ormos.uk/df/05/df05305bd72ed7e701a7452c43518a16f7192c75742804176fa11c4d55ad478f.jpg)
 
 **Age:** 30
 
@@ -102,7 +102,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Jérémy Dezani
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_dezani.jpg)
+![](https://i.ormos.uk/19/f6/19f6ffdd307e899359c259d5ebc6a14e5dc09f2332c2f8ff69ad762b1fe4e1c6.jpg)
 
 **Age:** 25
 
@@ -124,7 +124,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Sam Pardee
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_pardee.jpg)
+![](https://i.ormos.uk/bb/c4/bbc414c40ee7e0daa6f40ae59f479d9afca7abca763c61b9166cf7046c473f6c.jpg)
 
 **Age:** 26
 
@@ -146,7 +146,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Raphaël Lévy
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_levy.jpg)
+![](https://i.ormos.uk/1e/37/1e377a00f9722cc00923578c87b804e034e57b35b20c3e2b1bd7d19a462cc62a.jpg)
 
 **Age:** 34
 
@@ -168,7 +168,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Magnus Lantto
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_lantto.jpg)
+![](https://i.ormos.uk/ed/54/ed54f3bbf7701a53991a5c4350f11ed2a62e2a186f210070e8e6bb65122b8b6c.jpg)
 
 **Age:** 34
 
@@ -190,7 +190,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Jon Graham
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_graham.jpg)
+![](https://i.ormos.uk/08/19/0819d6545c85fcb8d0e0d8ab1e0effdb301a68a283d4e973dcbc8c50aa1ab2d3.jpg)
 
 **Age:** 26
 
@@ -212,7 +212,7 @@ Learn more about Grand Prix Madison's Top 8 competitors by taking a look through
 
 ### Andrew Maine
 
-![](http://media.wizards.com/2015/events/gpwis15/t8_maine.jpg)
+![](https://i.ormos.uk/a0/67/a0674c9cf225d23d7bdabe0c1453ed40c35c08a88c7ec6ac4de864ca79242036.jpg)
 
 **Age:** 25
 

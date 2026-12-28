@@ -67,7 +67,7 @@ There's almost nothing like a win-and-in Round 16 of a Pro Tour, and this one in
 
 Joel Larsson must feel it as well. Though he has to play, his back is truly against the wall. There's a chance Utter-Leyton could make the Top 8 regardless of his result here—not necessarily a good one, but certainly a chance—but Larsson can only pick up his second Top 8 with a win. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r16_larsson_wrapter.jpg)
+![](https://i.ormos.uk/79/a4/79a4a6ad54218c0fe71c80a4e59934073d0ca88810942044a538e90dc544986a.jpg)
 
 *The pressure was on for Joel Larsson and No. 13 Ranked Player Josh Utter-Leyton. Utter-Leyton faced a rough round by being paired down, as his "win and in" from last round no longer mattered. He needed to escape this match without a loss.* 
 

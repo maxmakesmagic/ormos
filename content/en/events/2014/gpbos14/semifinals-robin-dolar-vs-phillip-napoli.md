@@ -82,7 +82,7 @@ Dolar opted to play [Dark Confidant](https://web.archive.org/web/20140728000000/
 
 Napoli drew a [Blighted Agent](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) on his turn, cast it, and attacked for another two poison with his [Inkmoth Nexus](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). Dolar had an opening to [Abrupt Decay](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) Napoli's [Blighted Agent](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) and drop him to 7 with an attack.
 
-![](http://media.wizards.com/2014/events/gpbos14/NapoliT4.jpg)
+![](https://i.ormos.uk/c4/33/c433575c46ad6f210a2834f0ce7115b12d2347b88540b9422ae5715a4a09c321.jpg)
 
 *Phillip Napoli*
 

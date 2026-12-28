@@ -101,7 +101,7 @@ We looked at Esper as a starting point, but realized that the deck just wasn't r
 
 The one major drawback to Sphinx is that there aren't really any decks in the format that can play it to its maximum potential. It doesn't really work well with [Eidolon of Blossoms](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) or in W/U Heroic decks, so most of the other reasonable decks playing blue can't play the Sphinx. In our deck, though, it's the perfect card and the perfect way to finish the game off." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/levy.jpg)
+![](https://i.ormos.uk/d1/ca/d1caeac18525ca43508ae695a8c2b1afbdccdad51a33bff48383130529632c9f.jpg)
 
  *With a plethora of different cards and strategies that you must be able to beat on his radar, Hall of Famer Raphael Levy and his team were inspired by a couple key blue and black cards.* 
 

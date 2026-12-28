@@ -77,7 +77,7 @@ We kick off our second Quick Questions with a look at six pro player's favorite 
   
   
 
-![](http://media.wizards.com/2014/events/ptm15/levy_QQ.jpg)
+![](https://i.ormos.uk/55/f5/55f5d81caa9be414d6d2b22327bb3274b8733a77dea64e60b0b72956bad1baa7.jpg)
 
  ***Raphael Levy, Hall of Famer** - [Soulmender](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulmender). It does so much. It trades with x/1 creatures, but unlike those it does something in a standoff. The life is actually really relevant in this format. It's still the MVP since *Magic* 2014.* 
 

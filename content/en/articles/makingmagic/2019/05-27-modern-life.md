@@ -140,7 +140,7 @@ The snow-covered basic lands were originally printed in *Ice Age* with a number 
 
 Set Design decided to add in the cycle of snow-covered basic lands (in full-art frames, no less).
 
-![Snow-Covered Plains](https://media.wizards.com/2019/mh1/en_Wk9XhD15ff.png)![Snow-Covered Island](https://media.wizards.com/2019/mh1/en_xIfKfv70Qt.png)![Snow-Covered Swamp](https://media.wizards.com/2019/mh1/en_MkLYsuuJIc.png)
+![Snow-Covered Plains](https://media.wizards.com/2019/mh1/en_Wk9XhD15ff.png)![Snow-Covered Island](https://media.wizards.com/2019/mh1/en_xIfKfv70Qt.png)![Snow-Covered Swamp](https://i.ormos.uk/27/67/276712a69f686a70601a91d8290f03da75efea081f6fdf83cc4b39abcda7a61c.png)
 
 ![Snow-Covered Mountain](https://media.wizards.com/2019/mh1/en_Nsc3I4a9go.png)![Snow-Covered Forest](https://media.wizards.com/2019/mh1/en_YvIBRVUUcC.png)
 
@@ -172,7 +172,7 @@ Speaking of making a card for the Commander players and Vorthoses, I have a prev
 
 ## Click here to meet Yawgmoth, Thran Physician
 
-![Yawgmoth, Thran Physician](https://media.wizards.com/2019/mh1/en_93qH8xL9KI.png)
+![Yawgmoth, Thran Physician](https://i.ormos.uk/a7/3f/a73ff185a3beb5bb721306ff9071f8ecca6b606c0a7d2a3210bd88060c140a20.png)
 
 Yawgmoth is a character who dates almost back to the very beginning of *Magic* (*Antiquities*, the second expansion—the one the Brothers War comes from). Yawgmoth started as a human physician, one of the Thran, and would go on to lead the Phyrexians (well, an earlier strain than the ones currently on New Phyrexia) and create the world of Phyrexia (again, the original one). We made the decision early on that we would allow +1/+1 counters and -1/-1 counters to coexist in this set as we were aiming for a higher complexity level. We thought combining -1/-1 counter generating with proliferate would give Yawgmoth a nice hint of the Phyrexian involvement to come. Anyway, if my inbox is any indication, Yawgmoth finally making it to a card should make a lot of players happy.
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Pierre Dagen played quite the season; he was runner-up at the Pro Tour *Theros* and he ended up in the Top 8 of Grand Prix Boston. If he had won one more match in either of these events, he would have added at least one crucial Pro Point. Why that mattered so much? He finished the season with an impressive 44 Pro Points. "Only" 44 Pro Points, since 45 would have secured him Platinum for this season.
 
-![](http://media.wizards.com/2014/events/gputr14/pierre-dagen.jpg)
+![](https://i.ormos.uk/37/b3/37b35f9abacdb30b83fbf333aa05e37795193b21219e46fe38a01987a98ad9f3.jpg)
 
  
 

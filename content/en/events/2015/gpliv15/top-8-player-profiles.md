@@ -58,7 +58,7 @@ After 15 rounds, the original field of 1,772 players has been whittled down to b
 
 # Andreas Jonsson
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-jonsson.jpg)
+![](https://i.ormos.uk/6b/a6/6ba6c7de214de129409915def1c9ce748e66b4d5a6f49f1027e6b3202790b858.jpg)
 
 **Age:** 33
 
@@ -90,7 +90,7 @@ Ojutai's Command.
 
 # Kenneth Ellingsen
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-ellingsen.jpg)
+![](https://i.ormos.uk/9b/5d/9b5d273eb4b45d4caa41f1ddd579aee548913c00382417109f02d3db1c621b94.jpg)
 
 **Age:** 37
 
@@ -122,7 +122,7 @@ Thunderbreak Regent.
 
 # Daniel Oppliger
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-oppliger.jpg)
+![](https://i.ormos.uk/f4/ac/f4acae0a5a18f6730c1dfc34328b4d69b90827d40d6a753914d00c68f4c1b5b3.jpg)
 
 **Age:** 35
 
@@ -150,7 +150,7 @@ Blue-green with [Become Immense](https://web.archive.org/web/20150308000000/http
 
 # Lukas Blohon
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-blohon.jpg)
+![](https://i.ormos.uk/43/93/4393fe4402ec767a519e1429e93b69c496391af26046afac04a5086c1afe08d7.jpg)
 
 **Age:** 25
 
@@ -182,7 +182,7 @@ Narset Transcendent.
 
 # Marcio Carvalho
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-carvalho.jpg)
+![](https://i.ormos.uk/b6/ce/b6ce450bbc305a26669de14b09d8aaa70b398f03728d0caca4c8acb7b4efc523.jpg)
 
 **Age:** 29
 
@@ -210,7 +210,7 @@ Dragonlord Silumgar.
 
 # Martin Dang
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-dang.jpg)
+![](https://i.ormos.uk/73/04/73041fa7af3ad967493ac84fdfdeb12e3bb21be9ff0491104b0e3a15e1d5a626.jpg)
 
 **Age:** 33
 
@@ -242,7 +242,7 @@ Narset Transcendet looks awesome.
 
 # Timothée Simonot
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-simonot.jpg)
+![](https://i.ormos.uk/2b/ab/2bab8939f6e236373dffc2259c110598f104568656dd001085def11ff795d4a0.jpg)
 
 **Age:** 26
 
@@ -274,7 +274,7 @@ Narset Transcendent.
 
 # Nikolas Labahn
 
-![](http://media.wizards.com/2015/events/gpliv15/t8-labahn.jpg)
+![](https://i.ormos.uk/18/fa/18fab00e88b6326401cd0dc74dcc515a38a2628851ee9270f35fa6d01c3ae232.jpg)
 
 **Age:** 25
 

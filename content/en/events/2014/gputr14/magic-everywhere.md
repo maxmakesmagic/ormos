@@ -58,7 +58,7 @@ Based in Austin, Heath used to just travel to events in Texas and neighboring st
 
 Heath freely admitted to not being exactly a globetrotter, but decided to broaden his horizons this way. "I use that to get out of my shell, out of my comfort zone, to meet new people, learn new things, get more used to unfamiliar places and situations," he explained. He did start small however, with trips to Seattle and Washington D.C. followed by spending a week in New York City leading up to Grand Prix Pittsburgh. "Then, last year I went to San Francisco and Oakland, and now I decided to branch out and go international," said Heath.
 
-![](http://media.wizards.com/2014/events/gputr14/everywhere_heath.jpg)
+![](https://i.ormos.uk/11/7f/117fabdc07034d909d76b11bc621d352f8deebf5647616afe87d1e8cebd76cb7.jpg)
 
 *Joel Heath* 
 

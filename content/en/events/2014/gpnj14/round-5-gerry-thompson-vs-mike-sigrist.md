@@ -104,7 +104,7 @@ Perhaps it was mind games on both sides.
 
 The second game featured Thompson leading off again, with [Monastery Swiftspear](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) attacking on the first turn, joined by a second and [Ponder](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) on the next. Sigrist was at 15 life untapping for his second turn. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_swiftspears.jpg)
+![](https://i.ormos.uk/e7/38/e738e6574c23e278bed4f16ae1df151875c12237ae2610115e514388b9c70b55.jpg)
 
 *"This is Ian Duke's favorite card." Thompson's trivia knowledge was shared during this photo opportunity.* 
 

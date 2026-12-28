@@ -85,7 +85,7 @@ But if anyone is good at Miracles, it's the guy who has an animated .gif of hims
 
 As Cheng assembled his deck, I asked him if he thought it was capable of getting him to the top 8. "If I'm lucky," he replied with a smile.
 
-![](http://media.wizards.com/2014/events/gptai14/02_R14_Cheng.jpg)
+![](https://i.ormos.uk/ab/bb/abbb27c027909d95861c03ca68282b39d7cfb384d1171a1ef0212c91aa3f7b7a.jpg)
 
  *Tung Yi Cheng would like to get lucky.* 
 

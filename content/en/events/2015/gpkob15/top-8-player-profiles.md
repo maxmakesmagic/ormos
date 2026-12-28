@@ -58,7 +58,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Shunsuke Takahira
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Shunsuke-Takahira.jpg)
+![](https://i.ormos.uk/74/9d/749d4e120438330a69cc12c8c8108f320fdc2d4268d202f01fbae89344fe5b72.jpg)
 
 **Hometown:** Aichi  
 **Age:** 25  
@@ -92,7 +92,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Pavel Matousek
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Pavel-Matousek.jpg)
+![](https://i.ormos.uk/53/e5/53e5cfdfde99d9cd41a15b21f39852f5e2c0b25795b8a024c6ad8e5058a612ea.jpg)
 
 **Hometown:** Czech Republic  
 **Age:** 37  
@@ -126,7 +126,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Takuma Morofuji
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Takuma-Morofuji.jpg)
+![](https://i.ormos.uk/2c/b0/2cb04ea21d8dc511099bed8bded420b85b99476bbcc83c446a80d6116a35e53d.jpg)
 
 **Hometown:** Fukuoka  
 **Age:** 34  
@@ -160,7 +160,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Akio Chiba
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Akio-Chiba.jpg)
+![](https://i.ormos.uk/81/54/8154ff93895901924445254930422b65a6b7cb617f586f791d6d98a84e9fc155.jpg)
 
 **Hometown:** Hokkaido  
 **Age:** 28  
@@ -194,7 +194,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Akihiro Okawa
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Akihiro-Okawa.jpg)
+![](https://i.ormos.uk/96/33/9633d16f540ec5bfd91624c492a63e7da10955e6f6369c8a920c8ae02cdcb1fc.jpg)
 
 **Hometown:** Hyogo  
 **Age:** 25  
@@ -228,7 +228,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Shuhei Nakamura
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Shuhei-Nakamura.jpg)
+![](https://i.ormos.uk/08/79/0879004d208bd6c1d9e8b78518590b36b4de877f05173bb7044e03be8666499a.jpg)
 
 **Hometown:** 34  
 **Age:** Undecided  
@@ -262,7 +262,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Shota Takao
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Shota-Takao.jpg)
+![](https://i.ormos.uk/b1/38/b1385ef481ac98c29696d52c05e6bfc25770a854f4b751f083818f13dcd9efee.jpg)
 
 **Hometown:** Tokyo  
 **Age:** 26  
@@ -296,7 +296,7 @@ Learn more about Grand Prix Kobe's Top 8 competitors by taking a look through th
 
 ### Joe Soh
 
-![](http://media.wizards.com/2015/events/gpkob15/Top-8-Joe-Soh.jpg)
+![](https://i.ormos.uk/a3/46/a3462ec03dd2a70cc9fa19c4b49194a6bef8f541916595d1a9734eda73a0ba8d.jpg)
 
 **Hometown:** Malaysia  
 **Age:** 27  

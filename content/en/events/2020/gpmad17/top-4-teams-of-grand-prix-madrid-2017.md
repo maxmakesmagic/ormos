@@ -56,7 +56,7 @@ After fourteen rounds, with a total of 621 others eliminated, only four teams of
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmad17/gpmad17_top8_ramirocano-togores-ortizros.jpg)  
+![](https://i.ormos.uk/d5/3a/d53a83df6de38b138fff32439e119dd234f2423755363ee22ff6e8d44324c96c.jpg)\
 *Left to right: Rodrigo Togores, Cristian Ortiz Ros, Adrian Ramiro Cano*
 
 **Name:** Adrian Ramiro Cano
@@ -125,7 +125,7 @@ Having another top finish at a Grand Prix is awesome.
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmad17/gpmad17_top8_biesmans-vandeun-brans.jpg)  
+![](https://i.ormos.uk/d6/76/d676fab0aac00b0429f70380df179d2fc1a658ae514e3c930d5a561ed46b547d.jpg)\
 *Left to right: Kasper Brans, Luca Van Deun, Wouter Biesmans*
 
 **Name:** Wouter Biesmans
@@ -194,7 +194,7 @@ As a student, the prize money comes in very handy. But most of all, being able t
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmad17/gpmad17_top8_dediego-sifuentes-salvatto.jpg)  
+![](https://i.ormos.uk/af/71/af711cdc91b7211b24fd3230ac201dae5a85bd63f1c4bebcef769da78d58338f.jpg)\
 *Left to right: Luis Salvatto, Pedro De Diego, Francisco Sifuentes*
 
 **Name:** Luis Salvatto
@@ -263,7 +263,7 @@ Best result ever. Back to the Pro Tour!
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmad17/gpmad17_top8_heuser-hauck-yang.jpg)  
+![](https://i.ormos.uk/c2/31/c231bacd507e65cf5935982f7118210ea6cb143165f12379ccbcb39e8aa26e01.jpg)\
 *Left to right: Marius Heuser, Xiaoliang Yang, Christian Hauck*
 
 **Name:** Xiaoliang Yang

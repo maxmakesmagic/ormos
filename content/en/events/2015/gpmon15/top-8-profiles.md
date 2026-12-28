@@ -59,7 +59,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Stephen Whelan
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-whelan.jpg)
+![](https://i.ormos.uk/f8/1f/f81f9882102abee045615b1a2d1c72c31bfc2c2325e9609c9b1571b552c41c3a.jpg)
 
 **Age:** 24
 
@@ -87,7 +87,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Gautier Cousin
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-cousin.jpg)
+![](https://i.ormos.uk/f6/e3/f6e39e90b37f4255e63e9bc217c0be2daa9a5fdd6109f197327224e96cbe55d3.jpg)
 
 **Age:** 26
 
@@ -115,7 +115,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Adam Waksman
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-waksman.jpg)
+![](https://i.ormos.uk/05/71/0571f6f0105e02ce0326754cf8920bb2662c6d1ac8113aeea59d9a9fcf3bdf2c.jpg)
 
 **Age:** 27
 
@@ -143,7 +143,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Jelger Wiegersma
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-wiegersma.jpg)
+![](https://i.ormos.uk/d7/ee/d7ee7561c8ffbf7eed00edf0e401f09b6c53d1eddc99be5e99d8ae97a05eb080.jpg)
 
 **Age:** 32
 
@@ -170,7 +170,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Reid Duke
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-duke.jpg)
+![](https://i.ormos.uk/1f/09/1f09ccadb76700efbe37d83ec20a6587b3d1cc333e6746017c3bf21cd20e79f0.jpg)
 
 **Age:** 25
 
@@ -198,7 +198,7 @@ Learn more about Grand Prix Montreal's Top 8 competitors by taking a look throug
 
 ### Martin-Eric Gauthier
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-gauthier.jpg)
+![](https://i.ormos.uk/55/61/556179cfe95c633727f67c6651b9a891593a0dd010903b788bcb203cd83aab35.jpg)
 
 **Age:** 30
 
@@ -228,7 +228,7 @@ Made 4-1 at Comics Rive-Sud Dragons of Tarkir Prerelease.
 
 ### David Goldfarb
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-goldfarb.jpg)
+![](https://i.ormos.uk/d4/9b/d49b7dae6195bfd3cb731b4bf53e6ff4691ee1689f4c3e3afcc02b2d70dd169e.jpg)
 
 **Age:** 21
 
@@ -257,7 +257,7 @@ Made 4-1 at Comics Rive-Sud Dragons of Tarkir Prerelease.
 
 ### Mike Sigrist
 
-![](http://media.wizards.com/2015/events/gpmon15/t8-sigrist.jpg)
+![](https://i.ormos.uk/f3/c8/f3c823934ba4435c7f549e7f64d6bb9485d3c168d7ca26df5bb3a927f1d10be4.jpg)
 
 **Age:** 32
 

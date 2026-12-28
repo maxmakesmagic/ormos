@@ -54,7 +54,7 @@ render_recovery: []
 ---
 # Takuya Yamada
 
-![](http://media.wizards.com/2014/events/gpkob14/08yamada.jpg)
+![](https://i.ormos.uk/12/f3/12f3e65a3aa8c563202dfe836a4a9d883fd34ea88186d2cf947a09a1afc9e65f.jpg)
 
 **Age:** 20  
 **Hometown:** Shiga  
@@ -90,7 +90,7 @@ render_recovery: []
 
 # Shohei Mita
 
-![](http://media.wizards.com/2014/events/gpkob14/01mita.jpg)
+![](https://i.ormos.uk/e5/8a/e58a65690c398f2052c1d6b83921b45eea4e39514fc2d548214acc41dce5c479.jpg)
 
 **Age:** 27  
 **Hometown:** Kagoshima  
@@ -128,7 +128,7 @@ render_recovery: []
 
 # Yuuki Akaboshi
 
-![](http://media.wizards.com/2014/events/gpkob14/06akaboshi2.jpg)
+![](https://i.ormos.uk/6b/5d/6b5dd98e567d0217400e878677c5184da30df4e5ea2e259b6dcc2600e42fffdc.jpg)
 
 **Age:** 28  
 **Hometown:** Osaka  
@@ -165,7 +165,7 @@ render_recovery: []
 
 # Teruya Kakumae
 
-![](http://media.wizards.com/2014/events/gpkob14/04kakumae.jpg)
+![](https://i.ormos.uk/53/f9/53f9f63e698cf3597dacc078b4d470f6abb64c6205c1dcf099243e58bd8961c4.jpg)
 
 **Age:** 27  
 **Hometown:** Osaka 
@@ -200,7 +200,7 @@ render_recovery: []
 
 # Ken Sawada
 
-![](http://media.wizards.com/2014/events/gpkob14/03sawada.jpg)
+![](https://i.ormos.uk/bf/25/bf252af7d15a967f617fac06d76777dd51eeb93ed843ceae6cb4c68d028a8153.jpg)
 
 **Age:** 27  
 **Hometown:** Aichi Prefecture  
@@ -236,7 +236,7 @@ render_recovery: []
 
 # Yuusei Gotou
 
-![](http://media.wizards.com/2014/events/gpkob14/02gotou.jpg)
+![](https://i.ormos.uk/4e/8b/4e8b7ffba1a6bd1e4e61e7337eaab70e00970df9ad408781ff0999afb315aa79.jpg)
 
 **Age:** 31  
 **Hometown:** Aichi 
@@ -272,7 +272,7 @@ render_recovery: []
 
 # Yuuki Ichikawa
 
-![](http://media.wizards.com/2014/events/gpkob14/07ichikawa.jpg)
+![](https://i.ormos.uk/10/ef/10ef67b71f3a016245c96758ddd3053ccc41dc7268303725842a35187013936e.jpg)
 
 **Age:** 26  
 **Hometown:** Kanagawa  
@@ -309,7 +309,7 @@ render_recovery: []
 
 # Sun Bo
 
-![](http://media.wizards.com/2014/events/gpkob14/05bou.jpg)
+![](https://i.ormos.uk/e3/b4/e3b40feb511432f1ee90ed468dc96b989a75006c5a9e6a796368cdbb498df071.jpg)
 
 **Age:** 33  
 **Hometown:** Bejing  

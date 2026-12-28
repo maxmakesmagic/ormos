@@ -64,7 +64,7 @@ Is it possible to draft just two colors in *Khans of Tarkir*?
 
  
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Zhang-Mengqiu.jpg)
+![](https://i.ormos.uk/19/d2/19d223dedd9ea77bdc7ed354a0094ca00c6d1296b20d6b9fc3c90223eae8ea74.jpg)
 
 ***Zhang Mengqiu:** It's possible, but I don't recommend it.* 
 

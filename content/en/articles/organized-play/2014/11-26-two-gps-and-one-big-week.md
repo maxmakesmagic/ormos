@@ -80,7 +80,7 @@ While Europe will be tackling Limited in Strasbourg, North America will be divin
 
 All main event participants will also receive an event-exclusive playmat, featuring original art by [Daarken](https://web.archive.org/web/20141126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D).
 
-![](http://media.wizards.com/2014/images/daily/sanantonio_playmat.png)
+![](https://i.ormos.uk/5c/5e/5c5e481e231ea782cc741c2e324d826d5ffc42a9789f070cc1b15df3e32e0318.png)
 
 Meanwhile, while all of this is happening...
 

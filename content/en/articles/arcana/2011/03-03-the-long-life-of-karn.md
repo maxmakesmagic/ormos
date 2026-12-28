@@ -63,7 +63,7 @@ render_recovery: []
 ---
 If you've been following *Magic* for years and years, you know who this is:
 
-![](http://media.wizards.com/images/magic/daily/arcana/658_corruptedconscience.jpg)
+![](https://i.ormos.uk/9d/8b/9d8bc561bec59e1f07f69ef0666435eebfef1b57ffbf1d924c2f3ae456864686.jpg)
 
 Corrupted Conscience | Art by [Jason Chan](https://web.archive.org/web/20110303000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22jason+chan%22%5D)
 

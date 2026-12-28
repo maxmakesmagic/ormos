@@ -94,7 +94,7 @@ In between the Black-Martell and Vidugiris-Shenhar showdowns sat Severa and Damo
 
 The second game was the same tune remixed: Creating tons of tokens with [Ponyback Brigade](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) and [Hordeling Outburst](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) and running out with [Rush of Battle](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Battle) dropped Damo da Rosa to 5 life. But that was it. 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semi_all-hands.jpg)
+![](https://i.ormos.uk/49/71/4971f069b496f7597bc16533b4f83d111ee797d641c679524727d76fbc086f8d.jpg)
 
 *Both teams put everything into the decisive game between Severe and Damo da Rosa.* 
 

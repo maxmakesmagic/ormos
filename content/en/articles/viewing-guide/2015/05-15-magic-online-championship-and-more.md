@@ -112,7 +112,7 @@ First up…
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MTGO_Championship_logo.png)
+![](https://i.ormos.uk/88/eb/88ebc40d6d8a58169150dced3cc842627acd3c5a541412437fb639c498c81935.png)
 
 The 2014 *Magic Online* Championship starts today and we're covering all three days of action! Today features three rounds of Vintage followed by four rounds of Modern. Tomorrow, the sixteen competitors will be playing three rounds of *Dragons of Tarkir* Booster Draft and four rounds of Standard before a cut to the Top 4 on Sunday.
 

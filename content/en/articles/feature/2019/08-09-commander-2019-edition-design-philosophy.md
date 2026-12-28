@@ -75,15 +75,15 @@ It's customary to open these articles with a list of my teammates and their effo
 
 ![](https://media.wizards.com/2019/images/daily/authorpic_scottlarabee.jpg) Scott Larabee
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_maxmccall.jpg) Max McCall
+![](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg) Max McCall
 
 ![](https://media.wizards.com/2019/images/daily/authorpic_davidmcdarby.jpg) David McDarby
 
 ![](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) Chris Mooney
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_kennagle.jpg) Ken Nagle
+![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) Ken Nagle
 
-![](https://media.wizards.com/2019/images/daily/authorpic_miketurian.jpg) Mike Turian
+![](https://i.ormos.uk/4d/df/4ddf17870927d1fa29f7c99e3b74f59ad7b39456776c837fd321939967d75c7b.jpg) Mike Turian
 
 ![](https://media.wizards.com/2019/images/daily/authorpic_gerrittturner.jpg) Gerritt Turner
 

@@ -510,7 +510,7 @@ Red Decks
 
 Both decks are [Chandra's Phoenix](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) variants. That means that they run a bit burn heavy relative to certain other red builds in order to have a higher chance of buying back a lost [Chandra's Phoenix](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix).
 
-![](http://media.wizards.com/images/magic/daily/td/td157_phoenix.jpg)  
+![](https://i.ormos.uk/c1/b2/c1b22b855f1d48af50a7763e96ff26822cbaa7399bbebb02591ff0a2496e33c2.jpg)
 
 That said, neither deck is all-in on the [Chandra's Phoenix](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) plan. Both ran a full eight fetch lands to help fuel [Grim Lavamancer](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), and Penton went a little old school, doubling up the fetch land synergies by bringing back [Plated Geopede](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) (and, unrelated but still old-ish school, [Kargan Dragonlord](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kargan+Dragonlord)). [Ember Hauler](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Hauler) (as played by Harborne) has been the default Red Deck two-drop of choice since about March.
 
@@ -603,7 +603,7 @@ Blue-Black Control
 
 Kevin stripped down the creature count in Blue-Black Control relative to some recently discussed lists, culling the [Solemn Simulacrum](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)s from Ali Aintrazi's main in favor of more control cards, including [Praetor's Grasp](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Praetor%27s+Grasp), [Spell Pierce](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), and [Stoic Rebuttal](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Rebuttal).
 
-![](http://media.wizards.com/images/magic/daily/td/td157_grasp.jpg)  
+![](https://i.ormos.uk/0e/49/0e4946a61313cb1801b72ff5c6cdc114e612127e9b8f52d9fc8fc20d57cb02ae.jpg)
 
 In the vein of "cutting four-mana artifact creatures" we *also* don't see any [Peace Strider](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peace+Strider) support out of Blake's 'board.
 

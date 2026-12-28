@@ -72,13 +72,13 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH** – Ben Hayes, Set Design lead
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_mago.jpg)**MAGO** – Mark Gottlieb, set designer
+![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**MAGO** – Mark Gottlieb, set designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_samstoddard.jpg)**SPS** – Sam Stoddard, designer
+![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, designer
 
 ![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, set designer and rules manager
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_ianduke.jpg)**ID** – Ian Duke, Play Design lead
+![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
 ![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BRYAN** – Bryan Hawley, play designer
 
@@ -90,7 +90,7 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_gavinverhey.jpg)**GSV** – Gavin Verhey, product architect
+![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, product architect
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
 
@@ -98,13 +98,13 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
-![](https://media.wizards.com/images/magic/daily/authorpics/authorpic_dellaugel.jpg)**DEL** – Del Laugel, principal editor
+![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL** – Del Laugel, principal editor
 
 ![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
 
 ![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_matttabak.jpg)**TABAK** – Matt Tabak, senior editor
+![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, senior editor
 
 ![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg)**VEEN** – Andrew Veen, *Duel Masters* designer/developer and part-time play designer
 

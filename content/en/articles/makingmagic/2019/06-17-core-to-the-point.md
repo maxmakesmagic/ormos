@@ -150,7 +150,7 @@ Another problem the design team had to face was how to add a little extra spice 
 
 *War of the Spark* had introduced uncommon and rare planeswalkers to the game (okay, the original *Lorwyn* planeswalkers were rare, as mythic rare hadn't happened yet) which opened up an interesting opportunity. What if the set didn't have one Chandra, but three? *Core Set 2020* could have an uncommon Chandra, a rare Chandra, and a mythic rare Chandra.
 
-![Chandra, Novice Pyromancer](https://media.wizards.com/2019/m20/en_6nUh8cUFNU.png)![Chandra, Acolyte of Flame](https://media.wizards.com/2019/m20/en_X4B4w4FaNX.png)![Chandra, Awakened Inferno](https://media.wizards.com/2019/m20/en_iTPMovcbiG.png)
+![Chandra, Novice Pyromancer](https://i.ormos.uk/bd/b5/bdb528bcfec73a3167724091bec209f34dc27b062b5f1e7e42054f60c2ab3b8e.png)![Chandra, Acolyte of Flame](https://i.ormos.uk/ef/42/ef4252ea3109091466484d090cf85f349b57360bb396ffc6cf0ec238283f0212.png)![Chandra, Awakened Inferno](https://i.ormos.uk/54/f0/54f094f78f0e03790363a6519f2b36bc671bc986100c5bcb467063d5e8b74a0e.png)
 
 This would allow players the opportunity to do something they don't often get to do in Standard—play a planeswalker-themed deck. You see, the following five cards are already in Standard:
 

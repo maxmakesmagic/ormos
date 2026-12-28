@@ -64,7 +64,7 @@ The changes seemed to help as Maynard was able to stem the bleeding and scrape t
 
 In contrast, Neil Rigby had a much happier day. His pool gave him a tough choice between four colors of comparable strength. He plumped for the more aggressive red-green option and it served him well as he ended the day with a solid 8-1 record.
 
-![](http://media.wizards.com/2016/events/gplon16/Neil-Rigby-in-thought.jpg)
+![](https://i.ormos.uk/04/e9/04e99f514d068ccd706ab1bd022592a060cf90c10665b7ea21b904f824fa43ec.jpg)
 
 I talked to him in more detail after he picked up a win in Round 9.
 

@@ -77,17 +77,17 @@ With the Portland Convention Center so close to the Willamette River, it was ine
 
 Those pirates included *Magic* judges Zenaide Beckham and Brock Sprunger, from Eugene, Oregon. Beckham's cosplay even included small green lights just inside the collar of her jacket that gave her an eerie deep-ocean glow.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Zendaine-and-Brock.jpg)
+![](https://i.ormos.uk/10/a2/10a25c728875b8dcaf204c2b0150e6b749b0a86c66e536119088b6c8eb8a3f91.jpg)
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Beckham.jpg)
+![](https://i.ormos.uk/48/c5/48c5ae6fcca481a061cd8bdd65f49f2f005744bc5e50dcc9295b65affa06ef42.jpg)
 
 [Admiral Beckett Brass](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admiral+Beckett+Brass) ([@AshlenRose](https://twitter.com/AshlenRose)) was there as well, and while the entire ensemble had fantastic nautical flair, that hat, in particular, everyone wanted to get their hands on.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Admiral-Beckett-Brass.jpg)
+![](https://i.ormos.uk/d3/a1/d3a140e851220c74a88a26f08bb8d7fad5b5fb9a8c8cf33cb48db672fb3bb823.jpg)
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Beckett-Brass-Hat-1.jpg)
+![](https://i.ormos.uk/6d/31/6d31ae68d95e658ded2f89b193bb2d1af343be4c387e50f7a3a72bc8aff9d2a2.jpg)
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Beckett-Brass-Hat-2.jpg)
+![](https://i.ormos.uk/a2/8f/a28f105cefa68e7ce8489430da5d909816680070aec45737bd90215c94be0b83.jpg)
 
 Of course, these days, if pirates are around, that must mean Vraska is somewhere nearby. Sure enough, she could be found enjoying her morning tea before, we assume, starting a long day of searching for Orazca and tolerating Jace.
 
@@ -187,7 +187,7 @@ Between the Sarcophagus and [Drake Haven](https://web.archive.org/web/2017112000
 
 While Burkhart went the route of control in an attempt to best Standard's mid-range menaces, Vancouver player Dean Paterson attacked the metagame from a different angle entirely. He opted for an aggressive mono-black deck that, with its best draws, could have four or five creatures in play by turn three.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Dean-Paterson.jpg)
+![](https://i.ormos.uk/87/75/877566c04ff8c008bd2243e397901af0c42574bd5424e5d45c2a95ec0214c935.jpg)
 
 "I think a lot of the midrange decks are coming to fight each other. They're trying to go over the top of each other with four-color and [The Scarab God](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) and that kind of stuff, so by playing a bad aggro deck, basically, and knowing the deck really well, I've won with a lot of good combat tricks today."
 

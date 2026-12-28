@@ -56,7 +56,7 @@ After 16 rounds, only eight players remained in the running for the fame and the
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_darby.jpg)
+![](https://i.ormos.uk/ed/61/ed61056d278b286b025e3811932418418be5859f0db3d7e021be230354fd4c95.jpg)
 
 **Name:** Wyatt Darby
 
@@ -92,7 +92,7 @@ Jason Kenjar. Love ya, buddy!
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_pinto.jpg)
+![](https://i.ormos.uk/1c/c2/1cc2e64c7bd7f17ce6d8362601a5cc362c5c87e2eae9e22dc7b6d41233b67432.jpg)
 
 **Name:** Gonçalo Pinto
 
@@ -130,7 +130,7 @@ My wife, obviously.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_turtenwald.jpg)
+![](https://i.ormos.uk/7b/a8/7ba8aac439db959ded7a149e0e63d36ea5168f21e915fe431ebeabf4e9d42dfa.jpg)
 
 **Name:** Owen Turtenwald
 
@@ -164,7 +164,7 @@ Dinner reservation for The Pantheon.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_carvalho.jpg)
+![](https://i.ormos.uk/ce/40/ce40e6b67fc681aa01020193c50718374fce3b106d3653e046ecab37cbcc4bd1.jpg)
 
 **Name:** Márcio Carvalho
 
@@ -202,7 +202,7 @@ My mother and sister.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_takimura.jpg)
+![](https://i.ormos.uk/82/7b/827b53feebd450cc8a85df1470f4c66c0a5204141db92536cff59f342751c30b.jpg)
 
 **Name:** Kazuyuki Takimura
 
@@ -240,7 +240,7 @@ Teammates.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_hendriks.jpg)
+![](https://i.ormos.uk/af/cd/afcd4b920f617b533b56b4ddabf3eadf57c3454cf6e95b74ecf457fa6cf6a5cf.jpg)
 
 **Name:** Thomas Hendriks
 
@@ -278,7 +278,7 @@ Not calling anyone in the United States. Expensive business. I'll text my girlfr
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_lim.jpg)
+![](https://i.ormos.uk/ab/91/ab9119de5dad84af3a99394b9004aa3c9666c5e6aa884f46cf041501b7493214.jpg)
 
 **Name:** Ernest Lim
 
@@ -314,7 +314,7 @@ My mum.
 
 * * *
 
-![](http://media.wizards.com/2018/events/ptdom/t8_lenz.jpg)
+![](https://i.ormos.uk/bc/96/bc96ac3a848cb5438547e2730ac31c4eb0ba43bcca19da9a71b906fae6fb5c4f.jpg)
 
 **Name:** Manuel Lenz
 

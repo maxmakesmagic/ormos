@@ -139,19 +139,19 @@ Another announcement out of MagicCon Minneapolis this week are [changes to revit
 
 MagicCon Minneapolis was amazing, and we have the pictures to prove it! Here's a look back at a great event.
 
-[![The MTG Arena display and play area at MagicCon Minneapolis](https://media.wizards.com/2023/images/daily/z3fos7rufr4q.png)](https://i.ormos.uk/b9/32/b932a06f4558c43cb51a7ed6510c2fecdf81cd5d18ba029a897873e26f5aaab6.jpg)
+[![The MTG Arena display and play area at MagicCon Minneapolis](https://i.ormos.uk/b9/32/b932a06f4558c43cb51a7ed6510c2fecdf81cd5d18ba029a897873e26f5aaab6.jpg)](https://i.ormos.uk/b9/32/b932a06f4558c43cb51a7ed6510c2fecdf81cd5d18ba029a897873e26f5aaab6.jpg)
 
 We had room for everyone! You could take pictures with cosplayers, get signatures with creators, and play *MTG Arena* against your friends.
 
-[![MagicCon stations where attendees could play MTG Arena](https://media.wizards.com/2023/images/daily/drofaph8yupr.jpg)](https://i.ormos.uk/b6/69/b669c2d04d081e364b7adb029140ddee194df5a34f6755a04041c89d5e4ab2da.jpg)
+[![MagicCon stations where attendees could play MTG Arena](https://i.ormos.uk/b6/69/b669c2d04d081e364b7adb029140ddee194df5a34f6755a04041c89d5e4ab2da.jpg)](https://i.ormos.uk/b6/69/b669c2d04d081e364b7adb029140ddee194df5a34f6755a04041c89d5e4ab2da.jpg)
 
 Our fully-loaded accounts, stocked up with cards, wildcards, and gems, so you could play *Magic* in any way wanted!
 
-[![MagicCon Minneapolis attendees playing MTG Arena](https://media.wizards.com/2023/images/daily/sp2z47wuyupr.jpg)](https://i.ormos.uk/bf/f0/bff08559ab4f28a3245f6c06149b9b502db3dfb2fbf6e1a1390d0711c424f7b8.jpg)
+[![MagicCon Minneapolis attendees playing MTG Arena](https://i.ormos.uk/bf/f0/bff08559ab4f28a3245f6c06149b9b502db3dfb2fbf6e1a1390d0711c424f7b8.jpg)](https://i.ormos.uk/bf/f0/bff08559ab4f28a3245f6c06149b9b502db3dfb2fbf6e1a1390d0711c424f7b8.jpg)
 
 We had laptops for matches that showed on the big screens. MagicCon Minneapolis had plenty of room to play *Magic*.
 
-[![Magic influencers with their MTG Arena branded pillows](https://media.wizards.com/2023/images/daily/crac5ovaswid.png)](https://i.ormos.uk/4e/77/4e77b21ee566a57deb8b9d27d3541a3822f9277eeb09389128154eabed51c454.jpg)
+[![Magic influencers with their MTG Arena branded pillows](https://i.ormos.uk/4e/77/4e77b21ee566a57deb8b9d27d3541a3822f9277eeb09389128154eabed51c454.jpg)](https://i.ormos.uk/4e/77/4e77b21ee566a57deb8b9d27d3541a3822f9277eeb09389128154eabed51c454.jpg)
 
 A few of our incredible content creators who stopped by, challenged our community to one-on-one matches, took pictures, gave autographs—you name it!
 

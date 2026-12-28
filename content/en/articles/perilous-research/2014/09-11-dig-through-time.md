@@ -107,9 +107,9 @@ The most obvious way to fill our graveyard is to play a lot of spells. Charms, b
 
 The Sultai have other plans, though. We can turbocharge our Dig Through Time by using cards like Sidisi, Brood Tyrant and Sultai Ascendancy. We need to be affecting the board aggressively for this strategy to work, though. We don't want to be spending cards to fill our graveyard so we can use our graveyard to draw extra cards—that would just be a whole lot of work to break even. We need other cards that care about the graveyard and cards that fill the graveyard without spending additional cards. Satyr Wayfinder, for example, seems like a great way to aggressively fill our graveyard while grinding us ahead on card advantage in the process.
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_64ujbqip4a.png)](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
+[![](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)](https://i.ormos.uk/e8/53/e8536a1a60c51dfa6da665ccbf72f8810c2bf1c5f6a9621747a0ed0f3925bfd5.png)
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_t47sty2u8l.png)](https://i.ormos.uk/c9/77/c977aade9b4c83a2b45eafded43afd5ac45ef3a7a1c1321ca93f55bee1d2bae1.png)
+[![](https://i.ormos.uk/c9/77/c977aade9b4c83a2b45eafded43afd5ac45ef3a7a1c1321ca93f55bee1d2bae1.png)](https://i.ormos.uk/c9/77/c977aade9b4c83a2b45eafded43afd5ac45ef3a7a1c1321ca93f55bee1d2bae1.png)
 
 Personally, I'm most excited about playing this in a deck with tons of spells and Narset, Enlightened Master. The prospect of casting Dig Through Time for free is something that I can really get behind. Let's build a deck!
 
@@ -117,9 +117,9 @@ Narset, Enlightened Master seems like she has a ton of potential in a deck that'
 
 Jeskai Charm is one of my favorite cards from *Khans of Tarkir*. It's a removal spell, it kills Planeswalkers, and it can randomly win us races that we wouldn't have a chance in otherwise.
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gmtnm402rn.png)](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)
+[![](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)](https://i.ormos.uk/ed/42/ed422ece7e45fafebb5b3057ae9ef2f74900f5e1b087fdac2f7deeba6d98f1a6.png)
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_o8lrynaw2p.png)](https://i.ormos.uk/d0/98/d0985e6bbe32916232d94b2181bc99893f7f4d6a12ca3420f6589a9cb518bd63.png)
+[![](https://i.ormos.uk/d0/98/d0985e6bbe32916232d94b2181bc99893f7f4d6a12ca3420f6589a9cb518bd63.png)](https://i.ormos.uk/d0/98/d0985e6bbe32916232d94b2181bc99893f7f4d6a12ca3420f6589a9cb518bd63.png)
 
 [Lightning Strike](https://web.archive.org/web/20140911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) is one of the most efficient removal spells in Standard and it combos nicely with the first strike on Narset, Enlightened Master. [Magma Spray](https://web.archive.org/web/20140911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) is similarly efficient and also combos with Narset's first strike.
 
@@ -129,9 +129,9 @@ We also need to be able to get [Courser of Kruphix](https://web.archive.org/web/
 
 End Hostilities gives us the valuable wrath effect we'll need to start things over if the opponent gets a few creatures out on the battlefield.
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_53inbo57vc.png)](https://i.ormos.uk/56/67/5667fddbc66efe8ce6214b09fe2de2540bf7c72afc4d8ad28e467915f2d395b4.png)
+[![](https://i.ormos.uk/56/67/5667fddbc66efe8ce6214b09fe2de2540bf7c72afc4d8ad28e467915f2d395b4.png)](https://i.ormos.uk/56/67/5667fddbc66efe8ce6214b09fe2de2540bf7c72afc4d8ad28e467915f2d395b4.png)
 
-[![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_mjpwadzslx.png)](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)
+[![](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)](https://i.ormos.uk/ad/d1/add1c8b588647e09880b0f45c0564bda6a0421426d7d4888f25121350906a1b3.png)
 
 Here's the list once we mash it all together.
 

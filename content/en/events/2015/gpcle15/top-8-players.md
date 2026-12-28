@@ -55,7 +55,7 @@ render_recovery: []
 1844 players rocked and rolled their way to Cleveland on Saturday morning with dreams of being crowned champion of Grand Prix Cleveland. Only 220 had strong enough records to continue on to the draft portion of the tournament this morning. The dust settled, and now only 8 remain. These are your Top 8 competitors for Grand Prix Cleveland!
 
   
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-calcano.jpg)
+![](https://i.ormos.uk/4d/bc/4dbc37c08acdd6243288d19b7bfc829c686eb6d40828f78c0bacf4b871fb2d65.jpg)
 
 **Name:** Christian Calcano
 
@@ -84,7 +84,7 @@ Ojutai's Command because #value.
 * * *
 
   
-**![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-watanabe.jpg)**
+**![](https://i.ormos.uk/22/75/22751e7ba216690c9ee3f0bb6c784df90814431037947a302d671ef0090f42ac.jpg)**
 
 **Name:** Yuuya Watanabe
 
@@ -113,7 +113,7 @@ Ojutai Exemplar
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-merriam.jpg)
+![](https://i.ormos.uk/4e/9d/4e9dc4d83a39583940cb2513f45439cad6400accdd47a7d9f2a6762356c9b5ff.jpg)
 
 **Name:** Ross Merriam
 
@@ -142,7 +142,7 @@ Hopefully finding a tempo deck to break the midrange monotony of Standard.
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-mondello.jpg)
+![](https://i.ormos.uk/f0/3c/f03c161f222a89b2a99a401d2804a69745d2800a0e8b2da5780468eeabc1d6bc.jpg)
 
 **Name:** Jake Mondello
 
@@ -168,7 +168,7 @@ Everything but Red in both drafts. [Abzan Ascendancy](https://web.archive.org/we
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-blanchett.jpg)
+![](https://i.ormos.uk/e8/37/e83775a0b11a1146268e875ddf13dbafb292b537ba436ff611ade153528553d5.jpg)
 
 **Name:** Eric Blanchett
 
@@ -198,7 +198,7 @@ I'm not familiar with the set yet.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-tsang.jpg)
+![](https://i.ormos.uk/71/54/7154f10f3abea148d4f553f3d781b2041dcd0206d775214f288099f3ddea2d14.jpg)
 
 **Name:** Bill Tsang
 
@@ -226,7 +226,7 @@ Red cards!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-cuneo.jpg)
+![](https://i.ormos.uk/e8/76/e876bbc63b159ea00ccb8e59702632c76349955f8116902cb471921b691d5bae.jpg)
 
 **Name:** Andrew Cuneo
 
@@ -258,7 +258,7 @@ Haven of the Spirit Dragon because it reminds me of [Buried Ruin](https://web.ar
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-T8-fabiano.jpg)
+![](https://i.ormos.uk/02/5d/025d15959a68872714e0c679694c8f9c40340d5d492a7cbd79b0862576f1b2a3.jpg)
 
 **Name:** Gerard Fabiano
 

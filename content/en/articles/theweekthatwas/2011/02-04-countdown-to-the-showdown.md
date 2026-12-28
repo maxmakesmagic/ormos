@@ -105,7 +105,7 @@ Level 5 judge Sheldon Menery, then a Level 3, was in the unique position of both
 
 "Judging those GPs and PTs, I literally had a front-row seat watching him go from good to great to greatest," he continued. "There was no one who combined raw talent and raw desire to succeed like Kai. Even with living in Belgium and spending a good deal of time in the Netherlands, I'll confess to still not knowing Kamiel's name until it appeared in the Top 8, and in this particular Top 8, he was the only unknown. I fully expected the bright lights and the intimidating competition to get the best of him. Instead, he was unflappable. When he waltzed through Jon Finkel and Rob Dougherty, we knew we might be onto someone special, a rare talent. Even though he spent most of the Finals on the ropes against Kai, his now-famous cool demeanor never changed. We didn't know it at the time, but we were watching the first steps of that coolness walking him all the way to the Hall of Fame, in retrospect one of the great **Magic** matches of all time."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw128_kai1.jpg)  
+![](https://i.ormos.uk/93/e7/93e7f3a22a18bef08d8c2e422322bfdd3939adaaf85a733ba9a04f1383f58884.jpg)
 
 #4. Pro Tour Philadelphia: [Gadiel Szleifer vs. Kenji Tsumura](https://web.archive.org/web/20110204000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptphi05/fin)
 

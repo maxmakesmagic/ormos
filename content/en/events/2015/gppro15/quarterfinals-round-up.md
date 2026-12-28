@@ -91,7 +91,7 @@ The third game was all about [Disdainful Stroke](https://web.archive.org/web/201
 
 Mason came roaring out of the gates in Game 1 and was able to jump far ahead on mana before Tiu's deck—which can take time to assemble the necessary mana to cast its assorted Dragons—was really able to get going.
 
-![](http://media.wizards.com/2015/events/gpcop15/gpprov15_qfliu.jpg)  
+![](https://i.ormos.uk/77/03/77031bf8c1378591a1daff87e1f9dc3411e45eb9bcbc4d2162bf5141f3f87fd4.jpg)\
 *Tiu struggled to keep Mason's board clear in Game 2.*
 
 In the second game, Tiu managed to keep the board clear for a while, but with [Nissa, Worldwaker](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) Mason finally stuck a resilient threat. When that was soon followed by [Whisperwood Elemental](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) and [Dragonlord Atarka](https://web.archive.org/web/20150622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), Tiu found himself with no board presence, staring down a massive army, and had to extend his hand.

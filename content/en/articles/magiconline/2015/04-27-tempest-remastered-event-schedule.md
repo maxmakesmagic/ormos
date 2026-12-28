@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Tempest Remastered* goes on sale for three weeks, beginning Wednesday, May 6, only on *Magic Online*!
 
-![](http://media.wizards.com/2015/mtgo/TPR_logo.png)
+![](https://i.ormos.uk/05/91/059118cc27bb62571539780cae1de828720904ab3942f8a1dd9346a7e893f997.png)
 
 *Tempest*, *Stronghold*, and *Exodus* were some of the first sets designed with Limited play in mind. It's been nearly two decades since *Tempest* block's release, and R&D has leveraged their accumulated experience to refine and balance those Limited forebears to play as well as a modern-day set. Now that *Tempest Remastered*'s release day is almost here, what's the best way to celebrate these three weeks in which the set is first available on *Magic Online*? With a smorgasbord of Limited Events, of course!
 
@@ -101,7 +101,7 @@ Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery
 
 # *Tempest Remastered* Participation Avatars
 
-![](http://media.wizards.com/2015/mtgo/avatar_bottle_gnomes.png)  
+![](https://i.ormos.uk/d0/32/d032a826f54842d6e03d93fbf4d8cf05511246571b4606de799a82a5eca94fcc.png)\
  Bottle Gnomes
 
 Participate in the event below to earn a Bottle Gnomes avatar:  

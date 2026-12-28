@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Grand Prix Taipei 2014 Champion Huang Hao Shan is no stranger to the Pro Tour and is one of the most well-known players in the Asia Pacific region. Recently winning the final WMCQ in Taipei, he will be part of the Chinese Taipei Team at the World *Magic* Cup. However, let's try to get to know Huang a little more, aside from his five Grand Prix Top 8s.
 
-![](http://media.wizards.com/2014/events/gpsha14/Meet-Huang-Hao-Shan.jpg)
+![](https://i.ormos.uk/d5/27/d52791b3b495f4fc344a6fca09b697e4245fb8a0d5dca550ed6800442b32cd80.jpg)
 
 *Huang Hao-Shan*
 

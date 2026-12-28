@@ -167,7 +167,7 @@ Dihada left Dominaria at the close of the Planeswalker War, a few years prior to
 
 **Garth One-Eye**
 
-![Garth One-Eye](https://media.wizards.com/2021/mh2/en_zMmROBK9uB.png)![Garth One-Eye](https://media.wizards.com/2021/mh2/en_i1xTkh68vZ.png)![Garth One-Eye](https://media.wizards.com/2021/mh2/en_sOiOyaA6Z5.png)
+![Garth One-Eye](https://media.wizards.com/2021/mh2/en_zMmROBK9uB.png)![Garth One-Eye](https://media.wizards.com/2021/mh2/en_i1xTkh68vZ.png)![Garth One-Eye](https://i.ormos.uk/1d/de/1dde8619272373870647babe3d8c11b144a2d1440f2ccead683bac73a3c39aa4.png)
 
 The folk hero Garth One-Eye was born Galin of House Oor-tael in the city of Estark in Dominaria. At the behest of Kuthuman, the Grand Master of the Arena, House Oor-tael was destroyed, and the child Galin was maimed. Galin escaped from the city and lived in exile for twenty years.
 

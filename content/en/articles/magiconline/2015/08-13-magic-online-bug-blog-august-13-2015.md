@@ -113,7 +113,7 @@ When Season 9 Promos were granted, it came to our attention that there was a mis
 
 We apologize for this error in communication and would like to make it up to players by giving everyone who qualified for last month's MOPR reward the [Path to Exile](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) promo that was advertised on [MTGO.com](https://web.archive.org/web/20150813000000/http://magic.wizards.com/en/game-info/products/magic-online) in addition to the version they already received during the Wednesday, July 29, downtime. The advertised version of [Path to Exile](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) should now be granted to qualified accounts. Thank you for your understanding!
 
-![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_path_to_exile_v2.png)![](http://media.wizards.com/2015/mtgo/card_promo_MOPR_path_to_exile.png)
+![](https://i.ormos.uk/ab/66/ab661fe9d555674ee7e1c14fdbbe33c69e982885f10c11423f9960f0fb195136.png)![](https://i.ormos.uk/6e/3a/6e3a42b149391b1ab501cfa4fd80e57113cbc155254629ee4da7b404709c0131.png)
 
 <table><tbody><tr></tr><tr></tr><tr><td>Version that was granted during the Wednesday, July 29, downtime.</td>&#10;			<td>Version that was advertised on the website.<br>&#10;			This will be granted during the Wednesday, August 5, downtime.</td>&#10;		</tr></tbody></table>
 

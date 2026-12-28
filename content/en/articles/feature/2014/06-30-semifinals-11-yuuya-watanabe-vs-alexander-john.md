@@ -77,7 +77,7 @@ Unfortunately for John, all those cards were land, and when Watanabe found a sec
 
 **Watanabe 1, John 0**
 
-![](http://media.wizards.com/2014/events/gpdc14/sf_watanabe.jpg)
+![](https://i.ormos.uk/93/aa/93aab0787d14e9a139b26114948536124ff44d8eea2895036d3cb4f92f7249b6.jpg)
 
 *No. 11 Ranked Player Yuuya Watanabe*
 

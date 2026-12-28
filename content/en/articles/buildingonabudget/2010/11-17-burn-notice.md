@@ -258,7 +258,7 @@ I drew another Mogg Fanatic, cast it, played my land, sacrificed both Mogg Fanat
 
 The deck did precisely what it was designed to do that game. My opponent took 4 damage from lands, but was probably dead regardless. Any burn spell off the top of my deck would have been enough to finish it on the following turn and I could have used the Mogg Fanatics to block and shoot. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -273,7 +273,7 @@ My opponent cast a Spectral Procession and passed the turn back again. I drew an
 
 This win was a little harder, but the deck continued to do exactly what it was designed to. My opponent claimed to have a few copies of Kor Firewalker in the sideboard alongside a few Burrenton Forge-Tenders to fetch up with Ranger of Eos. Kor Firewalker is, admittedly, a huge problem for this deck. If you expect a lot of White Weenie decks in your Extended scene then I'd recommend splashing white or black for a removal spell that can hit the obnoxious protection from red beast. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_0.jpg) 
+![](https://i.ormos.uk/69/02/6902578ce2c7ca66069c672a86b9f03aeabb351f86bcb027cc09fa1b62a675fb.jpg)
 
   
 
@@ -288,7 +288,7 @@ I drew a Lightning Bolt, unearthed Hellspark Elemental and attacked. My opponent
 
 Faeries is an incredibly easy match-up for a deck like this. Long gone are the days when Riptide Laboratory with Spellstutter Sprite made Extended Faerie builds beat red decks. If there's one thing going for a deck like this it's how well it does against what is likely to be the most-played deck in the new Extended. 
 
-![](http://media.wizards.com/images/magic/daily/boab/3_0.jpg) 
+![](https://i.ormos.uk/c5/ff/c5ff2ac7f2072cec91b5522179c992294f965bb7fddd89dfc977e095292d8d46.jpg)
 
   
 

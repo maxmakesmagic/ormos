@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Round 6 saw another clash of neighborly rivalry between Niho Francisco Campos, representing the home team of Chile, and Brazil's Willy Edel, complete with his storied career of Pro Tour Top 8s and Team World Championship appearances.
 
-![](http://media.wizards.com/2014/events/gpsan14/Niho_Campos.jpg)
+![](https://i.ormos.uk/3c/65/3c6581d83d86dc315140f7b65b6c55a3950133315d1196ea19ad98074b0a699c.jpg)
 
 *Niho Campos*
 

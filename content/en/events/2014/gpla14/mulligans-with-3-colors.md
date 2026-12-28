@@ -66,7 +66,7 @@ To gain some insight, I sat down with No. 14 Ben Stark. Out of the all competito
 
 This hand is excellent except for one flaw: it is missing white mana. "I would mulligan this hand on the play and on the draw," Stark said. "Jeskai mulligans extremely well, and you don't want to fall behind if you miss your white mana for a turn. Jeskai is great when you're ahead, but it has a hard time coming back from behind. Generally, in my opening hands, I look for a two-drop or a three-drop and the mana to cast them, and this hand lacks the right mana."
 
-![](http://media.wizards.com/2014/events/gpla14/%289%29%20Ben%20Stark.JPG)
+![](https://i.ormos.uk/c3/06/c3064b5064a2173ddf7569ebc39ee48aa8c82eb15ab0606f0434cc1904faa959.jpg)
 
 *Ben Stark* 
 

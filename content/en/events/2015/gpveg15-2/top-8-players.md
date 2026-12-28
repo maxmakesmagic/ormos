@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Grand Prix Las Vegas #2's Top 8 competitors by taking a look through their profiles!
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/dheineman.jpg)
+![](https://i.ormos.uk/89/98/89986751a9c669ff68eb4da3fe3add6b75e94d6eda029fd02f40376e90e0d704.jpg)
 
 ### David Heineman
 
@@ -90,7 +90,7 @@ I finally have a *Magic* resume for my personal #MagicHistory.
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/brichards.jpg)
+![](https://i.ormos.uk/bf/a7/bfa76a9204a90f485849366ac14df4ba240710f16a46346f766510e50f88856b.jpg)
 
 ### Brian Richards
 
@@ -119,7 +119,7 @@ Top 8ed my first Limited Grand Prix.
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/pcarvalho.jpg)
+![](https://i.ormos.uk/95/50/9550df5ff89bb95317e3018bb071ac1d12e7c8e5cbc22f51addee71de16e3444.jpg)
 
 ### Pedro Carvalho
 
@@ -158,7 +158,7 @@ I didn't even have a ticket for this event till Wednesday!
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/smclaren.jpg)
+![](https://i.ormos.uk/fb/04/fb047d1eaef38c8d14887f8f04ee61ecb64a54eff09dabbbd36a8cded8003f79.jpg)
 
 ### Shaun McLaren
 
@@ -201,7 +201,7 @@ I went back in time and gave Richard Garfield a [Black Lotus](https://web.archiv
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/skim.jpg)
+![](https://i.ormos.uk/44/c6/44c67e935226cb9bfe1e7e44b49de788ffb57509efc641e30abc3a151522b94a.jpg)
 
 ### Simon Kim
 
@@ -234,7 +234,7 @@ Nothing, because Simon Kim is the best.
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/ekoo.jpg)
+![](https://i.ormos.uk/08/e9/08e9a65d2fa45f256a79205c0bf03ada3b63d4219cce0e795e6c8e813741ff64.jpg)
 
 ### Eugene Koo
 
@@ -275,7 +275,7 @@ Played in this tournament? I used to torture Toby Elliot (the head judge) in dra
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/smarkeson.jpg)
+![](https://i.ormos.uk/75/85/7585b4c98f5e338e0f739f679555e8de5168021e97e1917c683f9225a38badc6.jpg)
 
 ### Scott Markeson
 
@@ -314,7 +314,7 @@ I won the Momir tournament a million years ago.
 * * *
 
   
-![](http://media.wizards.com/2015/events/gpveg15-2/dgoldstein.jpg)
+![](https://i.ormos.uk/08/28/082873d6fee40e376363a3fef4288c173e9ac73e4ec8467bac88734971e8613f.jpg)
 
 ### Danny Goldstein
 

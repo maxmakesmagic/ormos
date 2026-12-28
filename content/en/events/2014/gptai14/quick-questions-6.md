@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Which color combination do you prefer to draft in *Magic 2015*?
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Yasooka.jpg)
+![](https://i.ormos.uk/eb/70/eb700af9c9d7ae4134ac2598c4c2fbb9d4ac166caf00912d0594ca1528bcb79d.jpg)
 
 ***Shota Yasooka:** "White-Red or White-Blue."* 
 

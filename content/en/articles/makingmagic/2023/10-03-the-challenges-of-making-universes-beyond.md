@@ -155,20 +155,20 @@ Their initial thoughts were to build them like more traditional Commander decks.
 
 The more the design team thought about the division, the more they realized that the *Doctor Who™* audience already had a way they thought of it: segmented by time. The fans literally talk about eras by identifying who was the Doctor, or Doctors, of that time. What if they divided the decks by era? They then decided the villains could have their own decks, as many of the iconic ones tended to transcend any one era.
 
-![Blast from the Past (Green-White-Blue)](https://media.wizards.com/2023/images/daily/en_VhPXXVJawo.png)
+![Blast from the Past (Green-White-Blue)](https://i.ormos.uk/bd/f1/bdf1f5363b7e7546d4d2cd8f3a8c1c0bb7f31ab53a617e84c1009a5552e0e958.png)
 
 Blast from the Past (Green-White-Blue) 
 
-![Timey-Wimey (Blue-Red-White)](https://media.wizards.com/2023/images/daily/en_GLmjmLMCmq.png)  
+![Timey-Wimey (Blue-Red-White)](https://i.ormos.uk/a0/29/a029d58a1844893c84822407cc315ee50f54b226d0837acf6864ce10ad1f205b.png)\
 Timey-Wimey (Blue-Red-White) 
 
  
 
-![Paradox Power (Green-Blue-Red)](https://media.wizards.com/2023/images/daily/en_fmlKzIZOZC.png)
+![Paradox Power (Green-Blue-Red)](https://i.ormos.uk/be/73/be73d6beb002cb7459b16b049262eeefa9b16ad8ec086b6e466acdb1fe938228.png)
 
 Paradox Power (Green-Blue-Red) 
 
-![Masters of Evil (Blue-Black-Red)](https://media.wizards.com/2023/images/daily/en_JAXpSWkCvu.png)  
+![Masters of Evil (Blue-Black-Red)](https://i.ormos.uk/7d/13/7d13f41987835653ab056b8c11c5902ba3aaf17b3dcdf5564cc417727ebc1776.png)\
 Masters of Evil (Blue-Black-Red) 
 
  

@@ -98,7 +98,7 @@ Platinum Pro and Hong Kong National Champion Lee Shi Tian feels that it is best 
 
 However, Lee reminds me that it's more difficult than usual to read the signals, especially if everyone chooses to adopt the same mentality. This paradox occurs when everyone chooses to pick single colored cards in an attempt to read the signals. Eventually, someone has to bite the bullet and commit. Also, a very interesting point to note is that, assuming every player picks a clan, everyone will have at least one overlapping color with each of your neighbors.
 
-![](http://media.wizards.com/2014/events/gpsha14/Kelvin-Chew.jpg)
+![](https://i.ormos.uk/d3/d6/d3d68f0da38f36cdbb54c6d9335d60bd7ffbe59b1c7efb934c44df76587e21c0.jpg)
 
  *Kelvin Chew advises you to do your homework.* 
 

@@ -58,7 +58,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Brad Nelson
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Nelson.jpg)
+![](https://i.ormos.uk/d4/cb/d4cb6ce18df4d47777b687c3494c6f0e6d1a6d4532fe6eea73bf6e3a0c32d209.jpg)
 
 **Age:** 28  
 **Hometown:** Roanoke, VA  
@@ -80,7 +80,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Alex Majlaton
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Majlaton.jpg)
+![](https://i.ormos.uk/ee/e9/eee9e5979ff12d4748fa11a7993e9792c6905979ccf70f5f93e9ee84ebe216da.jpg)
 
 **Age:** 30  
 **Hometown:** Lanham, MD 
@@ -104,7 +104,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Jack Fogle
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Fogle.jpg)
+![](https://i.ormos.uk/72/16/72161e4b4a92b991d5ad0c144ca1faa4c2e50aa75bfbc415b5033600d09a8125.jpg)
 
 **Age:** 24  
 **Hometown:** Lexington, KY  
@@ -126,7 +126,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Patrick Cowe
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Cowe.jpg)
+![](https://i.ormos.uk/5c/1b/5c1ba2ea0bc69cc3141a4c617ce3f3257c5ac5d23c10654d4418e1f78d448121.jpg)
 
 **Age:** 24  
 **Hometown:** Evansville, IN  
@@ -148,7 +148,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Eric Rath
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Rath.jpg)
+![](https://i.ormos.uk/90/09/9009e6b79fdf0dda6094cf363d14f56ab8abecb0571d9e6493202c04a628cc1e.jpg)
 
 **Age:** 27  
 **Hometown:** Coralville, IA  
@@ -171,7 +171,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Chris Fennell
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Fennell.jpg)
+![](https://i.ormos.uk/84/ad/84ad77c560071ed63fceab094646d4248c934981ffdb452b2d65948b20321c0b.jpg)
 
 **Age:** 32  
 **Hometown:** Tampa, FL  
@@ -194,7 +194,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Steve Rubin
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Rubin.jpg)
+![](https://i.ormos.uk/0f/3c/0f3c8e9ca939c3fd86d14e971f8ff78d275586b77304921523f8c553e708a53d.jpg)
 
 **Age:** 22  
 **Hometown:** Pittsburg, PA  
@@ -216,7 +216,7 @@ The field of 1,076 players has been narrowed down to 8. You can learn more about
 
 # Ben Stark
 
-![](http://media.wizards.com/2015/events/gpmem15/T8-Stark.jpg)
+![](https://i.ormos.uk/8a/28/8a28b6ecda6906e08093c1cab091536ddfa70098276791c209c0a7036c7312d1.jpg)
 
 **Age:** 31  
 **Hometown:** Tamarac, FL  

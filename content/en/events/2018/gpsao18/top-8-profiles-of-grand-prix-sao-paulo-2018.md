@@ -84,7 +84,7 @@ Red-Green Eldrazi. I wanted to be aggressive but also be able to grind a little.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-karam.jpg)
+![](https://i.ormos.uk/f3/bd/f3bdc1e36ab0a277232d0015c9b0f215810e9b8fbaebe4d28e96fa2a63617f7a.jpg)
 
 **Name:** Vinicius Karam
 
@@ -112,7 +112,7 @@ Affinity. It's the deck I've played the most in Modern, and I feel like it's fin
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-pozzo.jpg)
+![](https://i.ormos.uk/36/ff/36ff1fab8afdae9505d25fc789042d2b442a0e276aee84475c654f3d2542b77b.jpg)
 
 **Name:** Sebastian Pozzo
 
@@ -140,7 +140,7 @@ KCI. I had very poor results playing many decks on *Magic Online*. But with KCI 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-casassanta.jpg)
+![](https://i.ormos.uk/28/3e/283ed966f94027be47d4a7297d8ee4f143340b52da8d96f777135e7aa337f921.jpg)
 
 **Name:** Thiago Casassanta
 
@@ -168,7 +168,7 @@ Mono-Green Tron. It was beating everything in my playtesting, so it made me not 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-echeverria_paredes.jpg)
+![](https://i.ormos.uk/d1/6f/d16f6497dc3a198cf6a35b56fbcd5412eaa439b25b6faf891c9c79467dfb473c.jpg)
 
 **Name:** Jose Luis Echeverria Paredes
 
@@ -196,7 +196,7 @@ Mardu, no one else on the Sider team was using it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-giucci.jpg)
+![](https://i.ormos.uk/d8/69/d869b59065a7712a764a2d5246af5443fd7e19766bc7c41bd4c5625fa0cf3c61.jpg)
 
 **Name:** Leonardo Giucci
 
@@ -252,7 +252,7 @@ Mardu. I tested it a lot and I believe that deck loves me.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsao18/t8-caixeta.jpg)
+![](https://i.ormos.uk/47/1e/471e72d4279b55d89a751f89ef0be50754579dbd723c76ea88068059614fc40d.jpg)
 
 **Name:** Daniel Caixeta
 

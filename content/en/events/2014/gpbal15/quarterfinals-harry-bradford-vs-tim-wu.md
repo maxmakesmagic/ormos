@@ -62,7 +62,7 @@ Wu kept his opening hand, while Bradford was forced to take a mulligan. He settl
 
 After a pair of early morphs traded off, Bradford played a face-down [Kheru Spellsnatcher](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher), in the hopes of stealing one of Wu's spells at some point down the road. For his part Wu looked to go wide, casting in quick succession a [Leaping Master](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaping+Master), [Horde Ambusher](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+Ambusher), [Alabaster Kirin](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) and a morph. 
 
-![](http://media.wizards.com/2014/events/gpbal15/quarterfinals-wu.jpg)
+![](https://i.ormos.uk/27/e6/27e66764e84c022f0b373a23525dcd9cca1ba2bc710dc6e05e596e51dd788d4f.jpg)
 
  *What the casting cost on [Become Immense](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense)?" asked Wu.* 
 

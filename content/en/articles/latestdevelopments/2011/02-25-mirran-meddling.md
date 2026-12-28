@@ -185,7 +185,7 @@ Here's everything we suggested, and what happened to the suggestions. As you'll 
 
 Previously, this card was strictly a defender, which we felt wasn't right. Our hastily chosen numbers were a little lame and didn't fit into the overall blue creature curve, so Erik made up his own numbers instead of using ours. 
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -202,7 +202,7 @@ Success!
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -217,7 +217,7 @@ Success!
 
 Before us, this card was exactly the same, except 0/1. As it turned out, we needn't have worried about printability. Ardent Recruit has seen play in Standard Tempered Steel decks like the one Jacob Van Lunen wrote about [this past Wednesday](/en/articles/buildingonabudget/2011/02-23-steeling-the-show), as well as **Magic Online** Pauper Affinity decks, but not many other places. That's a fine result.
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -232,7 +232,7 @@ Before us, this card was exactly the same, except 0/1. As it turned out, we need
 
 Art depicting a bunch of leonin warriors had already been commissioned for this card, and the weapons they were described as holding made the Equipment text easy to find. This card continues the fine tradition of big dumb white uncommon creatures like Rockcaster Platoon, Ruham Djinn, and Sentry Oak.
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -247,7 +247,7 @@ Art depicting a bunch of leonin warriors had already been commissioned for this 
 
 Oh no! We missed on this one, but not entirely. Erik felt nervous about having more than one evasive creature with battle cry, whose placeholder name was "warring." We'll see which card we printed instead in a bit.
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -264,7 +264,7 @@ Erik liked it too, but he gave it different numbers and let it hit a bonus card 
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -279,7 +279,7 @@ Erik liked it too, but he gave it different numbers and let it hit a bonus card 
 
 Before this, the card's base damage was 3 and its metalcraft damage was 6. The new version is more swingy, but also more appropriate for a faction at war. The other observation here about threes came from Slagstorm, Burn the Impure, and the next card....
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -294,7 +294,7 @@ Before this, the card's base damage was 3 and its metalcraft damage was 6. The n
 
 ...which we improved the design of, but didn't think to change from 3s to 4s. Erik was there with the save. The previous version of this, as mentioned before, had a similar ability, but you got it for free if you had metalcraft. This felt much more connected to us.
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -311,7 +311,7 @@ I don't remember what the previous card was. It was probably just lame.
 
   
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -342,7 +342,7 @@ Here's one place where we went off the rails a little bit. As it turned out, Eri
 
 I think it was Kelly who made the connection between a Shriekhorn and a Thundersong Trumpeter. Erik rightly chose not to do this, though, as it's very similar to Tumble Magnet and having a simple charge-counter-related card at common was a good idea. (It was also Kelly who discovered, much later, why it can be a good thing to have a build-around common without much connection to the rest of the set, [when he drafted](/en/articles/limitedinformation/2011/02-15-enough-is-enough) a Shriekhorn deck shortly after the set came out.)
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -372,7 +372,7 @@ Here's the evasive battle cry creature I mentioned earlier. Although the trees I
 
 Erik did too! But going by design's rules for faction assignment, a "death trigger" is one of the things that makes a card Phyrexian. By designing a loveable Myr with a death trigger, we inadvertantly contributed a common to the other side!
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 
@@ -387,7 +387,7 @@ Erik did too! But going by design's rules for faction assignment, a "death trigg
 
 Erik agreed that another Myr-related card would be a good idea, but he didn't want it at uncommon. He pushed back on me to find out if I could make a rare instead, and I got this gem from Mark Purvis that fit the bill perfectly.
 
-![](http://media.wizards.com/images/magic/daily/ld/CardArtContainer_Footer.jpg) 
+![](https://i.ormos.uk/e1/26/e1264f9430c6a94e5a8aa26d507ab0d69b4d6ea48ac6a1cfd9b26bb0dea91679.jpg)
 
   
 

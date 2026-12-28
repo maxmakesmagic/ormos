@@ -88,7 +88,7 @@ Reigning Player of the Year (17) Mike Sigrist brought his family to Grand Prix N
 
 ### 2\. Sam Black Casting The Great Aurora
 
-![](http://media.wizards.com/2016/events/gpny16/Sam-Black-2.jpg)
+![](https://i.ormos.uk/75/56/7556c5ad4f0e9df82909e44a746212b999b34dad141de8b04c46d32621bf0ee2.jpg)
 
 Mad genius (13) Sam Black brought an exciting control deck that featured the often-overlooked [The Great Aurora](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) to Grand Prix New York. Early in the weekend, a lot of eyes were rolled, and no one expected Black’s wacky concoction to do anything noteworthy. Fast-forward to Round 15 and Black was playing for a spot in Top 8 and casting [The Great Aurora](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) to draw upward of 20 cards. He ended up losing the win-and-in, but not without leaving us with the beautiful work of art that is his Black-Green Great Aurora deck.
 

@@ -103,7 +103,7 @@ At 3 life Sigrist seemed out of options. Bouncing [Brain Maggot](https://web.arc
 
 Leading with a second-turn [Brain Maggot](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) in the second game revealed Sigrist's hand skewed towards land to Watanabe, but [Magma Spray](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) ensured [Stormchaser Chimera](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Chimera) came down for Sigrist on a timely fourth turn anyway. [Prescient Chimera](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera) followed, and Sigrist's aerial army was online.
 
-![](http://media.wizards.com/2014/events/gpdc14/f_watanabe.jpg)
+![](https://i.ormos.uk/5f/f0/5ff0e1477174411c3a6ac0ddcc8b2f68cf231674161f27862c6edccaa194d395.jpg)
 
 *Watanabe always noted what he saw with [Brain Maggot](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot). He never missed a beat.* 
 

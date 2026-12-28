@@ -65,7 +65,7 @@ Having overcome the self-described indomitable luck of Andrea Mengucci in his Qu
 
 Yuuki Ichikawa, in addition to his choice to deck, was in a similar position as Mengucci. Earning his way to the Pro Tour from a PTQ and finding himself in his first Pro Tour Top 8, the up-and-coming Japanese player Japanese player deviated from their similarities in one crucial way: He defeated No. 2 Ranked Player Reid Duke in his Semifinal match. Red-Green Elspeth may have been a popular, known quantity but that didn't make it less effective.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_ichikawa_nam.jpg)
+![](https://i.ormos.uk/a2/99/a29965593409dcba32cb7166d86e9656930be979503fb501d7b32bc085e86c8b.jpg)
 
 *Yuuki Ichikawa's Red-Green Elspeth deck has been a force all weekend. Nam Sung Wook dispatched one in the Quarterfinals, however. Could he do it again?* 
 

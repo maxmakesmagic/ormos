@@ -85,7 +85,7 @@ It's a beautiful day in Kamigawa as you ride your neon-wheeled motorcycle throug
 
 Set Boosters are an exciting way to add to your collection. You're much more likely to open multiple rares in Set Boosters than in Draft Boosters. *Kamigawa: Neon Dynasty* Set Boosters always contain a card with the Ninja or Samurai treatment, a traditional foil card, and an art card. Between foils and non-foils, 45% of Set Boosters contain at least one of the ukiyo-e lands. The commons and uncommons in Set Boosters tell little stories about Kamigawa, and there's always the chance of opening a card on *The List*.
 
-![NEO Set Booster Box](https://media.wizards.com/2022/images/daily/en_7nweybEBsy.png)
+![NEO Set Booster Box](https://i.ormos.uk/2b/74/2b74b03ec15aa59dca063c2fbd1a24c7b7b316f9f615a8e06071915f1c2555fe.png)
 
 Starting with *Innistrad: Midnight Hunt*, we've been including more Commander content in Set Boosters. In addition to the four legendary creature "face" cards from *Kamigawa: Neon Dynasty* Commander decks, you can find eight more new-to-*Magic* Commander cards that aren't found in those Commander decks.
 
@@ -112,7 +112,7 @@ Set Boosters are available individually and in displays of 30 packs. If you purc
 
 Draft Boosters are perfect for the classic Draft or Sealed *Magic* experience. These packs are optimized for drafting, so they don't include those twelve Commander cards found in Set Boosters, but they do contain all the same Booster Fun versions of cards you can open in Set Boosters, including foil versions.
 
-![NEO Draft Booster Box](https://media.wizards.com/2022/images/daily/en_Jnweu238sD.png)
+![NEO Draft Booster Box](https://i.ormos.uk/82/1c/821c59e0514db83d0b618427e4d4a21c7d2235f0f6b8a334c5208fdcb1c758ad.png)
 
 *Kamigawa: Neon Dynasty* Draft Boosters contain:
 
@@ -131,7 +131,7 @@ You can purchase Draft Boosters individually and in displays of 36 packs. Like S
 
 Collector Boosters are the best way to collect the hottest cards in *Kamigawa: Neon Dynasty*. You'll find five rares or mythic rares and tons of Booster Fun variants and traditional foils in every pack. Exclusive to *Kamigawa: Neon Dynasty* Collector Boosters are foil-etched cards, extended-art cards, and even a new, special neon ink card treatment. For more information on those treatments, check out the [Collecting *Kamigawa: Neon Dynasty* article](/en/articles/feature/2022/01-27-collecting-kamigawa-neon-dynasty).
 
-![Collector Booster Box](https://media.wizards.com/2022/images/daily/en_W2nsdu27SD.png)
+![Collector Booster Box](https://i.ormos.uk/8e/a5/8ea55b13a3bf0e2ffe1ecfa618e24c13e50c28887d6369e3f453eb7433b0a795.png)
 
 Each *Kamigawa: Neon Dynasty* Collector Booster contains:
 
@@ -156,7 +156,7 @@ Each *Kamigawa: Neon Dynasty* Collector Booster contains:
 
 Vehicles and modified creatures headline the two *Kamigawa: Neon Dynasty* Commander decks. Kotori, Pilot Prodigy commands Buckle Up, a white-blue deck full of Vehicles in the fast lane to victory. Chishiro, the Shattered Blade commands Upgrades Unleashed, a red-green deck with creatures just begging to be upgraded and set loose on the battlefield. Both decks contain 15 new-to-*Magic* Commander cards from *Kamigawa: Neon Dynasty* plus a foil-etched display commander.
 
-![NEO Commander decks](https://media.wizards.com/2022/images/daily/en_n238sdnwDT.png)
+![NEO Commander decks](https://i.ormos.uk/fd/af/fdafdc74a88a9eab58074600816533ef5dd6c31829ee0edd9dd86f14be096263.png)
 
 ![Display Chishiro, the Shattered Blade](https://media.wizards.com/2021/neo/en_3yF31xnXEM.png)![Display Kotori, Pilot Prodigy](https://media.wizards.com/2021/neo/en_ki1Vfi6j6R.png)
 
@@ -164,7 +164,7 @@ Vehicles and modified creatures headline the two *Kamigawa: Neon Dynasty* Comman
 
 Bundles are a great way to dip your toe into collecting *Kamigawa: Neon Dynasty*. As part of our efforts to reduce plastic in our packaging, we have replaced the shrink wrap with a cover box and security seals on both ends of the package.
 
-![NEO Bundle](https://media.wizards.com/2022/images/daily/en_Gn23EW2uWE.png)
+![NEO Bundle](https://i.ormos.uk/1e/3a/1e3a5d8c54a705dd8d9cf5adfc0f2d746b02c8c07d6970a2b63045af7c2f1ba3.png)
 
 ![NEO Bundle oversized spindown die](https://media.wizards.com/2022/images/daily/T7uEW28E34.png)
 
@@ -181,7 +181,7 @@ Each Bundle contains eight Set Boosters and a great box to store them in, plus m
 
 The first chance to play *Kamigawa: Neon Dynasty* is at the Prerelease. At each Prerelease, you'll get a Prerelease Pack and build a deck from the cards inside!
 
-![NEO Prerelease Pack](https://media.wizards.com/2022/images/daily/en_Y9Nwy23Dje.png)
+![NEO Prerelease Pack](https://i.ormos.uk/a3/a9/a3a905884011f2c3b21bc10313403c906f4976c79fac3410907c7a42ec98cce1.png)
 
 ![White spindown](https://media.wizards.com/2022/images/daily/P7q55xIjvv.png)![Blue spindown](https://media.wizards.com/2022/images/daily/c1K0YFPxtJ.png)![Black spindown](https://media.wizards.com/2022/images/daily/MZ53Bp518Q.png)
 
@@ -199,7 +199,7 @@ Each Prerelease Pack contains:
 
 Theme Boosters are a great way to add a few new cards to your deck. You can get *Kamigawa: Neon Dynasty* Theme Boosters full of cards of the color of your choice—or full of Ninjas—as a great way of checking out the set. Each Theme Booster contains one to two rares and/or mythic rares, and 33–34 commons and uncommons.
 
-![NEO Theme Boosters](https://media.wizards.com/2022/images/daily/en_10Nuw12EYr.png)
+![NEO Theme Boosters](https://i.ormos.uk/08/e2/08e20361ba3d2633d65977121a869bbb871e877654a14bc5cc631da89be568b9.png)
 
 # Welcome Booster
 

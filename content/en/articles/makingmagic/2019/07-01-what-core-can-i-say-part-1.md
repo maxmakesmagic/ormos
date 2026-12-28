@@ -111,7 +111,7 @@ The ability makes the opponent lose the game instead of having you win it becaus
 
 # Chandra
 
-![Chandra, Novice Pyromancer](https://media.wizards.com/2019/m20/en_6nUh8cUFNU.png)![Chandra, Acolyte of Flame](https://media.wizards.com/2019/m20/en_X4B4w4FaNX.png)![Chandra, Awakened Inferno](https://media.wizards.com/2019/m20/en_iTPMovcbiG.png)
+![Chandra, Novice Pyromancer](https://i.ormos.uk/bd/b5/bdb528bcfec73a3167724091bec209f34dc27b062b5f1e7e42054f60c2ab3b8e.png)![Chandra, Acolyte of Flame](https://i.ormos.uk/ef/42/ef4252ea3109091466484d090cf85f349b57360bb396ffc6cf0ec238283f0212.png)![Chandra, Awakened Inferno](https://i.ormos.uk/54/f0/54f094f78f0e03790363a6519f2b36bc671bc986100c5bcb467063d5e8b74a0e.png)
 
 The choice for the red planeswalker was an easy one as it was one of the first decisions made about the set. Every core set likes to have a face, and for *Core Set 2020* that was going to be Chandra. The challenge for Chandra in this set was we weren't just making one Chandra but three—one at uncommon, one at rare, and one at mythic rare. The decision was to have each of them with a normal three loyalty abilities, just crafted to fit the rarity it was designed for. (The mythic rare does have one more thing beyond that.)
 

@@ -70,29 +70,29 @@ Click below to meet today's commenters.
 
 ## Cast of Characters
 
-**![](https://media.wizards.com/2020/images/daily/authorpic_gavinverhey.jpg) VERHEYG** – Gavin Verhey, product designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_dellaugel.jpg) DEL** – Del Laugel, principal editor  
+**![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) VERHEYG** – Gavin Verhey, product designer\
+**![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, principal editor\
 **![](https://media.wizards.com/2020/images/daily/authorpic_Corey-Bowen.jpg) CJB** – Corey Bowen, set designer  
 **![](https://media.wizards.com/2020/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_davehumphreys.jpg) DGH** – Dave Humphreys, *Ikoria: Lair of Behemoths* Set Design lead  
+**![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humphreys, *Ikoria: Lair of Behemoths* Set Design lead\
 **![](https://media.wizards.com/2020/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
 **![](https://media.wizards.com/2020/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
 **![](https://media.wizards.com/2020/images/daily/Authorpic_Paul-Cheon.jpg) PC** – Paul Cheon, former play designer (now esports manager)  
-**![](https://media.wizards.com/2020/images/daily/authorpic_dougbeyer.jpg) DOUGB** – Doug Beyer, worldbuilding designer  
+**![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg) DOUGB** – Doug Beyer, worldbuilding designer\
 **![](https://media.wizards.com/2020/images/daily/authorpic_ReggieValk_4.jpg) REGV** – Reggie Valk, set designer  
 **![](https://media.wizards.com/2020/images/daily/authorpic_AriNieh.jpg) AN** – Ari Nieh, set designer  
 **![](https://media.wizards.com/2020/images/daily/authorpic_JulesRobbins.jpg) JDR** – Jules Robins, set designer  
 **![](https://media.wizards.com/2020/images/daily/Authorpic_Dan-Musser.jpg) DMUS** – Dan Musser, game designer  
 **![](https://media.wizards.com/2020/images/daily/Authorpic_Michael-Majors.jpg) MMAJ** – Michael Majors, former play designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_adamprosak.jpg) AP** – Adam Prosak, play designer  
+**![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer\
 **![](https://media.wizards.com/2020/images/daily/authorpic_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_matttabak.jpg) TABAK** – Matt Tabak, editor  
+**![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK** – Matt Tabak, editor\
 **![](https://media.wizards.com/2020/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, set designer  
 **![](https://media.wizards.com/2020/images/daily/authorpic_bryanhawley.jpg) BRYAN** – Bryan Hawley, play design manager  
-**![](https://media.wizards.com/2020/images/daily/authorpic_kennagle.jpg) KEN** – Ken Nagle, set designer  
+**![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
 **![](https://media.wizards.com/2020/images/daily/authorpic_YoniSkolnik.jpg) SKOLNIJ** – Yoni Skolnik, set designer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_monsjohnson.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
-**![](https://media.wizards.com/2020/images/daily/authorpic_aaronforsythe.jpg) AF** – Aaron Forsythe, vice president of R&D
+**![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer\
+**![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, vice president of R&D
 
 On to the cards!
 

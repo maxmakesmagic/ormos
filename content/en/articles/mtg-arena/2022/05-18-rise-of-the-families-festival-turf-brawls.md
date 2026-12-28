@@ -79,7 +79,7 @@ render_recovery: []
 ---
 The streets grow restless in New Capenna. Tensions between the families are reaching a fever pitch, and the alleys whisper of coming violence. No one's quite sure what started all. Do the Obscura have something on the Brokers? Did the Riveteers steal from Maestros? Goodness knows the Cabaretti are ready . . . whatever the cause, one thing is clear: this means brawl.
 
-![Turf Brawls skyscraper card styles on the sunset view of the rooftop Botanical Plaza](https://media.wizards.com/2022/images/daily/turf_brawls.jpg)
+![Turf Brawls skyscraper card styles on the sunset view of the rooftop Botanical Plaza](https://i.ormos.uk/00/09/000979925bba82c6b8f9722184f108400483a28c8561bf0593b598c7486f9a5a.jpg)
 
 # Turf Brawl Event Details
 

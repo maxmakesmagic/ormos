@@ -174,7 +174,7 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 ## Earn XP for Playing *Magic* at a WPN Store in September
 
-[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![Ingenious Prodigy card art for the September XP WPN and MTG Arena promotion](https://i.ormos.uk/a7/16/a7164518b6a36cd925b785d629c8e218840e04d206c10bce3bc8cc6a24049312.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 This September, play in a *Magic* event at a Wizards Play Network (WPN) game store using Wizards account to register, and you can receive 1,000 XP in your *MTG Arena* player inbox! This includes events such as the *Wilds of Eldraine* Prerelease, Open House, Friday Night *Magic* events, and more! 
 

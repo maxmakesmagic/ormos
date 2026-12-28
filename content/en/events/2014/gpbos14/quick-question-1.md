@@ -74,7 +74,7 @@ render_recovery: []
 
 ***Frank Karsten, Hall of Famer**: Shouta Yasooka. I think he is the greatest player right now in terms of pure skill.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/David_SharfmanQQ.jpg)
+![](https://i.ormos.uk/08/44/0844817f7ec023508a95f4ddaaa10a0fea7ba40be14eda70a87e271724d958aa.jpg)
 
 ***David Sharfman, Pro Tour Nagoya 2011 Champion**: I think Mihara's a lock, but the player I most want to see get in is Rietzl.* 
 

@@ -98,7 +98,7 @@ The first thing we wanted to incorporate was our stunning borderless treatments.
 
 ![Blightsteel Colossus](https://media.wizards.com/2020/2xm/en_9v7Ef0mvHD.png)![Atraxa, Praetors' Voice](https://media.wizards.com/2020/2xm/en_tO7BqZ4j6v.png)
 
-![Kaalia of the Vast](https://media.wizards.com/2020/2xm/en_wKrZR5Agzp.png)![Mana Crypt](https://media.wizards.com/2020/2xm/en_BXjbACrp5h.png)
+![Kaalia of the Vast](https://i.ormos.uk/59/4c/594ca95826feee255f4be3eb087edaddfe342562bffcc951ada51c7aa1833971.png)![Mana Crypt](https://media.wizards.com/2020/2xm/en_BXjbACrp5h.png)
 
 Each VIP Edition contains two foil borderless cards from a selection of 40 different cards. Each of these cards was selected because they represented some of the most played cards from Commander, Legacy, Modern, and Pioneer. Taking a look at the list of cards, you will see high-impact picks that will either unlock new decks for players to build or upgrade their existing decks. These cards each feature brand-new art (with one exception) in *Double Masters*. VIP Edition will be the only place that these cards are available in foil for *Double Masters*. We went through the possible options and picked out the hottest cards from Modern, Pioneer, and Legacy (including Commander) to include as a borderless showcase card.
 
@@ -134,4 +134,4 @@ Here are the full contents of the VIP Edition.
 
 Thanks, all, for reading! As always, you can find me on Twitter [@mturian](https://twitter.com/mturian). I'll leave you with one of my favorite borderless cards in the set, and one that we knew we just had to include in any set called *Double Masters*.
 
-![Doubling Season](https://media.wizards.com/2020/2xm/en_sChLgJ7n21.png)
+![Doubling Season](https://i.ormos.uk/11/6e/116ec429597a094a36497f46020e0b88b82c6c2ee542a4a1bd736e6f8c0b644a.png)

@@ -58,7 +58,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/LamPhan.jpg)
+![](https://i.ormos.uk/10/0c/100cc455d651e0a61a78e8835c981144b14454fbcb2160d9722a3769e43680a6.jpg)
 
 ### Lam Phan
 
@@ -88,7 +88,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/PhilippSchonegger.jpg)
+![](https://i.ormos.uk/d0/ba/d0bab796ca354284871a10f8fe1c1db9572e95a6d194039f8b4dacbf0beb224b.jpg)
 
 ### Philipp Schonegger
 
@@ -118,7 +118,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/RoyceWalter.jpg)
+![](https://i.ormos.uk/3f/e0/3fe0a084f38b1dbc63d929101e3b4ebc561617aeac20978420872a97e30d5d5d.jpg)
 
 ### Royce Walter
 
@@ -148,7 +148,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/TomRoss.jpg)
+![](https://i.ormos.uk/34/eb/34ebadfc86920deafb26895d55c159b0eef4f582fd315a83435e5c5e4e371ea6.jpg)
 
 ### Tom Ross
 
@@ -178,7 +178,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/BrianBraunDuin.jpg)
+![](https://i.ormos.uk/01/9c/019c80e2eae3f3b00eabc547ef4bbe58ff563a2e5b9babff2c3fac49c6a1d202.jpg)
 
 ### Brian Bruan-Duin
 
@@ -208,7 +208,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/DanJordan.jpg)
+![](https://i.ormos.uk/e8/4e/e84e4e7607c24d953e7e7f77031a70cc28857225569e0df568dcf7364cfe1487.jpg)
 
 ### Dan Jordan
 
@@ -238,7 +238,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/JosephSantomassino.jpg)
+![](https://i.ormos.uk/62/4a/624a40d16256aadf2bf7934773e46e4f3c114f5713eb24e678f5b4fcfb6f4646.jpg)
 
 ### Joseph Santomassino
 
@@ -268,7 +268,7 @@ Learn more about Grand Prix New Jersey's Top 8 competitors by taking a look thro
 
   
 
-![](http://media.wizards.com/2014/events/gpnj14/PhillipBraverman.jpg)
+![](https://i.ormos.uk/a0/13/a01399ada28e652787d269bf02b012c790983b80ba4962fb44a119464df2542a.jpg)
 
 ### Phillip Braverman
 

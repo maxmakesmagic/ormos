@@ -100,7 +100,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Rishadan Dockhand](https://media.wizards.com/2021/mh2/en_RkbkbVV4Zg.png)  
  Rishadan Dockhand
 
-![Counterspell](https://media.wizards.com/2021/mh2/en_bfRPBIr2N1.png)  
+![Counterspell](https://i.ormos.uk/53/49/53492ba409c83195081ebde5826530533a1d1dfd4157c9877652d543d9635461.png)\
  Counterspell
 
 ![Wonder](https://media.wizards.com/2021/mh2/en_JYnE3xar2n.png)  
@@ -164,7 +164,7 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 ![Brainstone](https://media.wizards.com/2021/mh2/en_xWb2hGmj6K.png)  
  Brainstone
 
-![Diamond Lion](https://media.wizards.com/2021/mh2/en_xAmu3tsHJN.png)  
+![Diamond Lion](https://i.ormos.uk/ab/a1/aba17f3f9b3b02fcd960988f24dba49f84d0ecc1c75b8919eaae4adc6439e544.png)\
  Diamond Lion
 
 ![Sword of Hearth and Home](https://media.wizards.com/2021/mh2/en_LOyICmb6n5.png)  

@@ -55,7 +55,7 @@ render_recovery: []
 ---
 What Is the *Magic Online* Bug Blog?
 
-![](http://media.wizards.com/2015/mtgo/icon_bugblog.jpg)
+![](https://i.ormos.uk/b4/b2/b4b2d2f7684fd9e2b79517519e78a1e8d5d040c4234128a8f954857e20241b6d.jpg)
 
 While the [Known Issues List](https://web.archive.org/web/20141204000000/http://magic.wizards.com/en/content/magic-online-known-issues) is simply that—a running list of issues we expect players to encounter most often—this accompanying “Bug Blog” is the list’s companion. Here you’ll find updates regarding emergent new issues, details around issue statuses when applicable, known issue workarounds, and a running tally of Known Issues List updates. The Bug Blog will be updated each Thursday, in conjunction with the [Known Issues List](https://web.archive.org/web/20141204000000/http://magic.wizards.com/en/content/magic-online-known-issues) on the same day.
 

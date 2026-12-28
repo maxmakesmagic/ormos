@@ -59,7 +59,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
  
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_lingelbach.jpg)Name:** Cody Lingelbach
+**![](https://i.ormos.uk/fc/6c/fc6c78df6bba5200201d0f291bfa4e9d852d24c0d9ac56c5e9bac72bba1ff2e5.jpg)Name:** Cody Lingelbach
 
 **Age:** 23
 
@@ -81,7 +81,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_sinclair.jpg)Name:** Brett Sinclair
+**![](https://i.ormos.uk/af/2b/af2bc1898ed6e7249649ee9ef3d88661299245fe73129fcd10ae08d460c6f67f.jpg)Name:** Brett Sinclair
 
 **Age:** 24
 
@@ -105,7 +105,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_engle.jpg)Name:** Woodrow Engle
+**![](https://i.ormos.uk/2e/8a/2e8a239a9e36fd816c0ef4e4b8018acba3704d92a660ca1f193ac4de7ba21685.jpg)Name:** Woodrow Engle
 
 **Age:** 32
 
@@ -130,7 +130,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_smith.jpg)Name:** Nathaniel Smith
+**![](https://i.ormos.uk/d5/09/d509b0948cb1ee8f81cc7bf903b2c18c8ec0680e99bd9ff0f9ca4dde5db249fd.jpg)Name:** Nathaniel Smith
 
 **Age:** 20
 
@@ -156,7 +156,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_mcclain.jpg)Name:** Josh McClain
+**![](https://i.ormos.uk/cf/18/cf184d4952aa3ee64e8ea0d2c6569a651d81c4df3a28cc63e41216938c3adc83.jpg)Name:** Josh McClain
 
 **Age:** 26
 
@@ -181,7 +181,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_nguyen.jpg)Name:** Justin Nguyen
+**![](https://i.ormos.uk/22/fb/22fb7672f2b1b367d0bfbba283cbd028a33af828d13c13c3637d44a504da0329.jpg)Name:** Justin Nguyen
 
 **Age:** 24
 
@@ -206,7 +206,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_rubin.jpg)Name:** Ben Rubin
+**![](https://i.ormos.uk/f9/4e/f94eef7ec4a116c802ad3c2e025eb018697d493ff4264a1cc130404f26a33fe2.jpg)Name:** Ben Rubin
 
 **Age:** 33
 
@@ -230,7 +230,7 @@ Learn more about Grand Prix Oakland's Top 8 competitors by taking a look through
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gpoak16/t8_duke.jpg)Name:** Reid Duke
+**![](https://i.ormos.uk/b2/31/b231e8140fb7774fd41658d4badf411bf8f8fa664fd34c9a4cd3ee8a1c574d09.jpg)Name:** Reid Duke
 
 **Age:** 26
 

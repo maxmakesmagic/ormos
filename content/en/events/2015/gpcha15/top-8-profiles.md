@@ -57,7 +57,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Zach-Jesse.jpg)Name:** Zach Jesse
+**![](https://i.ormos.uk/e5/9b/e59be3add938af8d28d9e905ac9b35b67f6c17e8a8c080ed413e770c92a50d71.jpg)Name:** Zach Jesse
 
 **Age:** 30
 
@@ -80,7 +80,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Wesley-See.jpg)Name:** Wesley See
+**![](https://i.ormos.uk/9e/43/9e434ff46258cdbe05a993aeed38cbf62a3cbfaa08dc69c5c1d307be0cb7ac7f.jpg)Name:** Wesley See
 
 **Age:** 23
 
@@ -103,7 +103,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Sam-Pardee.jpg)Name:** Sam Pardee
+**![](https://i.ormos.uk/92/f4/92f4c5b9b7c86eb4960b2f9d53c21145a22717d3e0f13cab3e7ea24d160b0016.jpg)Name:** Sam Pardee
 
 **Age**: 25
 
@@ -126,7 +126,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Donald-Smith.jpg)Name:** Donald Smith Jr.
+**![](https://i.ormos.uk/c7/03/c703d8a4ac95368de49666872677ee16a3cd58b77149cec5c52c927bb123c824.jpg)Name:** Donald Smith Jr.
 
 **Age:** 20
 
@@ -149,7 +149,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Michael-Malone.jpg)Name:** Michael Malone
+**![](https://i.ormos.uk/f0/d4/f0d427cc493312f10e005db1d449f58dc476501e152614b58a0b87c40c8c5e2e.jpg)Name:** Michael Malone
 
 **Age:** 24
 
@@ -174,7 +174,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Ian-Bosley.jpg)Name:** Ian Bosley
+**![](https://i.ormos.uk/0e/e3/0ee3dfdbf8bfb24b5c0f6319d4cc5ec6cb83776ed081fea3934ef22d1bc290f9.jpg)Name:** Ian Bosley
 
 **Age:** 25
 
@@ -196,7 +196,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Darien-Elderfield.jpg)Name:** Darien Elderfield
+**![](https://i.ormos.uk/ce/20/ce204b8ce97159d0f2938e8825c73f3fd5fdab83348d96beda9399e9b9580cfd.jpg)Name:** Darien Elderfield
 
 **Age:** 22
 
@@ -218,7 +218,7 @@ Learn more about Grand Prix Charlotte's Top 8 competitors by taking a look throu
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpcha15/Top-8-Andrew-Wagoner.jpg)Name:** Andrew Wagoner
+**![](https://i.ormos.uk/bb/5f/bb5f6a6f1ead3f73b289c74945c0b53f2433e9501b6cd6565de3bf08669f0d80.jpg)Name:** Andrew Wagoner
 
 **Age:** 23
 

@@ -80,7 +80,7 @@ Garruk: "BIGGER GAME."
 
 blisterguy: "S-s-sure, ok, uhh, t-t-thanks, I think?"
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R7_Garruk.jpg)
+![](https://i.ormos.uk/e0/31/e031cb0863396e36ec151996891d54b000ca954c77f320b5f4ea6bec11354934.jpg)
 
 *No authors were harmed in the making of this interview. Yet.* 
 

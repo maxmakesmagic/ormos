@@ -150,7 +150,7 @@ Ryan is a software architect for **Magic Online**, and has worked on **Magic Onl
 
 ### Joe Huber
 
-![](http://media.wizards.com/images/magic/daily/ld/ld126_joe.jpg)
+![](https://i.ormos.uk/a6/9b/a69b8f96b4334fa9be457263aedbd202b3069b044c5c6d09416afe6660240f81.jpg)
 
 Joe Huber is a digital game designer. At the time he was a contractor, but he has since been hired full-time to work on digital products and new business. He was with us for a few weeks as we began. Eventually, though, his time became too crunched, and something had to give. He was removed from the *Mirrodin Besieged* team. His replacement was ...
 

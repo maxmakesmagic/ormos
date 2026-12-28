@@ -82,7 +82,7 @@ Nonetheless, his team couldn't be too upset. They were heading into Day 2 at 7-1
 
 **Severson, Weitz, and Skallerup vs. Luks, Liprandi, and Zurimendi**
 
-![](http://media.wizards.com/2014/events/gppor14/severson_team.jpg)
+![](https://i.ormos.uk/55/bc/55bcfb986dfc52088f876171fb9f3c19b94989f714f16d40bf513a849ce422c9.jpg)
 
 *Left to right: Eric Severson, Benjamin Weitz, and Josiah Skallerup*
 

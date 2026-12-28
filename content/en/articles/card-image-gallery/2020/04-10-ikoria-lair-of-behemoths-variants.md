@@ -105,7 +105,7 @@ Flourishing Fox
 ![Huntmaster Liger](https://media.wizards.com/2020/iko/en_BJK0H0uiok.png)  
 Huntmaster Liger
 
-![Luminous Broodmoth](https://media.wizards.com/2020/iko/en_PjLvkLzdSQ.png)  
+![Luminous Broodmoth](https://i.ormos.uk/e6/c9/e6c99670008feeb5700e9d5ea5ae785548f0d18193bbb6e09eb953f6f2808e02.png)\
 Luminous Broodmoth
 
 ## BLUE

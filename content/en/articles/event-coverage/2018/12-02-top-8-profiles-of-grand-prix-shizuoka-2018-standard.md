@@ -44,7 +44,7 @@ archive_source:
   sha256: 51b41b29234e2ecf91a759a9ca7fd62440c0fbbb20b3199badbd8d27748f65e2
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_1Nakashima.jpg)
+![](https://i.ormos.uk/7b/62/7b62cb3d9741f1724f730d1a9b1da6c35b924ea915e400c3efbb8663538f48c2.jpg)
 
 **Name:** Atsushi Nakashima
 
@@ -74,7 +74,7 @@ I haven’t seen the full card list yet!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_2Saida.jpg)
+![](https://i.ormos.uk/8e/75/8e75c48e461a33fb2751c0cc9d5c0bcba499045601b606e7c80b8bc01437d7d8.jpg)
 
 **Name:** Toshihiro Saida
 
@@ -104,7 +104,7 @@ My opponent decked himself with [Expansion // Explosion](https://web.archive.org
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_3Satsume.jpg)
+![](https://i.ormos.uk/b9/44/b944c2f7b47e032022b367f4d60d23b48bae6203cc519e4454c31dadbb4f2169.jpg)
 
 **Name:** Takuya Natsume
 
@@ -134,7 +134,7 @@ I cast [Saproling Migration](https://web.archive.org/web/20181202000000/https://
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_4Nuruki.jpg)
+![](https://i.ormos.uk/ac/a8/aca8c8396502893db12dc54e96575f5f593a720e2cc38e66eb8c85828fac582c.jpg)
 
 **Name:** Hiroaki Nuruki
 
@@ -164,7 +164,7 @@ Making the Top 8!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_5Shimazaki.jpg)
+![](https://i.ormos.uk/2c/6a/2c6af46da2e2495bbbe290eecd8204a3115a49a11ab2f1cd85ed5a9f84ffdec8.jpg)
 
 **Name:** Ryota Shimazaki
 
@@ -194,7 +194,7 @@ Not sure.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_6Yokota.jpg)
+![](https://i.ormos.uk/49/4a/494ab5d5655f7336030540aedeee06b403b082087128c11884377c3aec5205a3.jpg)
 
 **Name:** Kazuya Yokota
 
@@ -222,7 +222,7 @@ I didn’t look at the cards yet.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_7Tanahashi.jpg)
+![](https://i.ormos.uk/1c/69/1c697632a8621794c2420634b90b57f73815bde34ed5af8f61f598425dc23415.jpg)
 
 **Name:** Masayasu Tanahashi
 
@@ -252,7 +252,7 @@ My opponent cast [Deafening Clarion](https://web.archive.org/web/20181202000000/
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_8Aoki.jpg)
+![](https://i.ormos.uk/00/35/0035f24b25577a94e395fc3b8754cd5dd46403fe0dd3b61c8da481037b16ca19.jpg)
 
 **Name:** Yoshitsugu Aoki
 

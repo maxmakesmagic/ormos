@@ -68,7 +68,7 @@ Lepore, however, took the colorful road to the draft. With [Abzan Ascendancy](ht
 
 [Abzan Ascendancy](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy) to beef up a [Mardu Hateblade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) was Lepore's early line, but [Alpine Grizzly](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), [Tuskguard Captain](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain), and two morphs from Villela threatened to overrun in reply. After blocking the second big attack, Villela's [Dragonscale Boon](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) put a quick end to Lepore's battle. 
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Frank.jpg)
+![](https://i.ormos.uk/fe/e7/fee7f7d15db5297a58ee2eb9343cf117a4bc01de385d17e65227248623f534fa.jpg)
 
   
 

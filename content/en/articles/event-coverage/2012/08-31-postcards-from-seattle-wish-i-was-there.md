@@ -54,7 +54,7 @@ For just the second time in the ten years I have been doing coverage of high-lev
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_da_rosa.jpg)
+![](https://i.ormos.uk/30/79/307929f158c668b0a333d6fa789dc9d5d74bd32e066b2ea96badf168ec09adb3.jpg)
 
 *Paulo Vitor Damo da Rosa*
 
@@ -62,7 +62,7 @@ The unfolding of [Paulo Vitor Damo da Rosa](/en/events/2012/tpc12/player-profile
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_duke.jpg)
+![](https://i.ormos.uk/83/e8/83e81d90913266f7f77d926eb5b685963664b38832368b1085d7037e574f1ceb.jpg)
 
 *Reid Duke*
 
@@ -70,7 +70,7 @@ The highlight of [Reid Duke](/en/events/2012/tpc12/player-profile-reid-duke)'s c
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_estratti.jpg)
+![](https://i.ormos.uk/23/4c/234c3fcf9ba0bab2e516e18e3687facb875752a251fc9b7081686164f9cdf3a9.jpg)
 
 *Samuele Estratti*
 
@@ -78,7 +78,7 @@ The highlight of [Reid Duke](/en/events/2012/tpc12/player-profile-reid-duke)'s c
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_finkel.jpg)
+![](https://i.ormos.uk/86/97/86973d9a82aa6e8f4b4decfac5d86b1c2bf0245c0adb64dd8e070fc9e88e8ee3.jpg)
 
 *Jon Finkel*
 
@@ -86,7 +86,7 @@ When I found out that I was not going to be able to attend the Player's Champion
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_hayne.jpg)
+![](https://i.ormos.uk/b5/9c/b59c212f9cccab4927f27e0b0406834800fdf05013e0f015f6302bab04c32a47.jpg)
 
 *Alexander Hayne*
 
@@ -94,7 +94,7 @@ When I think about [Alexander Hayne](/en/events/2012/tpc12/player-profile-alexan
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_iyanga.jpg)
+![](https://i.ormos.uk/f1/41/f1412c46d3d7c1ff0915a0cbb81e79f3fd03bcb380d58f994232e435fdbba8e4.jpg)
 
 *Jun'ya Iyanaga*
 
@@ -102,7 +102,7 @@ Despite the humor of my barely profanity-free tirade about [Jun'ya Iyanaga](/en/
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_juza.jpg)
+![](https://i.ormos.uk/14/85/14854f1b6b8cc465ed43ffaa7d1cc631578047f4fb33c0a9a67cb05ede67316a.jpg)
 
 *Martin Juza*
 
@@ -110,7 +110,7 @@ Despite the humor of my barely profanity-free tirade about [Jun'ya Iyanaga](/en/
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_kibler.jpg)
+![](https://i.ormos.uk/07/10/0710bfac96c0629beb5803261952da15d11cb545c664d969db89859752c02d31.jpg)
 
 *Brian Kibler*
 
@@ -118,7 +118,7 @@ Much like Finkel, [Brian Kibler](/en/events/2012/tpc12/player-profile-brian-kibl
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_kuo.jpg)
+![](https://i.ormos.uk/be/20/be205b3ff795a26b407d28afe2d53b4533a45aa38a1e7aef96fb145242560499.jpg)
 
 *Tzu Ching Kuo*
 
@@ -126,7 +126,7 @@ Much like Finkel, [Brian Kibler](/en/events/2012/tpc12/player-profile-brian-kibl
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_nakamura.jpg)
+![](https://i.ormos.uk/71/de/71de8055e0837bd08b8ee2963c4f776a681f9470f6e8a977cf4a051c3b245015.jpg)
 
 *Shuhei Nakamura*
 
@@ -134,7 +134,7 @@ Much like Finkel, [Brian Kibler](/en/events/2012/tpc12/player-profile-brian-kibl
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_ochoa.jpg)
+![](https://i.ormos.uk/3f/f4/3ff4b57e6ac2393134a1127851cf2be2602ff92e3fae72488f246e88a937f252.jpg)
 
 *David Ochoa*
 
@@ -142,7 +142,7 @@ Much like Finkel, [Brian Kibler](/en/events/2012/tpc12/player-profile-brian-kibl
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_vargas.jpg)
+![](https://i.ormos.uk/ae/8b/ae8b428a0e81d53009befcffe13493da6290e6c604326040900541156dfc5048.jpg)
 
 *Luis Scott-Vargas*
 
@@ -150,7 +150,7 @@ Down two games to zero in the quarterfinals of [Pro Tour Berlin](/en/events/2008
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_turtenwald.jpg)
+![](https://i.ormos.uk/27/49/2749e2c2cb5a94ce884f247ea8f3a09aa0d086144366936231457e803e2ceb0b.jpg)
 
 *Owen Turtenwald*
 
@@ -158,7 +158,7 @@ When [Owen Turtenwald](/en/events/2012/tpc12/player-profile-owen-turtenwald)—a
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_leyton.jpg)
+![](https://i.ormos.uk/b5/ec/b5ec2c41e59605f365243ae496e6ab7eb2ae8f8678272c9e4488af5fb5de096d.jpg)
 
 *Josh Utter-Leyton*
 
@@ -166,7 +166,7 @@ When [Owen Turtenwald](/en/events/2012/tpc12/player-profile-owen-turtenwald)—a
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_watanabe.jpg)
+![](https://i.ormos.uk/34/0f/340f525442b697fd964a71cec6eabff869023382d358ff057f68d9a58bf36d48.jpg)
 
 *Yuuya Watanabe*
 
@@ -174,7 +174,7 @@ When [Owen Turtenwald](/en/events/2012/tpc12/player-profile-owen-turtenwald)—a
 
  
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw210_yasooka.jpg)
+![](https://i.ormos.uk/63/d0/63d0e175f0ba3b62fdb0383ce7872acf1877580d80257a3d96ef5ddf435a31c3.jpg)
 
 *Shouta Yasooka*
 

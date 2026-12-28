@@ -61,7 +61,7 @@ archive_source:
   sha256: 62b17fb0562c20e740f4c7baa999e1c04a0c88eeb4b9d4c357f41a3092aafb6a
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/qf1.jpg)  
+![](https://i.ormos.uk/bc/a4/bca481609b9a2f01e2eb8329e3d97b76fc0e6e2b61687d5535d67d7ea7afecee.jpg)\
  *Mads Utzon (Green-Black) vs. Aleksa Telarov (Red-White)* 
 
   
@@ -72,7 +72,7 @@ Telarov went off to a slow start for the second game, but his late game of [Cycl
 
 **Mads Utzon 2-0 Aleksa Telarov**  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/qf2.jpg)  
+![](https://i.ormos.uk/f7/2d/f72d52bf80a9ce908aa83aa276b049aacef1f40c9513d9daf2cf228a3682f5c9.jpg)\
  *Denniz Rachid (Red-Green) vs. (1) Jérémy Dezani (Green-Black)* 
 
   
@@ -85,7 +85,7 @@ Unfortunately, this was extremely anticlimactic. After a mulligan, Rachid was st
 
 **Denniz Rachid 1-2 (1) Jérémy Dezani**  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/qf3.jpg)  
+![](https://i.ormos.uk/8f/15/8f15b0c185c1b5ddc4207b5dfe25708d462460208a0d98d19d2d70fac0073469.jpg)\
  *Robert Jurkovic (Blue-Green) vs. Alexey Antonenko (Blue-Black)* 
 
   
@@ -98,7 +98,7 @@ In the all-deciding third game, Antonenko had [Asphyxiate](https://web.archive.o
 
 **Robert Jurkovic 2-1 Alexey Antonenko**  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/qf4.jpg)  
+![](https://i.ormos.uk/f3/19/f319c1247e99d3e33bd3b60cdd93aa0eca3957bf339a5276b489df86ec59821c.jpg)\
  *Aniol Alcaraz (White-Blue) vs. Andreas Lesch (Black-Red)* 
 
   

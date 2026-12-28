@@ -116,7 +116,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20161025000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, October 29 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 
@@ -156,7 +156,7 @@ There will be an extended downtime on Wednesday, October 26, for *Magic Online*.
 
 The November MOPR period runs from October 26, 2016, through November 30, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/mtgo/MTGO_Fiery-Temper.png)![](http://media.wizards.com/2016/mtgo/MTGO_Rift-Bolt.png)
+![](https://i.ormos.uk/37/e1/37e1dbd15ca4f0e4fa271f72ba682faaf858361cabe7f60cac1980e5a1b4d9e4.png)![](https://i.ormos.uk/3f/c4/3fc4017fb0078676f18b562d00dc42fbde39c002ea5a1b8982903511dfe5c250.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20161025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper">Fiery Temper</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20161025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt">Rift Bolt</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 

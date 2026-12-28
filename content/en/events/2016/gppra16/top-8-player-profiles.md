@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Legacy, with a total of 1,469 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_molle.jpg)Niels Molle
+### ![](https://i.ormos.uk/e2/33/e2331e7c6ac3dac1ba5a62dc43991b0c1d9222f911d28f3f4ce7a24e9f4f0dd6.jpg)Niels Molle
 
 **Age:** 29
 
@@ -80,7 +80,7 @@ Play a [Daze](https://web.archive.org/web/20160612000000/http://gatherer.wizards
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_hayne.jpg)Alexander Hayne
+### ![](https://i.ormos.uk/fe/4d/fe4dbb4a7d25eee417e598a56149be0de63181b6fdf35656e482a6baee3e6ff4.jpg)Alexander Hayne
 
 **Age:** 27
 
@@ -106,7 +106,7 @@ I would cut the main deck [Cabal Therapy](https://web.archive.org/web/2016061200
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_togores.jpg)Rodrigo Togores
+### ![](https://i.ormos.uk/a3/f5/a3f551f05c5d532a60b056fb8bcb687d5619c70d5d3c2915d1d8d9bc20dcfe13.jpg)Rodrigo Togores
 
 **Age:** 27
 
@@ -132,7 +132,7 @@ I tested the deck a lot and would make no changes.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_blohon.jpg)Lukas Blohon
+### ![](https://i.ormos.uk/99/4a/994a92ca1190fdd34edfb23cdbad94687bf211c5bae0af8044e356780d618e71.jpg)Lukas Blohon
 
 **Age:** 26
 
@@ -158,7 +158,7 @@ Probably play another deck. Or play this more and see if some matchups are solva
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_thollance.jpg)Nicolas Tholance
+### ![](https://i.ormos.uk/00/a6/00a690b1e74c0c196c659c8a2ea5126f1aa6afdbc937f4210472de227fa9cb97.jpg)Nicolas Tholance
 
 **Age:** 24
 
@@ -184,7 +184,7 @@ Mountain in the sideboard wasn't very effective; Shardless Sultai plays more [Cr
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_gazzola.jpg)Gianluca Gazzola
+### ![](https://i.ormos.uk/fe/17/fe17ef5d23d9618dfa2452353db1426c2bc71a2b115b4ac020c0cead64e156f6.jpg)Gianluca Gazzola
 
 **Age:** 24
 
@@ -210,7 +210,7 @@ I wouldn't make any change.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_enevoldsen.jpg)Thomas Enevoldsen
+### ![](https://i.ormos.uk/6f/67/6f67a4bfb4a1690afae077209d06e95284580fc5611baca2c78bcf0aaa41eb20.jpg)Thomas Enevoldsen
 
 **Age:** 28
 
@@ -236,7 +236,7 @@ Plains.
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gppra16/gppra16_t8_baglin.jpg)Arnaud Baglin
+### ![](https://i.ormos.uk/e8/6a/e86a89e58c3b9e1351a14c97286c5310431da91c97fba1507c8674a0fa3a0094.jpg)Arnaud Baglin
 
 **Age:** 33
 

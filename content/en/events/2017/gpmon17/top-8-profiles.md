@@ -58,7 +58,7 @@ In the course of fifteen rounds, these eight players bested their challengers an
 
 ### Shaun McLaren
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-McLaren.jpg)
+![](https://i.ormos.uk/71/6e/716e8dac0e042a59a6390cd5914e78c93b03967d28f2072bfda66efe773da835.jpg)
 
 **Twitter Handle:** @ShaunMcLaren
 
@@ -94,7 +94,7 @@ Another awesome *Magic* accomplishment.
 
 ### Daniel Fournier
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Fournier.jpg)
+![](https://i.ormos.uk/04/f1/04f16255aa054747da2055731333fa29dc2b202923655f5e593fab8aed4b00e5.jpg)
 
 **Twitter Handle:** @tirentu
 
@@ -130,7 +130,7 @@ Since I already get to go to Kyoto with my friends, it means a good chance at Si
 
 ### Maxime Aubin
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Aubin.jpg)
+![](https://i.ormos.uk/3c/0d/3c0d2aa256e94d375a11ad169e2456c02f4d58bdf5815dab0a79eadd6d4fefdd.jpg)
 
 **Hometown:** Quebec City
 
@@ -190,7 +190,7 @@ Enough money to go to the Pro Tour, and a great accomplishment for my second GP 
 
 ### Ethan Gaieski
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Gaieski.jpg)
+![](https://i.ormos.uk/60/f1/60f1d947bc28aba8dcf779f0796fcb3d57fb03892571be70d9c9ee3c2f7e28b7.jpg)
 
 Twitch Handle: twitch.tv/alexjchen
 
@@ -226,7 +226,7 @@ I have thrown away a lot of opportunities to be great at things in my life. Bein
 
 ### Max McVety
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-McVety.jpg)
+![](https://i.ormos.uk/af/32/af3299d5631a12ff8affd1b547afb6f9cc0f6608228c53b5cc000ec8dbb0e746.jpg)
 
 **Twitter Handle:** @m\_mcvety
 
@@ -260,7 +260,7 @@ Locking up Silver, giving myself a shot at Gold, and being very happy to represe
 
 ### Paul Dean
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Dean.jpg)
+![](https://i.ormos.uk/7e/30/7e306bd4b4428e3fe1158db5f48c726880297e22329c11d937423247cd8b0a18.jpg)
 
 **Twitter Handle:** @paullife\_
 
@@ -292,7 +292,7 @@ It would mean having much more money to visit [www.massdrop.com](http://www.mass
 
 ### Kevin Jones
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Jones.jpg)
+![](https://i.ormos.uk/07/1e/071e37cfc997e63ab3ceb5d64e88b5383d493cb36c9642ef3bcda5be0740cfe5.jpg)
 
 **Twitter Handle:** @kjvsthehighway
 

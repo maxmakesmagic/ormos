@@ -113,7 +113,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_turtenwald-jensen-duke.jpg)  
+### ![](https://i.ormos.uk/37/28/37289ac2459b68c8319c4acab2e0839e3a6e05665ff94738fbc8009ffa332adb.jpg)
  Owen Turtenwald, William Jensen, and Reid Duke
 
 ![](http://media.wizards.com/2015/events/gpdet15/gpdet15_t4_jensen.jpg)**Name:** William Jensen
@@ -170,7 +170,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpdet15/t4_stark_froelich_scott-vargas.jpg)  
+### ![](https://i.ormos.uk/c7/a1/c7a15725ca3e78ab819267cac79604404473accfccbc079099996cbc188d3fd2.jpg)
  Luis Scott-Vargas, Ben Stark, and Eric Froehlich
 
 **![](http://media.wizards.com/2015/events/gpdet15/t4_stark.jpg)**
@@ -229,7 +229,7 @@ Learn more about Grand Prix Detroit's Top 4 Teams by taking a look through their
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpdet15/t4_wilson_nass_pardee.jpg)  
+### ![](https://i.ormos.uk/d4/de/d4ded20ef899a806806d1113dc76df56ea2208214e66080aef069c1a0ea04112.jpg)
  Samuel Pardee, Jacob Wilson, and Matthew Nass
 
 **![](http://media.wizards.com/2015/events/gpdet15/t4_nass.jpg)Name:** Matthew Nass

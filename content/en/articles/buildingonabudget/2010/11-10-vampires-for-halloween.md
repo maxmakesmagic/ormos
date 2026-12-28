@@ -220,7 +220,7 @@ I lost the roll and kept Blackcleave Cliffs, Pulse Tracker, Bloodchief Ascension
 
 My opponent joked that he or she was going to cast Harrow. Here's what would happen: Two cards would hit the graveyard, so Bloodchief Ascension would drain for 4. Two lands would enter play and be recognized by the Tunnel Ignus, dealing another 6. My opponent played a land, thought for a moment, and cast Cultivate. He or she took 3 damage from the Tunnel Ignus and was drained for 2 by the Ascension. This put my opponent at 9. I cast Lightning Bolt targeting my opponent on the end step. I drew another Staggershock on my turn, attacked down to 2 and cast Staggershock for the win. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_0.jpg) 
+![](https://i.ormos.uk/16/be/16be081ea4ce5a967421eab3902c6925825bbd83c3459a59fc51a1ee0cc22939.jpg)
 
   
 
@@ -237,7 +237,7 @@ My opponent wasted no time and popped Ratchet Bomb immediately. My opponent cast
 
 My opponent activated Gideon and attacked me for 6. I went to 14. I drew a Vampire Lacerator and cast it, which may have been a mistake. My opponent attacked again with Gideon and I blocked with Lacerator. My opponent cast another Baneslayer Angel and passed the turn. I drew another Swamp and passed the turn. My opponent attacked with Gideon and Baneslayer Angel, I blocked Gideon. I drew another Mountain and conceded. 
 
-![](http://media.wizards.com/images/magic/daily/boab/1_1.jpg) 
+![](https://i.ormos.uk/3b/f7/3bf729e1f6142194e41d9d16c06018473660a9084bd06a8348145e58f8b8f8f4.jpg)
 
   
 
@@ -314,7 +314,7 @@ I drew Kalastria Highborn, cast it, played my land, returned the Bloodghast, and
 
 I drew a Gatekeeper of Malakir, cast it with kicker, killing my opponent's Gatekeeper and draining for 2 life. I played my land, returned my Bloodghast and attacked with my team. My opponent's Consuming Vapors rebounded and he or she gained another 1 life from the Bloodghast. This ended up netting a life loss, though, because then I drained for 2 with the Kalastria Highborn and another 2 from the Ascension. My opponent realized he or she was dead and conceded. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_1.jpg) 
+![](https://i.ormos.uk/f0/ff/f0ffcd68a768f6a45008e4de1fe205132eea0b5c4a346a4289a502a51a28f432.jpg)
 
   
 

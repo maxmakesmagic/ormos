@@ -67,7 +67,7 @@ No matter what you call these last few rounds before the Top 8, there's no doubt
 
 Which almost makes it something of a relief that the two players who fit all of those descriptions sitting the text feature match area are teammates and friends. No. 3 Owen Turtenwald and No. 7 Tom Martell have been members of the Pantheon side of ChannelFireball for some time now. They're about as familiar with one another as two players can be. They were so familiar they even showed each other their sideboards before the match when Turtenwald wasn't quite sure if they were an exact 75-card mirror or not.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r13_martell_turtenwald.jpg)
+![](https://i.ormos.uk/43/4a/434a7951981b5b81184d22e1eaee530fa4613cc584f176f5d10e900eefae6ab9.jpg)
 
  *The two ChannelFireball Pantheon teammates, No. 3 Ranked Player Owen Turtenwald and No. 7 Ranked Player Tom Martell, were both running the same 75 cards.* 
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 **Standard – Michael Jacob (USA) vs. Yuuya Watanabe (JPN)**
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_jpn_usa.jpg)
+![](https://i.ormos.uk/a2/83/a2837257f852dedf1ebcf83c6124a7687f2069e04c9ad324c8709657697c4789.jpg)
 
 The last time the Japan Team met the U.S. Team in this tournament, the Japanese were victorious 2–1. Yuuya Watanabe, who will pass on his Rookie of the Year crown later in the day, was a key part of that victory sweeping American captain Mike Jacob in two. He looked to do the same in the semifinals, opening on a [Thoughtseize](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) that earned a sly comment from his opponent.
 
@@ -82,7 +82,7 @@ Japan 1, USA 0
 
 **Legacy – Akihiro Takakuwa (JPN) vs. Paul Cheon (USA**)
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_takakuwa.jpg)
+![](https://i.ormos.uk/5e/22/5e2215d0e1c853bbec4e23580790e2b333c40efd31e607605b7de0f72fdecacf.jpg)
 
 Akihiro Takakuwa had been struggling all weekend long to win matches in Legacy. His deck choice, an anti-creature Mono-White Stax build, had fared particularly poorly against former U.S. National Team champion Paul Cheon. Playing a control deck named Dreadstill, he focused on using [Counterbalance](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and Sensei's Divining Top to control the flow of the game, [Brainstorm](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and Standstill to keep his hand full, and [Phyrexian Dreadnought](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) with [Stifle](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) as a win condition (giving the deck its other name,Stifle Naught).
 
@@ -96,7 +96,7 @@ The play was techy, but Akihiro still didn't have any meaty fights to force, pas
 
 Legacy – Cheon (USA) 1, Takakuwa (JPN) 0
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_cheon.jpg)
+![](https://i.ormos.uk/1c/d6/1cd648763a6c12ddcdd7e62df70a3af1085c89af8171cf9c84956c43307e9685.jpg)
 
 Akihiro Takakuwa kicked off the second game of the match with a bang, playing a first turn [Pithing Needle](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) set to Sensei's Divining Top. Cheon had a [Standstill](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) in his opening hand, but opted not to play it on his second turn. He used [Force of Will](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to counter an Akihiro [Chalice of the Void](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) on one, then made a [Phyrexian Dreadnought](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) with [Trickbind](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickbind). It looked like Paul wanted to be the beatdown in the second game.
 
@@ -120,7 +120,7 @@ Oiso took the time to transmute a [Tolaria West](https://web.archive.org/web/200
 
 Extended – Oiso (JPN) 1, Black (USA) 0
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_oiso.jpg)
+![](https://i.ormos.uk/2b/47/2b47420e3625f3d89ef2f0743d2f2b059facdf9fad3699d028e332d8a8468461.jpg)
 
 Black came right out of the gates for the second game trying to mini-combo on his second turn. He had opened on a [Llanowar Elves](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), then played [Glimpse of Nature](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) and Heritage Druid on turn two. He had access to another green mana and, if he drew a one-cost Elf, would be able to play it, cantrip, and make up to three more mana. Instead he whiffed and was forced to pass.
 
@@ -134,7 +134,7 @@ Black (USA) 1, Oiso (JPN) 1
 
 With the match evened at one game a piece, the Japanese and American teams were down to the wire. Whichever teammate proved victorious in the third game would decide the fate of both teams. Oiso started on the play, but it was Sam Black who had the first actual play, making a Nettle Sentinel. He followed it up the following turn with a second copy.
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_black.jpg)
+![](https://i.ormos.uk/03/3e/033e487820940f2a2f6bacdad10d1ed8a80dfa0cc46d75f2833eb2699e5e6bbb.jpg)
 
 Masashi Oiso, not interested in going down without a fight, played a [Chrome Mox](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) imprinting a precious [Damnation](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), and blew an [Engineered Explosives](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) set to one. Sam binned his twin Nettle Sentinels, but started to build right back up by playing [Glimpse of Nature](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) andHeritage Druid. His Japanese opponent played his third Tron piece of the game, but unfortunately for Oiso it wasn't enough to go big; instead he made a duplicateUrza's Mine and passed the turn with only two cards in hand.
 
@@ -144,7 +144,7 @@ Sam capitalized by mini-comboing using Glimpse to play [Heritage Druid](https://
 
 Oiso drew, failed to find a land, and passed. Sam Black bashed on in, played an [Elvish Visionary](https://web.archive.org/web/20081215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), then a second, and sent the turn back with Oiso on 13. Masashi again drew, failed to find the land he needed, and passed. Sam played more Elves, dropped his Japanese opponent to 5, and passed. When a peek at the top card of his library revealed no help, Masashi conceded.
 
-![](http://media.wizards.com/2015/events/wc08/tsf2_shake.jpg)
+![](https://i.ormos.uk/22/bf/22bf31cdeceed67b4752a98d8cfe503340a3b6635a9b358dfdab2e12f4b0c00f.jpg)
 
 The United States defeats Japan 2–1 and advances to the team Finals!
 

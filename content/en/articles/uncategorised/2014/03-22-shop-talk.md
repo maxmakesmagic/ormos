@@ -62,7 +62,7 @@ render_recovery: []
 ---
 While today's main event is of course a Sealed Grand Prix, I still decided to quickly talk to the vendors and ask them what was selling well so we might be able to get a glimpse of tomorrow's Constructed events.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-magic-madhouse.JPG)
+![](https://i.ormos.uk/af/81/af8166adf13cc377bbaded6628f7dfa7daae3f8f1c32076d45de059a89439921.jpg)
 
 *ThMick and Mike from **Magic** Madhouse.*
 

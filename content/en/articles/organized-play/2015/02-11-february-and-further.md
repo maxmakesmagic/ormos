@@ -87,7 +87,7 @@ Following the week after the Pro Tour is a return to Standard Constructed with G
 
 All players who register for the Grand Prix Seville main event OR the Saturday Morning Special side event will receive an event-exclusive playmat featuring Clint Cearley's art for [Temporal Trespass](https://web.archive.org/web/20150211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Trespass), the brand-new blue delve spell from *Fate Reforged*.
 
-![](http://media.wizards.com/2015/images/daily/gp_seville_playmat.png)
+![](https://i.ormos.uk/ce/0b/ce0b573b3d40966c6cbefa022d182d576b68ed88ca83b79aae0962b4c7196b52.png)
 
 However, that isn't the only event-exclusive playmat available to attendees during the weekend. Mind Sports International is also offering an additional event-exclusive playmat for players who register for select side events, including the Sealed and Standard Last-Chance Trials on Friday and the Super Sunday Series on Sunday. This playmat also features art from Clint Cearley, but the subject matter is a tad more furry than the main event exclusive.
 

@@ -100,7 +100,7 @@ Zhang attempted to use the Vampire to [Hunt the Weak](https://web.archive.org/we
 
 "You've got it." admitted Zhang.
 
-![](http://media.wizards.com/2014/events/gpsyd14/Finals_Winner.jpg)
+![](https://i.ormos.uk/34/b1/34b16da155959ad0f0c8afca0a3abe44fffab5984ffdad7147d559e2319c0632.jpg)
 
 *Paul Jackson defeats James Zhang 2-0 to become the Grand Prix Sydney Champion!* 
 

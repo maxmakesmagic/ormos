@@ -86,7 +86,7 @@ Gotou had an [Ancient Grudge](https://web.archive.org/web/20140824000000/http://
 
 "*Magic* is difficult, eh?" Gotou mentioned as he decided to cast an [Ensoul Artifact](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on his [Chromatic Star](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star). After an attack, Akaboshi fell to 13. 
 
-![](http://media.wizards.com/2014/events/gpkob14/SF_gotou.jpg)
+![](https://i.ormos.uk/97/2a/972ab982e98c369167571d4f363737c4bd416ac7a64bf8e5ef70252d3621b885.jpg)
 
 *Yuusei Gotou* 
 

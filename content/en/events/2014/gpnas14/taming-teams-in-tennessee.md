@@ -98,7 +98,7 @@ Jacob Van Lunen grinned as he shared his addition to the thread: "I said 'Lock i
 
 Nelson, boisterous as ever, summed the team up well: "Win, lose, or draw we'll walk the plane together."
 
-![](http://media.wizards.com/2014/events/gpnas14/hayne_team.jpg)
+![](https://i.ormos.uk/57/e0/57e018e094a6d29946278128de1f0f8c52e9f036e257538c3165a96a6caac340.jpg)
 
 *Craig Wescoe – Alexander Hayne – Frank Skarren* 
 

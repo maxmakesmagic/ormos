@@ -62,7 +62,7 @@ Fennell, on the draw, kept his opening hand. After a mulligan to six, Foster kep
 
 After early jockeying for position between Fennell's two morph creatures and Foster's [Longshot Squad](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad), a [Mardu Hateblade](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) came down for Foster and managed to take a tiny—but deadly—bite out of Fennell's face-down [Snowhorn Rider](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider). After casting an [Alpine Grizzly](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly), Foster then decided to rustle it out of hibernation, casting [Awaken the Bear](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) to take down Fennell's second morphed copy of [Snowhorn Rider](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider). 
 
-![](http://media.wizards.com/2014/events/gpbal15/quarterfinals-fennell.jpg)
+![](https://i.ormos.uk/88/d0/88d06eab28aee75c9cf6ae363720b9398900bf737c67a2dc105aa3d6f40f0137.jpg)
 
  *Fennell's pair of morphed [Snowhorn Rider](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider)s were no match for a bear that had been awoken* 
 

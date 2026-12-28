@@ -56,7 +56,7 @@ Jacob Wilson, currently ranked 11th in the world, has quickly risen up from obsc
 
 I sat down with Wilson for a conversation about *Magic*, life, and his personal expectations.
 
-![](http://media.wizards.com/2014/events/gpott14/Wilson.JPG)
+![](https://i.ormos.uk/cf/37/cf3760e56478dd9fceaeb313f026117c9089a3b3a604319d203a9c48de5d7750.jpg)
 
 *Jacob Wilson*
 

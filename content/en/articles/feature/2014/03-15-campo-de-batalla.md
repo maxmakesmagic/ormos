@@ -75,7 +75,7 @@ Historically, Brazil has been the powerhouse of Latin America. They have produce
 
 Jose Francisco Da Silva, winner of GP Rio de Janeiro, has also made the trip, giving Brazil one of the strongest presences in the room. Considering that Brazilian Francisco Braga was the victor of the last Grand Prix Buenos Aires, and that Argentinean Andres Monsalve was defeated by Brazilian Daniel Almeida Alves in the finals of Grand Prix São Paulo the following year, Brazil seems to have Argentina's number.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_Edel.jpg)
+![](https://i.ormos.uk/e6/9b/e69bc35b8b9021d722e89c34ba71d8fab09c1ef9cf01b99169e1bea4991457e9.jpg)
 
 *No. 10 Ranked Player Willy Edel* 
 
@@ -107,7 +107,7 @@ In addition to the strong hometown crowd, another country has offered up a chall
 
 One of the other strong Chilean players to watch out for is Luis Navas, who is well on his way to becoming Silver, as well, thanks to his win at Grand Prix Santiago this last year, besting 730 other players.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_Navas.jpg)
+![](https://i.ormos.uk/c5/fc/c5fc2a2e5ff4f28b354b0bb5b7c7cfee1325f78288cf6e9db54352b0ef224d7c.jpg)
 
 *Luis Navas* 
 

@@ -274,7 +274,7 @@ A lot. Getting back on the PT is a relief.
 
 ### William Ho / John Martin / Jeremy Frye
 
-![](http://media.wizards.com/2018/events/gpsc18/T4-Ho-Martin-Frye.jpg)
+![](https://i.ormos.uk/48/01/4801581f702ad2cd2fbe1c0eb9c32c28b56ec12fa0ad5780c4fd70b86c436e89.jpg)
 
 ![](http://media.wizards.com/2018/events/gpsc18/T4-William-Ho.jpg)
 

@@ -90,7 +90,7 @@ After taking down the first game, Jordan looked solid to tie it up in the second
 
 **Table 5: Andrew Cuneo vs. Nate Dierk** 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D1undef-cuneo.jpg)
+![](https://i.ormos.uk/3c/f8/3cf8222d7310f51098084b978a20d1f55012e7dba8a99033e542129dbe5fa47a.jpg)
 
 *Andrew Cuneo (left) kicked it up in his victory over Nate Dierk (right).* 
 

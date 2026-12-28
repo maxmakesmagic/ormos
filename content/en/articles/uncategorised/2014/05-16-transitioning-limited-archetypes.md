@@ -76,7 +76,7 @@ So while the Constructed deck gets a lot more toys to play with, the core concep
 
 In fact, there are a number of white-based heroic decks floating around both in Limited and Constructed. In limited, you can pair virtually any other color with white and come up with a heroic strategy, as we see in, for example, this white-red deck.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/rw_lim.jpg)
+![](https://i.ormos.uk/02/cd/02cd560df7644688762a62ecf86282f74459553caa044c344615a4f62465bdad.jpg)
 
 *White and Red are a fine combination for a white-based heroic strategy.* 
 

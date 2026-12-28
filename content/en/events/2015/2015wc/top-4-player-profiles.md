@@ -56,7 +56,7 @@ Four of the very best players in the world have reached the Sunday playoffs for 
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/2015wc/t8_manfield.jpg)**
+### **![](https://i.ormos.uk/a7/70/a770c7adc2b77ee22c4cb728fcf279ad1332f02175d53f0dd59bb9fbbfde7c42.jpg)**
 
 ### **Seth Manfield**
 
@@ -86,7 +86,7 @@ With 13 Pro Points already in the bag and at least 12 from upcoming Pro Tours, h
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/2015wc/t8_turtenwald.jpg)**
+### **![](https://i.ormos.uk/05/d9/05d952b6f76cb1bd4a1c040ea1db9f5a3aa2c42a735261920f0a36a664ab0eb6.jpg)**
 
 ### **Owen Turtenwald**
 
@@ -120,7 +120,7 @@ But he paused and thought.
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/2015wc/t8_rietzl.jpg)**
+### **![](https://i.ormos.uk/81/11/8111289c1db74b9190a9f951fcb97fde487b34e6269a345c6e12fc0f2a2db467.jpg)**
 
 ### **Paul Rietzl**
 

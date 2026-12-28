@@ -77,4 +77,4 @@ Having talented teammates is one benefit to the event, but for Cohen even better
 
 He has plenty of reasons to. And with another Top 4 finish locked here in Louisville, don't be surprised if this team finds themselves on top yet again when it's all said and done.
 
-![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_SamBlackTeam.jpg)
+![](https://i.ormos.uk/89/8a/898a17b3a125675e296a1aacc70805ea2eb5287b3bfe3014d5660b0afd8fc3b4.jpg)

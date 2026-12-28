@@ -58,7 +58,7 @@ Six former Vintage Championship winners arrived this morning with hopes of being
 
 Last year, Joel Lim shocked the world by proving that Merfolk, or Fish, was "the reel deal" in Vintage. Today, Lim is undefeated again with his favored archetype, despite the format oscillating to a place that many believed to be hostile for the age old archetype. Will Lim's fish swim their way to the top again? Or will he find himself out of water?
 
-![](http://media.wizards.com/2014/events/eternalweekend14/repeatlim.JPG)
+![](https://i.ormos.uk/a8/a5/a8a507c87024c749000514507cc9904333f0b8fa06baa28b5037c32a3ec73751.jpg)
 
 *Joel Lim* 
 

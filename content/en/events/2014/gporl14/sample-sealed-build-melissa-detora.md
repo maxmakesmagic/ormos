@@ -61,7 +61,7 @@ render_recovery:
 ---
 Limited is something of a specialty for Melissa Detora. With Top 8 appearances at Grand Prix Santiago 2011 – a Limited Grand Prix – and Pro Tour *Gatecrash*, DeTora is one of the game's longtime competitors and a self-professed Limited player.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_detora.JPG)
+![](https://i.ormos.uk/0c/fd/0cfdd6114d7b5ef072982b8bb9fb23ff67bfc7378b86c1f94c9f2dbe39569793.jpg)
 
 *Melissa DeTora: Pro Tour Top 8 competitor; Grand Prix player; Limited lover.*
 

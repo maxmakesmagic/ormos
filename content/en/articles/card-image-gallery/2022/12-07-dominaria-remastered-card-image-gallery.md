@@ -218,7 +218,7 @@ Check out the latest cards revealed from *Dominaria Remastered* below. To view t
 ![Floodgate](https://media.wizards.com/2022/dmr/en_1357cd1b37.png)  
  Floodgate 
 
-![Force of Will](https://media.wizards.com/2022/dmr/en_b807143438.png)  
+![Force of Will](https://i.ormos.uk/07/d5/07d5d3cf49f5eece7b2d3ede93966ed70950d9a8571404e52df89cb4b8ee74bc.png)\
  Force of Will 
 
 ![Frantic Search](https://media.wizards.com/2022/dmr/en_94a8644105.png)  
@@ -394,7 +394,7 @@ Check out the latest cards revealed from *Dominaria Remastered* below. To view t
 ![Urborg Uprising](https://media.wizards.com/2022/dmr/en_12375e73df.png)  
  Urborg Uprising 
 
-![Vampiric Tutor](https://media.wizards.com/2022/dmr/en_115d968c4d.png)  
+![Vampiric Tutor](https://i.ormos.uk/58/28/582860bb7330198ed7d032577d179b89f2db6bdfe78245ba1289bb1bd7961ed6.png)\
  Vampiric Tutor 
 
 ![Wretched Anurid](https://media.wizards.com/2022/dmr/en_b61acccb5b.png)  
@@ -477,7 +477,7 @@ Check out the latest cards revealed from *Dominaria Remastered* below. To view t
 ![Ridgetop Raptor](https://media.wizards.com/2022/dmr/en_84ae2d3ef4.png)  
  Ridgetop Raptor 
 
-![Shivan Dragon](https://media.wizards.com/2022/dmr/en_a6b5fa2ad8.png)  
+![Shivan Dragon](https://i.ormos.uk/87/e2/87e2216cda15ead3f5c7b39f71c3a7375cf13f2988305493d60789fe384b4869.png)\
  Shivan Dragon 
 
 ![Siege-Gang Commander](https://media.wizards.com/2022/dmr/en_cde71067ed.png)  
@@ -611,7 +611,7 @@ Check out the latest cards revealed from *Dominaria Remastered* below. To view t
 ![Stonewood Invoker](https://media.wizards.com/2022/dmr/en_08f9f809a9.png)  
  Stonewood Invoker 
 
-![Sylvan Library](https://media.wizards.com/2022/dmr/en_0a4b807927.png)  
+![Sylvan Library](https://i.ormos.uk/81/c1/81c1d0f2168ff76db66ce3df56f0bf67c2245836e90268698cc2939b455c3895.png)\
  Sylvan Library 
 
 ![Symbiotic Beast](https://media.wizards.com/2022/dmr/en_8e9e1a30f3.png)  
@@ -795,7 +795,7 @@ Check out the latest cards revealed from *Dominaria Remastered* below. To view t
 ![Urza's Blueprints](https://media.wizards.com/2022/dmr/en_09329226a2.png)  
  Urza's Blueprints 
 
-![Urza's Incubator](https://media.wizards.com/2022/dmr/en_0e1fbee9f8.png)  
+![Urza's Incubator](https://i.ormos.uk/c6/fb/c6fbafae65ede26e3c121b373bada5ab8d9c5b81471b23b21e6b8e5d83f3d501.png)\
  Urza's Incubator 
 
 ![Wall of Junk](https://media.wizards.com/2022/dmr/en_bd4858c0c2.png)  

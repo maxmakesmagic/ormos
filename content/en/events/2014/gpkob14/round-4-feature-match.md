@@ -74,7 +74,7 @@ Kuo searched out another land and rigged the top cards of his deck with [Halimar
 
 Watanabe had to send back his opening seven. Kuo considered doing the same, but chose to stand pat. Watanabe's six were better, but still not acceptable. He stayed on five, but he wasn't happy about what he saw: Four land and a [Noble Hierarch](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). He missed on his draw step and had to content himself with an attack for one and a [Treetop Village](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village). He hit for four on the following turn while Kuo built up his mana with [Sakura-Tribe Elder](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). [Inquisition of Kozilek](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) was stopped by [Cryptic Command](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), and Kuo took another four.
 
-![](http://media.wizards.com/2014/events/gpkob14/r4_kuo.jpg)
+![](https://i.ormos.uk/00/d9/00d96f97853881afd90a22b9bf12aad9328ca139911c981f90261525982a24b1.jpg)
 
 *Kuo Tzu-Ching*
 

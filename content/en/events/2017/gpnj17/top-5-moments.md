@@ -106,7 +106,7 @@ When Stark took his seat across from Moran for their quarterfinals match, Moran 
 
 Eleven players made the trip from the Dominican Republic to GP New Jersey. They described their Magic community as one that’s very Standard-focused. They practiced for the GP every day leading up to the tournament, excited to come and represent their country well.
 
-![](http://media.wizards.com/2017/events/gpnj17/DominicanRepublic.jpg)
+![](https://i.ormos.uk/0b/51/0b51820d849b16ab483c03a7ecc3474a1066fa11747f76a35d50e5faab3c7f14.jpg)
 
 Increasing Dominican representation at GPs was a particular goal of the group, who said that they’ve increased the number of players traveling to GPs from four last year to eleven this year. They’re hoping to reach twenty or twenty-five next year, and to put a player into the Top 8 as well.
 

@@ -58,7 +58,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Fernando Barros
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Fernando-Barros.jpg)
+![](https://i.ormos.uk/ee/6f/ee6ff360ad8534a225385f58d3ddcadc3a2b90c75993df0284faf2c87c330f41.jpg)
 
 **Age:** 27  
 **Notable Magic Accomplishments:** Nationals 2011, Nationals Legacy 2012 
@@ -82,7 +82,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Willy Edel
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Willy-Edel.jpg)
+![](https://i.ormos.uk/c8/cb/c8cb56d76858580b456b6d1a5a12e102f9ecdfdb550a11db898ef4adb9c25e4c.jpg)
 
 **Age:** 35  
 **Hometown:** Rio de Janeiro, Brazil  
@@ -108,7 +108,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Pedro Carvalho
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Pedro-Carvalho.jpg)
+![](https://i.ormos.uk/82/58/82580034e108b72186454dac39e901072d83fde948fcc61eb014bafbe330cc95.jpg)
 
 **Age:** 27  
 **Hometown:** Rio de Janeiro, Brazil  
@@ -134,7 +134,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # David Sologuren
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-David-Sologuren.jpg)
+![](https://i.ormos.uk/8f/02/8f0281051a34adc476380511b5db6a965e79f572a825a0903b69ebcfb6e1a073.jpg)
 
 **Age:** 32  
 **Hometown:** Bolivia  
@@ -159,7 +159,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Eduardo dos Santos Vieira
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Eduardo-dos-Santos-Vieira.jpg)
+![](https://i.ormos.uk/f8/19/f8198a419cfb953c26219e1a69cc8d99257ad2e2296925414c78e2d706bd428e.jpg)
 
 **Age:** 25  
 **Occupation:** Magic Online Grinder (l1X0)  
@@ -184,7 +184,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Rodrigo Humberto Soto Sánchez
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Rodrigo-Soto.jpg)
+![](https://i.ormos.uk/e3/8d/e38d9b6e0e901fad7284cde05b4c96c4ab42086841bad8576c5221d1928c180f.jpg)
 
 **Age:** 31  
 **Hometown:** Santiago  
@@ -210,7 +210,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Daniel Antonio Gaete Quezada
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Daniel-Gaete-Quezada.jpg)
+![](https://i.ormos.uk/c7/23/c723350d12211f5859dad68a794a50e55e854f48542f9a48837345ba6edada1c.jpg)
 
 **Age:** 28  
 **Hometown:** Antofagasta, Chile  
@@ -236,7 +236,7 @@ These are the Top 8 players of Grand Prix Santiago.
 
 # Nicolas Javier de Nicola
 
-![](http://media.wizards.com/2014/events/gpsan14/T8-Nicolas-de-Nicola.jpg)
+![](https://i.ormos.uk/c7/9d/c79df4b9b70143b458609da17b4231372b01d019965683b6ff74c18ad5906a0c.jpg)
 
 **Age:** 25  
 **Hometown:** Buenos Aires  

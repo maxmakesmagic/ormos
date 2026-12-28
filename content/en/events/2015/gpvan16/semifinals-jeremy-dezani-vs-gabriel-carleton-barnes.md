@@ -62,7 +62,7 @@ Carleton-Barnes drafted a synergistic white-black allies deck complete with [Gen
 
 Players were silent as they shuffled up for Game 1. Carleton-Barnes elected to play as the high seed but he quickly mulliganed to five. He finally found a hand he liked and after a quick scry, the game was underway.
 
-![](http://media.wizards.com/2016/events/gpvan16/SF---Dezani.jpg)
+![](https://i.ormos.uk/6a/8c/6a8c8354447e23e3f1ed8c796e4055631bc8a2abd80a41dcfa7680e46e1660b2.jpg)
 
 **The Games**
 

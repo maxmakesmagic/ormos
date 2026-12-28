@@ -68,7 +68,7 @@ Nelson got the start we all hope for: [Selfless Cathar](https://web.archive.org/
 
 Well, kinda. A turn later revealed that Nelson was actually stuck on the three Plains with no Mountain in sight. So it was a bit less of a platonic ideal than it originally seemed.
 
-![](http://media.wizards.com/2014/events/gpslc14/Finals%20-%20Nelson.jpg)
+![](https://i.ormos.uk/ac/c4/acc4191ce10aa4acaec024b289b35d3572d1702140b7a4847b33d1ef0c5abe89.jpg)
 
 A [Scrapyard Mongrel](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapyard+Mongrel), [Goblin Roughrider](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Roughrider), and [Venom Sliver](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venom+Sliver) all battled against the white tides with the aid of a [Sacred Armory](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Armory). Nelson took some heavy breaths and moved his little guys back and forth figuring out how best to block. A bunch of creatures hit the bin, and after the dust settled it was 12-14 in Batarseh's favor. The creatures that remained for him were unimpressive, but [Sacred Armory](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Armory) and an [Inferno Fist](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Fist) really brought things up to snuff.
 

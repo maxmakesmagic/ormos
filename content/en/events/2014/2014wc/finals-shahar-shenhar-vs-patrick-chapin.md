@@ -70,7 +70,7 @@ In contrast, Nineteenth-ranked Patrick Chapin sat for several minutes in the fea
 
 At the start of the year he made it his goal to play in, and win, the World Championship. Considering his victory at Pro Tour *Journey into Nyx* as just his qualifier for this event, he rose up undefeated on Day One to position himself well for a Top 4 run. He sailed through his semifinal match and was only a few games away from the potential dream he was after: to be called the World Champion of *Magic*.
 
-![](http://media.wizards.com/2014/events/2014WC/f_chapin_shenhar.jpg)
+![](https://i.ormos.uk/54/b5/54b565f3344453b7dcedf618a8918312612d402751914a739ac20ef771a3892f.jpg)
 
 *Two incredible stories lived on until this point. Two stories. One winner. One dream realized. The other, put on hold.* 
 

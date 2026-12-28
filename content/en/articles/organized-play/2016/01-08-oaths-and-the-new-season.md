@@ -74,7 +74,7 @@ The Grand Prix is one of the most exciting ways for a player to qualify for the 
 
 All Grand Prix in the first season of 2016 are listed on back of this *very* sweet T-shirt, by the way.
 
-![](http://media.wizards.com/2016/images/daily/OP20160108_KOZIT.png)
+![](https://i.ormos.uk/05/08/050807b4887ac13a9408a28ed1630de588f243ad0bd3f24fea5e61b097fb79dc.jpg)
 
 That. Kozilek. Art.
 

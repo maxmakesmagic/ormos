@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Welcome to Ironroot Chef, where our illustrious chefs work to create delectable cuisine, capable of sating even the most ravenous of judges. This year, rather than create a bevy of small plates to be shared, the teams are putting their efforts into a grand three-course meal.
 
-![](http://media.wizards.com/2015/events/cc15/Ironroot-Chef-Ingredients-Icon.jpg)
+![](https://i.ormos.uk/0b/60/0b6049d934b2f5056e3b7be1de42e722030ee57874b664506e60efdd51c5c2e0.jpg)
 
 # Appetizer - Standard
 

@@ -182,7 +182,7 @@ Preyed Upon
 
 I've long been enamored with Auras that have other targets beside boring old permanents, like creatures or lands. My tastes lie in abstract realms, like "Enchant instant card in a graveyard." (Note: That's [a real piece of card text](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Volute).) But I'll happily accept enchanting players. I remember when [Psychic Possession](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Possession) blew my mind. Enchant opponent? An expansion later, [Paradox Haze](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze) (previewed in this very column!) took up my top spot. Ever since, I've wanted a set to riff on this obvious design space.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl166_stalkedPrey.jpg)
+![](https://i.ormos.uk/99/22/9922c038fc3a8e1f42cfdcce77c0f649130d2ec1d11a96881a6de38a98c491a7.jpg)
 
 [Curse of Stalked Prey](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Stalked+Prey) | Art by [Christopher Moeller](https://web.archive.org/web/20111027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 
@@ -266,7 +266,7 @@ Mad in the Mirror
 
 And then there's [Mirror-Mad Phantasm](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Mad+Phantasm). What a bonkers card. Legend has it the mythic Spirit was mentally conceived by Richard Garfield himself. Everything about this card is wonky, from the bizarre 5/1 stats to the eerie artwork and implied flavor. And then there's that ability.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl166_mirrorMad.jpg)
+![](https://i.ormos.uk/7b/b3/7bb342546a4d63efd1d89ca87977df1c7b126096f252237fbffd4537ea40c2a6.jpg)
 
 [Mirror-Mad Phantasm](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Mad+Phantasm) | Art by [Howard Lyon](https://web.archive.org/web/20111027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Howard+Lyon%22%5D)
 

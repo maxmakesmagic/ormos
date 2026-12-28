@@ -56,7 +56,7 @@ How important is mana in *Khans of Tarkir* Sealed? It's not a question of having
 
 What is the texture of these decks? Ari Lax, seven-time Grand Prix Top 8 player including his win in Nashville in 2013, had a few things to say about it.
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_lax.jpg)
+![](https://i.ormos.uk/d8/91/d891978382ce94e6c7032b20a1229524a82aaa22ffa1d76932633c019d70ef55.jpg)
 
 *Ari Lax's prowess across building decks across formats is reknown.* 
 

@@ -66,7 +66,7 @@ The second game was Jensen's lead, as [Divine Favor](https://web.archive.org/web
 
 In the third game, Jensen consulted with Turtenwald over keeping a one-lander. Ultimately, the two agreed that the hand was worth the risk.
 
-![](http://media.wizards.com/2014/events/gppor14/sf_duke.jpg)
+![](https://i.ormos.uk/9f/3d/9f3d3079161f8967e8ab5a3a2a8d0fcfe623db929099137a00aca45c405b175c.jpg)
 
  
 

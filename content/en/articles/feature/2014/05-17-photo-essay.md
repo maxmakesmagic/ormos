@@ -73,7 +73,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/3_welcome.jpg)
+![](https://i.ormos.uk/fc/a7/fca75f12fb39e970297cdd166311ccc095431b9f9d86e959da91eb8cc171553f.jpg)
 
 *It's hard to feel unwelcome when it's said as loud as possible...* 
 

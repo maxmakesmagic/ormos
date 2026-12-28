@@ -126,7 +126,7 @@ render_recovery: []
 ![Crop Rotation](https://media.wizards.com/2020/2xm/en_pLWd5Cy7tD.png)  
  Crop Rotation
 
-![Doubling Season](https://media.wizards.com/2020/2xm/en_sChLgJ7n21.png)  
+![Doubling Season](https://i.ormos.uk/11/6e/116ec429597a094a36497f46020e0b88b82c6c2ee542a4a1bd736e6f8c0b644a.png)\
  Doubling Season
 
 ![Exploration](https://media.wizards.com/2020/2xm/en_DsWjgkTaZm.png)  
@@ -143,7 +143,7 @@ render_recovery: []
 ![Atraxa, Praetors' Voice](https://media.wizards.com/2020/2xm/en_tO7BqZ4j6v.png)  
  Atraxa, Praetors' Voice
 
-![Kaalia of the Vast](https://media.wizards.com/2020/2xm/en_wKrZR5Agzp.png)  
+![Kaalia of the Vast](https://i.ormos.uk/59/4c/594ca95826feee255f4be3eb087edaddfe342562bffcc951ada51c7aa1833971.png)\
  Kaalia of the Vast
 
 ![Meddling Mage](https://media.wizards.com/2020/2xm/en_AQp3WJwjtU.png)  

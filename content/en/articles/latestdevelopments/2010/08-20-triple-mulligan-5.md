@@ -65,7 +65,7 @@ render_recovery: []
 
 I am often asked practical questions about life inside **Magic** R&D. How do we proxy cards? How do we build packs for drafting? How quickly can cards change? Every once in a while, I also get asked how we handle mulligans. Because it's Opening Hand Week, I get to answer that one today! Best of all, I get to correct Mark Rosewater's [statements](/en/articles/makingmagic/2010/08-16-gimme-a-hand) earlier in the week! Well, I get to go into more detail, at least.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld104_Leyline_of_Anticipation.jpg) 
+![](https://i.ormos.uk/51/bf/51bf8bf8bcc3c624de5a894cf2e294cdc4ff4141a3d76c3783698d78714e7cb2.jpg)
 
   
 

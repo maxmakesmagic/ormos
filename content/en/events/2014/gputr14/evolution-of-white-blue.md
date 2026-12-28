@@ -71,7 +71,7 @@ With this neat little trick gone, players have to put in a lot more work to win 
 
 Yes, you heard that right; this is the plan of Riley Knight, a name you might remember in case you have been following our coverage before; he has been a commentator over at [Twitch](http://www.twitch.tv/magic)[.tv/Magic](http://www.twitch.tv/magic) at some of our previous Grand Prix.
 
-![](http://media.wizards.com/2014/events/gputr14/riley-knight.jpg)
+![](https://i.ormos.uk/5a/64/5a64c7f235ed4adfc617eb07156ff1f8900130c15bdaab494950699ef20775af.jpg)
 
 *Riley Knight was on a roll this weekend thanks to White-BlueControl.* 
 

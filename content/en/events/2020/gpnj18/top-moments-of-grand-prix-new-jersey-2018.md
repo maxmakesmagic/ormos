@@ -266,7 +266,7 @@ Much ballyhoo has been made about the fact that Control has very specific weakne
 
 And boy did Team Face to Face games have an incredible weekend leading into the Pro Tour. Not only did vet and Pro Tour Hall of Famer Gabriel Nassif finish in the finals of Grand Prix Lille, team newcomer Kassis takes down the trophy just a few hours later.
 
-![](http://media.wizards.com/2018/events/gplil18/t8_nassif.jpg)
+![](https://i.ormos.uk/2e/18/2e18f7b83c54fec2bfc1669341590ff770619054967170b2f2d06e804e7b0949.jpg)
 
 Kassis said that winning a Grand Prix was on his *Magic* bucket list, and now he’s checked that box with verve. He has two new goals now, attaining Platinum player status, and finishing in the Top 8 of a Pro Tour.
 

@@ -71,7 +71,7 @@ When Sawada used [Ultimate Price](https://web.archive.org/web/20140330000000/htt
 
 Lyev Skynight and [Mutavault](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) mopped things up and both players reached for their sideboards. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_sawada.JPG)
+![](https://i.ormos.uk/73/a3/73a310ae201d626e2bf86db7b831cfb9367827db24fdfa70f57ec611122d2d6a.jpg)
 
   
 
@@ -87,7 +87,7 @@ Despite the resistance, Sawada proceeded to bolster his army with [Brimaz, King 
 
 With the life totals at 13 to 7 in Nakamura's favor, [Obzedat, Ghost Council](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) arrived too late to make a difference. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/qf_nakamura.JPG)
+![](https://i.ormos.uk/bc/b8/bcb859b180b9c741147ab4ed0ac2f76066809095c3985b339bc3ad87f7986ab7.jpg)
 
  *Shuhei Nakamura equalizes the score with [Pack Rat](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) and [Desecration Demon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon).* 
 

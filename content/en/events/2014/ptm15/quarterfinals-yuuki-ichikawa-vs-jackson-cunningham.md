@@ -100,7 +100,7 @@ Cunningham rebuilt with [Experiment One](https://web.archive.org/web/20140803000
 
 Cunningham was getting lost in thought, and called over a judge. "So... do we have, like... more time to think and stuff?" 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_ichikawa.jpg)
+![](https://i.ormos.uk/2f/7f/2f7fc5df8c5da7496511c74e2c599a0455e9afbc7df4c0ecf54bd13466ab8fc1.jpg)
 
 *Ichikawa, despite only playing in four Pro Tours, is capable of crafting some brilliant plays.* 
 

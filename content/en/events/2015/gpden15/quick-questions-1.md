@@ -69,7 +69,7 @@ render_recovery: []
 
  ***Marshall Sutcliffe:** "[Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)! A player is doing themselves a huge disservice when they make a deck choice without taking [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) into consideration. It might be the actual best card in the format, and it's so good against so many decks that the ability to beat a turn three or four [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) can be a litmus test for whether or not a deck is playable in this format."* 
 
-![](http://media.wizards.com/2014/events/gpden15/manfield.JPG)
+![](https://i.ormos.uk/c3/9c/c39cef300b434fde26cd9029048df65ee391f836ba5edc34a67e6c1125e57b47.jpg)
 
  ***Seth Manfield:** "[Whip of Erebos](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). Without [Whip of Erebos](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), the graveyard synergies that are central to a big portion of the tier one decks wouldn't exist. The whip gives us one of the most powerful lategame engines in the format while simultaneously helping us survive as one of the only playable cards with lifelink in the format. It's also extremely important to constellation subthemes that get value when we cast our whip or activate it to return an enchantment creature."* 
 

@@ -109,7 +109,7 @@ The [Legacy Gauntlet "Discover" phase](/en/articles/magiconline/2016/05-13-magic
 
 The July MOPR period runs from June 29, 2016, through July 27, 2016. Here are the promo cards:
 
-![](http://media.wizards.com/2016/images/daily/idfSc4kUN4.png)![](http://media.wizards.com/2016/mtgo/card_promo_announcements_angel_of_deliverance.png)
+![](https://i.ormos.uk/23/7f/237ffb1b84a6b0be355e8516723c8ccdd9b88674789db2756c84db2fb3792daa.png)![](https://i.ormos.uk/e6/40/e6401ff583b523eb02c18b2ebac47d966da511607994cba3c8bd6b7c587090d5.png)
 
 <table><tbody><tr></tr><tr><td>&#10;			<p>Event Promo<br><a href="https://web.archive.org/web/20160614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spatial+Contortion">Spatial Contortion</a></p>&#10;			</td>&#10;			<td>&#10;			<p>Store Promo<br><a href="https://web.archive.org/web/20160614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Deliverance">Angel of Deliverance</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -119,7 +119,7 @@ Play in one or more events during the MOPR period, and you'll get a non-premium 
 
 And remember, this means it's your last chance to get the June MOPR promos, like this [Goblin Dark-Dwellers](https://web.archive.org/web/20160614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers).
 
-![](http://media.wizards.com/2016/mtgo/card_promo_MOPR_goblin_dark-dwellers.png)
+![](https://i.ormos.uk/ce/07/ce07b9a923b895219a0d2157a319d93478b2fbe4814fce011591ec48e21cd952.png)
 
 In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are rewarded for participating in tournaments of a sufficient size, as well as making purchases in the *Magic Online* Store. Learn about the specifics of the program [here](https://web.archive.org/web/20160614000000/http://magic.wizards.com/en/content/magic-online-player-rewards).
 

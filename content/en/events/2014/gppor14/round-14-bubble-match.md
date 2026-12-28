@@ -62,7 +62,7 @@ Only one of these teams will advance. Which will it be?
 
 With both Severa and Jensen armed with aggressive red decks – Severa sporting some black and Jensen splashing green for [Kird Chieftain](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain)'s ability – it was no surprise to see these two finish up with ample time on the clock in three games.
 
-![](http://media.wizards.com/2014/events/gppor14/r14_black.jpg)
+![](https://i.ormos.uk/f9/90/f99029afb753a3e431cb075581461eee9171fb9c9bbd6218951e78bed1359afb.jpg)
 
 *Left to right: No. 13 Ranked Player Samuel Black, Matt Severa, Gaudenis Vidugiris*
 

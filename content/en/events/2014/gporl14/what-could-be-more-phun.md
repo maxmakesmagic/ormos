@@ -66,7 +66,7 @@ We set up an imaginary game of Khans Limited, and invited a trio of brave souls 
 
 *Willy Edel - Brazil. Four Pro Tour Top 8s, multiple Team appearances.* 
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_day2_detora.jpg)
+![](https://i.ormos.uk/5a/d1/5ad14da3b2b782de94ec13e48c8124b53b35f200d8a7cdf63980555bda47585c.jpg)
 
 *Melissa DeTora – USA. Top 8, Pro Tour *Gatecrash*.* 
 

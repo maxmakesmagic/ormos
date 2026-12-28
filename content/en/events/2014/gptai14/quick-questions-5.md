@@ -54,7 +54,7 @@ render_recovery: []
 ---
 What's the best common in *Magic 2015* draft?
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Yasooka.jpg)
+![](https://i.ormos.uk/eb/70/eb700af9c9d7ae4134ac2598c4c2fbb9d4ac166caf00912d0594ca1528bcb79d.jpg)
 
 ***Shota Yasooka:** "[Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)."* 
 

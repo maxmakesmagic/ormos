@@ -112,7 +112,7 @@ Dawnfeather Eagle
 ![Deadeye Harpooner](http://media.wizards.com/2016/c1lRLirbrl_AER/en_rvzAoKh7rN.png)  
 Deadeye Harpooner
 
-![Decommission](http://media.wizards.com/2016/c1lRLirbrl_AER/en_epZvDpt604.png)  
+![Decommission](https://i.ormos.uk/11/1f/111fb9b00d9142834c91f7f318f812bf5b7ef2cc9982524e7f71c2f744b59ea7.png)\
 Decommission
 
 ![Deft Dismissal](http://media.wizards.com/2016/c1lRLirbrl_AER/en_E4c0mrxqGs.png)  

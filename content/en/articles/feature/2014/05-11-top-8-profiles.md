@@ -63,7 +63,7 @@ render_recovery: []
 ---
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_anteri.jpg)
+![](https://i.ormos.uk/f5/11/f511d7ab372cc54b0cff8d26c276540b7addab06e107ad074605e75c8efe1560.jpg)
 
  
 
@@ -95,7 +95,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_vanderhallen.jpg)
+![](https://i.ormos.uk/3d/2c/3d2cde10d4c6b618b4fda80f3275fba3f3a68a74485d2c9946a53f6c4c0592d6.jpg)
 
  
 
@@ -127,7 +127,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_fior.jpg)
+![](https://i.ormos.uk/72/4a/724a82503490040198cad0775ac880e67c0ba252003dbe5a4650516c65f009db.jpg)
 
  
 
@@ -159,7 +159,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_lehner.jpg)
+![](https://i.ormos.uk/c7/e0/c7e0a9fc44f28c6f5124879ddc4775d0cef454ce377a269d69a6d5fa4360f920.jpg)
 
  
 
@@ -191,7 +191,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_dominguez.jpg)
+![](https://i.ormos.uk/64/64/64647b4cb64e9661dd4fb1bbc39099fa4f09b8dd594dadc005596fc750fc4c52.jpg)
 
  
 
@@ -223,7 +223,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_anteri.jpg)
+![](https://i.ormos.uk/f5/11/f511d7ab372cc54b0cff8d26c276540b7addab06e107ad074605e75c8efe1560.jpg)
 
  
 
@@ -255,7 +255,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_yu.jpg)
+![](https://i.ormos.uk/77/55/7755f23d474308cb868a089313b8bb28bd276b98b47255c98a40d983609cda25.jpg)
 
  
 
@@ -287,7 +287,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/t8_floch.jpg)
+![](https://i.ormos.uk/27/91/2791d284e5066473ac595ffcd175ca3eb25e34347d7e693a15f01a2790ee16d5.jpg)
 
  
 

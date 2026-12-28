@@ -236,7 +236,7 @@ Only a Planeswalker would know the names of all those worlds. And only a Planesw
 
 "Oh, I've sent my compatriots away." The woman pulled back her hood with one hand, and produced a long dagger with the other. She was human, gaunt and dark-eyed, with a collar of spikes under her cloak. "So it's just the two of us. Why don't you come closer."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_assassintoken.jpg)
+![](https://i.ormos.uk/fa/1c/fa1cdc282f8a83e1372591f257900ae1468591106d722da325a252b4e68390c4.jpg)
 
 Assassin Token | Art by [Svetlin Velinov](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin%20Velinov%22%5D)
 
@@ -264,7 +264,7 @@ Jace spun around to look, and then he immediately averted his eyes. Before him w
 
 "So is stealing control of the Guildpact!" Vraska snapped. Her tendrils snaked and knotted frantically, then slowly calmed down again. "This not your plane. And yet you take such a strong interest in it."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_jacevraska.jpg)
+![](https://i.ormos.uk/85/e9/85e94592e03564e5b3edd89731d88d70867d72ccd8180e42c50788bd6b96aecc.jpg)
 
 [Jace vs Vraska](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+&output=spoiler&method=visual&action=advanced&set=%5B%22Duel%20Decks:%20Jace%20vs.%20Vraska%22%5D) | Art by [Igor Kieryluk](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor%20Kieryluk%22%5D)
 

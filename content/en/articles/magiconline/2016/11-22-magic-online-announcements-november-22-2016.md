@@ -141,7 +141,7 @@ We look forward to seeing you on November 25 for the latest Monthly Event! Learn
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20161122000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, November 26 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

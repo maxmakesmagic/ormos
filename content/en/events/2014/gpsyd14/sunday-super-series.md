@@ -56,7 +56,7 @@ Would you like to be flown to the Wizards of the Coast offices in Renton, Washin
 
 Well it seems that 280 players here at GP Sydney this weekend have had the same idea as me in regards to Kelly "Dreamboat" Digges, or at least the trip to WotC HQ, anyway. 138 players registered for the Sunday Super Series *Magic 2015* Sealed event, and 142 for the Sunday Super Series Standard event. Each event will cut to their respective top 4, and all 8 players will draft to see who will be the lucky individual who gets to meet Kelly and everyone else at WotC.
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_R11_SuperSunday.jpg)
+![](https://i.ormos.uk/82/6b/826be6a59f7ae36a31f121a131df93fcc0d5a0b9d3ed2eb0c216de35f66e5308.jpg)
 
 *Players enjoying their Sunday Super Series experience.*
 

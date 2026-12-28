@@ -67,7 +67,7 @@ Fate Reforged preview season is in full swing. We've already had a week's worth 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/manfield.JPG)
+![](https://i.ormos.uk/c3/9c/c39cef300b434fde26cd9029048df65ee391f836ba5edc34a67e6c1125e57b47.jpg)
 
  ***Seth Manfield:** "Soulfire Grand Master is great because there aren't a lot of good two drops in Standard for that type of deck, except for [Seeker of the Way](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way). Soulfire Grand Master is good in any deck that's trying to race the opponent; I wouldn't be surprised if it helped Jeskai Tempo become a major player in the format again. It's great with burn spells, especially [Stoke the Flames](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), which it can easily return back to our hand thanks the Convoke."* 
 

@@ -122,7 +122,7 @@ So, I put together a few weeks of meetings, and we made some MDFCs. We made a lo
 
 ![Needleverge Pathway](https://media.wizards.com/2020/znr/en_bEX3pwCEOA.png "Needleverge Pathway")
 
-![Pillarverge Pathway](https://media.wizards.com/2020/znr/en_5i0bnLGiOo.png "Pillarverge Pathway")
+![Pillarverge Pathway](https://i.ormos.uk/60/2b/602b766cac4668bdbb911a8eb6c607905208d48412faebfadde28c850d6daf61.png "Pillarverge Pathway")
 
 ![Riverglide Pathway](https://media.wizards.com/2020/znr/en_piHdkf3FZP.png "Riverglide Pathway")
 

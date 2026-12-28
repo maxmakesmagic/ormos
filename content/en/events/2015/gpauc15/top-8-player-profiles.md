@@ -58,7 +58,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Yifan Wei
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Yifan_Wei.jpg)
+![](https://i.ormos.uk/f9/af/f9af05e3ca8d86cbbee85222c78bda7a7c6f1f07cd0583525e0437d0290b9b64.jpg)
 
 **Hometown:** Tianjin, China.  
 **Age:** 26  
@@ -77,7 +77,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Fabian Dickmann
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Fabian_Dickmann.jpg)
+![](https://i.ormos.uk/33/0a/330a8538c8d911868425918571e5cdf9e182983c8dcd55cb625448c094383b30.jpg)
 
 **Hometown:** Bochum, Germany.  
 **Age:** 25  
@@ -96,7 +96,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Jason Chung
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Jason_Chung.jpg)
+![](https://i.ormos.uk/6c/c1/6cc166fbd26c414c2da5690a8c0c30158bdfe7f0e78167d1f737b2aa4aaf6960.jpg)
 
 **Hometown:** Where Juzza lives.  
 **Age:** 22  
@@ -115,7 +115,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Jacques van Eeden
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Jacques_Van_Eeden.jpg)
+![](https://i.ormos.uk/72/61/7261691cf845bffef6db23e6f69b03227ae9e40d1c8ce281d94d0dc523dfa87e.jpg)
 
 **Hometown:** Cape Town, South Africa.  
 **Age:** 33  
@@ -134,7 +134,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Maitland Cameron
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Maitland_Cameron.jpg)
+![](https://i.ormos.uk/05/bf/05bfeb29821df6365692608f993d6fdf31181176458c266f5d27e4589c841bc9.jpg)
 
 **Hometown:** Swamp  
 **Age:** 25  
@@ -153,7 +153,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # John Brugman
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_John_Brugman.jpg)
+![](https://i.ormos.uk/21/30/2130dceeb52c7771c8ea27d61da9cf1081f3238fbf7fad28929c93f69dd290eb.jpg)
 
 **Hometown:** Melbourne, Australia.  
 **Age:** 41  
@@ -172,7 +172,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Dylan Goldsmith
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Dylan_Goldmsith.jpg)
+![](https://i.ormos.uk/4a/d7/4ad7c759783817ffbd4144952e52924f82c08f67b6d286f8c2bbf35968dce201.jpg)
 
 **Hometown:** Christchurch, New Zealand.  
 **Age:** 17  
@@ -191,7 +191,7 @@ These are the Top 8 Players of Grand Prix Auckland 2015.
 
 # Teruya Kakumae
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Top8_Teruya_Kakumae.jpg)
+![](https://i.ormos.uk/86/56/8656e6b2e8ae1b9a2893632e9c0817010674b1af783889c2eeaeeb95cf2baeb8.jpg)
 
 **Hometown:** Oosaka, Japan.  
 **Age:** 28  

@@ -55,7 +55,7 @@ render_recovery: []
 After fifteen rounds, with a total of 1,201 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_severin.jpg)Name:** Thoralf "Toffel" Severin
+**![](https://i.ormos.uk/bc/a7/bca7d3669ce8aac7517fac6114c4d2f1869a41ea92bb109f7d051c6ea57ef43d.jpg)Name:** Thoralf "Toffel" Severin
 
 **Age:** 30
 
@@ -82,7 +82,7 @@ White-Black Vampires. 3-0. [Fathom Fleet Cutthroat](https://web.archive.org/web/
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_daniello.jpg)Name:** Carmine D'Aniello
+**![](https://i.ormos.uk/ad/a1/ada123aa1e1dcea6792805b511c0fb626d6f790c64a0f3a020cbeeef43d583c3.jpg)Name:** Carmine D'Aniello
 
 **Age:** 23
 
@@ -109,7 +109,7 @@ Grand Prix Madrid 2016 champion, Silver level 2016–17.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_abcouwer.jpg)Name:** Friso Abcouwer
+**![](https://i.ormos.uk/1e/57/1e5745caee57a55d83cbcffac7135f18f1d3c16873305d3b3457fd24b98300f2.jpg)Name:** Friso Abcouwer
 
 **Age:** 26
 
@@ -136,7 +136,7 @@ Red-White Aggro. [Tocatli Honor Guard](https://web.archive.org/web/2017102900000
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_sarap.jpg)Name:** Karl Sarap
+**![](https://i.ormos.uk/91/15/9115e569b04d80241a6067699d3bd272417338458c21bd08d1f58345397ba0b7.jpg)Name:** Karl Sarap
 
 **Age:** 26
 
@@ -163,7 +163,7 @@ Blue-red; two [Dreamcaller Siren](https://web.archive.org/web/20171029000000/htt
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_purvis.jpg)Name:** Marc Purvis
+**![](https://i.ormos.uk/80/75/8075e87bab0426e8bf5f30d3069c455b1af059ae0647bcc8b22a1afa87204832.jpg)Name:** Marc Purvis
 
 **Age:** 25
 
@@ -192,7 +192,7 @@ Blue-red; two [Dreamcaller Siren](https://web.archive.org/web/20171029000000/htt
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_mauch.jpg)Name:** Hannes Mauch
+**![](https://i.ormos.uk/2c/db/2cdb4b7839bb70378f45db8d66867c00ad502def7c8724c50655c68c0d949c3d.jpg)Name:** Hannes Mauch
 
 **Age:** 23
 
@@ -221,7 +221,7 @@ Blue-red, [One With the Wind](https://web.archive.org/web/20171029000000/https:/
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_santos.jpg)Name:** Bernardo Santos
+**![](https://i.ormos.uk/3d/43/3d430a561527f5093cc42473ccd0810f7b83ff3efff9d28bcf6d44eefe1d7708.jpg)Name:** Bernardo Santos
 
 **Age:** 24
 
@@ -248,7 +248,7 @@ In the second draft my best card was Adanto's Vanguard. Although [Settle the Wre
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpliv17/t8_anders.jpg)Name:** Torsten Anders
+**![](https://i.ormos.uk/cf/12/cf12e6c0244a8d592ce5198012f5a19cb6e9c0cfacdf3e2e485e7a862231c5ce.jpg)Name:** Torsten Anders
 
 **Age:** 31
 

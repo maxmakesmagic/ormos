@@ -56,7 +56,7 @@ Here's a quick look at three of the quarterfinal matches.
 
 In the first, the Affinity mirror between Nathan Jones and Alex Bertoncini was every inch the knock-down, drag-out streetfight it was expected to be.
 
-![](http://media.wizards.com/2014/events/gpbos14/Bertoncini-Jones.JPG)
+![](https://i.ormos.uk/58/2c/582c197abd5895702e2e17df2306d8156739ff9330d06458f2e5eb0d119f4920.jpg)
 
 *Alex Beroncini and Nathan Jones*
 

@@ -63,7 +63,7 @@ Watanabe's take on the Sealed format sounds simple enough.
 
 Either you build a two-color aggro deck with a light splash for a third color, or play a five-color control deck with the highest possible power. Midrange decks will not be powerful enough because games in general will go very long and the player with the best cards will win.
 
-![](http://media.wizards.com/2014/events/gpsha14/Build-Deck-Yuuya-Watanabe.jpg)
+![](https://i.ormos.uk/99/c3/99c37c5f488b73e11a29272aeaabc13f187f21842b8fa887135967ea9b056a96.jpg)
 
  *Yuuya Watanabe* 
 

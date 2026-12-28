@@ -215,7 +215,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Sea Gate Banneret](https://media.wizards.com/2020/znr/en_Pr2FuwYTXa.png)  
  Sea Gate Banneret
 
-![Shepherd of Heroes](https://media.wizards.com/2020/znr/en_qCVjS9Sip3.png)  
+![Shepherd of Heroes](https://i.ormos.uk/2c/bf/2cbffb20a569ee09781f74806bca4bf6a0d76ba702665c80ed47b97eed7694a6.png)\
  Shepherd of Heroes
 
 ![Skyclave Apparition](https://media.wizards.com/2020/znr/en_vh8EoPO0lw.png)  
@@ -230,7 +230,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Tazeem Raptor](https://media.wizards.com/2020/znr/en_m0fA9xBbGW.png)  
  Tazeem Raptor
 
-![Tazri, Beacon of Unity](https://media.wizards.com/2020/znr/en_AHTGw7Wb00.png)  
+![Tazri, Beacon of Unity](https://i.ormos.uk/67/68/6768861c059ce66deaceb3d900b048c47fa4d2411153361c5fe64c217551e9df.png)\
  Tazri, Beacon of Unity
 
 ## BLUE
@@ -351,7 +351,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 
 ## BLACK
 
-![Acquisitions Expert](https://media.wizards.com/2020/znr/en_GucK6u0sW4.png)  
+![Acquisitions Expert](https://i.ormos.uk/ea/f4/eaf4e5eb25a234eb4b818cf7bfec28ba4fe6099b817ef4f0083b6c457e13fc6c.png)\
  Acquisitions Expert
 
 ![Blood Beckoning](https://media.wizards.com/2020/znr/en_9ojO7ePG5C.png)  
@@ -360,7 +360,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Blood Price](https://media.wizards.com/2020/znr/en_HT37s2tsBg.png)  
  Blood Price
 
-![Bloodchief's Thirst](https://media.wizards.com/2020/znr/en_uEWOIgbaEY.png)  
+![Bloodchief's Thirst](https://i.ormos.uk/87/f7/87f71cc61f5d38453bf6b3f5fadcad4941a9e5f160e95962d205ad53d9b56cb4.png)\
  Bloodchief's Thirst
 
 ![Coveted Prize](https://media.wizards.com/2020/znr/en_hUqKkFOciK.png)  
@@ -622,7 +622,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Kazandu Stomper](https://media.wizards.com/2020/znr/en_CcENhXv3ZT.png)  
  Kazandu Stomper
 
-![Lotus Cobra](https://media.wizards.com/2020/znr/en_94zyrBZ06t.png)  
+![Lotus Cobra](https://i.ormos.uk/83/b6/83b662638e390b16d024469ef6ad3ccda67ea7f7442e04d4e66b82cbb0143c48.png)\
  Lotus Cobra
 
 ![Might of Murasa](https://media.wizards.com/2020/znr/en_Ty4bbEQs8e.png)  
@@ -714,7 +714,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Kaza, Roil Chaser](https://media.wizards.com/2020/znr/en_QRpevY4u3d.png)  
  Kaza, Roil Chaser
 
-![Linvala, Shield of Sea Gate](https://media.wizards.com/2020/znr/en_3SfNpcNBWj.png)  
+![Linvala, Shield of Sea Gate](https://i.ormos.uk/02/c7/02c73570681822358a963197e60f298737ed5b298ee97694af39de7fb6734f61.png)\
  Linvala, Shield of Sea Gate
 
 ![Lullmage's Familiar](https://media.wizards.com/2020/znr/en_tSIf3qGEad.png)  
@@ -747,7 +747,7 @@ You can follow along with all the latest preview dates and outlets for *Zendikar
 ![Soaring Thought-Thief](https://media.wizards.com/2020/znr/en_9PyydASEBZ.png)  
  Soaring Thought-Thief
 
-![Spoils of Adventure](https://media.wizards.com/2020/znr/en_drnXVx8izb.png)  
+![Spoils of Adventure](https://i.ormos.uk/25/9a/259acec7eaa0434144af5bc0a08bc3188dd67338c7097594dfcfe98ce61a2540.png)\
  Spoils of Adventure
 
 ![Umara Mystic](https://media.wizards.com/2020/znr/en_azCp6Bt73T.png)  
@@ -1073,7 +1073,7 @@ Cragcrown Pathway
 
 ![Needleverge Pathway](https://media.wizards.com/2020/znr/en_bEX3pwCEOA.png)
 
-![Pillarverge Pathway](https://media.wizards.com/2020/znr/en_5i0bnLGiOo.png)
+![Pillarverge Pathway](https://i.ormos.uk/60/2b/602b766cac4668bdbb911a8eb6c607905208d48412faebfadde28c850d6daf61.png)
 
 Needleverge Pathway
 

@@ -287,7 +287,7 @@ Part of the bet here is that Domri Rade is in green, so there is an implication 
 
 Your heart probably raced a little bit the first time you looked a Domri Rade. Enticing casting cost. Pretty nice set of abilities. There is power in him, but he's a puzzler too. This isn't the kind of card you can plop into any deck and expect to hit with consistently. So even more than excitement, I think the one thing that really tells you about Rade is this: Context.
 
-![](http://media.wizards.com/images/magic/daily/td/td228_4_41sz01i0x8.jpg) 
+![](https://i.ormos.uk/ae/e8/aee8265f57d33dd5ab5330cb8b6c9fa7d7ff36cdab9baf64422bfb066fb69de1.jpg)
 
 Domri Rade | Art by [Tyler Jacobson](https://web.archive.org/web/20130103000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tyler%20jacobson%22])
 

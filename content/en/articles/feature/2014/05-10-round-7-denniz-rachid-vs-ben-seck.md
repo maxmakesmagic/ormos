@@ -67,7 +67,7 @@ TBS stands for 'The Ben Seck', and Australian player who relocated to San Franci
 
 Rachid shot to prominence with top eight finishes at both Pro Tour *Dark Ascension* and Pro Tour *Avacyn Restored*. While *Theros* block hasn't treated Rachid as well as *Innistrad* block did, Rachid is still hardly the sort of opposition that you want to face when you can't afford to lose another match at the event you're in. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r7rachid.jpg)
+![](https://i.ormos.uk/2b/6d/2b6d3ddbf98c31d9aba189d3fc2fdccde62655c69c503a2da20e1acb98b07f92.jpg)
 
 *Denniz Rachid* 
 
@@ -97,7 +97,7 @@ The Swede had plenty of creatures though, and in [Pheres-Band Tromper](https://w
 
 The Tromper got in and was soon joined by [Centaur Courser](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser) on Rachid's side of the board. As [Akroan Skyguard](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard) joined the assembled ranks of Rachid's team, it seemed the beatdown plan might be over. However, Seck wasn't finished yet. He had a [Nightmarish End](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmarish+End) for [Centaur Courser](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser), and continued to get stuck in. Rachid was able to use [Ray of Dissolution](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Dissolution) to stop that plan though, removing an attacker and gaining some life in the process. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/r7seck.jpg)
+![](https://i.ormos.uk/17/7c/177c2033c404effbd85c13fb8b04eeb1139e80c68df4d3bb075fc45af701242f.jpg)
 
 *Ben Seck* 
 

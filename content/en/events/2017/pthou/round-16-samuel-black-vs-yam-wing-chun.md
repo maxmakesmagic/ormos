@@ -107,7 +107,7 @@ In Game 2, Black was on the play once more. Yam went to six, only to face Black'
 
 Instead, Yam escalated [Collective Defiance](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance), dealing 3 damage to Black while discarding two cards to dig deeper. That netted him Mountain and [Bomat Courier](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), emptying his hand.
 
-![](http://media.wizards.com/2017/events/pthou/t8_black.jpg)  
+![](https://i.ormos.uk/87/f0/87f08d3e1b038f936aff23efbae1e406d239d47ebe79d14006a0add0b32772ae.jpg)\
 *Samuel Black looks on and hopes as he and Yam Wing Chun trade blows.*
 
 Finally finding his third land, Black summoned [Hanweir Garrison](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Garrison), which looked like it was going to dominate the game if left unchecked, but Yam savagely peeled [Hazoret the Fervent](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) from the top of his deck. However, a second attack from [Hanweir Garrison](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Garrison) (and an army of four tokens) was too much to overcome, and Black mopped things up with [Collective Defiance](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance).

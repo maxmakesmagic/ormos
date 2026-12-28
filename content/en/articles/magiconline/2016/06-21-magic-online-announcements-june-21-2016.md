@@ -136,7 +136,7 @@ It's 2016: the Year of Modern Flashbacks! If you want to build up a collection f
 
 Play in the upcoming [Power 9 Challenge](https://web.archive.org/web/20160621000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, June 25 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

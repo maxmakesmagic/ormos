@@ -63,18 +63,18 @@ render_recovery: []
 ---
 **What's Your Favorite First Pick in This Draft Format?** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqlevy.jpg)
+![](https://i.ormos.uk/35/84/35844cfbd7e0fa768b4a1dd323ed8fffd570e07a1bf29abbc82beca5eea25e91.jpg)
 
  ***(24) Raphaël Lévy**: [King Macar, the Gold-Cursed](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Macar%2C+the+Gold-Cursed).* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqkrautmann.jpg)
+![](https://i.ormos.uk/ae/70/ae702cf693ca029068b93707252fca0224c8cc65f57db3a683b8ead482839bd9.jpg)
 
  ***Wenzel Krautmann**: [Hour of Need](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Need). More than any mythics, more than anything.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqrachid.jpg)
+![](https://i.ormos.uk/08/4c/084ccce4c7816075f165e5b653e6f9c100c614214376732969b1b589805a349d.jpg)
 
  ***Denniz Rachid**: [Sigiled Starfish](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish).* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpwar14/qqdezani.jpg)
+![](https://i.ormos.uk/3a/30/3a303781271fd80ff83814a66f1ab6da6a13d2b474f85e1c82b39129d7eeaa25.jpg)
 
  ***(1) Jérémy Dezani**: [Revel of the Fallen God](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revel+of+the+Fallen+God).*

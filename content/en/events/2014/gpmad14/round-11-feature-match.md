@@ -60,7 +60,7 @@ Both players knew each other and there was a lot of friendly banter leading into
 
 Speaking of deck choices, Anteri decided to rely on a [Scapeshift](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck while Costa went with a Blue-White Delver. To put it a different way: the question "who's the aggro?" could easily be answered with "Costa".
 
-![](http://media.wizards.com/2014/events/gpmad14/fabrizio-anteri.jpg)
+![](https://i.ormos.uk/dc/ab/dcabdb4af9e19dff0ff4f1cc602f3113aea391d102cb980a9457e44692ab4300.jpg)
 
 *Nuno Costa had a lot of action going on in the first game!*
 

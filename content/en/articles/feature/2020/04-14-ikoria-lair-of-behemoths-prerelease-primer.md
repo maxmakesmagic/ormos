@@ -219,7 +219,7 @@ But that's not all! One of the premier cycles in the set has these as well: the 
 
 Additionally, the planeswalkers in the set can also be opened in a special borderless version:
 
-![Vivien Main](https://media.wizards.com/2020/iko/en_ZRghg5xsF8.png)![Vivien Alt](https://media.wizards.com/2020/iko/en_4WMs3fhnOH.png)
+![Vivien Main](https://i.ormos.uk/e5/71/e57187a15ac4ac1131af0ac12390396b04b16c0bd4cf26281e2bafd75082b4a6.png)![Vivien Alt](https://media.wizards.com/2020/iko/en_4WMs3fhnOH.png)
 
 They're really spectacular. Either way, you can find these in booster packs—and the borderless cards continue in the Collector Boosters! They'll look like this:
 
@@ -227,7 +227,7 @@ They're really spectacular. Either way, you can find these in booster packs—an
 
 And last but *certainly* not least . . . Godzilla is here. Like . . . actual Godzilla! And a bunch of his friends, to boot.
 
-![Godzilla, King of the Monsters](https://media.wizards.com/2020/iko/en_CoAEVWif9M.png)![Mothra, Supersonic Queen](https://media.wizards.com/2020/iko/en_PjLvkLzdSQ.png)
+![Godzilla, King of the Monsters](https://media.wizards.com/2020/iko/en_CoAEVWif9M.png)![Mothra, Supersonic Queen](https://i.ormos.uk/e6/c9/e6c99670008feeb5700e9d5ea5ae785548f0d18193bbb6e09eb953f6f2808e02.png)
 
 That's right: in a never-before-seen alliance, *Magic* and Toho have partnered together to bring you Toho monsters! When you buy a box, you'll get a box-topper that has a special Toho monster variant in it—and if you buy from a WPN store, you'll also snag a special Godzilla promo. (While supplies last.)
 

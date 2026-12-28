@@ -99,7 +99,7 @@ But wait, there's more!
 
 Each of the five decks comes with an exclusive card. These cards, and any other reprinted cards not already in Standard, are not Standard legal. Here are those cards and their decklists:
 
-![](https://media.wizards.com/2018/images/daily/en_TWrVHXiobp.png)
+![](https://i.ormos.uk/32/2f/322f41dd533da23691bdd79d25a318c2adb1164f2038aee167f929b70f17ecaf.png)
 
 <section class="archive-deck" data-deck id="white">
 <h2>White</h2>
@@ -165,7 +165,7 @@ Each of the five decks comes with an exclusive card. These cards, and any other
 </div>
 </section>
 
-![](https://media.wizards.com/2018/images/daily/en_GFcTy9aG83.png)
+![](https://i.ormos.uk/65/58/6558dc444ceb45863cf18bb98a391b597e08f56f3404efd92dc18d6a00c3fb5a.png)
 
 <section class="archive-deck" data-deck id="blue">
 <h2>Blue</h2>
@@ -227,7 +227,7 @@ Each of the five decks comes with an exclusive card. These cards, and any other
 </div>
 </section>
 
-![](https://media.wizards.com/2018/images/daily/en_fl6ytg64PV.png)
+![](https://i.ormos.uk/5d/41/5d411326b8e0870fc57444f3ee7d7ac6c2c0c392a4a41a0facb5849ad214bca6.png)
 
 <section class="archive-deck" data-deck id="black">
 <h2>Black</h2>
@@ -293,7 +293,7 @@ Each of the five decks comes with an exclusive card. These cards, and any other
 </div>
 </section>
 
-![](https://media.wizards.com/2018/images/daily/en_k0ZuCI3coP.png)
+![](https://i.ormos.uk/bb/47/bb4749e027a09e8ac1b5333860cd7521deeb8eae1ab93b872c26ed3e6c971eb2.png)
 
 <section class="archive-deck" data-deck id="mountain">
 <h2>Mountain</h2>
@@ -354,7 +354,7 @@ Each of the five decks comes with an exclusive card. These cards, and any other
 </div>
 </section>
 
-![](https://media.wizards.com/2018/images/daily/en_dlHAk1yIUl.png)
+![](https://i.ormos.uk/f0/2b/f02b682064bed1690415c5a5558ee9e759736f664e31c9bf35c218e2483a1fc5.png)
 
 <section class="archive-deck" data-deck id="green">
 <h2>Green</h2>

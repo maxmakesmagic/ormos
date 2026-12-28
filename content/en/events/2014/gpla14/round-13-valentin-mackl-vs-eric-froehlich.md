@@ -64,7 +64,7 @@ Mackl's first [Goblin Rabblemaster](https://web.archive.org/web/20141019000000/h
 
 And the great black-red-white hope for Mackl's deck is the [Butcher of the Horde](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), which can trump that usual back and forth. This game, it was two copies of the 5/4 flyer. Froehlich dug for answers with a [Dig Through Time](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), but each answer would eat up most of the American's turn. This is exactly where Mackl wanted to be. 
 
-![](http://media.wizards.com/2014/events/gpla14/R13%20Froehlich.jpg)
+![](https://i.ormos.uk/9d/c5/9dc5df5a69e9ee2959083e110e29fc0debc2eabf9c7b07a0c02829babc4a33c4.jpg)
 
 *Eric Froehlich* 
 

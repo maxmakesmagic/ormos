@@ -139,7 +139,7 @@ Jérémy "no fear" Dezani, however, gladly send his entire team into the Wolves,
 
 His God Favored General could now keep leading the battle. As along with the Harvester Alseids it created an engine to make two enchantment soldiers each upkeep, preventing any damage to it with the Alseids so it could keep attacking and add more tokens to the battlefield. Surely able to eventually deal the last few points of damage needed to claim the Grand Prix title.
 
-![](http://media.wizards.com/2014/events/gpmil14/Finals-Dezani.jpg)
+![](https://i.ormos.uk/82/a9/82a92121d78aa9545b7120fbb0399bc02f0f3bfe6418ea59b47e900c20da0dbc.jpg)
 
 *Jeremy Dezani, carefully examining his options.*
 

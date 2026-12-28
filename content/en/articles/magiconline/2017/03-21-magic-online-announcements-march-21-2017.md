@@ -116,7 +116,7 @@ The Throwback Standard Gauntlet is back on the schedule! Starting April 5, you'l
 
 Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20170321000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, March 25 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 
@@ -150,7 +150,7 @@ We look forward to seeing you on March 26 for the latest Monthly Event! Learn mo
 
 Season 6 of Vintage Super League continues tonight! Tune it at 5 p.m. PT on [twitch.tv/magic](https://web.archive.org/web/20170601050947/http://magic.wizards.com/en/articles/archive/magic-online/twitch.tv/magic) to catch the action live! For more information on Vintage Super League, [check out their website here](https://vintagesuperleague.com/about/).
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

@@ -149,7 +149,7 @@ Check out this slideshow from the event if you want to get a real sense of just 
 
 One of the topics that came up repeatedly throughout the weekend was the impending Hall of Fame ballot for the 2013 class that will be inducted in Dublin at Pro Tour Theros. This will be the ninth class honored for its accomplishments and it will be a transition year to a change being made for the 2014 class of the Hall of Fame. Since the first year of the Hall, which enshrined players who began playing on the Pro Tour during the very first season, the requirements for being on the ballot were that you needed to have first played on the Pro Tour ten seasons before your eligibility and during that time amassed 100 Pro Points.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw253_halloffame.jpg) 
+![](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)
 
   
 

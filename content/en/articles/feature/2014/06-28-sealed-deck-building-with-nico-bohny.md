@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Hailing from Switzerland, the always affable Nico Bohny hasn't been to many events this season (but still managed to achieve Silver in the Pro Players Club) and it's always so nice to chat with him that I immediately took the chance when I ran into him. With two Pro Tour Top 8s and a Grand Prix win under his belt, he's also among the more talented players in the room, and what's more—he was still quite excited about the format. "*Theros* Block Limited is awesome," said Bohny. "I've seen so many interesting Sealed pools this weekend. There's always a lot of room to maneuver and some complicated decisions to be made."
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny1.jpg)
+![](https://i.ormos.uk/2a/00/2a00d82dc0ff4ec3e09dba89928b2f9ac8f7bd123fed9981b9a285e3e153bfd9.jpg)
 
 In fact, his own pool for this event had been tricky to build as well. "I usually start by laying out all the colors, then decide on the best," Bohny explained. "But this time all the colors were really close, and things were further complicated by some gold cards and especially by the necessity to include enough targeted effects for the heroic creatures."
 

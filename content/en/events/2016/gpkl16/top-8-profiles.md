@@ -58,7 +58,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 ### Yuuki Ichikawa
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_1YuukiIchikawa.jpg)
+![](https://i.ormos.uk/50/6e/506e98b202ad632e2f967ebf927eb18c4a18d29751379c7d0dc75e8c03a1588c.jpg)
 
 **Age:** 28
 
@@ -82,7 +82,7 @@ White-Blue Flash. It was best for the new metagame.
 
 ### Anthony Lee
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_2AnthonyLee.jpg)
+![](https://i.ormos.uk/42/20/422066560f79292490c11d59571ed88b4388656977b7778286e98260a2acd1c5.jpg)
 
 **Age:** 24
 
@@ -106,7 +106,7 @@ Lee Shi Tian's Pro Player Card
 
 ### Mark Lawrence Tubola
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_3MarkLawrenceTubola.jpg)
+![](https://i.ormos.uk/28/d9/28d9b77f03a640ddaf1528eed316dabf78d467ced082e3ba30429c06648637af.jpg)
 
 **Age:** 31
 
@@ -130,7 +130,7 @@ I love [Smuggler's Copter](https://web.archive.org/web/20161023000000/http://gat
 
 ### Yuta Takahashi
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_4YutaTakahashi.jpg)
+![](https://i.ormos.uk/b8/86/b8866e700f3516602e246242fdade4008a515aa5478e4a6ae40949abf3b0e484.jpg)
 
 **Age:** 30
 
@@ -154,7 +154,7 @@ White-Blue Flash. There are no bad matchups and it feels like Blue-Black Faeries
 
 ### Fumiya Matsumoto
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_5FumiyaMatsumoto.jpg)
+![](https://i.ormos.uk/f2/b8/f2b870ddbd5136074093d13d682f5093ad65f4ce79469af9de140c8a9ded1f75.jpg)
 
 **Age:** 27
 
@@ -178,7 +178,7 @@ Mardu Vehicles with [Ceremonious Rejection](https://web.archive.org/web/20161023
 
 ### Marcus Oh
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_6MarcusOh.jpg)
+![](https://i.ormos.uk/38/47/38472ced4fc03714d8da9de0e8607d53c065fded21e4e75f0d423f4e6a951cdc.jpg)
 
 **Age:** 27
 
@@ -200,7 +200,7 @@ White-Blue Flash. I kept losing to it during playtesting so I decided to join th
 
 ### Au Yong Wai Kin
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_7AuYongWaiKin.jpg)
+![](https://i.ormos.uk/43/a8/43a8bb4244a13fc82ce3116fc14f79df4dd195b121229aa231a1e2a3795ae051.jpg)
 
 **Age:** 35
 
@@ -224,7 +224,7 @@ White-Blue Flash, it was the best performing deck at the Pro Tour.
 
 ### Teruya Kakumae
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_8TeruyaKakumae.jpg)
+![](https://i.ormos.uk/0a/e3/0ae329232bdb55829fbd964104ce74af2463b32fe6e178e81d80e6b12841ec24.jpg)
 
 **Age:** 29 (tomorrow is my birthday, yay!)
 

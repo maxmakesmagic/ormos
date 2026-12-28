@@ -56,7 +56,7 @@ After 15 rounds, with a total of 2,558 others eliminated, only eight players rem
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gplon16/t8_griffiths.jpg)**
+**![](https://i.ormos.uk/6f/9f/6f9f04bf5e843d81011b25d2601bd555a2b07b715aba373157c2c8858b86f6e2.jpg)**
 
 ****Name:**** Pip Griffiths
 
@@ -84,7 +84,7 @@ I drafted a mediocre red-white deck and put in [Giant Spectacle](https://web.arc
 
 * * *
 
-****![](http://media.wizards.com/2016/events/gplon16/t8_delbasso.jpg)****
+****![](https://i.ormos.uk/95/50/9550e8f01546eee66eacb4157112c4c74c96133cc88c890fa447841a3e550f64.jpg)****
 
 ******Name:****** Federico Del Basso
 
@@ -112,7 +112,7 @@ Top 8 at Grand Prix Rimini 2013, Top 8 at Grand Prix Stockholm 2016.
 
 * * *
 
-******![](http://media.wizards.com/2016/events/gplon16/t8_picciafuochi.jpg)******
+******![](https://i.ormos.uk/93/96/9396dd08ddb5e5fda08e07fd9cf82eedd5906a62e0433513c24d47cab5b2f4ea.jpg)******
 
 ********Name:******** Riccardo Picciafuochi
 
@@ -140,7 +140,7 @@ An infinite number of PTQ finals losses.
 
 * * *
 
-********![](http://media.wizards.com/2016/events/gplon16/t8_hensing.jpg)********
+********![](https://i.ormos.uk/90/b8/90b81ded615f19463b66a27e74ef102f5258ffbdcf56320537de1f80524dff7c.jpg)********
 
 **********Name:********** Marcus Hensing
 
@@ -168,7 +168,7 @@ Black-green, 2-1. Probably the two copies of [Hunt the Weak](https://web.archive
 
 * * *
 
-**********![](http://media.wizards.com/2016/events/gplon16/t8_kocsis.jpg)**********
+**********![](https://i.ormos.uk/99/06/9906f686992a142716f4d475e70bd72d8abad212555ef361addaa491a9c9c781.jpg)**********
 
 ************Name:************ Gabor Kocsis
 
@@ -196,7 +196,7 @@ Tassled Dromedary kept me alive until the [Demon of Dark Schemes](https://web.ar
 
 * * *
 
-************![](http://media.wizards.com/2016/events/gplon16/t8_stentebjerghansen.jpg)************
+************![](https://i.ormos.uk/43/ff/43ff64fc614f107767f1472cf3e9a3fd76c93422827dfdbbf9a671f86404e1a9.jpg)************
 
 **************Name:************** Bo Stentebjerg-Hansen
 
@@ -224,7 +224,7 @@ Three [Welding Sparks](https://web.archive.org/web/20161009000000/https://gather
 
 * * *
 
-**************![](http://media.wizards.com/2016/events/gplon16/t8_rigby.jpg)**************
+**************![](https://i.ormos.uk/01/3d/013dbac6508a37ef1b8111ac61d76ec09cb66b1c9546ce4bbe8f0a8dcd24703e.jpg)**************
 
 ****************Name:**************** Neil Rigby
 
@@ -252,7 +252,7 @@ Green-blue. 3-0. [Confiscation Coup](https://web.archive.org/web/20161009000000/
 
 * * *
 
-****************![](http://media.wizards.com/2016/events/gplon16/t8_carvalho.jpg)****************
+****************![](https://i.ormos.uk/65/6c/656cd12164536f33b437c7c083599c56898d20f451ea888123a9eb2eaee90706.jpg)****************
 
 ******************Name:****************** Márcio Carvalho
 

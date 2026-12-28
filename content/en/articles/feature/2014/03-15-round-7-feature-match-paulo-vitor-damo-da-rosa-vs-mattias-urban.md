@@ -77,7 +77,7 @@ Urban played his [Mutavault](https://web.archive.org/web/20140315000000/https://
 
 Question: how do you split a pile of [Elspeth, Sun's Champion](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), [Dissolve](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), and [Mutavault](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)? 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/urban_r7.jpg)
+![](https://i.ormos.uk/33/ff/33ff8c5be6d1f30f9a902edc45e0158bebd8b807e4ea7cfca84178a2c6cae254.jpg)
 
 *Mattias Urban* 
 

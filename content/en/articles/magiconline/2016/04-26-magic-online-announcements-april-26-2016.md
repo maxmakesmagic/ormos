@@ -116,7 +116,7 @@ Triple *Time Spiral* Flashback Drafts resume following the Wednesday, May 4 down
 
 Play in the upcoming [Power 9 Challenge](https://web.archive.org/web/20160426000000/http://magic.wizards.com/en/content/magic-online-format-challenges#Power9) on Saturday, April 30 for a chance to win a piece of the Power Nine!
 
-![](http://media.wizards.com/2015/mtgo/power_9_spread_small.png)
+![](https://i.ormos.uk/d3/50/d35041aa949a49037d76188610ba5104533a33338060a8a6d77271082a65519c.png)
 
 [Top](#top)
 

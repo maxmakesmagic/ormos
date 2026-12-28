@@ -56,7 +56,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-utter-leyton.jpg)
+![](https://i.ormos.uk/1f/7b/1f7b67791889efa5ec4eba191d0e759484967016703e9f925650f63b9d77aedd.jpg)
 
 ### Josh Utter-Leyton
 
@@ -84,7 +84,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-foster.jpg)
+![](https://i.ormos.uk/31/99/31991034a9da722e76de1bbe8264dc0e76c28d10a56a027882ee744d59eba1e3.jpg)
 
 ### David Foster
 
@@ -112,7 +112,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-bradford.jpg)
+![](https://i.ormos.uk/62/12/6212cfa45b42fd88f8f7e70498bf929a8e38960dc1894ba86d24515a2cace843.jpg)
 
 ### Harry Bradford
 
@@ -140,7 +140,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-wescoe.jpg)
+![](https://i.ormos.uk/7b/d4/7bd42579e76b46baf87cc2815637f29c076779aad493cb2c37f85b138cb18c6a.jpg)
 
 ### Craig Wescoe
 
@@ -168,7 +168,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-wu.jpg)
+![](https://i.ormos.uk/76/0c/760cc67101b2f3536e85a856709ea168b65f3e1f5a860619365914010261f2a0.jpg)
 
 ### Tim Wu
 
@@ -196,7 +196,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-fabianol.jpg)
+![](https://i.ormos.uk/dd/2a/dd2a32ff91363f973af17394234deabb1f3cdbb571de324854b4dfe1531e7aa0.jpg)
 
 ### Gerard Fabiano
 
@@ -224,7 +224,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-fennell.jpg)
+![](https://i.ormos.uk/a0/01/a001c4619df0c803d5a4293f3c40918b06c5ef3565c0e1058d07d8234705e2ed.jpg)
 
 ### Chris Fennell
 
@@ -252,7 +252,7 @@ Learn more about Grand Prix New Baltimore's Top 8 competitors by taking a look t
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_Top8-stark.jpg)
+![](https://i.ormos.uk/da/db/dadb565bef5ce9ed88b27ada375b4425b45b82f0141d87366f6f91a126928061.jpg)
 
 ### Ben Stark
 

@@ -58,7 +58,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # José Antonio Rodriguez Pozo
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_rodriguez.jpg)
+![](https://i.ormos.uk/48/1d/481d8374460a4cd49e34bde8a00a9340791f97ee0b5e858c61c6d4a9389492d2.jpg)
 
 **Age:** 20  
 **Hometown:** Granada, Spain  
@@ -81,7 +81,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Andrew Devine
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_devine.jpg)
+![](https://i.ormos.uk/c3/77/c37734fda946f8e754f7c93efc167ff24bd03ca66b050c6ee38bc75f1c0b3726.jpg)
 
 **Age:** 29  
 **Hometown:** Leeds, UK  
@@ -104,7 +104,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Marcio Alexandre Pinto de Carvalho
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_carvalho.jpg)
+![](https://i.ormos.uk/26/07/260707a8fddbc24a1d373b281635a3d6d7145355fb4a069c4deacc7e5f0c0b77.jpg)
 
 **Age:** Too old! :-(  
 **Hometown:** Portugal, Lisbon  
@@ -127,7 +127,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Immanuel Gerschenson
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_gerschenson.jpg)
+![](https://i.ormos.uk/22/6e/226ea9b1b1b8a3daefcd3501c0efa6eea2ff6cff162bd8bf7a73809342f51354.jpg)
 
 **Age:** 21  
 **Hometown:** Vienna, Austria  
@@ -150,7 +150,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Kevin Grove
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_grove.jpg)
+![](https://i.ormos.uk/53/24/5324b88067f7a1478d01666cd1ab4843cfe647aa1e93f160d4943b9e029bf80b.jpg)
 
 **Age:** 29  
 **Hometown:** Amsterdam, Netherlands  
@@ -173,7 +173,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Ricardo van den Bogaard
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_van_den_bogaard.jpg)
+![](https://i.ormos.uk/c6/88/c688abd53c1cbaf55a7f64d743efebf39b8dfed53f0bfc1e6f4bafc9ffffc51d.jpg)
 
 **Age:** 24  
 **Hometown:** Leiden, the Netherlands  
@@ -196,7 +196,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Till Riffert
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_riffert.jpg)
+![](https://i.ormos.uk/d1/8f/d18f13c3972672ad9fd0f7352cdbf25d71dc0dbffefb5a258a8859e8cd4e41d9.jpg)
 
 **Age:** 31  
 **Hometown:** Berlin, Germany  
@@ -219,7 +219,7 @@ We've seen some great Magic this weekend in the Spanish capital and after 15 int
 
 # Steffen van de Veen
 
-![](http://media.wizards.com/2014/events/gpmad14/t8_van_de_veen.jpg)
+![](https://i.ormos.uk/d7/c6/d7c60122f73209d9b7e17bfd064023c7370cd27dff77d56b2228c3fb3c725129.jpg)
 
 **Age:** 29  
 **Hometown:** Leiden, the Netherlands  

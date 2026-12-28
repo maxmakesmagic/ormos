@@ -58,7 +58,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Claudio Barriento Ochoa
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Claudio-Barriento.jpg)
+![](https://i.ormos.uk/b6/e5/b6e59cd427c10cf5f880c0fa4c377ff7e4587ad4531e3bb572211f6311def79a.jpg)
 
 **Hometown:** Temuco, Calama, Chile  
 **Age:** 29  
@@ -81,7 +81,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Mateus Batista de Melo
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Mateus-Batista.jpg)
+![](https://i.ormos.uk/ee/0d/ee0dd33b015d95f2a0df8453d8d9f9e15c4a3f56b526dce1b5175bb2df83905c.jpg)
 
 **Hometown:** Belo Horinzont, Brazil  
 **Age:** 23  
@@ -104,7 +104,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Leonardo Oliveria Graichen
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Leonardo-Oliveira-2.jpg)
+![](https://i.ormos.uk/2b/9f/2b9fe3cf3f15b9cfd00bcfe4deab41a148bf1400e59d63cf399f0d796ee728c6.jpg)
 
 **Hometown:** Curitiba, Brazil  
 **Age:** 26  
@@ -127,7 +127,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Paulo-Vitor-Damo.jpg)
+![](https://i.ormos.uk/e4/eb/e4eb3dba41d99667f3c2797743fa690ecc10aee8dfbedc2cbabe1aefe9aa0cfe.jpg)
 
 **Hometown:** Porto Alegre, Brazil  
 **Age:** 27  
@@ -150,7 +150,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Maximiliano Sanchez Pinnilo
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Maximiliano-Ramir.jpg)
+![](https://i.ormos.uk/31/04/3104d4c78bdec85a33c02021dfcb470362d1717ae31d07fefd4aa8f26d09329e.jpg)
 
 **Hometown:** Chile  
 **Age:** 32  
@@ -173,7 +173,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Sergio Barrientos Ochoa
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Sergio-Barrientos.jpg)
+![](https://i.ormos.uk/e9/53/e953510ff6f7150876e116121dbc7db28af14208d73403fb3b4dc4222ff0b14c.jpg)
 
 **Hometown:** Temuco, Chile  
 **Age:** 28  
@@ -196,7 +196,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Mariano Cartechino
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Mariano-Cartechino.jpg)
+![](https://i.ormos.uk/4d/a4/4da4086fe5295264a130d3b121a81992c676adde27c87ce39c6a95d07b90e0aa.jpg)
 
 **Hometown:** Liniers, Buenos Aires, Argentina  
 **Age:** 29  
@@ -219,7 +219,7 @@ After two days of competition, only eight players remained. Let's get to know th
 
 # Ricardo Nunes Martins
 
-![](http://media.wizards.com/2015/events/gpsao15/Top-8-Ricardo-Nunes-Mar.jpg)
+![](https://i.ormos.uk/a9/e6/a9e6bb6a8f000530a71d243f7cad2929edf34f9808ea2d869b41898f4498cf6b.jpg)
 
 **Hometown:** Goiânia  
 **Age:** 27  

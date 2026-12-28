@@ -326,7 +326,7 @@ Windfall
 
 ## BLACK
 
-![Nikara, Lair Scavenger](https://media.wizards.com/2020/iko/en_1o4pUYYWHh.png)  
+![Nikara, Lair Scavenger](https://i.ormos.uk/f4/80/f48093407e1feefda7526d2051f0d7e8ef457dbe821417e03231e3ce47ca828b.png)\
 Nikara, Lair Scavenger
 
 ![Boneyard Mycodrax](https://media.wizards.com/2020/iko/en_eqjI341ZSF.png)  
@@ -647,7 +647,7 @@ Kathril, Aspect Warper
 ![Kelsien, the Plague](https://media.wizards.com/2020/iko/en_H4NPTGg9Wh.png)  
 Kelsien, the Plague
 
-![Otrimi, the Ever-Playful](https://media.wizards.com/2020/iko/en_IxdaJizqmV.png)  
+![Otrimi, the Ever-Playful](https://i.ormos.uk/20/2e/202e767fad701e5bf81ee7d397876f037191049ff8ae1a23045b1e9bab24bee9.png)\
 Otrimi, the Ever-Playful
 
 ![Pako, Arcane Retriever](https://media.wizards.com/2020/iko/en_kzgGaw1ihz.png)  
@@ -752,7 +752,7 @@ Migratory Route
 ![Nahiri, the Harbinger](https://media.wizards.com/2020/iko/en_ZyLDXAY952.png)  
 Nahiri, the Harbinger
 
-![Nissa, Steward of Elements](https://media.wizards.com/2020/iko/en_h1kMRBZxXS.png)  
+![Nissa, Steward of Elements](https://i.ormos.uk/54/d0/54d0245a9da9b06659818cdb570a978b92b67451a67e2389008a95a97b902c4c.png)\
 Nissa, Steward of Elements
 
 ![Niv-Mizzet, the Firemind](https://media.wizards.com/2020/iko/en_S0nBvHv5fp.png)  

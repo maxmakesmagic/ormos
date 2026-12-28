@@ -86,7 +86,7 @@ He found a [Lightning Bolt](https://web.archive.org/web/20141116000000/http://ga
 
 # Till Riffert advances to the finals!
 
-![](http://media.wizards.com/2014/events/gpmad14/van-den-boogard-game-1.jpg)
+![](https://i.ormos.uk/58/de/58dee529c7d50c32ce65ccb837bc9003dc7bc88f41f6003fd7ab2e86b5e2bb0c.jpg)
 
 *Van den Bogaard was missing some non-red mana sources in the first game. Would it happen again in the second?*
 

@@ -66,7 +66,7 @@ Purphorous, God of the Forge deals huge chunks of damage in conjunction with Els
 
 Needless to say, this is a new strategy that seems odd to those familiar with the current Standard. The deck should completely saw through decks like Black Devotion of all shapes and splashes, but Blue Devotion should be a very difficult matchup.
 
-![](http://media.wizards.com/2014/events/gpchi14/nayawalkers.jpg)
+![](https://i.ormos.uk/49/96/499630a3aa8bd75c8ca9eb35a4719a2410dc163a785685a8bd9c7340a21900ba.jpg)
 
 At 5-0, Brian @Braunduinit Braun-Duin probably wasn't expecting to face off against a similarly wacky naya brew, but that's exactly what happened. Ryan Sala had seen a similar list in one of Braun-Duin's popular strategy videos, but he had been changing it over the course of the last five weeks. He even won an invitational qualifier and Grand Prix trial with his Naya Planeswalker brew along the way to this event.
 

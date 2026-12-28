@@ -85,7 +85,7 @@ Fast-forward to after the Pro Tour, Black takes some of his own advice, and at G
 
 The deck was fairly successful and might have been a wonderful deck for weekend, “but Four-color [Cryptolith Rite](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptolith+Rite) \[was\] becoming more and more popular.” Maybe Stern's control deck could deal with the [Eldrazi Displacer](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), but the [Tireless Tracker](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) deck, much less so.
 
-![](http://media.wizards.com/2016/events/gpny16/Sam-Black-2.jpg)
+![](https://i.ormos.uk/75/56/7556c5ad4f0e9df82909e44a746212b999b34dad141de8b04c46d32621bf0ee2.jpg)
 
 “I would ramp out an [Ulvenwald Hydra](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Hydra), and they'd just tap it until I died,” Black lamented.
 

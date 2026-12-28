@@ -100,7 +100,7 @@ Karsten pulled out his sideboarding guide, and Juza jokingly asked if he could s
 
 "Maybe we should try something different just to throw the other guy off. Might be worth it..."
 
-![](http://media.wizards.com/2014/events/ptm15/r6_karsten.jpg)
+![](https://i.ormos.uk/be/3b/be3b625dcad2eb98774cfc3910ff65d4246386453b256e8ad05114dfe023676e.jpg)
 
 *Karsten seeks to lock up his World *Magic* Cup captaincy at this event.* 
 

@@ -48,7 +48,7 @@ Back in October, Patrick Dickmann won Grand Prix Antwerp, the most recent Modern
 
 While nominally two combo strategies, both of these decks have an amazing ability to kill without their respective combination, especially when facing heavy disruption. The [Birthing Pod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck is chock-full of creatures anyway, and Dickmann's Twin version in particular, with its [Vendilion Clique](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique)s and [Grim Lavamancer](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)s, can go the beatdown route as well.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/fm5_dickmann.jpg)
+![](https://i.ormos.uk/f6/5a/f65a183064ea65829fbaf30967d0d8f727c4267bae38edd4891f61a64dd57478.jpg)
 
   
 *Patrick Dickmann* 

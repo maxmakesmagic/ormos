@@ -136,7 +136,7 @@ Yikes. These Pacific Northwest PTQs have always been big—309 players is a lot,
 
 Here is the deck I submitted for my Sealed build:
 
-[![](http://media.wizards.com/2014/images/daily/li20141126_PTQ-Sealed-Deck.jpg)](https://i.ormos.uk/2f/c6/2fc65ca9c943e74fff53f0565c0b44db66c60ba9238333e38f7133413acfddb1.jpg)
+[![](https://i.ormos.uk/2f/c6/2fc65ca9c943e74fff53f0565c0b44db66c60ba9238333e38f7133413acfddb1.jpg)](https://i.ormos.uk/2f/c6/2fc65ca9c943e74fff53f0565c0b44db66c60ba9238333e38f7133413acfddb1.jpg)
 
 *Click to enlarge*
 
@@ -190,7 +190,7 @@ I was excited to draft in the Top 8, but was kind of sad after the draft as my s
 
 Here is the deck I was playing to try to get on the Pro Tour:
 
-[![](http://media.wizards.com/2014/images/daily/li20141126_PTQ-Draft.png)](https://i.ormos.uk/9c/4e/9c4e885fa9444009df0dbcdce217e0f62d24e4c0618c0bb07350d06f365906f9.png)
+[![](https://i.ormos.uk/9c/4e/9c4e885fa9444009df0dbcdce217e0f62d24e4c0618c0bb07350d06f365906f9.png)](https://i.ormos.uk/9c/4e/9c4e885fa9444009df0dbcdce217e0f62d24e4c0618c0bb07350d06f365906f9.png)
 
 *Click to enlarge*
 

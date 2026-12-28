@@ -66,7 +66,7 @@ However, [Armament Corps](https://web.archive.org/web/20141005000000/http://gath
 
 In possession of the lone flyer on the board and having the ground all gummed up, Yukuhiro was able to clinch the first game with ease.
 
-![](http://media.wizards.com/2014/events/gpsha14/FM10-Ken-Yukuhiro.jpg)
+![](https://i.ormos.uk/89/b1/89b1e1dde6a9468f5158a2b7315d773a7a90a0e8686c82cd579cdab1eee98855.jpg)
 
 *Ken Yukuhiro swoops in for the win.* 
 

@@ -281,7 +281,7 @@ While you're at your local store to pick up your Prerelease pack, you can also b
 
 *Kaldheim* also has two Commander decks! Be sure to talk with your store about those as well.
 
-![KHM Commander Decks](https://media.wizards.com/2020/images/daily/en_ROax9qxVet.png)
+![KHM Commander Decks](https://i.ormos.uk/25/9b/259b31a9a0a513c8e92d592bdf6a91e7556163ef78d24cd8f7187cfc04acb098.png)
 
 # The Mechanics of *Kaldheim*
 

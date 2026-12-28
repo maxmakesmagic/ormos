@@ -79,7 +79,7 @@ render_recovery: []
 ---
 The streets of Towashi are glowing and vibrant, but bright lights can cast long shadows. Be on your guard, because a swift strike could come from around any corner. And even if you see one coming, there's no telling how many more are waiting behind them, ready to emerge out of the shadows. But they've made one mistake: assuming that *they* are the hunters and *you* are the prey. Now it's your turn to turn the tables and show them who's really in control.
 
-![Dokuchi Silencer card art](https://media.wizards.com/2022/images/daily/kj6s3sgyw8x.jpg)
+![Dokuchi Silencer card art](https://i.ormos.uk/92/3d/923d9a79b96d6e07efd07fd99a0c86ee681ef371d9a0f3ecaa5d691d7d12e891.jpg)
 
 # Out of the Shadows Event Details
 

@@ -78,7 +78,7 @@ What was the best card in your sealed deck yesterday?
 
 ***Kelvin Chew:** "I can't decide which was best, but I had [Hornet Queen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), [Soul of Shandalar](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar) and [Siege Dragon](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Dragon)."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Cheung.jpg)
+![](https://i.ormos.uk/73/44/734432ce43c829088817de86eae701385e6bbea2b9d2233d4a74dac37f1d4c32.jpg)
 
 ***Justin Cheung:** "[Paragon of Eternal Wilds](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paragon+of+Eternal+Wilds)."* 
 

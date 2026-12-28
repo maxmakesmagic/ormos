@@ -199,7 +199,7 @@ Ravnica is a plane covered by its namesake city—an ecumenopolis. Streets lead 
 
 Profiling suspects and interviewing witnesses means you're building a dossier on folks, and everyone has their own place in the mystery. The dossier treatment brings the skeuomorphic whimsy of a physical dossier to characters you'll see across *Murders at Karlov Manor*. There are 10 uncommons, 17 rares, and 14 mythic rares with the showcase dossier treatment, available in both Play Boosters and Collector Boosters.
 
-![Alquist Proft, Master Sleuth (Invisible Ink)](https://media.wizards.com/2024/images/daily/en_z9mLUbrdUNgz.png)
+![Alquist Proft, Master Sleuth (Invisible Ink)](https://i.ormos.uk/a2/02/a20210fc605e8eb8bd8bf042449136729a699e8cb4f52983c1f5a12a9dc5ffe5.png)
 
 **Alquist Proft, Master Sleuth (Invisible Ink)**
 

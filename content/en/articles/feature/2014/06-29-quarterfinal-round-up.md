@@ -85,7 +85,7 @@ This time Simonot was able to fend off Floch's early assault. [Viper's Kiss](htt
 
 Jérémy Dezani (FRA) vs. Serafin Wellinger (CHE)
 
-![](http://media.wizards.com/2014/events/gpmil14/QF_Wellinger-Dezani.jpg)
+![](https://i.ormos.uk/95/7c/957c17c27cb84c368402ec8eae97af6366045f9b9a3fb341ba27f3e8e2911ec6.jpg)
 
 In the second match it was Dezani's turn to defend the French honor, when his Blue/White deck took on Swiss Wellinger and the Green/Black creation he had managed to draft.
 

@@ -64,7 +64,7 @@ Melissa had [Temur Ascendancy](https://web.archive.org/web/20141005000000/http:/
 
 Having seen her hand torn to shreds in game one, DeTora was all about the card advantage in game two, with a turn five [Treasure Cruise](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) fired off to keep her hand well stocked. That led to [Tusked Colossodon](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tusked+Colossodon), and a hand well poised to make it stick. The deal with discard and disruption is that, if you do it enough, you can basically win with anything that has an even vaguely respectable combination of power and toughness. If, on the other hand, you're left with just vaguely reasonable etc, it usually isn't enough, and DeTora's Power – as in the quarterfinals against Ian Farnung – was enough this time around. 
 
-![](http://media.wizards.com/2014/events/gporl14/Top%204%20-%20Melissa.jpg)
+![](https://i.ormos.uk/d9/a2/d9a2028bf5d597db3e097cb128a52b2ec57e2cb50f8f220bc181f123d8698937.jpg)
 
   
 

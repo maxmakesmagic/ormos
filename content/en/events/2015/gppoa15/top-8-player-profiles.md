@@ -56,7 +56,7 @@ Presenting... the Top 8 of Porto Alegre!
 
 ### Thiago Saporito
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_saporito.jpg)
+![](https://i.ormos.uk/e4/7d/e47d1aee40f2b987405c938d96b4bd020d09a40c9301039341fbf9f8be52afa0.jpg)
 
 **Hometown:** Santo André, São Paulo, Brazil
 
@@ -82,7 +82,7 @@ Pro Tour Khans of Tarkir Top 8, World Magic Cup 2014 Top 8 (Team Brazil)
 
 ### Marcos Paulo De Jesus Freitas
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_de-jesus-freitas.jpg)
+![](https://i.ormos.uk/36/5c/365cc8649db03616bb9665f4b15e65578a0c1e9a56ff7e799529bb5b599223c9.jpg)
 
 **Hometown:** Rio de Janeiro, Brazil
 
@@ -108,7 +108,7 @@ Grand Prix Buenos Aires 2015 Finalist
 
 ### Gabriel Fehr
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_fehr.jpg)
+![](https://i.ormos.uk/d7/c7/d7c7db798d90e5114c7451fd968c868122c130e38fb8c809fa035b8af2806628.jpg)
 
 **Hometown:** Salvador, Bahia, Brazil
 
@@ -134,7 +134,7 @@ World Magic Cup 2014 Top 8 (Team Brazil)
 
 ### Caio Amaral
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_amaral.jpg)
+![](https://i.ormos.uk/d0/41/d041255fb11452b6376a06d7f19fc4d5e96dec2d3dc0a631eccfca269c527ff4.jpg)
 
 **Hometown:** Niteroi, Rio de Janerio, Brazil
 
@@ -160,7 +160,7 @@ Grand Prix São Paulo Top 32
 
 ### Guilherme Merjam
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_merjam.jpg)
+![](https://i.ormos.uk/11/ed/11ed2417f15fc93abc81373a60130e8ec5e12f0f17516a005a8ff9ba50a35e29.jpg)
 
 **Hometown:** São Paulo, Brazil
 
@@ -186,7 +186,7 @@ Pro Tour San Juan 2010 Top 16, Brazil Nationals Top 4, Pro Tour Seattle 2012 Top
 
 ### Alejandro Cesa
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_cesa.jpg)
+![](https://i.ormos.uk/77/97/77974399487152ce469378d024d5031aa4b86b2cfc4ad67b1c1c2b18fc9eed86.jpg)
 
 **Hometown:** Buenos Aires, Argentina
 
@@ -212,7 +212,7 @@ This is my first!
 
 ### Diego Marquez
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_marquez.jpg)
+![](https://i.ormos.uk/24/35/243505fb94d65c8fc477fbe97b2e4559d28a0c7a3a3c61fd4fe8df38cefb7464.jpg)
 
 **Hometown:** Buenos Aires, Argentina
 
@@ -238,7 +238,7 @@ None.
 
 ### Vagner Casatti
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_t8_casatti.jpg)
+![](https://i.ormos.uk/e0/d5/e0d5067deb2a062194e8d45aad05ffee49fc4c809a10571e46a74cafce745e88.jpg)
 
 **Hometown:** Curitiba, Brazil
 

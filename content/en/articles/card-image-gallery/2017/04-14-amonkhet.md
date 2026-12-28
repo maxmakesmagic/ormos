@@ -147,7 +147,7 @@ Protection of the Hekma
 ![Regal Caracal](http://media.wizards.com/2017/dw466ytu5_akh/en_KiZxnLFWhM.png)  
 Regal Caracal
 
-![Renewed Faith](http://media.wizards.com/2017/dw466ytu5_akh/en_4QfElPL21m.png)  
+![Renewed Faith](https://i.ormos.uk/7f/e1/7fe1e4ef431b2b51be7912f8ece88aca4261547bda4f9cf9b866137054db05bc.png)\
 Renewed Faith
 
 ![Rhet-Crop Spearmaster](http://media.wizards.com/2017/dw466ytu5_akh/en_HcYH2FcJyp.png)  
@@ -177,7 +177,7 @@ Time to Reflect
 ![Trial of Solidarity](http://media.wizards.com/2017/dw466ytu5_akh/en_8YuGafUIud.png)  
 Trial of Solidarity
 
-![Trueheart Duelist](http://media.wizards.com/2017/dw466ytu5_akh/en_QRANZDgwCH.png)  
+![Trueheart Duelist](https://i.ormos.uk/70/68/7068aaff8fb967c6220a147b22ee7b50f9502e1e90440a3771f7feb0e27dc07c.png)\
 Trueheart Duelist
 
 ![Unwavering Initiate](http://media.wizards.com/2017/dw466ytu5_akh/en_tAlSSjvfVj.png)  
@@ -385,7 +385,7 @@ Lord of the Accursed
 ![Miasmic Mummy](http://media.wizards.com/2017/dw466ytu5_akh/en_95N6lSrUTD.png)  
 Miasmic Mummy
 
-![Nest of Scarabs](http://media.wizards.com/2017/dw466ytu5_akh/en_fz9045jzQI.png)  
+![Nest of Scarabs](https://i.ormos.uk/68/e2/68e2d46af774de9240221338e5c4954c5d985da18b365eb7ae765d65d59850af.png)\
 Nest of Scarabs
 
 ![Painful Lesson](http://media.wizards.com/2017/dw466ytu5_akh/en_0zPawmSnkW.png)  
@@ -489,7 +489,7 @@ Fling
 ![Glorious End](http://media.wizards.com/2017/dw466ytu5_akh/en_N5j6uXu3CF.png)  
 Glorious End
 
-![Glorybringer](http://media.wizards.com/2017/dw466ytu5_akh/en_vbAlnqwftr.png)  
+![Glorybringer](https://i.ormos.uk/8a/9b/8a9b53e1eea46783598165d6311a849f58e9f3f369c3cbf8af4aa77583782ad2.png)\
 Glorybringer
 
 ![Harsh Mentor](http://media.wizards.com/2017/dw466ytu5_akh/en_5Dq3wr4Hv2.png)  
@@ -674,7 +674,7 @@ Vizier of the Menagerie
 ![Watchful Naga](http://media.wizards.com/2017/dw466ytu5_akh/en_6x3esiwtny.png)  
 Watchful Naga
 
-![Mouth /// Feed](http://media.wizards.com/2017/dw466ytu5_akh/en_Btaacrcb4R.png)  
+![Mouth /// Feed](https://i.ormos.uk/16/b3/16b330cbdcc9cf3aeb52bc32786e9ca56f914dadf643b72b44e34cccee78882d.png)\
 Mouth /// Feed
 
 ## MULTICOLORED
@@ -733,7 +733,7 @@ Start /// Finish
 ![Reduce /// Rubble](http://media.wizards.com/2017/dw466ytu5_akh/en_sGU5fUnIrt.png)  
 Reduce /// Rubble
 
-![Destined /// Lead](http://media.wizards.com/2017/dw466ytu5_akh/en_ruO9016cNL.png)  
+![Destined /// Lead](https://i.ormos.uk/83/8b/838b65e18e44fe37582c5e1c8faa300e0e5157b11cd99648f645a111d7f4652a.png)\
 Destined /// Lead
 
 ![Onward /// Victory](http://media.wizards.com/2017/dw466ytu5_akh/en_iPhMuguYZP.png)  

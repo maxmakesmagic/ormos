@@ -327,7 +327,7 @@ They mounted up and armed themselves with powerstone lances, also prepared by Sa
 
 "March!" The soldiers advanced and fanned out, descending the central steps and stopping at the far end of the main pathway. The clay statues stayed behind in the courtyard to absorb any enemies that got past the front line. Everything was set.
 
-![](https://media.wizards.com/2022/images/daily/NLL5ftZjBA.jpg)
+![](https://i.ormos.uk/08/21/08218009349f2a87a586bb1a8eb1cd689e2e18c4291dc0a035ea15dca4c34854.jpg)
 
 Art by: [Carlos Palma Cruchaga](https://web.archive.org/web/20221025000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Carlos%20Palma%20Cruchaga%22])
 

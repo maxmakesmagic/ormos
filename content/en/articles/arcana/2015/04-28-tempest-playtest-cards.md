@@ -69,24 +69,24 @@ Besides, it was a cool idea: playtest cards!
 
 So here's the game. Here are four images of playtest cards from *Tempest*. Your job is to guess what *Tempest* card they actually became. Just hover over the playtest name or click on the image to see the card.
 
-[![](http://media.wizards.com/2015/images/daily/250_library_armageddon.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4710)
+[![](https://i.ormos.uk/1b/f3/1bf3621746e1e15cd0a43a692251f2300b29cb9f2c75e28c260c7907cbde9d51.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4710)
 
 [Library Armageddon](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Severance)
 
 * * *
 
-[![](http://media.wizards.com/2015/images/daily/250_crop_rotation.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397415)
+[![](https://i.ormos.uk/45/5f/455fed082b6f510f17e7e3f31ca56efd4a225b1406924ce53f579afff94bd3cc.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397415)
 
 [Crop Rotation](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)
 
 * * *
 
-[![](http://media.wizards.com/2015/images/daily/250_divine_might.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397614)
+[![](https://i.ormos.uk/39/c0/39c002404babc56cae525a14dec10a2b5ff6fd0232761e7a39c5869e944269f8.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397614)
 
 [Divine Might](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility)
 
 * * *
 
-[![](http://media.wizards.com/2015/images/daily/250_rancor.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397637)
+[![](https://i.ormos.uk/a7/80/a78088a222df1866a9fb0ad77427ac4845f1b1e266a4c7721cad8111f4adefb7.jpg)](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397637)
 
 [Rancor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Curse)

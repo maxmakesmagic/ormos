@@ -80,7 +80,7 @@ Fabiano paused and did some math. The next turn he attacked with both [Abominati
 
 Both players kept seven cards in Game 2, and Foster kicked things off with an [Anafenza, the Foremost](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) on turn three. Foster barreled in, first with Anafenza, and then with a [Longshot Squad](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad), while Fabiano scrambled to defend himself behind a [Monastery Flock](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Flock) and [Sultai Flayer](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Flayer). A double-block with a morph and the [Flay](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flay)er finally took care of the 4/4 [Longshot Squad](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad), and Fabiano's morph hit the bin. 
 
-![](http://media.wizards.com/2014/events/gpbal15/finals-fabiano.jpg)
+![](https://i.ormos.uk/ff/88/ff88d15b1c7f3f43a0a0e787ae4080e04aa7c26da289da1cf9fe5f0bc41c789d.jpg)
 
  *Fabiano frowns as [Anafenza, the Foremost](https://web.archive.org/web/20141215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) throws a wrench in his plans to delve.* 
 

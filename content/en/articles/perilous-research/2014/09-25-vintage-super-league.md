@@ -81,7 +81,7 @@ Chris Pikula has been involved in competitive *Magic* since the very beginning. 
 
 Eric Froehlich needs no introduction. The current leader in the Player of the Year race finished in the Top 8 of three Pro Tours and a staggering eleven Grand Prix. Froehlich is currently a [Platinum level pro](/en/articles/theweekthatwas/2014/05-30-the-keys-to-the-club). Froehlich enters the Vintage Super League as a clear favorite in terms of strong mechanical play.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw254_10_1ui0ob0zxw_1.jpg)
+![](https://i.ormos.uk/59/cc/59cc460f8df84699e53e622ea5df527a65f81a719720fa59a614757925994862.jpg)
 
 *Eric Froehlich*
 

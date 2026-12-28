@@ -90,7 +90,7 @@ Jensen led off the second game with an early [Duress](https://web.archive.org/we
 
 When Jensen cast [Thoughtseize](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) it revealed an updated hand: two copies of [Mizzium Mortars](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), [Rakdos's Return](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return), and [Vraska the Unseen](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska+the+Unseen), the latter-most he decided to have discarded. [Hero's Downfall](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) dealt with Chandra, but [Rakdos's Return](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) for three again ripped Jensen's hand down to one. Dropping to 9 by using Connections, Jensen cast [Banishing Light](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) to unlock his second and quickly refilled what he had lost. 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_jensen.jpg)
+![](https://i.ormos.uk/17/bd/17bd97b3cf59baa320cfaa9a63596b6e9ab314b307b90dc93472df65e3aa9d24.jpg)
 
 *Jensen relies on his connections to find him the answers.* 
 

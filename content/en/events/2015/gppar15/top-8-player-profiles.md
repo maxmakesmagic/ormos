@@ -58,7 +58,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Christian Hauck
 
-![](http://media.wizards.com/2015/events/gppar15/t8_hauck.jpg)
+![](https://i.ormos.uk/46/ae/46ae4b949cc768d85934587e12c1da8778ac8a7e10d47e03e258dc9f77fe8f60.jpg)
 
 **Age:** 30  
 **Hometown:** Mutterstadt, Germany  
@@ -79,7 +79,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Antonio Del Moral León
 
-![](http://media.wizards.com/2015/events/gppar15/t8_delmoralleon.jpg)
+![](https://i.ormos.uk/67/52/6752b8db86f923ff8f49447ddaf698133ccc7d57119365ab54587b3192de5e0a.jpg)
 
 **Age:** 20  
 **Hometown:** Córdoba, Spain  
@@ -99,7 +99,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Hugo Diniz
 
-![](http://media.wizards.com/2015/events/gppar15/t8_diniz.jpg)
+![](https://i.ormos.uk/be/17/be173e7e7d3988b7f106b7167a7c34864077cd4bda93c0ebd6d9256d6ded8e2c.jpg)
 
 **Age:** 25  
 **Hometown:** Funchal, Madeira, Portugal  
@@ -120,7 +120,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Tristan Pölzl
 
-![](http://media.wizards.com/2015/events/gppar15/t8_polzl.jpg)
+![](https://i.ormos.uk/78/79/78799e82c164da7ac8c92b1126f95ab1af7f5ae054ec3cb37a0380376434456f.jpg)
 
 **Age:** 27  
 **Hometown:** Toulouse, France  
@@ -141,7 +141,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Zan Syed
 
-![](http://media.wizards.com/2015/events/gppar15/t8_syed.jpg)
+![](https://i.ormos.uk/bb/e5/bbe56306ae9ef4dc5e96b846127266e40cf2c82e8c841279ce38afad8d7c8890.jpg)
 
 **Age:** 23  
 **Hometown:** Atlanta, GA, USA  
@@ -162,7 +162,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Jasper Grimmer
 
-![](http://media.wizards.com/2015/events/gppar15/t8_grimmer.jpg)
+![](https://i.ormos.uk/2c/ce/2cce6fab9019b6eea104ac9a10cee0ea3713727faa6c8948830433381a818f64.jpg)
 
 **Age:** Jasper Grimmer  
 **Hometown:** 26  
@@ -183,7 +183,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Amand Dosimont
 
-![](http://media.wizards.com/2015/events/gppar15/t8_dosimont.jpg)
+![](https://i.ormos.uk/9d/9f/9d9f90f660511f29cb21b06ffe010399390bf7a5d1af42b1cf26843190efd959.jpg)
 
 **Age:** 32  
 **Hometown:** La Louviere, Belgium  
@@ -203,7 +203,7 @@ Through fifteen rounds, the original field of 1,426 players had been reduced to 
 
 # Kyoungsoo Kim
 
-![](http://media.wizards.com/2015/events/gppar15/t8_kyoungsoo.jpg)
+![](https://i.ormos.uk/70/74/7074b597c4c7ea49d507e8d18a5867c796b4f1b4a34904ed81df3debb4c6577e.jpg)
 
 **Age:** 33  
 **Hometown:** Pusan, South Korea  

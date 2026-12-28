@@ -77,7 +77,7 @@ A win from Dos Anjos guarantees his place in the Top 8. A win from Damo da Rosa 
 
 Dos Anjos was first on the board with [Tidebinder Mage](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage). Damo da Rosa was hitting his land drops, but was lacking something very important in play: white mana. [Syncopate](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) bought him some breathing room on a second [Tidebinder Mage](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), and a [Godless Shrine](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) gave him white mana producing land #1 needed to cast [Supreme Verdict](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). What he had not revealed to Dos Anjos however was that the second [Godless Shrine](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) was in hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r13_pv.jpg)
+![](https://i.ormos.uk/1e/4f/1e4ffda2bfcb9790c0f3f3a501661b173ef1389d73fa21213b04f19c3f0b5703.jpg)
 
 *Hall of Famer Paulo Vitor Damo da Rosa* 
 
