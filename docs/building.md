@@ -22,6 +22,65 @@ To reuse full-text Pagefind shards across local builds, pass `--pagefind-cache <
 
 For changes to the archive, see [Editing the archive](editing.md). To compare a build with the deployed site, see [Deployment](deployment.md).
 
+## Find an Ormos copy of a Wizards file
+
+Run this from the checkout. A lookup needs no R2 credentials.
+
+```sh
+uv run --locked ormos-media-index lookup https://media.wizards.com/2014/images/daily/li20141126_PTQ-Sealed-Deck.jpg
+```
+
+The command sends an HTTPS `HEAD` request and reads no file contents. For a Wayback link, it asks Wizards about the original URL. The result describes the file Wizards serves today.
+
+The command compares the byte count and the MD5 part of the ETag against both Ormos inventories. It prints every matching URL, one per line. An ETag can also be opaque or describe a multipart upload. Treat matches as candidates and keep any download or link edits separate.
+
+### Look up an archived file
+
+If you have a Wayback CDX record for a successful capture, pass its `digest` to `--cdx`. This example finds the Apocalypse sample chapter.
+
+```sh
+uv run --locked ormos-media-index lookup --cdx 3KOFSASDHMF2H74TKOD5NFJDH3JFRI5H
+```
+
+This lookup works offline. It prints all nonempty Ormos files with that digest, even if the original file moved or changed. Use the digest for the capture you want. The same URL can refer to different files over time.
+
+### Look up a batch of URLs
+
+For a batch, supply one URL per line or a CSV file with an `original_url` column.
+
+```sh
+uv run --locked ormos-media-index lookup --input urls.txt --output matches.csv
+```
+
+The CSV lists the original URL, response headers and time of the request in UTC. It contains one row per match. Without `--output`, the command writes the CSV to standard output.
+
+| Result | Meaning |
+| --- | --- |
+| `match` | The size and MD5 match an Ormos file. |
+| `no_match` | No entry in the current inventories matches. |
+| `inconclusive` | The headers or a multipart ETag prevent a comparison. |
+| `unavailable` | Wizards returned 404 or 410. |
+| `error` | The URL or request failed. |
+
+The command caches successful responses for 24 hours in `$XDG_CACHE_HOME/ormos/media-index.sqlite3` or `~/.cache/ormos/media-index.sqlite3`. Each lookup uses the current Ormos inventories. Rerun an interrupted batch to rebuild the CSV and reuse cached headers. Add `--refresh` to `lookup` to request fresh headers. You can delete the cache at any time.
+
+### Refresh the Ormos inventories
+
+Each entry requires the object key, byte count, ETag and `cdx`. The `cdx` field holds the SHA-1 of the file bytes in uppercase Base32, as in a Wayback CDX record.
+
+After a change to either bucket, set `ORMOS_R2_ACCOUNT_ID` and `ORMOS_R2_LIST_TOKEN`. The token needs read access to `ormosimages` and `ormosmedia`. Start with the files in Git. A refresh from an empty directory downloads every object.
+
+```sh
+uv run --locked ormos-media-index refresh
+uv run --locked ormos-media-index check --media-map data/media-urls.jsonl
+```
+
+If you use R2 S3 credentials, set the account ID, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` and run `uv run --locked --group deploy ormos-media-index refresh`.
+
+R2 does not supply the CDX digest. A refresh keeps it when the key, byte count and ETag all stay the same. For new or changed files, the command reads the bytes from the public Ormos URL and computes the digest. It compares the file size with the listing, the SHA-256 with the filename and the MD5 with any single-part ETag. If a read fails or a value differs, the command leaves both inventories intact.
+
+Commit the changes to `data/media-index/images.jsonl` and `data/media-index/media.jsonl`. CI runs the same offline check on both files. It checks the required fields and key order and makes sure that each Ormos target in the media map has a nonempty inventory entry.
+
 ## Audit the media bucket
 
 The `ormos-media-audit` command compares the files in `ormosmedia` with either the URL map or a complete site build. It skips images and the host’s `robots.txt`. Both reports are read-only.

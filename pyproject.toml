@@ -23,6 +23,7 @@ ormos-build = "ormos.build:main"
 ormos-deploy = "ormos.deploy:main"
 ormos-inventory = "ormos.upload_plan:inventory_main"
 ormos-media-audit = "ormos.media_audit:main"
+ormos-media-index = "ormos.media_index:main"
 ormos-upload-plan = "ormos.upload_plan:main"
 
 [tool.uv.build-backend]

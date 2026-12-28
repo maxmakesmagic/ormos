@@ -5,6 +5,7 @@ __pycache__/
 .mypy_cache/
 .pytest_cache/
 .ruff_cache/
+media-index.sqlite3*
 .wrangler/
 /dist/
 /site/

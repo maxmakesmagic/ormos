@@ -66,6 +66,15 @@ def _wizards_url(url: object) -> SplitResult | None:
     return None
 
 
+def wizards_source(url: str) -> tuple[str, SplitResult] | None:
+    """Get the original Wizards address from a direct link or Wayback replay."""
+    address = url.partition("#")[0]
+    if replay := _WAYBACK_SOURCE.fullmatch(address):
+        address = replay[1]
+    parts = _wizards_url(address)
+    return (address, parts) if parts else None
+
+
 def _recovery_key(parts: SplitResult) -> tuple[str, str, str]:
     host = parts.hostname or ""
     if host == "www.wizards.com":
@@ -198,11 +207,9 @@ class MediaLinks:
 
     def download_key(self, url: str) -> tuple[str, tuple[str, str, str]] | None:
         """Return the original address for warnings and the key for recovered files."""
-        address = url.partition("#")[0]
-        if replay := _WAYBACK_SOURCE.fullmatch(address):
-            address = replay[1]
-        if (parts := _wizards_url(address)) is None:
+        if (source := wizards_source(url)) is None:
             return None
+        address, parts = source
         key = _recovery_key(parts)
         if address not in self.missing and key not in self.recovered:
             path, separator, query = address.partition("?")
