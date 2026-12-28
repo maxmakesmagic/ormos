@@ -25,6 +25,9 @@ runs:
     - name: Install locked dependencies
       run: uv sync --locked --no-dev --group deploy
       shell: bash
+    - name: Check the media inventories
+      run: uv run --locked --no-sync ormos-media-index check --media-map data/media-urls.jsonl
+      shell: bash
     - name: Check archive paths and missing media
       run: >-
         uv run --locked --no-sync python -m ormos.check_paths
