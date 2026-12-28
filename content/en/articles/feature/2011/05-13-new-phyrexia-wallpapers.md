@@ -50,6 +50,15 @@ sources:
   captured_at: '2021-03-03 13:05:49+00'
   capture_id: 650769
   wayback_url: https://web.archive.org/web/20210303130549id_/https://magic.wizards.com/en/articles/archive/feature/new-phyrexia-wallpapers-2011-05-13
+- document_id: 1k17qhaj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/710
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/710
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:34:56+00'
+  capture_id: 328937
+  wayback_url: https://web.archive.org/web/20130905233456id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/710
+  sha256: e9ee2bd3845af526cc9dd073e9b72eab7803452d7145f74f532d843238e6fd0c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g5a0g6pw
