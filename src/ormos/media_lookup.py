@@ -19,8 +19,8 @@ from .media_links import wizards_source
 
 logger = logging.getLogger(__name__)
 _TTL = 24 * 60 * 60
-# Akamai NetStorage sometimes appends a timestamp to the content digest.
-_WIZARDS_TAG = re.compile(r'"([a-fA-F0-9]{32})(?::[0-9]+)?"')
+# Akamai NetStorage can append a timestamp in whole or fractional seconds.
+_WIZARDS_TAG = re.compile(r'"([a-fA-F0-9]{32})(?::[0-9]+(?:\.[0-9]+)?)?"')
 
 
 @dataclass(frozen=True)
