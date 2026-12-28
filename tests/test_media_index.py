@@ -107,7 +107,13 @@ def test_same_bytes_multiple_urls(directory):
     """Discard only the NetStorage suffix. Keep every match across both hosts."""
     (directory / "media.jsonl").write_text(_row("a.jpg") + _row("b.png"))
     index = MediaIndex(directory)
-    for tag in [_WALL_TAG, f'"{_TAG}:1329064255"', f'"{_TAG.upper()}"']:
+    for tag in [
+        _WALL_TAG,
+        f'"{_TAG}:1329064255"',
+        f'"{_TAG}:1591383933.670268"',
+        f'"{_TAG}:1683207747.084"',
+        f'"{_TAG.upper()}"',
+    ]:
         assert Headers(200, str(_SIZE), tag).match(index) == (
             "match",
             [_FILE, "https://media.ormos.uk/a.jpg", "https://media.ormos.uk/b.png"],
@@ -133,6 +139,9 @@ def test_same_bytes_multiple_urls(directory):
         (Headers(200, str(_SIZE), f"W/{_WALL_TAG}"), "inconclusive"),
         (Headers(200, str(_SIZE), f'"{_TAG}-2"'), "inconclusive"),
         (Headers(200, str(_SIZE), f'"{_TAG}:foo"'), "inconclusive"),
+        (Headers(200, str(_SIZE), f'"{_TAG}:123."'), "inconclusive"),
+        (Headers(200, str(_SIZE), f'"{_TAG}:.123"'), "inconclusive"),
+        (Headers(200, str(_SIZE), f'"{_TAG}:123x456"'), "inconclusive"),
     ],
 )
 def test_no_guessing(directory, headers, expected):
