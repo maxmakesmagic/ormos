@@ -10,6 +10,7 @@ from multiprocessing import get_context
 from pathlib import Path
 from shutil import copyfile, copyfileobj, copytree
 from tempfile import TemporaryDirectory
+from time import perf_counter
 
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
 from .column_links import column_urls
@@ -32,6 +33,7 @@ from .html import (
     STORY_DIRECTORIES,
     render_page,
 )
+from .html_cache import HtmlCache
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
 from .media_search import MediaSearchIndex
 from .paths import read_json_lines
@@ -131,6 +133,7 @@ class ArchiveBuilder:
     jobs: int
     pagefind_cache: Path | None = None
     require_direct_downloads: bool = False
+    html_cache: Path | None = None
 
     def build(self) -> BuildResult:
         """Render the archive and publish the output after indexing succeeds."""
@@ -160,6 +163,11 @@ class ArchiveBuilder:
             raise FileExistsError(f"Destination already exists: {self.output}")
         if cache is not None and (cache == output or output in cache.parents):
             raise ValueError("The Pagefind cache must be outside the site destination")
+
+        if self.html_cache is not None:
+            directory = self.html_cache.resolve()
+            if directory == output or output in directory.parents:
+                raise ValueError("The HTML cache must be outside the site destination")
 
         files = sorted(content.rglob("*.md"))
         if not files:
@@ -296,22 +304,59 @@ class ArchiveBuilder:
         card_links: CardLinks,
         sealed_pools: dict[str, dict],
     ) -> None:
-        jobs = ((file, site.output) for file in files)
-        # Recycle processes because the Markdown converter retains native memory.
-        with get_context("spawn").Pool(
-            self.jobs,
-            initializer=_init_render_worker,
-            initargs=(flash, media_links, card_links, sealed_pools),
-            maxtasksperchild=32,
-        ) as pool:
-            for document, digest in pool.imap(
-                _render_archive_document, jobs, chunksize=8
-            ):
-                site.add_document(document)
-                site.html_digests[document.path] = digest
-                rendered = len(site.entries)
-                if rendered % 10_000 == 0:
-                    logger.info("Rendered %s documents", f"{rendered:,}")
+        results: dict[Path, tuple[Document, str]] = {}
+        cache = None
+        if self.html_cache is not None:
+            start = perf_counter()
+            cache = HtmlCache(
+                self.html_cache.resolve(),
+                self.source.resolve() / "content",
+                flash,
+                media_links,
+                card_links,
+                sealed_pools,
+            )
+            for source in files:
+                if hit := cache.restore(source, site.output):
+                    results[source] = hit
+            logger.info(
+                "Restored %s of %s HTML documents in %.1fs",
+                f"{len(results):,}",
+                f"{len(files):,}",
+                perf_counter() - start,
+            )
+
+        missing = [file for file in files if file not in results]
+        if missing:
+            start = perf_counter()
+            jobs = ((file, site.output) for file in missing)
+            # Recycle processes because the Markdown converter retains native memory.
+            with get_context("spawn").Pool(
+                self.jobs,
+                initializer=_init_render_worker,
+                initargs=(flash, media_links, card_links, sealed_pools),
+                maxtasksperchild=32,
+            ) as pool:
+                rendered = pool.imap(_render_archive_document, jobs, chunksize=8)
+                for count, (source, result) in enumerate(
+                    zip(missing, rendered, strict=True), 1
+                ):
+                    results[source] = result
+                    if cache is not None:
+                        cache.save(source, site.output, result[0])
+                    if count % 10_000 == 0:
+                        logger.info("Rendered %s documents", f"{count:,}")
+            logger.info(
+                "Rendered %s HTML documents in %.1fs",
+                f"{len(missing):,}",
+                perf_counter() - start,
+            )
+
+        # Keep the original order even when only some documents were restored.
+        for source in files:
+            document, digest = results[source]
+            site.add_document(document)
+            site.html_digests[document.path] = digest
 
     @staticmethod
     def _copy_assets(
@@ -399,6 +444,9 @@ def main() -> None:
         help="Fail if a Wizards or Wayback download still needs an Ormos file URL",
     )
     parser.add_argument(
+        "--html-cache", type=Path, help="Directory for reusable Markdown pages"
+    )
+    parser.add_argument(
         "--pagefind-cache", type=Path, help="Directory for reusable Pagefind shards"
     )
     parser.add_argument(
@@ -420,6 +468,7 @@ def main() -> None:
         args.jobs,
         args.pagefind_cache,
         require_direct_downloads=args.require_direct_downloads,
+        html_cache=args.html_cache,
     )
     try:
         result = builder.build()
