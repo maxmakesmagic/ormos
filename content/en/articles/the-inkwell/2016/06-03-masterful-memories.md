@@ -68,7 +68,7 @@ archive_source:
   sha256: 966ebe3caaa1d194147e82ce3ec40a6bfdb20541cec00f3fbad28909a0391b89
 render_recovery: []
 ---
-[![](http://media.wizards.com/2016/images/daily/IW20160603.png)](http://media.wizards.com/2016/images/daily/IW20160603_large.png)
+[![](http://media.wizards.com/2016/images/daily/IW20160603.png)](https://i.ormos.uk/93/8e/938ed66b1c7dc216315121f3519ca81f6cf7894bc9cc85f731022a740568d08a.jpg)
 
 *Eternal Masters* gets us old-timers spinning yarns. A set of beloved wayback playbacks from dawn and up through the storied history of our great game? You better believe it gets these geezer jaws flapping!  
   

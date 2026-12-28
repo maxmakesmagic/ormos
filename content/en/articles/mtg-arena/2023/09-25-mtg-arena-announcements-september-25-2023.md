@@ -184,7 +184,7 @@ Wins earn you Adventure card styles to add to your collection, five in all!
 
 [![September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp_2.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
 
-We're down to the end of September—just five days left—but that's still time to get in some *Magic* play at a [Wizards Play Network game store](https://web.archive.org/web/20230925000000/https://locator.wizards.com/) and earn 1,000 bonus XP in *MTG Arena*! Get all the details on [how you can claim your bonus XP](https://media.wizards.com/2023/images/daily/wpn_september_xp.jpg), and then get out there and collect it!
+We're down to the end of September—just five days left—but that's still time to get in some *Magic* play at a [Wizards Play Network game store](https://web.archive.org/web/20230925000000/https://locator.wizards.com/) and earn 1,000 bonus XP in *MTG Arena*! Get all the details on [how you can claim your bonus XP](https://i.ormos.uk/a7/16/a7164518b6a36cd925b785d629c8e218840e04d206c10bce3bc8cc6a24049312.jpg), and then get out there and collect it!
 
 ## EVENT SCHEDULE
 

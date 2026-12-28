@@ -65,11 +65,11 @@ This week's wallpaper features Howard Lyon's [Time Reversal](https://web.archive
 
 ![Time Reversal](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/510_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_timerev_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_timerev_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_timerev_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_timerev_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_timerev_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/e1/74/e1742f302c1af466d6693990d6f948eaefe31c6a6f1be049ba105cc26d0678ee.jpg)\
+[1280x960 pixels](https://i.ormos.uk/4c/69/4c69bd204782d04fd875bd77bfc66d6453067a326e7450f972a331a5fd915222.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/2b/6b/2b6bdce459e518cc9d2e017ba2f5152d25c67dd3ec200f28d497ae016d544913.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/d6/1d/d61d775e96b99df428cde0f4b478a5a61f43de2474ccc48ad2bd5a7928ea2137.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/30/e1/30e1ddd5f9d9a46201b6bea10f5d08e2cebb5cbd59cd61cb242b69edac310de9.jpg)
 
 ![Time Reversal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Reversal)
 

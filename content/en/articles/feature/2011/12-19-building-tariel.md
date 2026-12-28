@@ -233,9 +233,9 @@ Craig Jones is the Director of Warehouse Operations at Wizards of the Coast in t
 
 *This* is the last point in the process, the point when Tariel leaves our care and goes out in to the world. Tariel's story with Wizards of the Coast ends here, but a new phase will begin for her in just a few more days. Starting June 17, the larger Commander community gets to take charge of her destiny. What decks will you build around her? What epic tales will her exploits create? I can't wait to see how you use this new commander, and what her role will be!
 
-[![](https://i.ormos.uk/c1/e7/c1e7dafb7faae0a88dd32b4984a98c32a98b035b653837db4ecea2a69e534b7c.jpg)](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_Standard_1280x960.jpg)  
- [1024x768 pixels](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_Standard_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_Standard_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_Standard_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_WideScreen_2560x1600.jpg)  
-[640x960 pixels (iPhone)](http://media.wizards.com/images/magic/daily/features/feature146_wallpaper_iPhone-640x960.jpg)
+[![](https://i.ormos.uk/c1/e7/c1e7dafb7faae0a88dd32b4984a98c32a98b035b653837db4ecea2a69e534b7c.jpg)](https://i.ormos.uk/37/af/37af4b1ab85c76a71b64082d6445f8a902233c7c71a688d1e93e3dbf8f4e9a63.jpg)\
+ [1024x768 pixels](https://i.ormos.uk/12/e3/12e3fc5fb7f8b4b903c88d7d823b453723fdf95810e8f56182a6f6488f444338.jpg)\
+[1280x960 pixels](https://i.ormos.uk/37/af/37af4b1ab85c76a71b64082d6445f8a902233c7c71a688d1e93e3dbf8f4e9a63.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/fc/4d/fc4d81d9e4c1a399dbbc9e30154e8f57fce25d560d42ab03ee256012338387e9.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/e4/da/e4dac0b921d95b9ac10c876dc55d6cf4fb51dd7995205c68be271fd4d12535f4.jpg)\
+[640x960 pixels (iPhone)](https://i.ormos.uk/29/4a/294a173ae6544c6725e2226f0e4eb4db5e7463fbb81f29538c375ea709d4d9f1.jpg)

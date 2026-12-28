@@ -83,4 +83,4 @@ Enjoy!
 
 [![](http://media.wizards.com/2016/images/daily/EBOOK_SOI_ePUB.png)](https://media.ormos.uk/fe/f5/fef5d4ed13efe210d315f2203adaf4980e0025442f9ba54e10530bcde8666df4.epub)
 
-[![](http://media.wizards.com/2016/images/daily/EBOOK_SOI_MOBI.png)](https://web.archive.org/web/20160601000000/http://media.wizards.com/2016/downloads/ebooks/Shadows-Over-Innistrad-Kindle.mobi)
+[![](http://media.wizards.com/2016/images/daily/EBOOK_SOI_MOBI.png)](https://media.ormos.uk/bf/72/bf724bd76c01b1857981c7ac4b0dfc1668ce628da9edafd4fdaff72a21924f45.mobi)

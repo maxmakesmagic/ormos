@@ -214,7 +214,7 @@ Melissa DeTora
 
 *Written by Allen Wu*
 
-*Magic* R&D has occupied the same corner of the Wizards building for over ten years, affectionately known as the Pit. You can see the old space in the [selfie I took](https://media.wizards.com/2017/images/daily/PD20170915_Wu.jpg) when I came here two months ago, and while the cubicles were well-maintained, they showed their age. The different groups in R&D were also intermixed, since new hires were given whatever desks were free, and the playtesting tables were in the middle of everything.
+*Magic* R&D has occupied the same corner of the Wizards building for over ten years, affectionately known as the Pit. You can see the old space in the [selfie I took](https://i.ormos.uk/d0/ee/d0eeb875bb86c504d7d1b0d116bcec28151e4744ade693347cd90abf19208bc0.jpg) when I came here two months ago, and while the cubicles were well-maintained, they showed their age. The different groups in R&D were also intermixed, since new hires were given whatever desks were free, and the playtesting tables were in the middle of everything.
 
 A couple weeks ago, we moved to different corner of the third floor, closer to the windows. We got new cubicles and new tables, and each team was allocated its own section. Play Design used to have to be careful not to disturb other teams when we playtested, but now we can joke and dagger and discuss matchups in our own space. Facilities even dug up some oversized playmats.
 

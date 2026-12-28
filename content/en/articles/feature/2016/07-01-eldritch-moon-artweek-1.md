@@ -77,22 +77,22 @@ So let's take a moment and appreciate some of the amazing art on cards shown off
 
 Enjoy!
 
-[![](http://media.wizards.com/2016/images/daily/m4FLgI6hlQ.jpg)](http://media.wizards.com/2016/images/daily/m4FLgI6hlQ.jpg)
+[![](http://media.wizards.com/2016/images/daily/m4FLgI6hlQ.jpg)](https://i.ormos.uk/0c/54/0c54957f394fafbd65a203c5475f4e8d5ef9566c804db78c6a23b3f0367419a1.jpg)
 
 Emrakul, the Promised End | Art by [Jaime Jones](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/MN2ItyZw5S.jpg)](http://media.wizards.com/2016/images/daily/MN2ItyZw5S.jpg)
+[![](http://media.wizards.com/2016/images/daily/MN2ItyZw5S.jpg)](https://i.ormos.uk/00/af/00af794118276f39d56c18498e25f5e5a3b63c2cae5fdf925c00d1acde22ac55.jpg)
 
 Brisela, Voice of Nightmares | Art by [Clint Cearley](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/kj9e0N7Wib.jpg)](http://media.wizards.com/2016/images/daily/kj9e0N7Wib.jpg)
+[![](http://media.wizards.com/2016/images/daily/kj9e0N7Wib.jpg)](https://i.ormos.uk/7a/8b/7a8bf75b158448578f30b22c12e634ae42196b1a8e2e086cf4e11e3b0b71a899.jpg)
 
 It That Rides as One | Art by [Daarken](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/CJoyI3wPwa.jpg)](http://media.wizards.com/2016/images/daily/CJoyI3wPwa.jpg)
+[![](http://media.wizards.com/2016/images/daily/CJoyI3wPwa.jpg)](https://i.ormos.uk/04/8f/048fbb36d8f01e224ed014a97f3dd66b1688b1130bc076837de0ff4ed2486862.jpg)
 
 Final Iteration | Art by [Nils Hamm](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
-[![](http://media.wizards.com/2016/images/daily/pgCDSPjBUi.jpg)](http://media.wizards.com/2016/images/daily/pgCDSPjBUi.jpg)
+[![](http://media.wizards.com/2016/images/daily/pgCDSPjBUi.jpg)](https://i.ormos.uk/4f/b9/4fb9cf7c1dd6ebbb40d7b14b79d3e71560ce5810c0e577eef6b9b95ffd09db97.jpg)
 
 Hanweir, the Writhing Township | Art by [Vincent Proce](https://web.archive.org/web/20160701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)

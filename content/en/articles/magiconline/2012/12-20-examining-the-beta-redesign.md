@@ -113,7 +113,7 @@ Paper **Magic** and **Magic Online** have a lot of similarities in the way you i
 
 In V3, your collection is broken up into two screens: Collection and Deck Editor. There are a few things about these scenes that are less effective. First, there are two different interfaces that can serve largely the same purpose. Second, the filters care a lot about the technical truth of a card, but don't consider the process of deck building. Third, it's difficult to discover possible cards that might go well in your deck. Fourth, a significant percentage of players either don't know the filters exist or don't know how to use them well.
 
-[![](https://i.ormos.uk/ac/5d/ac5d355932ff949a8bb8f12aedb058efd6274d23ecbe930e81525cb8a3a81c10.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_v3collection_large.jpg)
+[![](https://i.ormos.uk/ac/5d/ac5d355932ff949a8bb8f12aedb058efd6274d23ecbe930e81525cb8a3a81c10.jpg)](https://i.ormos.uk/c5/9c/c59c2afb3f3e5696f57b81fa386081e09aa8cd304b77c176efd32ee997fdaf26.jpg)
 
 *Click to expand*
 
@@ -123,7 +123,7 @@ In V3, your collection is broken up into two screens: Collection and Deck Editor
 
  
 
-[![](https://i.ormos.uk/b8/f0/b8f0306ffd91da2f322bec545a22e3f1f52e66f96433069093130af5b3adf991.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_v3_deckeditor_large.jpg)
+[![](https://i.ormos.uk/b8/f0/b8f0306ffd91da2f322bec545a22e3f1f52e66f96433069093130af5b3adf991.jpg)](https://i.ormos.uk/ba/01/ba0165d77367a39532cefa5b97a08f684e1545a855fb15729ab31c2317fa60fc.jpg)
 
 *Click to expand*
 
@@ -135,7 +135,7 @@ We set a number of goals to solve some of these problems in the Beta, including:
 
  
 
-[![](http://media.wizards.com/images/magic/daily/features/feat226d_wireframe_collection_small.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_wireframe_collection_large.jpg)
+[![](http://media.wizards.com/images/magic/daily/features/feat226d_wireframe_collection_small.jpg)](https://i.ormos.uk/ce/16/ce16878d63ecef418d8e5237ba16d1750935205bf39420e1c10ba013316a2c2c.jpg)
 
 *Click to expand*
 
@@ -145,7 +145,7 @@ We set a number of goals to solve some of these problems in the Beta, including:
 
  
 
-[![](https://i.ormos.uk/af/d6/afd6193a30a5202f028e59548eac4dc414e2d0771dd7ec18562adf3aeab85a92.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_wireframe_deckeditor_large.jpg)
+[![](https://i.ormos.uk/af/d6/afd6193a30a5202f028e59548eac4dc414e2d0771dd7ec18562adf3aeab85a92.jpg)](https://i.ormos.uk/01/63/01631fe38eaa18a6c0c02396b116ba6358c24cb468a7883655b6209ff150c6f9.jpg)
 
 *Click to expand*
 
@@ -155,7 +155,7 @@ We set a number of goals to solve some of these problems in the Beta, including:
 
  
 
-[![](https://i.ormos.uk/dd/e7/dde72fa9de3fa2c8ba5dc8efc4b874591c4a032bf6d6ffb38e6a9d38dc5eb988.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_shiney_collection_large.jpg)
+[![](https://i.ormos.uk/dd/e7/dde72fa9de3fa2c8ba5dc8efc4b874591c4a032bf6d6ffb38e6a9d38dc5eb988.jpg)](https://i.ormos.uk/f8/0c/f80c3c8cb334b793a2047b42f9c6d26b774feeeda23a81d8d101efabd034c07a.jpg)
 
 *Click to expand*
 
@@ -189,7 +189,7 @@ In the beta version, we have tried to solve these problems in a few ways.
 
  
 
-[![](https://i.ormos.uk/ec/2c/ec2c112f74bf6a24a21a9f0d151c2c4f9c3160707ca7a0b35e202c3a75534a63.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_play_lobby_large.jpg)
+[![](https://i.ormos.uk/ec/2c/ec2c112f74bf6a24a21a9f0d151c2c4f9c3160707ca7a0b35e202c3a75534a63.jpg)](https://i.ormos.uk/e1/34/e1345d162a4fed0386ceb3f4d12dd8eab49924e73391a7a353b50d5451878f47.jpg)
 
 *Click to expand*
 
@@ -213,7 +213,7 @@ In V3, there is some room to improve. For example, (1) every card you pick goes 
 
  
 
-[![](https://i.ormos.uk/d9/98/d998d0828726c298afba9cacbbb90dafa6181f1f021740fee4bf11f4fe388599.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_v3draftscreen_large.jpg)
+[![](https://i.ormos.uk/d9/98/d998d0828726c298afba9cacbbb90dafa6181f1f021740fee4bf11f4fe388599.jpg)](https://i.ormos.uk/9f/44/9f444d6bafbaece9fb0f4b0ae3eceb29b1ac398c0f60c8fe203aae5bc3b617f3.jpg)
 
 *Click to expand*
 
@@ -227,7 +227,7 @@ First, you can now pre-nominate cards to be in your sideboard. These cards remai
 
  
 
-[![](https://i.ormos.uk/ee/2a/ee2a83d9b3146eef1cede84aada53336c9cf39822e50e784b9e4de46c1a6f769.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_shineydraft_large.jpg)
+[![](https://i.ormos.uk/ee/2a/ee2a83d9b3146eef1cede84aada53336c9cf39822e50e784b9e4de46c1a6f769.jpg)](https://i.ormos.uk/d5/52/d552212b22378cc33732c2fe955a7e63d3e5ad4ff2c9f55589f0fd82aef398b7.jpg)
 
 *Click to expand*
 
@@ -239,7 +239,7 @@ Second, you can also organize creatures and noncreatures in separate rows, filte
 
  
 
-[![](https://i.ormos.uk/c8/2a/c82a96aa1c3fafb4c469f916f93206a0fdaa238630a9484336f8beedba144e42.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_v3draftbuild_large.jpg)
+[![](https://i.ormos.uk/c8/2a/c82a96aa1c3fafb4c469f916f93206a0fdaa238630a9484336f8beedba144e42.jpg)](https://i.ormos.uk/8d/e5/8de5a0c18b0060f93ce2a60f8e33af0fc8ee5bf4b1e6ad73ae8c519c073c127f.jpg)
 
 *Click to expand*
 
@@ -249,7 +249,7 @@ Second, you can also organize creatures and noncreatures in separate rows, filte
 
  
 
-[![](https://i.ormos.uk/81/eb/81ebb52b56b1004e2f720359c135998d2437b4d78bf6fd0049f42623474117fc.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_shiney_draftbuild_large.jpg)
+[![](https://i.ormos.uk/81/eb/81ebb52b56b1004e2f720359c135998d2437b4d78bf6fd0049f42623474117fc.jpg)](https://i.ormos.uk/b2/98/b2982e0b18a1f1aedd6f8e8397e1a3565156fbe7738de827592be35ff32e8fb6.jpg)
 
 *Click to expand*
 
@@ -261,7 +261,7 @@ The Duel scene has gone over some of the most extensive changes in **Magic Onlin
 
  
 
-[![](https://i.ormos.uk/7f/62/7f6266be264f44348777d8e9cb16f1c5d844e9a48ed2521f50fb8c9837bdd077.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_v3_duelscene_large.jpg)
+[![](https://i.ormos.uk/7f/62/7f6266be264f44348777d8e9cb16f1c5d844e9a48ed2521f50fb8c9837bdd077.jpg)](https://i.ormos.uk/f9/93/f9932762ddb3dcd477162da3f4a176be7b524ac37d78c43c21e4d1d18fe17737.jpg)
 
 *Click to expand*
 
@@ -271,7 +271,7 @@ The Duel scene has gone over some of the most extensive changes in **Magic Onlin
 
  
 
-[![](https://i.ormos.uk/fa/03/fa03d0cadb6a731736943c1b6cf00a233ce08ddfbdf68efa5d374933624b2a82.jpg)](http://media.wizards.com/images/magic/daily/features/feat226d_shiney_duelscene_large.jpg)
+[![](https://i.ormos.uk/fa/03/fa03d0cadb6a731736943c1b6cf00a233ce08ddfbdf68efa5d374933624b2a82.jpg)](https://i.ormos.uk/fc/56/fc56b4b3fbc354ae1dc0e9672a5d182883ec3ef284a18c095bd0fe29f146304a.jpg)
 
 *Click to expand*
 

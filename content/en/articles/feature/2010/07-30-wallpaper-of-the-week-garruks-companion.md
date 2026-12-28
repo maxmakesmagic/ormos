@@ -65,11 +65,11 @@ This week's wallpaper features Efrem Palacios's [Garruk's Companion](https://web
 
 ![Garruk's Companion](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/505_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_garrukscompanion_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_garrukscompanion_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_garrukscompanion_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_garrukscompanion_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_garrukscompanion_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg)\
+[1280x960 pixels](https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/36/2c/362c82f97b547db0f94a94057f4552de8127b06cb070b26c5ecc0045fd097dd7.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/a2/c8/a2c89ac1ee27d2c1dd26e13bf8bc6a03870f276f697f97fc89715708b2926fa7.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/92/bf/92bfb7571f2842ee1057e228b494b75d54d578f405dc40e8f0635b3b9cc6135a.jpg)
 
 ![Garruk's Companion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%27s+Companion)
 

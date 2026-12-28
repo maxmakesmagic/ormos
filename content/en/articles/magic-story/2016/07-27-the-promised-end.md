@@ -270,7 +270,7 @@ Chandra stopped crying and stared at her persecutors. A tiny wisp of flame flare
 
 She smiled. The guards backed away, uncertain. She took a step forward. "I can make you burn." The leader burst into flame. He screamed in agony. "I can make all of you burn." Now the other guards were on fire, their skin crackling and bubbling, their high-pitched cries piercing the sky. "I can make the whole world burn." Heat and light and fire burst forth, an incandescent whiteness of energy, enveloping and burning everything, including Chandra. Chandra screamed, though whether in agony or delight, Jace could not say.
 
-![]Chandra Ablaze](http://media.wizards.com/2015/images/daily/cardart_ZEN_Chandra-Ablaze.jpg)
+![Chandra Ablaze](https://i.ormos.uk/d9/f4/d9f4aaaeb9ed31dfd17dfd4d5a574276b8aa5152127da7e1d56f78033221140e.jpg)
 
 [Chandra Ablaze](https://web.archive.org/web/20160727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze) | Art by [Steve Argyle](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Argyle%22%5d)
 

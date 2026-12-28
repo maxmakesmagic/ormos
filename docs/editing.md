@@ -145,13 +145,15 @@ uv run --locked python -m ormos.check_paths --media-report ../media-review.csv
 
 The command reads links in articles, set pages and minisites. It reports duplicate entries, addresses that no page links to and files on the missing list that already have a destination.
 
-CI also reports Wizards links to files that appear in neither list. This covers PDFs, ZIPs and the audio and video formats from the original import (`.avi`, `.m4a`, `.m4v`, `.mov`, `.mp3`, `.mp4`, `.mpeg`, `.webm` and `.wmv`). The builder also recognizes podcast aliases.
+CI requires a record in the media map or the missing list for each file that a reader can click on `media.wizards.com`. This includes full-size images, e-books and files without an extension. It excludes links to articles and indexes, and images that appear only inside a page. If a thumbnail links to a wallpaper, record the wallpaper.
+
+On other Wizards hosts, CI requires a record for PDFs, ZIPs and the audio and video formats from the original import (`.avi`, `.m4a`, `.m4v`, `.mov`, `.mp3`, `.mp4`, `.mpeg`, `.webm` and `.wmv`). The builder also recognizes podcast aliases.
 
 For a Wayback link, record the Wizards URL inside it. Keep the query string and omit the fragment.
 
 Open the file before you decide where to record it. A Wayback capture can return HTTP 200 for an incomplete ZIP. CI uses the local records and makes no network requests.
 
-The `media-review` artifact lists other downloads that still need review, such as Word documents and deck files. Each row gives the original URL, an example link and the Markdown file that contains it. These links do not block a build.
+The `media-review` artifact lists other downloads that still need review, such as Word documents and deck files on `www.wizards.com`. Each row gives the original URL, an example link and the Markdown file that contains it. These links do not block a build.
 
 For videos, link to the original MP4 on `media.ormos.uk`. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
 

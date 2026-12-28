@@ -204,9 +204,8 @@ Building a deck in Modern follows the basic Constructed guidelines (at least six
 
 ### Finding Modern on **Magic Online** Wide Beta
 
-[![](http://media.wizards.com/images/magic/daily/features/format226c_modern.jpg)
-
-*Click to enlarge*](http://media.wizards.com/images/magic/daily/features/format226c_modern_large.jpg) 
+[![](http://media.wizards.com/images/magic/daily/features/format226c_modern.jpg)\
+*Click to enlarge*](https://i.ormos.uk/65/92/6592f33a657eeb88b7cf4ff1eaf2dc8765f186f8003031295372746183758bfc.jpg)
 
  
 

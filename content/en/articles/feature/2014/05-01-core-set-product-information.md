@@ -102,7 +102,7 @@ The brutal Garruk is tracking down Planeswalkers like you—the ultimate prey. A
 *   [Announcing the *Magic 2015* Core Set](https://web.archive.org/web/20140501000000/https://magic.wizards.com/en/node/651221)
 *   [Introducing M15's Clash Pack](https://web.archive.org/web/20140501000000/https://magic.wizards.com/en/node/651826)
 *   [Complete *Magic 2015* Core Set Credits](https://web.archive.org/web/20140501000000/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2015coreset/credits) [](/en/events/2009/gameday-facts/world-wide-game-day)
-*   [*Magic 2015* Core Set Release Notes](https://web.archive.org/web/20140501000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/faq/m15) (or download as a [DOC](https://web.archive.org/web/20140501000000/http://media.wizards.com/images/magic/tcg/products/asd3298inReleaseNotes/EN_ReleaseNotes))
+*   [*Magic 2015* Core Set Release Notes](https://web.archive.org/web/20140501000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/faq/m15) (or download as a [DOC](https://media.ormos.uk/03/67/0367d5b1c0d928647e068286653ebe2618a792f6a00ab4b0e87adc15d06d1005.doc))
 
 <table><tbody><tr><td colspan="2"><br><a href="https://web.archive.org/web/20140501000000/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2015coreset/eventdeck">Fate </a></td>&#10;			<td colspan="2"><br><a href="https://web.archive.org/web/20140501000000/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2015coreset/eventdeck">Fury </a></td>&#10;		</tr></tbody></table>
 

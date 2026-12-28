@@ -79,37 +79,37 @@ render_recovery: []
 ---
 Want to see the new client for **Magic Online**? The [Sneak Peek](/en/articles/feature/2012/07-12-download-magic-online) started yesterday and runs through July 25. Because this is a new game client, and doesn't touch the servers or game rules engine, players running the current client can play against players running the beta client. This Sneak Peek is your chance to check out our progress and tell us what you think while we are still in development! A short survey will be available so you can share your feedback. Please take the time to do so, as your involvement will help shape the future of **Magic Online**. There will be longer tests later this year, but we wanted to get it in front of everybody. For more details, check out [last week's Feature Article](/en/articles/magiconline/2012/07-12-meet-the-new-magic-online).
 
-[![](https://i.ormos.uk/2d/2c/2d2cd758b24accd91f0020ad353c6bf1a8bbf517531b3ff2af08da39b7a82ea3.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_homescene.png)
+[![](https://i.ormos.uk/2d/2c/2d2cd758b24accd91f0020ad353c6bf1a8bbf517531b3ff2af08da39b7a82ea3.jpg)](https://i.ormos.uk/e7/b2/e7b27e22c2a6ef1530d6bd2b1e76bcb17445883587d8434896f755af71f15640.png)
 
 *Click to enlarge*
 
 The new client will have a new look and interface with selectable themes, easy navigation, and high resolution art. Your home scene will give you quick access to your buddies, your clan, and a list of the upcoming events.
 
-[![](https://i.ormos.uk/c7/0d/c70d5ffbff3ef8cde624139bcdf2b820951e4746890c8c662de62a8abd62d8c7.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_collection.png)
+[![](https://i.ormos.uk/c7/0d/c70d5ffbff3ef8cde624139bcdf2b820951e4746890c8c662de62a8abd62d8c7.jpg)](https://i.ormos.uk/f4/21/f421ebf7d3315eddb73a53eb90ac59ae9813f4b407916f5ca684aaf7f258cb69.png)
 
 *Click to enlarge*
 
 Your **Magic Online** collection has been completely reimagined with new card binder and deck box features, so collection management and deckbuilding take place in the same place.
 
-[![](https://i.ormos.uk/95/34/953412247061f1471a6b11ecdd251f623fcb6950e2f0a86f5e0b5a8d716fc964.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_playlobby.png)
+[![](https://i.ormos.uk/95/34/953412247061f1471a6b11ecdd251f623fcb6950e2f0a86f5e0b5a8d716fc964.jpg)](https://i.ormos.uk/e8/73/e873f2a4458352069c24530bf59345e07828929fda55b4e2b08f20542946650c.png)
 
 *Click to enlarge*
 
 The new play lobby makes joining a match easier than ever. And when you're playing, the duel looks great!
 
-[![](https://i.ormos.uk/bb/d4/bbd4d66bb95fee827416d5b45f5c16d9bb6f7b63a72a45597b6f75fdcf75296f.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_matchinprogress.png)
+[![](https://i.ormos.uk/bb/d4/bbd4d66bb95fee827416d5b45f5c16d9bb6f7b63a72a45597b6f75fdcf75296f.jpg)](https://i.ormos.uk/d6/11/d611adbc31d04c9b5c18c743a46be6392918a1acfb8ca7bc03b6306e380e153c.png)
 
 *Click to enlarge*
 
 Drafts run even smoother, now that you can build your deck during the draft.
 
-[![](https://i.ormos.uk/8c/f4/8cf44ffdfb81d232572ea6f738f8d850d3744502f13aed1fdb6af826c19dec58.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_draftinprogress.png)
+[![](https://i.ormos.uk/8c/f4/8cf44ffdfb81d232572ea6f738f8d850d3744502f13aed1fdb6af826c19dec58.jpg)](https://i.ormos.uk/3d/34/3d3406cab3afb4f627513bb94554bfc6773fa2298e97787452b5d7b8e34928ec.png)
 
 *Click to enlarge*
 
 Of course, even the most vigilant **Magic Online** player sometimes goes off to do something else on the Internet. The new alerts let you know when something needs your attention.
 
-[![](https://i.ormos.uk/d3/95/d39550ab69dda79808c84e1a877990cd968cc716452839c53c2354ec323d1c2d.jpg)](http://media.wizards.com/images/magic/daily/arcana/1017_94i2l4kisg_alert.png)
+[![](https://i.ormos.uk/d3/95/d39550ab69dda79808c84e1a877990cd968cc716452839c53c2354ec323d1c2d.jpg)](https://i.ormos.uk/81/4c/814cf1be42f7ceb8767fa06312e4e11ab432857f3b5091298b8fe1ebfd53293e.png)
 
 *Click to enlarge*
 

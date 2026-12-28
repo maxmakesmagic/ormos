@@ -93,8 +93,8 @@ To start off with, I've decided to look back at *Khans of Tarkir* design. Sound 
 
 # Board #1—Then and Now
 
-*   [Khans Then and Now 1](http://media.wizards.com/2015/images/daily/Khans%20Then%20and%20Now%201.jpg) (Click to see image)
-*   [Khans Then and Now 2](http://media.wizards.com/2015/images/daily/Khans%20Then%20and%20Now%202.jpg) (Click to see image)
+*   [Khans Then and Now 1](https://i.ormos.uk/b3/a8/b3a8d3dde92c0260852bbb9a60ead1d2b14ee0f76dd5502326b87c2a8db41deb.jpg) (Click to see image)
+*   [Khans Then and Now 2](https://i.ormos.uk/ea/aa/eaaad8be2c1d21fc34c6256a475a4fe223e572f8a3d4f96634d5d69dd34a9582.jpg) (Click to see image)
 
 One of the things I was most excited about doing a time travel block was the ability to make cards in different sets that had a relationship between them. This first board was us brainstorming the kinds of things we could do between the past (*Fate Reforged*) and the present (either *Khans of Tarkir* or *Dragons of Tarkir*). I should note that at this point we had no idea how long ago the past was in relation to the present so we assumed any amount of time was possible. Let's walk through the ideas we played around with.
 
@@ -212,7 +212,7 @@ For those familiar with the block, a number of these ideas actually made it thro
 
 # Board #2—Sultai
 
-*   [Sultai](http://media.wizards.com/2015/images/daily/Khans%20Sultai.jpg) (Click to see image)
+*   [Sultai](https://i.ormos.uk/34/ab/34ab23d99743b63ecd039d406d83f3806a3d53bcf6e0965c79b946782bb0e3c3.jpg) (Click to see image)
 
 For those who remember my articles on *Khans of Tarkir* design, [the Sultai were the last faction added](/en/articles/makingmagic/2014/09-01-khan-do-attitude-part-1). This board is us trying to figure out what the Sultai mechanic is.
 
@@ -262,7 +262,7 @@ Obviously, we would eventually get to delve as the choice for Sultai's mechanic.
 
 # Boards #3—Khans Block Structure
 
-*   [Khans Block Structure](http://media.wizards.com/2015/images/daily/Khans%20Block%20Structure.jpg) (Click to see image)
+*   [Khans Block Structure](https://i.ormos.uk/6d/c9/6dc96d5ce7bdc7fba584421f143aea89c2478b58fc8ce8ab19027ff0cb2019a0.jpg) (Click to see image)
 
 Now we get to a board where I was going over the block structure. It's a little different than what the block structure ended up, so I'll walk you through it. But first, let's go over the left side.
 
@@ -282,8 +282,8 @@ At the time, recruit didn't allow you to play creatures face-down. Instead we ha
 
 # Board #4—Face-Down
 
-*   [Khans Facedown 1](http://media.wizards.com/2015/images/daily/Khans%20Facedown1.jpg) (Click to see image)
-*   [Khans Facedown 2](http://media.wizards.com/2015/images/daily/Khans%20Facedown2.jpg) (Click to see image)
+*   [Khans Facedown 1](https://i.ormos.uk/95/08/950864e82264718cf2846e0d1e683cedf1384658281c0d6165be01b216466b45.jpg) (Click to see image)
+*   [Khans Facedown 2](https://i.ormos.uk/b1/23/b1234d89f9f1e816e8c52000a4146ba5f8120a1bd50512a1b87be2ed40e4e38e.jpg) (Click to see image)
 
 In several meetings, we were talking about all the design space of face-down cards. The board on the left is listing different uses.
 
@@ -411,7 +411,7 @@ Down below, I break up the face-down abilities into the three sets (H, D, and L 
 
 # Board #5—Charms
 
-*   [Khans Charms](http://media.wizards.com/2015/images/daily/Khans%20Charms.jpg) (Click to see image)
+*   [Khans Charms](https://i.ormos.uk/fb/55/fb55a6bb65c4e25e4738e5c37dda36bcfec3f154eca212ddbf7038caceb080fd.jpg) (Click to see image)
 
 This board is pretty self-explanatory. Design was taking our pass at the three-color charms. Development is going to weigh in on charms and will most often make a lot of changes, but design always does a first pass. It's important to write everything on the board, because you want to make sure to not duplicate effects within the same color. You'll note we often shorthand effects by card names of cards that have that effect.
 
@@ -421,7 +421,7 @@ The names to the left are the working names for the clans based on their source 
 
 # Board #6—Empires
 
-*   [Khans Empires](http://media.wizards.com/2015/images/daily/Khans%20Empires.jpg) (Click to see image)
+*   [Khans Empires](https://i.ormos.uk/8d/07/8d071ad9d33da9b2a22c0e2a629bab2b7d2a51474c92530e617826fcdaf380ba.jpg) (Click to see image)
 
 I thought I'd end with something a little spicier. Here is us working on a cycle of cards that never made it to print. This cycle was called "empires" in design. The idea behind it was that they represented territory that the clans were fighting over.
 

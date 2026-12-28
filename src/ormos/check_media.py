@@ -12,8 +12,10 @@ from urllib.parse import unquote
 from .content import read_page, render_body
 from .media_links import MediaLinks
 
-# The original import tracked these formats. Report other downloads for review.
+# On other Wizards hosts the original import only tracked these formats.
 _MEDIA = {"avi", "m4a", "m4v", "mov", "mp3", "mp4", "mpeg", "pdf", "webm", "wmv", "zip"}
+_MEDIA_HOST = "media.wizards.com"
+_PAGES = {"asp", "aspx", "htm", "html"}
 _OTHER = {
     "7z",
     "dec",
@@ -59,8 +61,10 @@ class MediaCheck:
         if address in self.links.missing:
             self.used.add(address)
         elif key not in self.links.recovered:
-            ext = unquote(key[1]).rstrip().rpartition(".")[2].lower()
-            if ext in _MEDIA:
+            name = unquote(key[1]).rstrip().rpartition("/")[2]
+            ext = name.rpartition(".")[2].lower()
+            # The media server also hosted article pages and author indexes.
+            if ext in _MEDIA or (key[0] == _MEDIA_HOST and name and ext not in _PAGES):
                 self.unknown.setdefault(address, source)
             elif ext in _OTHER:
                 self.other.setdefault(address, (url, source))
@@ -72,6 +76,7 @@ class MediaCheck:
             not _CANDIDATE.search(markdown)
             and "%2E" not in markdown
             and "%2e" not in markdown
+            and _MEDIA_HOST not in markdown.lower()
         ):
             return
         for match in _HREF.finditer(render_body(markdown)):

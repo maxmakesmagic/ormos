@@ -65,11 +65,11 @@ This week's wallpaper features Steven Belledin's [Yavimaya Wurm](https://web.arc
 
 ![Yavimaya Wurm](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/515_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_yavimayawurm_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_yavimayawurm_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_yavimayawurm_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_yavimayawurm_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_yavimayawurm_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/77/a4/77a4ac24d8620bbf7c113740abad3fe4b057da84862b3c4361a9c078abc60628.jpg)\
+[1280x960 pixels](https://i.ormos.uk/52/de/52dedc2bf9750ce3ae7bbf4053406ec5f6b30205d7b9011a99166932b46af1f9.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/25/03/250359ea8df481ee03eb84c1831d5bc86c222bdccb3d9fc3d2f057637e9bce2f.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/f4/d3/f4d39b2db3ce01a6088ff0ed89edd4be806f9931f9f630fd4bc6060205c1fe34.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/7a/6c/7a6c4f06c62f66cf74f83c6401f78cb3f4e19692a9f671bafed87c386502dae6.jpg)
 
 ![Yavimaya Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Wurm)
 

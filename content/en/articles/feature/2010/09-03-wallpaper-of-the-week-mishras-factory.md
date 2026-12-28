@@ -65,11 +65,11 @@ This week's wallpaper features Scott Chou's [Mishra's Factory](https://web.archi
 
 ![Mishra's Factory](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/530_thumb.jpg)
 
-[1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_320x480.jpg)
+[1024x768 pixels](https://i.ormos.uk/0f/ac/0fac4754ad238ed75d8599056329b976a0ee84567818904cc0d114c309afdada.jpg)\
+[1280x960 pixels](https://i.ormos.uk/5f/df/5fdfad8f66f9a73dbc7765b7c117d7716049f695d37ac0cfd4cab319e93739a5.jpg)\
+[1280x1024 pixels](https://i.ormos.uk/17/5a/175a9e96ae03597a8c3eba95b9656ffa510fe21ebf4ed38be7d34b11e0c8f796.jpg)\
+[2560x1600 pixels](https://i.ormos.uk/ca/6f/ca6fcdf48325278314b0d0e01b80003cf82b91202653345e5ecd0f063bf262f5.jpg)\
+[320x480 pixels (iPhone)](https://i.ormos.uk/7d/ef/7def1fcbcb1ba47e029698e2544303f4aa13b161906b30fd45762455e56a4a1d.jpg)
 
 ![Mishra's Factory](https://i.ormos.uk/02/83/0283b1535c3f80b3e678e02095e0d8b381528ac0ab380e2a72fbebaf3d988d98.jpg)
 

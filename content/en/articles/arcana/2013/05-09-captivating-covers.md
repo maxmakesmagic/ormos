@@ -79,52 +79,52 @@ With that idea, Bonnie went off and did her graphical wizardry, coming back late
 
 Each of the below images is sized down; click on it to open the expanded version that you can save and upload to Facebook.
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_azorius.jpg)](http://media.wizards.com/images/magic/daily/arcana/Azorius--shockland-FBheader_2.jpg) 
+[![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_azorius.jpg)](https://i.ormos.uk/cc/ec/ccec8d1c2e73d62f84b60d1846b224c25f032647be149c8a7ec7a40802f98587.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_orzhov.jpg)](http://media.wizards.com/images/magic/daily/arcana/Orzhov--shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_orzhov.jpg)](https://i.ormos.uk/f5/d2/f5d21c8d637ee9268854284f7f17c82756794c77198f3371215d45a4ba45f103.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_dimir.jpg)](http://media.wizards.com/images/magic/daily/arcana/Dimir-shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_dimir.jpg)](https://i.ormos.uk/9c/e3/9ce3828c7e4c852fe02554782171bfaea5f59ced5f7d535b582aa8536ffd4372.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_izzet.jpg)](http://media.wizards.com/images/magic/daily/arcana/Izzet-shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_izzet.jpg)](https://i.ormos.uk/99/3d/993de27ecf3a453489c54091d072a6a48f129d193cad5e7075448d63a86ae8c3.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_rakdos.jpg)](http://media.wizards.com/images/magic/daily/arcana/Rakdos--shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_rakdos.jpg)](https://i.ormos.uk/f6/19/f619062c230a71a87a1465ee859aa8ccd40dc7f13b8fe709d18be7d394e9c838.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_golgari.jpg)](http://media.wizards.com/images/magic/daily/arcana/Golgari-shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_golgari.jpg)](https://i.ormos.uk/6c/62/6c62c40d1b5346fc44629d9267e8613e539f8f122ff273873b49d21082d6e893.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_gruul.jpg)](http://media.wizards.com/images/magic/daily/arcana/Gruul--shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_gruul.jpg)](https://i.ormos.uk/3b/70/3b70094a2d2875c93648ccf8cc0dfe70775d904a83a621b607a30ac1caeca429.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_boros.jpg)](http://media.wizards.com/images/magic/daily/arcana/Boros--shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_boros.jpg)](https://i.ormos.uk/b1/82/b1827893dcb97ccca356139ed6395cfb67031b211be5a0e1dc1f361c5ec12be1.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_seles.jpg)](http://media.wizards.com/images/magic/daily/arcana/Selesnya-shockland-FBheader_2.jpg) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_seles.jpg)](https://i.ormos.uk/ee/21/ee21eea0703ce7eee14355a7b008f8b84cb9224e1fa0c9e661aa50d46c5d62f4.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_simic.jpg)](https://web.archive.org/web/20130509000000/http://media.wizards.com/images/magic/daily/arcana/Simic-shockland-FBheader_2) 
+ [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_simic.jpg)](https://i.ormos.uk/af/64/af64e0d91664f106c9cf7fa4cbfd89ccc9480ff0670b41c1198040d9f01508dc.jpg)
 
 Click to expand
 

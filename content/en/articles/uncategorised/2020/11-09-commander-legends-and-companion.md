@@ -104,7 +104,7 @@ All this functionality is right in the palm of your hands! With *Companion* you 
 
 Even when you're not using the *Companion* app to participate in your local store's events, it's got great features to support your at-home play! You can use it to organize your own tournament at home with product you picked up for an at-home Prerelease. No mental math necessary; just enter your family and friends, and let *Companion* do the rest! (**Note**: Please follow local guidelines regarding safety in gathering with other people during these times.)
 
-The life tracker in *Companion* is great for Commander! Track up to four players in a game. Rocking the new [Jeska, Thrice Reborn](https://media.wizards.com/2020/cmr/en_H0eOxLWERK.png) or any other Commander with the "partner" ability? You can track those abilities, too! Poison, energy, storm, and more are all available at a tap in the life tracker to make playing your Commander games as easy as Eldrainian pie.
+The life tracker in *Companion* is great for Commander! Track up to four players in a game. Rocking the new [Jeska, Thrice Reborn](https://i.ormos.uk/6f/b3/6fb32bab449b54450d971aed101ca5dae96ce08d35d70f78d9b280562bef06b6.png) or any other Commander with the "partner" ability? You can track those abilities, too! Poison, energy, storm, and more are all available at a tap in the life tracker to make playing your Commander games as easy as Eldrainian pie.
 
 # What's Up Next?
 

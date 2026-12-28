@@ -65,7 +65,7 @@ Missed any of these stories from *Oath of the Gatewatch*? We've collected them f
 
 [![](http://media.wizards.com/2016/images/daily/FEAT20160302_ePUB.png)](https://media.ormos.uk/73/92/739272e4808e727578c577e63dd7d34f56a107b99fb8f0e2f16c03df59c05f2c.epub)
 
-[![](http://media.wizards.com/2016/images/daily/FEAT20160302_mobi.png)](https://web.archive.org/web/20160302000000/http://media.wizards.com/2016/downloads/ebooks/Oath-of-the-Gatewatch-Kindle.mobi)
+[![](http://media.wizards.com/2016/images/daily/FEAT20160302_mobi.png)](https://media.ormos.uk/97/11/97114b3db6cda8e7e320c155b06fd4f9a87a70f1ec70edb03c329a5bc1fa4235.mobi)
 
 You can also read all the stories on the web on the [*Battle for Zendikar* story page](https://web.archive.org/web/20160302000000/http://magic.wizards.com/en/content/battle-zendikar-story) and the [*Oath of the Gatewatch* story page](https://web.archive.org/web/20160302000000/http://magic.wizards.com/en/content/oath-gatewatch-story).
 
