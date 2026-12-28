@@ -13554,7 +13554,7 @@
 {"path": "/id/1k0jygkc", "target": "/it/articles/event-coverage/2008/08-02-round-7-results", "kind": "permanent-id"}
 {"path": "/id/1k0jz1m4", "target": "/en/articles/makingmagic/2008/04-21-shadowmoor-more-more", "kind": "permanent-id"}
 {"path": "/id/1k117g2a", "target": "/en/events/2021/pauper-event-2014-07-05-0/pauper-event", "kind": "permanent-id"}
-{"path": "/id/1k17qhaj", "target": "/en/articles/uncategorised/2011/05-13-new-phyrexia-wallpapers", "kind": "permanent-id"}
+{"path": "/id/1k17qhaj", "target": "/en/articles/feature/2011/05-13-new-phyrexia-wallpapers", "kind": "retired-id"}
 {"path": "/id/1k1s0pqb", "target": "/en/events/2013/gpsd13/grand-prix-san-diego-round-8-pairings", "kind": "permanent-id"}
 {"path": "/id/1k1sm1ka", "target": "/en/articles/event-coverage/2016/12-09-grand-prix-milwaukee", "kind": "permanent-id"}
 {"path": "/id/1k2chzbd", "target": "/en/articles/magic-online-results/2012/07-01-modern-daily-403061712", "kind": "permanent-id"}
@@ -146927,7 +146927,7 @@
 {"path": "/id/tcve04y6", "target": "/de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-2-results", "kind": "permanent-id"}
 {"path": "/id/tcvydj38", "target": "/en/articles/magic-online-results/2009/12-30-standard-daily-80937609", "kind": "permanent-id"}
 {"path": "/id/tcw7md2e", "target": "/en/events/2002/worlds02/round-11-john-larkin-vs-anton-jonsson", "kind": "permanent-id"}
-{"path": "/id/tcwa2qyt", "target": "/en/articles/uncategorised/2011/04-29-scars-of-mirrodin-wallpapers", "kind": "permanent-id"}
+{"path": "/id/tcwa2qyt", "target": "/en/articles/feature/2011/04-29-scars-of-mirrodin-wallpapers", "kind": "retired-id"}
 {"path": "/id/tcwcmbmk", "target": "/en/articles/magic-story/2016/05-11-stories-and-endings", "kind": "permanent-id"}
 {"path": "/id/tcwe6tzf", "target": "/ja/articles/event-coverage/2003/08-22-10-vs-2", "kind": "permanent-id"}
 {"path": "/id/tcwej6ad", "target": "/en/articles/arcana/2004/03-22-cycling-art-mystery-2", "kind": "permanent-id"}
@@ -203573,3 +203573,5 @@
 {"path": "/years/2007/page/17", "target": "/years/2007/page/16", "kind": "path-history"}
 {"path": "/years/2011/page/55", "target": "/years/2011/page/54", "kind": "path-history"}
 {"path": "/years/2012/page/60", "target": "/years/2012/page/59", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2011/04-29-scars-of-mirrodin-wallpapers", "target": "/en/articles/feature/2011/04-29-scars-of-mirrodin-wallpapers", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2011/05-13-new-phyrexia-wallpapers", "target": "/en/articles/feature/2011/05-13-new-phyrexia-wallpapers", "kind": "path-history"}
