@@ -2,6 +2,7 @@
 
 import json
 import logging
+import os
 from gzip import decompress
 from hashlib import sha256
 from pathlib import Path
@@ -142,6 +143,32 @@ def test_search_bundle_is_reproducible(
     assert set(manifest) == {"en", "ja"}
     assert list(before.rglob("*.pf_index"))
     assert _bundle_files(before) == _bundle_files(after)
+
+
+@pytest.mark.skipif(
+    not os.environ.get("ORMOS_PAGEFIND_BINARY"), reason="requires pagefind-ormos"
+)
+def test_static_full_text_matches_node(
+    tmp_path: Path,
+    search_plan: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """Switch drivers without reusing an index from the other executable."""
+    cache = tmp_path / "cache"
+    static = _build(tmp_path / "static", search_plan, cache=cache)
+    monkeypatch.delenv("ORMOS_PAGEFIND_BINARY")
+    with caplog.at_level(logging.INFO, logger="ormos.search"):
+        node = _build(tmp_path / "node", search_plan, cache=cache)
+    assert not any("Reused Pagefind shard" in msg for msg in caplog.messages)
+    assert _bundle_files(static).keys() == _bundle_files(node).keys()
+    for path in _bundle_files(static):
+        actual, expected = (root / path for root in (static, node))
+        if path.name.startswith("wasm."):
+            # The two builds of the same runtime have different gzip timestamps.
+            assert decompress(actual.read_bytes()) == decompress(expected.read_bytes())
+        else:
+            assert actual.read_bytes() == expected.read_bytes()
 
 
 def test_changed_article_only_changes_its_shard(

@@ -41,17 +41,15 @@ runs:
         path: ${{ runner.temp }}/media-review.csv
         if-no-files-found: ignore
         retention-days: 7
-    - name: Install Pagefind
-      run: npm ci --ignore-scripts --no-audit --no-fund
-      shell: bash
+    - uses: ./.github/actions/setup-pagefind
     - name: Restore Pagefind cache
       id: pagefind-cache
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       continue-on-error: true
       with:
         path: ${{ runner.temp }}/pagefind-cache
-        key: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
-        restore-keys: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-
+        key: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-${{ github.sha }}
+        restore-keys: pagefind-ormos-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('node_modules/.bin/pagefind-ormos') }}-
     - name: Render and index the archive
       run: >-
         uv run --locked --no-sync ormos-build --require-direct-downloads

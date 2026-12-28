@@ -1,0 +1,17 @@
+name: Install Pagefind
+description: Install the static full-text indexer and the Node title and transcript drivers
+
+runs:
+  using: composite
+  steps:
+    - name: Install Pagefind
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        # renovate: datasource=github-releases depName=maxmakesmagic/pagefind-ormos extractVersion=^ormos-v(?<version>.+)$
+        PAGEFIND_ORMOS_VERSION: '0.2.0'
+      run: |
+        npm ci --ignore-scripts --no-audit --no-fund
+        gh release download "ormos-v$PAGEFIND_ORMOS_VERSION" --repo maxmakesmagic/pagefind-ormos \
+          --pattern '*-x86_64-unknown-linux-musl.tar.gz' --output - | tar -xz -C node_modules/.bin pagefind-ormos
+        echo "ORMOS_PAGEFIND_BINARY=$PWD/node_modules/.bin/pagefind-ormos" >> "$GITHUB_ENV"
