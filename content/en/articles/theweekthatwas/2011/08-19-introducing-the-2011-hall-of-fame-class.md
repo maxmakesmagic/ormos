@@ -238,7 +238,7 @@ Following his performance at Worlds in 2004, Nakamura kicked off his breakout se
 
 That was also the Worlds where the first class of the Pro Tour Hall of Fame was inducted, and Shuhei was sitting in the audience watching. He reflected on his ten years of professional **Magic** and whether or not he ever expected to join the likes of Jon Finkel in the Hall of Fame.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw156_D2R2Nakamura.jpg) 
+![](https://i.ormos.uk/33/ad/33adc9353c2e1e124da70eb19c2ed8e76d8b83311f305435f29c961faf826089.jpg)
 
   
 

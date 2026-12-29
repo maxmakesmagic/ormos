@@ -1093,7 +1093,7 @@ Watsfeldt kept 7, while Schünemann quickly sent his back. He kept 6.
 
 [Chrome Mox](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) imprinting [Personal Tutor](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Personal+Tutor) was Watsfeldt's opening, with [Verdant Catacombs](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs). [Duress](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) was met with [Brainstorm](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) in response, allowing Watsfeldt to hide [Daze](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) and [Show and Tell](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) on top of his library before the [Duress](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) could resolve. When it did, Schünemann found [Progenitus](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus), [Force of Will](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Duress](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), and a [Marsh Flats](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flats) in hand, with the [Duress](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) getting taken. Watsfeldt went straight into [Show and Tell](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), of course, revealing [Progenitus](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus). Schünemann chose not to reveal, and the play passed to the German.
 
-![](http://media.wizards.com/legacy/migration/GHENT_final_schunemann.jpg)
+![](https://i.ormos.uk/52/94/52945b820b47b2b695845a2d406508dc11c6431c7f7df00d0a22e761e28043dc.jpg)
 
 *Timo Schünemann* 
 
@@ -3016,7 +3016,7 @@ Timo Schünemann 1 – 1 Lukas Maurer
 
 For the deciding game, Schünemann once again kept his seven while Maurer mulliganed ... first to six cards without land, then to: [Forest](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Wirewood Symbiote](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote), [Glimpse of Nature](https://web.archive.org/web/20170816155501/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) double Elvish Visionay, which he kept.
 
-![](http://media.wizards.com/legacy/migration/GHENT_final_schunemann.jpg)
+![](https://i.ormos.uk/02/a1/02a1eb3bd1265ac40a53bcb0f5cc89679a15f6cd0ab19882a9749220821632a9.jpg)
 
 *Timo Schünemann* 
 

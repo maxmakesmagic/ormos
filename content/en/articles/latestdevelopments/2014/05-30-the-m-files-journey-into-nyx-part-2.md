@@ -142,7 +142,7 @@ KEN 4/15/2013: Commander needs [Torpor Orb](https://web.archive.org/web/20140530
 
 Interesting story: We tried out a [Torpor Orb](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb) guy in M14, but at the time, bestow had the creature enter the battlefield, then turn into an Aura and "snap" onto an opposing creature. Not wanting to accidentally nuke one of the big mechanics from the next set BEFORE we even had a chance to do much design work, that card became [Imposing Sovereign](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign). We were a little more confident that [Hushwing Gryff](https://web.archive.org/web/20140530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) wouldn't blow up everything in "Huey" year, so we went with a design that we felt would be interesting for it and provide some more depth for Standard, Modern, and maybe even Legacy.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_markedforhonor.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marked%20for%20Honor)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marked%20for%20Honor)
+![](https://i.ormos.uk/64/e4/64e40ca00e384e727824fb8ecbdeca8186ace174f642107c26af056eb332a4c3.jpg)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marked%20for%20Honor)](https://web.archive.org/web/20140530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marked%20for%20Honor)
 
 BM 12/15/12: 2W → 3W for Limited  
  BM 3/7/13: 3W → 2W for quickpointing balancing.  

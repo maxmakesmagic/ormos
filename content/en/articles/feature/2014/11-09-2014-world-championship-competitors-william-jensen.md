@@ -61,7 +61,7 @@ archive_source:
   sha256: 906d367df5eb617c193087bef3bbbef9202a427b32fd9c2e14f291400ef8ac06
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/images/daily/WilliamJensen_Stats_2014WC.png)
+![](https://i.ormos.uk/f7/c7/f7c799d5bda29a50d72611f2d72b2323941958263ab35a705cc6d34ee1912bdb.png)
 
 Longtime player and class of 2013 Hall of Famer William "Huey" Jensen's 2013-2014 Premier Play season proves precisely why he was inducted in the first place. Having just returned to the game a few years ago after a hiatus, Jensen has been traveling to every event he can get to in order to prove that he is one of the best.
 

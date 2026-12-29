@@ -67,7 +67,7 @@ render_recovery: []
 
 ## Blue
 
-![Phyrexian Metamorph](https://media.wizards.com/2022/images/daily/52n735h77nj.png)  
+![Phyrexian Metamorph](https://i.ormos.uk/d8/94/d894d54699c1ee6724c0cd55ee5da7a9bea78f4ed5c74eecef2e52890c53348e.png)\
  Phyrexian Metamorph
 
 ## Black

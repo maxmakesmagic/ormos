@@ -469,7 +469,7 @@ After handing in his deck registration sheet, Anteri explained that he was reaso
 
 Anteri's main path to victory, if his small fliers couldn't get the job done by themselves, was [Breaker of Armies](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaker+of+Armies). Even if it would die, he had [Emeria Shepherd](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Shepherd) to bring it back.
 
-![](http://media.wizards.com/2015/events/gplyo15/XXXXX.jpg)
+![](https://i.ormos.uk/da/c3/dac3a827b2d6ce3fbdd05b28df392d29ff7e3b3a05448de079e885eb354aa9d1.jpg)
 
 Anteri went with a small black splash. According to him, it's an 18-land format, and the splash was easy. Between one Swamp, [Evolving Wilds](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), [Sunken Hollow](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunken+Hollow), and [Pilgrim's Eye](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye), he had more than enough black sources.
 

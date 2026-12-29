@@ -309,7 +309,7 @@ VanMeter broke a lot of new ground with this deck as well. Acidic Slime is there
 
 Recent sets have set up Naya with some new bullets:
 
-![](http://media.wizards.com/images/magic/daily/td/td136_3cards1.jpg) 
+![](https://i.ormos.uk/dc/f5/dcf505f0a77c06366f8a9dc380a7246e583facfb7320cd957fa7a10f834ab7de.jpg)
 
   
 
