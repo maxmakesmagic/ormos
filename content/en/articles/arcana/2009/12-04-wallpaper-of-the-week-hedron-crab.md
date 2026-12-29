@@ -73,7 +73,19 @@ This week's desktop wallpaper features Jesper Ejsing's Hedron Crab art from *Zen
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/90/19/9019eefc7521e3513aacc2598ab2a03791b955b542d4d69b34c82cc7058ae1c7.jpg">&#10;        <img alt="Hedron Crab" src="https://i.ormos.uk/43/70/4370cb3b2cfa22e39ed52062c1109abbc1cda2ec6c0338dfecf095c079a93f81.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/5c/34/5c34c3fa48eb3378f7ecbcd7735a4982a05ff432035d636ebedb9a3956ee27bf.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/90/19/9019eefc7521e3513aacc2598ab2a03791b955b542d4d69b34c82cc7058ae1c7.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/bf/a0/bfa049b2e7ca7adee81e87fbae4ae277a3cb8c174507879154881bd86c9be5e6.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/17/59/175978fb6c7ecd864140c602c2b126ba713aeeb30b1d0ec2cc2ca7e2acb6e24d.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1e/f7/1ef7c9b8461b1de90116ce869f227fbff7503cdf7ecc7232d6bcdb082933d43b.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Hedron Crab" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hedron%20Crab&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/90/19/9019eefc7521e3513aacc2598ab2a03791b955b542d4d69b34c82cc7058ae1c7.jpg"><img alt="Hedron Crab" src="https://i.ormos.uk/43/70/4370cb3b2cfa22e39ed52062c1109abbc1cda2ec6c0338dfecf095c079a93f81.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5c/34/5c34c3fa48eb3378f7ecbcd7735a4982a05ff432035d636ebedb9a3956ee27bf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/90/19/9019eefc7521e3513aacc2598ab2a03791b955b542d4d69b34c82cc7058ae1c7.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bf/a0/bfa049b2e7ca7adee81e87fbae4ae277a3cb8c174507879154881bd86c9be5e6.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/17/59/175978fb6c7ecd864140c602c2b126ba713aeeb30b1d0ec2cc2ca7e2acb6e24d.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1e/f7/1ef7c9b8461b1de90116ce869f227fbff7503cdf7ecc7232d6bcdb082933d43b.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Hedron Crab" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hedron%20Crab&amp;options="></figure>
+</div>
 
   
   

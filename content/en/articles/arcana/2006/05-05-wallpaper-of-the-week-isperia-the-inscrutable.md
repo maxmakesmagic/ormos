@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Greg Staples's **[Isperia the Inscrutable](ht
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/37/07/37074f2d449ccc25d4798ead47707e553cc6be57a30985d467b9ed463c9b585c.jpg"><img alt="Isperia the Inscrutable (1280x1024)" src="https://i.ormos.uk/cd/11/cd1102df9c6985dc5545c95717a66547b47b53e18de77f97ba692a2ea4fbb6e4.jpg"></a><br><a href="https://i.ormos.uk/37/07/37074f2d449ccc25d4798ead47707e553cc6be57a30985d467b9ed463c9b585c.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/08/02/080296c00b13f9f3c5aa8301f3574a81ff2a85bcdb6bf54283a4f98460ab0f65.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/38/1c/381cbae5b020cf89964366e4652518b56a7158b4078811abecfa65f2a2068c0b.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Isperia the Inscrutable" src="https://i.ormos.uk/ef/be/efbe9c9f348fd4d444ed623283a05b3861c119f0c8ef1c4382dc2c5076a7d6c5.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/37/07/37074f2d449ccc25d4798ead47707e553cc6be57a30985d467b9ed463c9b585c.jpg"><img alt="Isperia the Inscrutable (1280x1024)" src="https://i.ormos.uk/cd/11/cd1102df9c6985dc5545c95717a66547b47b53e18de77f97ba692a2ea4fbb6e4.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/37/07/37074f2d449ccc25d4798ead47707e553cc6be57a30985d467b9ed463c9b585c.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/08/02/080296c00b13f9f3c5aa8301f3574a81ff2a85bcdb6bf54283a4f98460ab0f65.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/38/1c/381cbae5b020cf89964366e4652518b56a7158b4078811abecfa65f2a2068c0b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Isperia the Inscrutable" src="https://i.ormos.uk/ef/be/efbe9c9f348fd4d444ed623283a05b3861c119f0c8ef1c4382dc2c5076a7d6c5.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -65,4 +65,15 @@ This week's desktop wallpaper is Todd Lockwood's **Kiss of the Amesha** from the
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/ed/92/ed9212b6db9afb12e55909fec333005d5ef3b065d88c23e1e9a27ca75c8ebc94.jpg">&#10;        <img src="https://i.ormos.uk/ad/2c/ad2ce0d46619a42e6c72d176cc5c5598b806640bfba337e5dc7fc9058b132fe8.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ed/92/ed9212b6db9afb12e55909fec333005d5ef3b065d88c23e1e9a27ca75c8ebc94.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/5e/cc/5ecc32efe128b8461a577b5418a228642a5428b936a7aa508542451439379e6a.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e0/8b/e08bd57b96be60d044f9e072f602c6d338aaa37dac4971b4f2232e1982cfc7eb.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ff/80/ff8082ad4605c80357a01c1e99cafec07079b85c40524fb96463ee62db76aab8.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <img alt="Kiss of the Amesha" src="https://i.ormos.uk/f0/27/f0271de44dc2a0d915525c1265aab4bcb7f662a3c65b1a42001a0acb641f0ae5.jpg" title="Kiss of the Amesha">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ed/92/ed9212b6db9afb12e55909fec333005d5ef3b065d88c23e1e9a27ca75c8ebc94.jpg"><img src="https://i.ormos.uk/ad/2c/ad2ce0d46619a42e6c72d176cc5c5598b806640bfba337e5dc7fc9058b132fe8.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ed/92/ed9212b6db9afb12e55909fec333005d5ef3b065d88c23e1e9a27ca75c8ebc94.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5e/cc/5ecc32efe128b8461a577b5418a228642a5428b936a7aa508542451439379e6a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e0/8b/e08bd57b96be60d044f9e072f602c6d338aaa37dac4971b4f2232e1982cfc7eb.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ff/80/ff8082ad4605c80357a01c1e99cafec07079b85c40524fb96463ee62db76aab8.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Kiss of the Amesha" src="https://i.ormos.uk/f0/27/f0271de44dc2a0d915525c1265aab4bcb7f662a3c65b1a42001a0acb641f0ae5.jpg" title="Kiss of the Amesha"></figure>
+</div>

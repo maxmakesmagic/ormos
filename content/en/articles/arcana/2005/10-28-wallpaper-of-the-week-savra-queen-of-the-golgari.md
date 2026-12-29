@@ -83,6 +83,16 @@ You know it had to be this one on Golgari Week. This week's desktop wallpaper is
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/4b/c9/4bc9c375905cd6afb6f0c300b8d99d24614fac9261063e1ceb6951591d3e20be.jpg"><img alt="Savra, Queen of the Golgari (1280x960)" src="https://i.ormos.uk/d4/3d/d43dca95657a2c94e74875c170441701b5f2739691b419201157d5a1e30a68f8.jpg"></a><br><a href="https://i.ormos.uk/4b/c9/4bc9c375905cd6afb6f0c300b8d99d24614fac9261063e1ceb6951591d3e20be.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/6e/dc/6edc87ccdf87956945e8e837c1254829891cbe7ca1279417f37d56c8c4ff09ee.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/5c/5b/5c5b38d9ac573dd8a52f08d94c8fd6606bb107054e3b1fa473bce145714107e0.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Savra, Queen of the Golgari" src="https://i.ormos.uk/fd/ca/fdca6e1f441b294ef5e2f4ff5c728554e530bf83642b873eef68a11f555a8665.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/4b/c9/4bc9c375905cd6afb6f0c300b8d99d24614fac9261063e1ceb6951591d3e20be.jpg"><img alt="Savra, Queen of the Golgari (1280x960)" src="https://i.ormos.uk/d4/3d/d43dca95657a2c94e74875c170441701b5f2739691b419201157d5a1e30a68f8.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/4b/c9/4bc9c375905cd6afb6f0c300b8d99d24614fac9261063e1ceb6951591d3e20be.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6e/dc/6edc87ccdf87956945e8e837c1254829891cbe7ca1279417f37d56c8c4ff09ee.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5c/5b/5c5b38d9ac573dd8a52f08d94c8fd6606bb107054e3b1fa473bce145714107e0.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Savra, Queen of the Golgari" src="https://i.ormos.uk/fd/ca/fdca6e1f441b294ef5e2f4ff5c728554e530bf83642b873eef68a11f555a8665.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

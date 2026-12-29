@@ -73,7 +73,19 @@ This week's desktop wallpaper features Jason Felix's Archive Trap art from *Zend
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/ea/5f/ea5f731e1712335005c1359caa11de244866f65431f93cbe62d492b40105c1d7.jpg">&#10;        <img alt="Archive Trap" src="https://i.ormos.uk/48/0c/480cfc10cdb7eaf8aba62868b4c593cbd6b5e6327312d0db9729ba817fd2c54a.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/46/cf/46cf3ba26ddb9984193a9aac74ad2584d789f9103e6b0010a4e6eabe1c3948e7.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ea/5f/ea5f731e1712335005c1359caa11de244866f65431f93cbe62d492b40105c1d7.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a8/9f/a89fa397b538d3281c2f67781bc9cf18068ebbb9bd46ed0ebff71e27204b68ec.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d1/69/d169dd1256531c6b67c06499e358de723065839fa87471097c55a9e640ce2ace.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4a/70/4a70fb7599c33dacd0893c7900fcd98f3261ae5837bba5a21622241ab5abcaf3.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Archive Trap" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Archive%20Trap&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ea/5f/ea5f731e1712335005c1359caa11de244866f65431f93cbe62d492b40105c1d7.jpg"><img alt="Archive Trap" src="https://i.ormos.uk/48/0c/480cfc10cdb7eaf8aba62868b4c593cbd6b5e6327312d0db9729ba817fd2c54a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/46/cf/46cf3ba26ddb9984193a9aac74ad2584d789f9103e6b0010a4e6eabe1c3948e7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ea/5f/ea5f731e1712335005c1359caa11de244866f65431f93cbe62d492b40105c1d7.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a8/9f/a89fa397b538d3281c2f67781bc9cf18068ebbb9bd46ed0ebff71e27204b68ec.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d1/69/d169dd1256531c6b67c06499e358de723065839fa87471097c55a9e640ce2ace.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4a/70/4a70fb7599c33dacd0893c7900fcd98f3261ae5837bba5a21622241ab5abcaf3.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Archive Trap" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Archive%20Trap&amp;options="></figure>
+</div>
 
   
   

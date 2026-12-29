@@ -83,6 +83,16 @@ This week's desktop wallpaper is Matt Cavotta's **Hobgoblin Dragoon** from the *
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/45/39/453994e347a0021f25168c1dba8aa08d52541435c497debd4588cb07240a10f0.jpg"><img alt="Hobgoblin Dragoon (1280x1024)" src="https://i.ormos.uk/e3/bb/e3bb458e3a5cb362ec9bac37a14027e428ce62f2c33b87304d8bb2c6a5decdb1.jpg"></a><br><a href="https://i.ormos.uk/45/39/453994e347a0021f25168c1dba8aa08d52541435c497debd4588cb07240a10f0.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/58/dc/58dceed1903c6ed8301e5a474765d19f66ada4d26bd4565a43c9162f6ea54325.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/6e/4a/6e4a732b2d7fe316bcb26712f42a84dab4026276e34f649d19ac19f65e090288.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Hobgoblin Dragoon" src="https://i.ormos.uk/33/1f/331f6ae7b0c8135ea6fed79ade616c0884afcf4825a84f59d4ebeccc92ccf337.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/45/39/453994e347a0021f25168c1dba8aa08d52541435c497debd4588cb07240a10f0.jpg"><img alt="Hobgoblin Dragoon (1280x1024)" src="https://i.ormos.uk/e3/bb/e3bb458e3a5cb362ec9bac37a14027e428ce62f2c33b87304d8bb2c6a5decdb1.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/45/39/453994e347a0021f25168c1dba8aa08d52541435c497debd4588cb07240a10f0.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/58/dc/58dceed1903c6ed8301e5a474765d19f66ada4d26bd4565a43c9162f6ea54325.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6e/4a/6e4a732b2d7fe316bcb26712f42a84dab4026276e34f649d19ac19f65e090288.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Hobgoblin Dragoon" src="https://i.ormos.uk/33/1f/331f6ae7b0c8135ea6fed79ade616c0884afcf4825a84f59d4ebeccc92ccf337.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

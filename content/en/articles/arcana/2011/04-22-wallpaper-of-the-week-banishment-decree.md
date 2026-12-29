@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's Common Week wallpaper features a common. How's that for keeping to the theme? It's James Ryman's [Banishment Decree](https://web.archive.org/web/20110422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishment+Decree) artwork from *Mirrodin Besieged*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg">&#10;							<img alt="Banishment Decree" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/695_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/bb/2b/bb2bc511c9b099256010c3ca26b25707f931ec55351f2ff331b107088b743f3f.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/a7/a0/a7a0342d569d6fa356e3ddf21b21c0ed84d3950a2b273dcdf16cb13bdd7e9c27.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fb/26/fb26247d9955c120592e411e47a25fe71e822d174eff316f1f1456b5f0c8944c.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ce/49/ce49f02a42a6b3c86f5dee014375d1aefffe302a7386cdd9b303f3d9c734bffd.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Banishment Decree" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Banishment+Decree"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg"><img alt="Banishment Decree" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/695_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/bb/2b/bb2bc511c9b099256010c3ca26b25707f931ec55351f2ff331b107088b743f3f.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a7/a0/a7a0342d569d6fa356e3ddf21b21c0ed84d3950a2b273dcdf16cb13bdd7e9c27.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fb/26/fb26247d9955c120592e411e47a25fe71e822d174eff316f1f1456b5f0c8944c.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ce/49/ce49f02a42a6b3c86f5dee014375d1aefffe302a7386cdd9b303f3d9c734bffd.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Banishment Decree" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Banishment+Decree"></figure>
+</div>
 
   
   

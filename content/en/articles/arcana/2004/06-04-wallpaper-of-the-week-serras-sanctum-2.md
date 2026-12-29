@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Ciruelo's **Serra's Sanctum** from the *Urza's Saga* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1280x960.jpg&amp;origin=mtgcom_arcana_580"><img alt="Serra's Sanctum (1280x960)" src="https://i.ormos.uk/21/f1/21f10ec2cf4de39e4bab655edba09981b8e9b26eee367f0d9ca99df53bc48be4.jpg"></a><br><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1280x960.jpg&amp;origin=mtgcom_arcana_580">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1024x768.jpg&amp;origin=mtgcom_arcana_580">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_800x600.jpg&amp;origin=mtgcom_arcana_580">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Serra's Sanctum" src="https://i.ormos.uk/43/75/43750b19539c090ab0e03e45d067788c7265eb2e0c78101247e20084e74f2b23.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1280x960.jpg&amp;origin=mtgcom_arcana_580"><img alt="Serra's Sanctum (1280x960)" src="https://i.ormos.uk/21/f1/21f10ec2cf4de39e4bab655edba09981b8e9b26eee367f0d9ca99df53bc48be4.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1280x960.jpg&amp;origin=mtgcom_arcana_580">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_1024x768.jpg&amp;origin=mtgcom_arcana_580">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040604000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SerrasSanctum_800x600.jpg&amp;origin=mtgcom_arcana_580">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Serra's Sanctum" src="https://i.ormos.uk/43/75/43750b19539c090ab0e03e45d067788c7265eb2e0c78101247e20084e74f2b23.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

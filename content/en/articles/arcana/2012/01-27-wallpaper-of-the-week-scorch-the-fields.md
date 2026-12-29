@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Jaime Jones's intimidating **Scorch the Fields**, from *[Dark Ascension](https://web.archive.org/web/20120127000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg">&#10;							<img alt="Scorch the Fields" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/895_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/01/e5/01e580a4704b11829a3554331c3b0828f12c657942f2273109c1b5605fc884f9.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/3a/f6/3af6c479f885ec41a0d3a65c3bd37a488f607db8e6c0f477d43a37388cd22080.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/70/5e/705e2f9a6b33cfa7cea3fabbcca3e0c4b5cc26924515859ab5b62ed460bb8916.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/68/87/68878aace31e98951652c8277caa8c0c678cb3ed12ea5dbdd56b6d399cdaaefa.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><a href="https://web.archive.org/web/20120127000000/https://magic.wizards.com/en/node/653956"><img alt="Sorin, Lord of Innistrad" src="https://i.ormos.uk/ea/90/ea908ee0c9e1b486f4bb122e6eee5bae5f89b43c75ddb52c77ccf8c958e42c19.jpg"></a>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg"><img alt="Scorch the Fields" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/895_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/01/e5/01e580a4704b11829a3554331c3b0828f12c657942f2273109c1b5605fc884f9.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3a/f6/3af6c479f885ec41a0d3a65c3bd37a488f607db8e6c0f477d43a37388cd22080.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/70/5e/705e2f9a6b33cfa7cea3fabbcca3e0c4b5cc26924515859ab5b62ed460bb8916.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/68/87/68878aace31e98951652c8277caa8c0c678cb3ed12ea5dbdd56b6d399cdaaefa.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><a href="https://web.archive.org/web/20120127000000/https://magic.wizards.com/en/node/653956"><img alt="Sorin, Lord of Innistrad" src="https://i.ormos.uk/ea/90/ea908ee0c9e1b486f4bb122e6eee5bae5f89b43c75ddb52c77ccf8c958e42c19.jpg"></a></figure>
+</div>
 
   
   

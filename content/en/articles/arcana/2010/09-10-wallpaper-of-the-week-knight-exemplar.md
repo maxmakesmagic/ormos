@@ -80,7 +80,19 @@ This week's wallpaper features Jason Chan's Knight Exemplar artwork from *[**Mag
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/42/3e/423e53a88221e7463023d0f53be622e647906e348d90c93575d20430da8cd088.jpg">&#10;        <img alt="Knight Exemplar" src="https://i.ormos.uk/f2/8d/f28d85b335292de95e550691ef8147dd7029c7b6043c14b3197f4f8f53d278c1.jpg" title="Knight Exemplar">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c4/dc/c4dc8c88b64c7c1e88c0b1b0d9aae8ff7eb773bda3600abf395684bc0906a0bf.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/42/3e/423e53a88221e7463023d0f53be622e647906e348d90c93575d20430da8cd088.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/68/ea/68eac0f1357484eac866f12577784563da45a6a3253f4dd9e305bfb6809becf3.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/22/17/2217b0c70818204b458562b4f06f0c2a8df068e95264bfa931217a27d7051c76.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e7/9c/e79c9b9dc9cb7c3c4553f01b23301699b171315643514acd9554436bab95967a.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Knight Exemplar" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Knight%20Exemplar&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/42/3e/423e53a88221e7463023d0f53be622e647906e348d90c93575d20430da8cd088.jpg"><img alt="Knight Exemplar" src="https://i.ormos.uk/f2/8d/f28d85b335292de95e550691ef8147dd7029c7b6043c14b3197f4f8f53d278c1.jpg" title="Knight Exemplar"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c4/dc/c4dc8c88b64c7c1e88c0b1b0d9aae8ff7eb773bda3600abf395684bc0906a0bf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/42/3e/423e53a88221e7463023d0f53be622e647906e348d90c93575d20430da8cd088.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/68/ea/68eac0f1357484eac866f12577784563da45a6a3253f4dd9e305bfb6809becf3.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/22/17/2217b0c70818204b458562b4f06f0c2a8df068e95264bfa931217a27d7051c76.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e7/9c/e79c9b9dc9cb7c3c4553f01b23301699b171315643514acd9554436bab95967a.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Knight Exemplar" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Knight%20Exemplar&amp;options="></figure>
+</div>
 
   
   

@@ -83,7 +83,17 @@ This week's *premium* desktop wallpaper is Kaja Foglio's classic **Silhouette** 
 
   
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1280x960.jpg&amp;origin=mtgcom_arcana_790b"><img alt="Silhouette (1280x960)" src="https://i.ormos.uk/dc/7a/dc7a9518d053457cb22f4e98aec0ef309aaf678b0672770f24e7a43c96d4271d.jpg"></a><br><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1280x960.jpg&amp;origin=mtgcom_arcana_790b">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1024x768.jpg&amp;origin=mtgcom_arcana_790b">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_800x600.jpg&amp;origin=mtgcom_arcana_790b">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Silhouette" src="https://i.ormos.uk/28/77/2877499dad7691a18af5d988f55e9225eace78f120ab4ccda7e6111ecb2b13d1.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1280x960.jpg&amp;origin=mtgcom_arcana_790b"><img alt="Silhouette (1280x960)" src="https://i.ormos.uk/dc/7a/dc7a9518d053457cb22f4e98aec0ef309aaf678b0672770f24e7a43c96d4271d.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1280x960.jpg&amp;origin=mtgcom_arcana_790b">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_1024x768.jpg&amp;origin=mtgcom_arcana_790b">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SilhouettePremium_800x600.jpg&amp;origin=mtgcom_arcana_790b">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Silhouette" src="https://i.ormos.uk/28/77/2877499dad7691a18af5d988f55e9225eace78f120ab4ccda7e6111ecb2b13d1.jpg"></figure>
+</div>
 
 *You are logged into magicthegathering.com Premium!*
 

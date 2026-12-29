@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is that legendary hippo-generator from *Alliances*, Amy Weber's **Phelddagrif**. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_760"><img alt="Phelddagrif (1280x960)" src="https://i.ormos.uk/4a/52/4a52f642bd889c494339fcfa8c33434c4d164735af6f84b9905bd8d5484b903e.jpg"></a><br><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_760">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1024x768.jpg&amp;origin=mtgcom_arcana_760">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_800x600.jpg&amp;origin=mtgcom_arcana_760">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Phelddagrif" src="https://i.ormos.uk/de/a5/dea5879c97669ea7ab8144893242cfe8a0f99f3be324258cfc7cac27fb788885.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_760"><img alt="Phelddagrif (1280x960)" src="https://i.ormos.uk/4a/52/4a52f642bd889c494339fcfa8c33434c4d164735af6f84b9905bd8d5484b903e.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_760">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_1024x768.jpg&amp;origin=mtgcom_arcana_760">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050218000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Phelddagrif_800x600.jpg&amp;origin=mtgcom_arcana_760">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Phelddagrif" src="https://i.ormos.uk/de/a5/dea5879c97669ea7ab8144893242cfe8a0f99f3be324258cfc7cac27fb788885.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

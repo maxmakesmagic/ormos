@@ -83,6 +83,16 @@ This week's desktop wallpaper is Adam Rex's **Masumaro, First to Live** from the
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/2e/96/2e9695de9eda2a20a52f3a3b810ac08288069ad41cb8f8256acddc7a706bfd50.jpg"><img alt="Masumaro, First to Live (1280x960)" src="https://i.ormos.uk/66/3e/663ef6d110ed95388b04ed58a4c37089f260efdfb84309d659e6dc66e8ad57a5.jpg"></a><br><a href="https://i.ormos.uk/2e/96/2e9695de9eda2a20a52f3a3b810ac08288069ad41cb8f8256acddc7a706bfd50.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/81/84/81848c371073982fa6613ae1f46227ada2a8b83cb43b14323cb8283c0f70cb3c.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/61/e1/61e1ae69f57f364e91e09a8fc7e911acc3998d2972b6ebf13421e3e8a4879eec.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Masumaro, First to Live" src="https://i.ormos.uk/a1/dc/a1dc88f7393b0300ad242c934ac23bb92f825b32fc1fb03ac683265effe24eaf.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/2e/96/2e9695de9eda2a20a52f3a3b810ac08288069ad41cb8f8256acddc7a706bfd50.jpg"><img alt="Masumaro, First to Live (1280x960)" src="https://i.ormos.uk/66/3e/663ef6d110ed95388b04ed58a4c37089f260efdfb84309d659e6dc66e8ad57a5.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/2e/96/2e9695de9eda2a20a52f3a3b810ac08288069ad41cb8f8256acddc7a706bfd50.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/81/84/81848c371073982fa6613ae1f46227ada2a8b83cb43b14323cb8283c0f70cb3c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/61/e1/61e1ae69f57f364e91e09a8fc7e911acc3998d2972b6ebf13421e3e8a4879eec.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Masumaro, First to Live" src="https://i.ormos.uk/a1/dc/a1dc88f7393b0300ad242c934ac23bb92f825b32fc1fb03ac683265effe24eaf.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

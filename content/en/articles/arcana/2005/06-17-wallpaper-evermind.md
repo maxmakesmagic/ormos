@@ -83,6 +83,16 @@ This week's desktop wallpaper is Matt Thompson's **Evermind** from the *Saviors 
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/69/a4/69a42b04823f25fda7e01092f33ef57f55105ecd7910543330ce3d20bff09a14.jpg"><img alt="Evermind (1280x960)" src="https://i.ormos.uk/87/f5/87f56c2056e3b884fc9c12c7bdf0d6237593a662c1b91151bf763049f812c88b.jpg"></a><br><a href="https://i.ormos.uk/69/a4/69a42b04823f25fda7e01092f33ef57f55105ecd7910543330ce3d20bff09a14.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/75/96/7596f09d0337b7f7c126add0005b79dcc7ba41547cde45d7295d9a7d9f389f37.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/5c/51/5c519a2796837c0ecd5139847f8e06c69e258dd6db292276e0b93b1ccf921098.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Evermind" src="https://i.ormos.uk/19/6b/196b82168d3e40b2cec8fe487461e787940bf976aa589c98ed50fb35f97c9750.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/69/a4/69a42b04823f25fda7e01092f33ef57f55105ecd7910543330ce3d20bff09a14.jpg"><img alt="Evermind (1280x960)" src="https://i.ormos.uk/87/f5/87f56c2056e3b884fc9c12c7bdf0d6237593a662c1b91151bf763049f812c88b.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/69/a4/69a42b04823f25fda7e01092f33ef57f55105ecd7910543330ce3d20bff09a14.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/75/96/7596f09d0337b7f7c126add0005b79dcc7ba41547cde45d7295d9a7d9f389f37.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5c/51/5c519a2796837c0ecd5139847f8e06c69e258dd6db292276e0b93b1ccf921098.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Evermind" src="https://i.ormos.uk/19/6b/196b82168d3e40b2cec8fe487461e787940bf976aa589c98ed50fb35f97c9750.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080504001217/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

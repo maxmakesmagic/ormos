@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Jim Murray's **[Wakestone Gargoyle](https://w
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/f2/7c/f27c7f37c6321c2e58cfa283a2c4e4c290ac954c60d7cd2513acfd07d24a73b8.jpg"><img alt="Wakestone Gargoyle (1280x1024)" src="https://i.ormos.uk/c5/22/c522f0672a9fc04c775837708efb817e872b54a592569734cf6615a82e20b8a1.jpg"></a><br><a href="https://i.ormos.uk/f2/7c/f27c7f37c6321c2e58cfa283a2c4e4c290ac954c60d7cd2513acfd07d24a73b8.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/a3/41/a341c755e2331370f7773d0053157c593a61d2eaafb746f1a3b49da5bd0080b7.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/15/f1/15f1a557abfda883c7724d0e81ef0fe0c8cfbe6e1b224b997a4b749a73bc4c1f.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Wakestone Gargoyle" src="https://i.ormos.uk/51/ca/51ca61ec3c94ca5156a71f787428c059c654d1ee2a4ac408653dcba758f45873.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f2/7c/f27c7f37c6321c2e58cfa283a2c4e4c290ac954c60d7cd2513acfd07d24a73b8.jpg"><img alt="Wakestone Gargoyle (1280x1024)" src="https://i.ormos.uk/c5/22/c522f0672a9fc04c775837708efb817e872b54a592569734cf6615a82e20b8a1.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f2/7c/f27c7f37c6321c2e58cfa283a2c4e4c290ac954c60d7cd2513acfd07d24a73b8.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/41/a341c755e2331370f7773d0053157c593a61d2eaafb746f1a3b49da5bd0080b7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/15/f1/15f1a557abfda883c7724d0e81ef0fe0c8cfbe6e1b224b997a4b749a73bc4c1f.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Wakestone Gargoyle" src="https://i.ormos.uk/51/ca/51ca61ec3c94ca5156a71f787428c059c654d1ee2a4ac408653dcba758f45873.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

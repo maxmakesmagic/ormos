@@ -76,7 +76,19 @@ This week's wallpaper features rk post's artwork for **Snow Mercy**, this year's
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/70/5b/705b6d89b00d64cc5a6b5e47348c93854affb927d2f3874d29b79a09f1c3879e.jpg">&#10;        <img alt="Snow Mercy" src="https://i.ormos.uk/8b/af/8baf635252052ab7f88b0291e3901eaf220514d35a3e2a943ae1148ead10f4f8.jpg" title="Snow Mercy">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/83/61/8361f99e12770e81902590fe247e9e8a3e527b31db6fff67c91d8c65021c53c4.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/70/5b/705b6d89b00d64cc5a6b5e47348c93854affb927d2f3874d29b79a09f1c3879e.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/cd/af/cdaf971b51e37dd0bca28c5134f11ca3cab84f3275ad3bf30e48dc85ea0b9a83.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/15/d8/15d8cd39e50b8910780c9236634aca605db835be85c92136170ddf0bb1d8b8af.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a5/f2/a5f2f0252e5a7fc3fc2c227e7a98156da7c29d6ee9b72a7f73921f2d89b3945c.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Snow Mercy" src="https://i.ormos.uk/cf/03/cf0310495365f467018ab9cbaad75cb6e983bafa80b452bee780b6f4c6c814a4.jpg" title="Snow Mercy">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/70/5b/705b6d89b00d64cc5a6b5e47348c93854affb927d2f3874d29b79a09f1c3879e.jpg"><img alt="Snow Mercy" src="https://i.ormos.uk/8b/af/8baf635252052ab7f88b0291e3901eaf220514d35a3e2a943ae1148ead10f4f8.jpg" title="Snow Mercy"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/83/61/8361f99e12770e81902590fe247e9e8a3e527b31db6fff67c91d8c65021c53c4.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/70/5b/705b6d89b00d64cc5a6b5e47348c93854affb927d2f3874d29b79a09f1c3879e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/cd/af/cdaf971b51e37dd0bca28c5134f11ca3cab84f3275ad3bf30e48dc85ea0b9a83.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/15/d8/15d8cd39e50b8910780c9236634aca605db835be85c92136170ddf0bb1d8b8af.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a5/f2/a5f2f0252e5a7fc3fc2c227e7a98156da7c29d6ee9b72a7f73921f2d89b3945c.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Snow Mercy" src="https://i.ormos.uk/cf/03/cf0310495365f467018ab9cbaad75cb6e983bafa80b452bee780b6f4c6c814a4.jpg" title="Snow Mercy"></figure>
+</div>
 
   
   

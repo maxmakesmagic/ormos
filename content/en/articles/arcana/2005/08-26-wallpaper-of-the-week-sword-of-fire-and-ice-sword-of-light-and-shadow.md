@@ -91,10 +91,30 @@ This week we're doubly equipped with desktop wallpaper. Here are Mark Zug's **Sw
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/a9/3f/a93f5282ac34383aa020487207427594cf1d56604718dd3ec9097c7aae0d6863.jpg"><img alt="Sword of Fire and Ice (1280x960)" src="https://i.ormos.uk/31/7a/317ab12002d509b4a77ddc595f919bffd76f3e2224e3a812bc28fa33504b1485.jpg"></a><br><a href="https://i.ormos.uk/a9/3f/a93f5282ac34383aa020487207427594cf1d56604718dd3ec9097c7aae0d6863.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/37/26/3726601c58217512b2ed8168b8cb8dd66a2a05eb0ef894a0e4d407890c5ed809.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/b9/b0/b9b0e55badc384fcf8e2d9d0cac9b8899822d2d7ae2b00c79db485a8f502e146.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Sword of Fire and Ice" src="https://i.ormos.uk/52/84/5284305f0da10b51327c72b7b29d3b586795bf2201d492cba5184e4d8258b81d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/a9/3f/a93f5282ac34383aa020487207427594cf1d56604718dd3ec9097c7aae0d6863.jpg"><img alt="Sword of Fire and Ice (1280x960)" src="https://i.ormos.uk/31/7a/317ab12002d509b4a77ddc595f919bffd76f3e2224e3a812bc28fa33504b1485.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a9/3f/a93f5282ac34383aa020487207427594cf1d56604718dd3ec9097c7aae0d6863.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/37/26/3726601c58217512b2ed8168b8cb8dd66a2a05eb0ef894a0e4d407890c5ed809.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b9/b0/b9b0e55badc384fcf8e2d9d0cac9b8899822d2d7ae2b00c79db485a8f502e146.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Sword of Fire and Ice" src="https://i.ormos.uk/52/84/5284305f0da10b51327c72b7b29d3b586795bf2201d492cba5184e4d8258b81d.jpg"></figure>
+</div>
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/81/99/819953f86662fe3b740f32709f630b68fe62ae2d583c00924c331d40ec3f8e6b.jpg"><img alt="Sword of Light and Shadow (1280x960)" src="https://i.ormos.uk/b5/5d/b55d8da047b1e118bc8d5ea6bb397b1da2554a58186bcc6c58ec5d48b242646b.jpg"></a><br><a href="https://i.ormos.uk/81/99/819953f86662fe3b740f32709f630b68fe62ae2d583c00924c331d40ec3f8e6b.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/47/d8/47d891c12492e9f519548c7bba3ee0da33a88aea505794c0880795992045bfdf.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/95/f6/95f68fe72f108440c32aa3031077a86c3672900cc188f45d72b74e09ed510c7b.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Sword of Light and Shadow" src="https://i.ormos.uk/93/ef/93ef8fd2243efbaf62019b71c8710830dc0a9f258c479e48d6c73347bd4b77f1.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/81/99/819953f86662fe3b740f32709f630b68fe62ae2d583c00924c331d40ec3f8e6b.jpg"><img alt="Sword of Light and Shadow (1280x960)" src="https://i.ormos.uk/b5/5d/b55d8da047b1e118bc8d5ea6bb397b1da2554a58186bcc6c58ec5d48b242646b.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/81/99/819953f86662fe3b740f32709f630b68fe62ae2d583c00924c331d40ec3f8e6b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/47/d8/47d891c12492e9f519548c7bba3ee0da33a88aea505794c0880795992045bfdf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/95/f6/95f68fe72f108440c32aa3031077a86c3672900cc188f45d72b74e09ed510c7b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Sword of Light and Shadow" src="https://i.ormos.uk/93/ef/93ef8fd2243efbaf62019b71c8710830dc0a9f258c479e48d6c73347bd4b77f1.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

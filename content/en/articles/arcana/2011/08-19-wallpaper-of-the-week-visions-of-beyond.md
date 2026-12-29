@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Terese Nielsen's evocative [Visions of Beyond](https://web.archive.org/web/20110819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110819000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg">&#10;							<img alt="Visions of Beyond" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/780_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/ee/85/ee8584c9f7d936cb75abe384546821b47091e025464489a7daf9bb57b1457991.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e4/e7/e4e7806c94ccb1c486a7ac0595b3764d1da2f488abd24daca93336df2a77955a.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e8/03/e8030bc451b2b6afab52b79c12750d1ddaa9bd995b48eabbf7f05e49a36687a2.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bc/96/bc96c4363bd551190d1acb92a0833e193794f4016c70cf54cb2cd7fb57c860d8.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Visions of Beyond" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Visions+of+Beyond"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg"><img alt="Visions of Beyond" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/780_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ee/85/ee8584c9f7d936cb75abe384546821b47091e025464489a7daf9bb57b1457991.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e4/e7/e4e7806c94ccb1c486a7ac0595b3764d1da2f488abd24daca93336df2a77955a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e8/03/e8030bc451b2b6afab52b79c12750d1ddaa9bd995b48eabbf7f05e49a36687a2.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bc/96/bc96c4363bd551190d1acb92a0833e193794f4016c70cf54cb2cd7fb57c860d8.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Visions of Beyond" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Visions+of+Beyond"></figure>
+</div>
 
   
   

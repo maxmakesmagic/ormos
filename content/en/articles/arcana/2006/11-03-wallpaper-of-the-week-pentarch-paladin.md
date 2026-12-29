@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Jim Murray's **[Pentarch Paladin](https://web
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/24/c2/24c2aee0d03aa5c5a5233de82f601dc2518f711f5dd2a09fde1fd7d2143530ce.jpg"><img alt="Pentarch Paladin (1280x1024)" src="https://i.ormos.uk/da/5d/da5d584b45135601fdc4c07c25c6ff33c61a91c85ad58faceb4c6ce94e432570.jpg"></a><br><a href="https://i.ormos.uk/24/c2/24c2aee0d03aa5c5a5233de82f601dc2518f711f5dd2a09fde1fd7d2143530ce.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/1d/77/1d77d474261bd49f7045dc60bc2b9f749fcdb9eeffa0bba2b86d4d1406b0beeb.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/1d/18/1d18732b1ccbe526a9911e9390a96c2bc3357a9641fe21a7b4efaeadaf5ee8a1.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Pentarch Paladin" src="https://i.ormos.uk/82/61/82618e1e15b0d137deb252822e22c70942e0c792b02525f8f55a237726f288d9.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/24/c2/24c2aee0d03aa5c5a5233de82f601dc2518f711f5dd2a09fde1fd7d2143530ce.jpg"><img alt="Pentarch Paladin (1280x1024)" src="https://i.ormos.uk/da/5d/da5d584b45135601fdc4c07c25c6ff33c61a91c85ad58faceb4c6ce94e432570.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/24/c2/24c2aee0d03aa5c5a5233de82f601dc2518f711f5dd2a09fde1fd7d2143530ce.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1d/77/1d77d474261bd49f7045dc60bc2b9f749fcdb9eeffa0bba2b86d4d1406b0beeb.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1d/18/1d18732b1ccbe526a9911e9390a96c2bc3357a9641fe21a7b4efaeadaf5ee8a1.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Pentarch Paladin" src="https://i.ormos.uk/82/61/82618e1e15b0d137deb252822e22c70942e0c792b02525f8f55a237726f288d9.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

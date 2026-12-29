@@ -83,6 +83,16 @@ This week's desktop wallpaper is Shishizaru's **Eternal Dominion** from the *Sav
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/f8/07/f80755e465423c0cb924dadab24921027222fbd3a355eed2f4dcd66e6ce2b05e.jpg"><img alt="Eternal Dominion (1280x960)" src="https://i.ormos.uk/38/62/38620ed7fb1680860bed50cd9c46406c14284c23871296b11df12c0b945150a8.jpg"></a><br><a href="https://i.ormos.uk/f8/07/f80755e465423c0cb924dadab24921027222fbd3a355eed2f4dcd66e6ce2b05e.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/4a/51/4a515b488f120fe751d929aacd26319d2f925f16933d545d902df36bafffaec9.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/90/dd/90ddb3a9cd455c9bd9c407e029835532ad9039bda951b4d7d52f8a441cfb5511.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Eternal Dominion" src="https://i.ormos.uk/9d/55/9d55f94b9a92574675013b314a1594304b79f621b9786e7eafefa1f7a510b796.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f8/07/f80755e465423c0cb924dadab24921027222fbd3a355eed2f4dcd66e6ce2b05e.jpg"><img alt="Eternal Dominion (1280x960)" src="https://i.ormos.uk/38/62/38620ed7fb1680860bed50cd9c46406c14284c23871296b11df12c0b945150a8.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f8/07/f80755e465423c0cb924dadab24921027222fbd3a355eed2f4dcd66e6ce2b05e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4a/51/4a515b488f120fe751d929aacd26319d2f925f16933d545d902df36bafffaec9.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/90/dd/90ddb3a9cd455c9bd9c407e029835532ad9039bda951b4d7d52f8a441cfb5511.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Eternal Dominion" src="https://i.ormos.uk/9d/55/9d55f94b9a92574675013b314a1594304b79f621b9786e7eafefa1f7a510b796.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

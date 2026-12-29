@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is Terese Nielsen's **Gaea's Skyfolk** from *Apocalypse*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg"></a><br><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_800x600.jpg&amp;origin=mtgcom_arcana_488">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Gaea's Skyfolk" src="https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_800x600.jpg&amp;origin=mtgcom_arcana_488">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Gaea's Skyfolk" src="https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

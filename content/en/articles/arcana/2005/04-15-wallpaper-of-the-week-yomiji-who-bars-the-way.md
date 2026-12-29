@@ -83,6 +83,16 @@ This week's desktop wallpaper is Hideaki Takamura's excellent piece, **Yomiji, W
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/21/f5/21f54f2142f371d6b49f69fd50db3708cbd79b2ec08101769fa3f25e0bfd655c.jpg"><img alt="Yomiji, Who Bars the Way (1280x960)" src="https://i.ormos.uk/fc/dc/fcdca09f6b4fba64a98df12348181811050c7adccd1e1db756f2eed13f06b983.jpg"></a><br><a href="https://i.ormos.uk/21/f5/21f54f2142f371d6b49f69fd50db3708cbd79b2ec08101769fa3f25e0bfd655c.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/9f/37/9f375dc41c39493a1cb339c9b0236c92180d819101dfb7829f4da91f378934ae.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/58/23/582352630485d5bad5fbba560c5c4bb7803422e543b837a03f35f7f401c7e9f7.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Yomiji, Who Bars the Way" src="https://i.ormos.uk/d1/05/d105e807ba61aaebb2f5b3113bef7c9f239dbc9c4ad1685a88dee2a5bd6e4a4f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/21/f5/21f54f2142f371d6b49f69fd50db3708cbd79b2ec08101769fa3f25e0bfd655c.jpg"><img alt="Yomiji, Who Bars the Way (1280x960)" src="https://i.ormos.uk/fc/dc/fcdca09f6b4fba64a98df12348181811050c7adccd1e1db756f2eed13f06b983.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/21/f5/21f54f2142f371d6b49f69fd50db3708cbd79b2ec08101769fa3f25e0bfd655c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9f/37/9f375dc41c39493a1cb339c9b0236c92180d819101dfb7829f4da91f378934ae.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/58/23/582352630485d5bad5fbba560c5c4bb7803422e543b837a03f35f7f401c7e9f7.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Yomiji, Who Bars the Way" src="https://i.ormos.uk/d1/05/d105e807ba61aaebb2f5b3113bef7c9f239dbc9c4ad1685a88dee2a5bd6e4a4f.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

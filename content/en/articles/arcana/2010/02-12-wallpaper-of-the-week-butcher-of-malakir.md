@@ -72,7 +72,19 @@ This week's desktop wallpaper features Jason Chan's Butcher of Malakir art from 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/65/7d/657d7c44d576227de9c4cf8ca5ea868d6bbde043d36c7cde62354b802473277c.jpg">&#10;        <img alt="Butcher of Malakir" src="https://i.ormos.uk/a0/a3/a0a393362578f55a24e9067b42697dd546204973a9d43d34fb0cca0932535200.jpg" title="Butcher of Malakir">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/7b/b4/7bb4c41f78a5908741b41f787c44cca3aaa8ea8b3d122ca5b97051e950a63b32.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/65/7d/657d7c44d576227de9c4cf8ca5ea868d6bbde043d36c7cde62354b802473277c.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f9/e6/f9e63a4ecbde7ef467ab8e77a978c90c32a4d8802d17f0da8568102c4e8259a9.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/67/9a/679a113a8d67671a17fcf1c20c5c916daaa4048a57b5a43ad8a48e384380652d.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d2/6c/d26c33fb14ba5e0fb093b46083c6e6444a26000abeddefc10158fea9cc0b76e1.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Butcher of Malakir" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Butcher%20of%20Malakir&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/65/7d/657d7c44d576227de9c4cf8ca5ea868d6bbde043d36c7cde62354b802473277c.jpg"><img alt="Butcher of Malakir" src="https://i.ormos.uk/a0/a3/a0a393362578f55a24e9067b42697dd546204973a9d43d34fb0cca0932535200.jpg" title="Butcher of Malakir"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/7b/b4/7bb4c41f78a5908741b41f787c44cca3aaa8ea8b3d122ca5b97051e950a63b32.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/65/7d/657d7c44d576227de9c4cf8ca5ea868d6bbde043d36c7cde62354b802473277c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f9/e6/f9e63a4ecbde7ef467ab8e77a978c90c32a4d8802d17f0da8568102c4e8259a9.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/67/9a/679a113a8d67671a17fcf1c20c5c916daaa4048a57b5a43ad8a48e384380652d.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d2/6c/d26c33fb14ba5e0fb093b46083c6e6444a26000abeddefc10158fea9cc0b76e1.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Butcher of Malakir" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Butcher%20of%20Malakir&amp;options="></figure>
+</div>
 
   
   

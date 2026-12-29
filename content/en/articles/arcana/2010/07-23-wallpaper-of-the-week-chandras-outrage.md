@@ -72,7 +72,19 @@ This week's wallpaper features Christopher Moeller's Chandra's Outrage artwork f
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">&#10;        <img alt="Chandra's Outrage" src="http://media.wizards.com/images/magic/daily/arcana/500_thumb.jpg" title="Chandra's Outrage">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/07/f4/07f47395e4af93996ae7210f589901e3ed041cc8662dfb0737db951b01c1cb8a.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b4/b4/b4b4ad18e32ae9803b73203e339d9de3a5312e08d62a89df655572ab7e31df29.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/eb/ea/ebea54da65dab339c1465164d9c086cfcc0dc6c63ee5b51ba5a0ac37ce3fd6c8.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Chandra's Outrage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Chandra%27s%20Outrage&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg"><img alt="Chandra's Outrage" src="http://media.wizards.com/images/magic/daily/arcana/500_thumb.jpg" title="Chandra's Outrage"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/07/f4/07f47395e4af93996ae7210f589901e3ed041cc8662dfb0737db951b01c1cb8a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b4/b4/b4b4ad18e32ae9803b73203e339d9de3a5312e08d62a89df655572ab7e31df29.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/eb/ea/ebea54da65dab339c1465164d9c086cfcc0dc6c63ee5b51ba5a0ac37ce3fd6c8.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Chandra's Outrage" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Chandra%27s%20Outrage&amp;options="></figure>
+</div>
 
   
   

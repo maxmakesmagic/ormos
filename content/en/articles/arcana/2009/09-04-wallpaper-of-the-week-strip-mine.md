@@ -73,7 +73,19 @@ This week's desktop wallpaper features John Avon's Strip Mine art from *From the
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/79/63/796314f7ba25302c2da9695bee136852cc0b150ebfb5bc66a5a489cc1085ab0e.jpg">&#10;        <img alt="Strip Mine" src="https://i.ormos.uk/1f/c2/1fc218879bb6ec39f7daa50270a2af9d41b8cb9230be51367128666e09e028e1.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/48/4e/484efeb643ae2171caeeb810773eb04d85aaeb8a1e76569e6d97b43c694e4d0d.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/79/63/796314f7ba25302c2da9695bee136852cc0b150ebfb5bc66a5a489cc1085ab0e.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/22/3b/223b9b97a848eb6d6b8c3a6a9fe9175996bd386e723ec99288a3ce648a0c0abc.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/57/d4/57d48c20d0e18e23d664626087837983956ed53bf11c8dc5e8040e654f6b6918.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4c/71/4c714e0f777dcbb0e6ab13b4de48110af631ffa6db0532a6dd01fceb4a534513.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Strip Mine" src="https://i.ormos.uk/05/8c/058c5a168748bf3a8f5d46a9a50a4ba7f977a6a3267bae9b918a8240edf73c3c.jpg" title="Strip Mine">&#10;        </div>&#10;      </a>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/79/63/796314f7ba25302c2da9695bee136852cc0b150ebfb5bc66a5a489cc1085ab0e.jpg"><img alt="Strip Mine" src="https://i.ormos.uk/1f/c2/1fc218879bb6ec39f7daa50270a2af9d41b8cb9230be51367128666e09e028e1.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/48/4e/484efeb643ae2171caeeb810773eb04d85aaeb8a1e76569e6d97b43c694e4d0d.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/79/63/796314f7ba25302c2da9695bee136852cc0b150ebfb5bc66a5a489cc1085ab0e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/22/3b/223b9b97a848eb6d6b8c3a6a9fe9175996bd386e723ec99288a3ce648a0c0abc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/57/d4/57d48c20d0e18e23d664626087837983956ed53bf11c8dc5e8040e654f6b6918.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4c/71/4c714e0f777dcbb0e6ab13b4de48110af631ffa6db0532a6dd01fceb4a534513.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Strip Mine" src="https://i.ormos.uk/05/8c/058c5a168748bf3a8f5d46a9a50a4ba7f977a6a3267bae9b918a8240edf73c3c.jpg" title="Strip Mine"></figure>
+</div>
 
   
   

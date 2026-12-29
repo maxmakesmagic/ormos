@@ -98,6 +98,16 @@ This week's desktop wallpaper is Jim Murray's **[Radha, Heir To Keld](https://we
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg"><img alt="Radha (1280x1024)" src="https://i.ormos.uk/88/ef/88ef277316e6226e387fee6aeb74a5ab86b4ad8731e511931f3c9e15dcdbb119.jpg" title="Radha (1280x1024)"></a><br><br><a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/5c/c8/5cc8f834cf8a192f2c1d99a62207be6bbe850c657bc70754e557568fb5addaac.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/ab/5f/ab5f290ea50f59a6f08bee136b40b1d5820d953f0d9a4d86e58668c987a6649d.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Radha, Heir to Keld" src="https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg"><img alt="Radha (1280x1024)" src="https://i.ormos.uk/88/ef/88ef277316e6226e387fee6aeb74a5ab86b4ad8731e511931f3c9e15dcdbb119.jpg" title="Radha (1280x1024)"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5c/c8/5cc8f834cf8a192f2c1d99a62207be6bbe850c657bc70754e557568fb5addaac.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ab/5f/ab5f290ea50f59a6f08bee136b40b1d5820d953f0d9a4d86e58668c987a6649d.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Radha, Heir to Keld" src="https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080501130156/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

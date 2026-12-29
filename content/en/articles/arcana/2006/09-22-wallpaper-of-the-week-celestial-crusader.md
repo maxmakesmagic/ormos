@@ -84,6 +84,16 @@ T this week's desktop wallpaper is Jim Murray's **Celestial Crusader** from the 
 
 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg">&#10;        <img alt="Celestial Crusader (1280x1024)" src="https://i.ormos.uk/e3/f6/e3f6e9bd5e80473a8080b0a59a91eb1cc65bfdf9145b146e804a6f3d0471e311.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/08/6a/086a97b4507f3ba3f9aa8400eebad04a4f7373f8ad81b93811852c0126650b5d.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/dc/98/dc980cf7c7961eb0be0b0560b0913e9115ae4474589ea8c0de52d27205bf1d10.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/12/fe/12fee070be00fa9fa6c091fdf606fa8cd78ba75200eed197b25042123d5e417f.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg"><img alt="Celestial Crusader (1280x1024)" src="https://i.ormos.uk/e3/f6/e3f6e9bd5e80473a8080b0a59a91eb1cc65bfdf9145b146e804a6f3d0471e311.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/08/6a/086a97b4507f3ba3f9aa8400eebad04a4f7373f8ad81b93811852c0126650b5d.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/dc/98/dc980cf7c7961eb0be0b0560b0913e9115ae4474589ea8c0de52d27205bf1d10.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img src="https://i.ormos.uk/12/fe/12fee070be00fa9fa6c091fdf606fa8cd78ba75200eed197b25042123d5e417f.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

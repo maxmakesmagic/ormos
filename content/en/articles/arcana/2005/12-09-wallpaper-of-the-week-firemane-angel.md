@@ -83,6 +83,16 @@ This week's desktop wallpaper is Matt Cavotta's **Firemane Angel** from *Ravnica
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/ed/7b/ed7be923f054206e07c5bbeebfc092e6223d8a96c6a9d6127ff40f3da25644c2.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/15/18/151810e795633d983c99f296b684cbaa88b6cd55c8e533a9f181d83cf346fb4a.jpg"></a><br><a href="https://i.ormos.uk/ed/7b/ed7be923f054206e07c5bbeebfc092e6223d8a96c6a9d6127ff40f3da25644c2.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/a4/64/a4649ee06c40d215731abccc4488fe1a50b5503de5280836e927862f415c6e91.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/7a/e0/7ae0767fefb2390ba78043b2083778b2f62904e2a7f6cef2782600d99fc40be2.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Firemane Angel" src="https://i.ormos.uk/f0/53/f053424d06d59f22d34eeacebe18e5c77b9ce73169000b4350e99aeab7769ff4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ed/7b/ed7be923f054206e07c5bbeebfc092e6223d8a96c6a9d6127ff40f3da25644c2.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/15/18/151810e795633d983c99f296b684cbaa88b6cd55c8e533a9f181d83cf346fb4a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ed/7b/ed7be923f054206e07c5bbeebfc092e6223d8a96c6a9d6127ff40f3da25644c2.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a4/64/a4649ee06c40d215731abccc4488fe1a50b5503de5280836e927862f415c6e91.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7a/e0/7ae0767fefb2390ba78043b2083778b2f62904e2a7f6cef2782600d99fc40be2.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Firemane Angel" src="https://i.ormos.uk/f0/53/f053424d06d59f22d34eeacebe18e5c77b9ce73169000b4350e99aeab7769ff4.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

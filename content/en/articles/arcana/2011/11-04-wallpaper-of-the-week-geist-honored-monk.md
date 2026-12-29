@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Clint Cearley's revered [Geist-Honored Monk](https://web.archive.org/web/20111104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk), from [*Innistrad*](https://web.archive.org/web/20111104000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/20/2a/202abfd986fbf0325125e2e2c183a4558fdda561a03534416ce567ef1c562388.jpg">&#10;							<img alt="geisthonoredmonk" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/835_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/9a/0d/9a0dc8e268f2bdde4142e850d3035a535164b730ca4282a4b4b97c6a6265b44a.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/20/2a/202abfd986fbf0325125e2e2c183a4558fdda561a03534416ce567ef1c562388.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/7c/17/7c17ba9b89b417ec7883e1d61f588489b22f4a7509ccef7c2a3bef744820acfa.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b6/6a/b66a8befc9ba61d1d4f034ec2871f360928f277b12c9a03e49b026be30a86cb3.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/6a/0a/6a0a5329f55106122dec55f74893bbb2e32330e88dd4f85b39cfa12668b01d79.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Geist-Honored Monk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Geist-Honored+Monk"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/20/2a/202abfd986fbf0325125e2e2c183a4558fdda561a03534416ce567ef1c562388.jpg"><img alt="geisthonoredmonk" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/835_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/9a/0d/9a0dc8e268f2bdde4142e850d3035a535164b730ca4282a4b4b97c6a6265b44a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/20/2a/202abfd986fbf0325125e2e2c183a4558fdda561a03534416ce567ef1c562388.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7c/17/7c17ba9b89b417ec7883e1d61f588489b22f4a7509ccef7c2a3bef744820acfa.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b6/6a/b66a8befc9ba61d1d4f034ec2871f360928f277b12c9a03e49b026be30a86cb3.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6a/0a/6a0a5329f55106122dec55f74893bbb2e32330e88dd4f85b39cfa12668b01d79.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Geist-Honored Monk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Geist-Honored+Monk"></figure>
+</div>
 
   
   

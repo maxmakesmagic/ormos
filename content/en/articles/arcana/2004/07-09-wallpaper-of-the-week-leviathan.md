@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Mark Tedin's **Leviathan** from the *The Dark* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1280x960.jpg&amp;origin=mtgcom_arcana_603"><img alt="Leviathan (1280x960)" src="https://i.ormos.uk/05/98/059870b26b8e974a04e3f0f606cc778e66d633d8bbadc09ea8df2c506ca2bad2.jpg"></a><br><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1280x960.jpg&amp;origin=mtgcom_arcana_603">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1024x768.jpg&amp;origin=mtgcom_arcana_603">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_800x600.jpg&amp;origin=mtgcom_arcana_603">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Leviathan" src="https://i.ormos.uk/8e/39/8e3991173ff7d269bcc8b23022e7c38fa8f8a789c161ceed95a4d6454354d248.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1280x960.jpg&amp;origin=mtgcom_arcana_603"><img alt="Leviathan (1280x960)" src="https://i.ormos.uk/05/98/059870b26b8e974a04e3f0f606cc778e66d633d8bbadc09ea8df2c506ca2bad2.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1280x960.jpg&amp;origin=mtgcom_arcana_603">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_1024x768.jpg&amp;origin=mtgcom_arcana_603">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040709000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Leviathan_800x600.jpg&amp;origin=mtgcom_arcana_603">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Leviathan" src="https://i.ormos.uk/8e/39/8e3991173ff7d269bcc8b23022e7c38fa8f8a789c161ceed95a4d6454354d248.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

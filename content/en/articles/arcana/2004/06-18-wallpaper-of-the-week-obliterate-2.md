@@ -86,6 +86,16 @@ render_recovery:
 
 This week's desktop wallpaper is Kev Walker's **Obliterate** from the *Invasion* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1280x960.jpg&amp;origin=mtgcom_arcana_589"><img alt="Obliterate (1280x960)" src="https://i.ormos.uk/60/a8/60a886be165a5f6c9ead71ed467527075c5428d9211896535ca2645eab7034e3.jpg"></a><br><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1280x960.jpg&amp;origin=mtgcom_arcana_589">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1024x768.jpg&amp;origin=mtgcom_arcana_589">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_800x600.jpg&amp;origin=mtgcom_arcana_589">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/52/1e/521e78baadaa38dd8e972e6843279c604d356f8d69943fcd595a20faca70e8c3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1280x960.jpg&amp;origin=mtgcom_arcana_589"><img alt="Obliterate (1280x960)" src="https://i.ormos.uk/60/a8/60a886be165a5f6c9ead71ed467527075c5428d9211896535ca2645eab7034e3.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1280x960.jpg&amp;origin=mtgcom_arcana_589">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_1024x768.jpg&amp;origin=mtgcom_arcana_589">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040618000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Obliterate_800x600.jpg&amp;origin=mtgcom_arcana_589">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/52/1e/521e78baadaa38dd8e972e6843279c604d356f8d69943fcd595a20faca70e8c3.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Christopher Moeller's **Higure, the Still Wind** from *Betrayers of Kamigawa*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg"></a><br><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1024x768.jpg&amp;origin=mtgcom_arcana_750">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_800x600.jpg&amp;origin=mtgcom_arcana_750">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Higure, the Still Wind" src="https://i.ormos.uk/c0/2c/c02c6a4dabd3caa6ed7437de8c5d0fa565019e673e173b6d4d0f409b3b996172.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1024x768.jpg&amp;origin=mtgcom_arcana_750">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_800x600.jpg&amp;origin=mtgcom_arcana_750">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Higure, the Still Wind" src="https://i.ormos.uk/c0/2c/c02c6a4dabd3caa6ed7437de8c5d0fa565019e673e173b6d4d0f409b3b996172.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

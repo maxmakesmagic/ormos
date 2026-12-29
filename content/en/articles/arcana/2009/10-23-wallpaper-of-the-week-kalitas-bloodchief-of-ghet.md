@@ -73,7 +73,19 @@ This week's desktop wallpaper features Todd Lockwood's Kalitas, Bloodchief of Gh
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/23/da/23da58a62357ac017512a361040b4b07d2b0bff062143676fd56b13e2108b026.jpg">&#10;        <img alt="Kalitas, Bloodchief of Ghet" src="https://i.ormos.uk/86/d0/86d077a6910782cd0bb024581959d6c5d7e8a7516c471055eb374578894fc9d5.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/7a/5b/7a5b31e602eb142bb5006f1d542654454c3607bd9aae7aa1442265a4c6e3cdf6.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/23/da/23da58a62357ac017512a361040b4b07d2b0bff062143676fd56b13e2108b026.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/97/d8/97d8914bce18e90430567187e0892840c47dc6b565f1e4568804f35e81d832c4.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ab/14/ab14ce8112b61b037e537b508ec9ed48ece55c871786e6052062b75621d48b49.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c0/bb/c0bbafba9c175881ac6c18463ede83adbf8a297152052b9ef7eb1bd85a58ba90.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Kalitas, Bloodchief of Ghet" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Kalitas,%20Bloodchief%20of%20Ghet&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/23/da/23da58a62357ac017512a361040b4b07d2b0bff062143676fd56b13e2108b026.jpg"><img alt="Kalitas, Bloodchief of Ghet" src="https://i.ormos.uk/86/d0/86d077a6910782cd0bb024581959d6c5d7e8a7516c471055eb374578894fc9d5.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/7a/5b/7a5b31e602eb142bb5006f1d542654454c3607bd9aae7aa1442265a4c6e3cdf6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/23/da/23da58a62357ac017512a361040b4b07d2b0bff062143676fd56b13e2108b026.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/97/d8/97d8914bce18e90430567187e0892840c47dc6b565f1e4568804f35e81d832c4.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ab/14/ab14ce8112b61b037e537b508ec9ed48ece55c871786e6052062b75621d48b49.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c0/bb/c0bbafba9c175881ac6c18463ede83adbf8a297152052b9ef7eb1bd85a58ba90.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Kalitas, Bloodchief of Ghet" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Kalitas,%20Bloodchief%20of%20Ghet&amp;options="></figure>
+</div>
 
   
   

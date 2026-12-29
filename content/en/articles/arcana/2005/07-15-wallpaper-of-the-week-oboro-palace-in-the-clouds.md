@@ -83,6 +83,16 @@ This week's desktop wallpaper is Rob Alexander's **Oboro, Palace in the Clouds**
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/9f/c2/9fc2422a62ba2832e5f28e8b76169020acf5d05e49bf65b915c5cec6f2d9831e.jpg"><img alt="Oboro, Palace in the Clouds (1280x960)" src="https://i.ormos.uk/8a/4e/8a4e8b19196b90687ab3403404e764262387bec5945df85b012ee4a06ff4fabc.jpg"></a><br><a href="https://i.ormos.uk/9f/c2/9fc2422a62ba2832e5f28e8b76169020acf5d05e49bf65b915c5cec6f2d9831e.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/ae/24/ae24997a5bb090e0573dc49d73d60c7dfbf5522a53fbdf68ca5fcb98925f53bf.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/bc/03/bc0393e4063a65b45b7d8fcfd3e76df561bb89636409256df976b7d2092a85a8.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Oboro, Palace in the Clouds" src="https://i.ormos.uk/e4/39/e439a65958a4f5ad9eefdb8949b2ce0a90fc45449b56bbc029bc764d8600e638.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/9f/c2/9fc2422a62ba2832e5f28e8b76169020acf5d05e49bf65b915c5cec6f2d9831e.jpg"><img alt="Oboro, Palace in the Clouds (1280x960)" src="https://i.ormos.uk/8a/4e/8a4e8b19196b90687ab3403404e764262387bec5945df85b012ee4a06ff4fabc.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/9f/c2/9fc2422a62ba2832e5f28e8b76169020acf5d05e49bf65b915c5cec6f2d9831e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ae/24/ae24997a5bb090e0573dc49d73d60c7dfbf5522a53fbdf68ca5fcb98925f53bf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bc/03/bc0393e4063a65b45b7d8fcfd3e76df561bb89636409256df976b7d2092a85a8.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Oboro, Palace in the Clouds" src="https://i.ormos.uk/e4/39/e439a65958a4f5ad9eefdb8949b2ce0a90fc45449b56bbc029bc764d8600e638.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

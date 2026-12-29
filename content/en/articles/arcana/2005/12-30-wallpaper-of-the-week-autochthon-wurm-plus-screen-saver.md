@@ -95,6 +95,16 @@ As a bonus, download this screen saver that compiles the other five [Adult Swim 
 
 ### Wallpaper
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/43/f2/43f2f8b61488b31552143a0fe3df8946de490e605907de2c7d1bf7bb038609f5.jpg"><img alt="Autochthon Wurm (1280x960)" src="https://i.ormos.uk/4f/20/4f20049feae7a0cd83f35e98c99fa341d0248afbdaead47c97c61d21d29cf0d9.jpg"></a><br><a href="https://i.ormos.uk/43/f2/43f2f8b61488b31552143a0fe3df8946de490e605907de2c7d1bf7bb038609f5.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/10/ef/10ef0977f594db71dd231a43e7424a16f3e214e3f77e2375b76b39d1eae8bd10.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/17/d3/17d31ad752668efbbcaae6cc8b93c327966d787826c9436ebdd690c9efff9392.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Autochthon Wurm" src="https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/43/f2/43f2f8b61488b31552143a0fe3df8946de490e605907de2c7d1bf7bb038609f5.jpg"><img alt="Autochthon Wurm (1280x960)" src="https://i.ormos.uk/4f/20/4f20049feae7a0cd83f35e98c99fa341d0248afbdaead47c97c61d21d29cf0d9.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/43/f2/43f2f8b61488b31552143a0fe3df8946de490e605907de2c7d1bf7bb038609f5.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/10/ef/10ef0977f594db71dd231a43e7424a16f3e214e3f77e2375b76b39d1eae8bd10.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/17/d3/17d31ad752668efbbcaae6cc8b93c327966d787826c9436ebdd690c9efff9392.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Autochthon Wurm" src="https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

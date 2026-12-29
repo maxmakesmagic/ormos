@@ -79,6 +79,16 @@ render_recovery:
 
 This week's desktop wallpaper is Mark Tedin's famous art for **Necropotence** from the *Ice Age* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence.jpg&amp;origin=mtgcom_arcana_570"><img alt="Necropotence (1280x960)" src="https://i.ormos.uk/b8/33/b83393ae5d0340fce9f7827847083768940616f19e976178e0a0430f2a867ec3.jpg"></a><br><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_1280x960.jpg&amp;origin=mtgcom_arcana_570">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_1024x768.jpg&amp;origin=mtgcom_arcana_570">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_800x600.jpg&amp;origin=mtgcom_arcana_570">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence.jpg&amp;origin=mtgcom_arcana_570"><img alt="Necropotence (1280x960)" src="https://i.ormos.uk/b8/33/b83393ae5d0340fce9f7827847083768940616f19e976178e0a0430f2a867ec3.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_1280x960.jpg&amp;origin=mtgcom_arcana_570">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_1024x768.jpg&amp;origin=mtgcom_arcana_570">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040521000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Necropotence_800x600.jpg&amp;origin=mtgcom_arcana_570">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080422054043/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

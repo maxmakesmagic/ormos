@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Min Yum's mighty statue of Karn: [Shrine of Limitless Power](https://web.archive.org/web/20110520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Limitless+Power) from *New Phyrexia*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg">&#10;							<img alt="Shrine of Limitless Power" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/715_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/63/b1/63b132711832983fe614cb0c7ffbf8b36aee113ae10681b0fd7560b1b75f9837.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/a3/bc/a3bcc3e477a85aab06e4975b5c0072dc7456f59abd1152f445f79e30fbba33ad.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c9/79/c979ce4fc49b1001e09fdb8a2d192ee5164a40abf20443f16992f3b851b8a54b.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/05/c4/05c45cea8cb3bb1c5df7f7b7f889988a3d8331c95bc5f98b1e0fa8619b76d138.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Shrine of Limitless Power" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shrine+of+Limitless+Power"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg"><img alt="Shrine of Limitless Power" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/715_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/63/b1/63b132711832983fe614cb0c7ffbf8b36aee113ae10681b0fd7560b1b75f9837.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/bc/a3bcc3e477a85aab06e4975b5c0072dc7456f59abd1152f445f79e30fbba33ad.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/79/c979ce4fc49b1001e09fdb8a2d192ee5164a40abf20443f16992f3b851b8a54b.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/05/c4/05c45cea8cb3bb1c5df7f7b7f889988a3d8331c95bc5f98b1e0fa8619b76d138.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Shrine of Limitless Power" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shrine+of+Limitless+Power"></figure>
+</div>
 
   
   

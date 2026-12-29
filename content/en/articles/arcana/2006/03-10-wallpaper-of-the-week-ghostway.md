@@ -94,6 +94,16 @@ This week's desktop wallpaper is Jim Murray's **[Ghostway](https://web.archive.o
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/66/5e/665e440880cbb984ef8f0870d1d05df7068c5dc3d189ac2721d3163e641c060b.jpg"><img alt="Ghostway (1280x1024)" src="https://i.ormos.uk/ff/e4/ffe49c0f9c91d94b5161a80b8c9af4467ccb4d93d0d388d594e7457306526105.jpg"></a><br><a href="https://i.ormos.uk/66/5e/665e440880cbb984ef8f0870d1d05df7068c5dc3d189ac2721d3163e641c060b.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/1e/98/1e98fb1c8135d719565336ea32d25b5be621d729049f3c3836b69d60a2cd8948.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/ce/e1/cee105bc3548327ec0dc135279849feb62545641e40b8224382b15b8af512c6e.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ghostway" src="https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/66/5e/665e440880cbb984ef8f0870d1d05df7068c5dc3d189ac2721d3163e641c060b.jpg"><img alt="Ghostway (1280x1024)" src="https://i.ormos.uk/ff/e4/ffe49c0f9c91d94b5161a80b8c9af4467ccb4d93d0d388d594e7457306526105.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/66/5e/665e440880cbb984ef8f0870d1d05df7068c5dc3d189ac2721d3163e641c060b.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1e/98/1e98fb1c8135d719565336ea32d25b5be621d729049f3c3836b69d60a2cd8948.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ce/e1/cee105bc3548327ec0dc135279849feb62545641e40b8224382b15b8af512c6e.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Ghostway" src="https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

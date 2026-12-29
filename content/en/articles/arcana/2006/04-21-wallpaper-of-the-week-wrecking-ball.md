@@ -91,7 +91,17 @@ T this week's desktop wallpaper is Ron Spears's **[Wrecking Ball](https://web.ar
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/b4/e5/b4e5d109def0c3cbea475afea8c25776d4af00a6310ec7d208c88f0d90cd15e5.jpg">&#10;        <img alt="Wrecking Ball (1280x1024)" src="https://i.ormos.uk/61/6e/616ec081424564e17826b23c29a64fc1575b4db0fca3c1684fcda8cb44bad556.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b4/e5/b4e5d109def0c3cbea475afea8c25776d4af00a6310ec7d208c88f0d90cd15e5.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/85/01/85012067f64487f57fb812a24aaf8f732eab8b5c3e16c0731a2f3a4413d64017.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/79/16/7916be5ed8b7b792096fb7eedabbe896afba3dd5ab21527f9635ba799d6776be.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Wrecking Ball" src="https://i.ormos.uk/61/d7/61d726974deaa11df4d8795da6fea6810f6808d295437f08ff80e15d63118120.jpg" title="Wrecking Ball">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b4/e5/b4e5d109def0c3cbea475afea8c25776d4af00a6310ec7d208c88f0d90cd15e5.jpg"><img alt="Wrecking Ball (1280x1024)" src="https://i.ormos.uk/61/6e/616ec081424564e17826b23c29a64fc1575b4db0fca3c1684fcda8cb44bad556.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/b4/e5/b4e5d109def0c3cbea475afea8c25776d4af00a6310ec7d208c88f0d90cd15e5.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/85/01/85012067f64487f57fb812a24aaf8f732eab8b5c3e16c0731a2f3a4413d64017.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/79/16/7916be5ed8b7b792096fb7eedabbe896afba3dd5ab21527f9635ba799d6776be.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Wrecking Ball" src="https://i.ormos.uk/61/d7/61d726974deaa11df4d8795da6fea6810f6808d295437f08ff80e15d63118120.jpg" title="Wrecking Ball"></figure>
+</div>
 
 [![Dissension Prerelease - Click for details](https://i.ormos.uk/b1/4f/b14ff8851a677e2126e4c9bad42c8ac706fc39ed89b90d0e38bdc674ef785106.jpg "Dissension Prerelease - Click for details")](https://web.archive.org/web/20130630174042/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/dissension) 
 

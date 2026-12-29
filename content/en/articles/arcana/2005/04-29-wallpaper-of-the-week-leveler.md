@@ -83,6 +83,16 @@ This week's desktop wallpaper is Carl Critchlow's 10/10 artifact creature, **Lev
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/b4/b7/b4b73a02520db6163f41216705cfa1c74e483a54f521b5e87e0af2ed366422f2.jpg"><img alt="Leveler (1280x960)" src="https://i.ormos.uk/ea/d1/ead10061abbf3cd1870d66a611fe36054189ac92f6d779229195ffaa4faf2c91.jpg"></a><br><a href="https://i.ormos.uk/b4/b7/b4b73a02520db6163f41216705cfa1c74e483a54f521b5e87e0af2ed366422f2.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/fc/bc/fcbc0f53996faf2b41a43819dc05b623c8758053259f09ca512dd5e70b2594e5.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/77/1e/771ee4927aeef5b2f23d287c3554ff2b83c75ea5c3ca40f3f0a3345b66ef8f3e.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Leveler" src="https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b4/b7/b4b73a02520db6163f41216705cfa1c74e483a54f521b5e87e0af2ed366422f2.jpg"><img alt="Leveler (1280x960)" src="https://i.ormos.uk/ea/d1/ead10061abbf3cd1870d66a611fe36054189ac92f6d779229195ffaa4faf2c91.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/b4/b7/b4b73a02520db6163f41216705cfa1c74e483a54f521b5e87e0af2ed366422f2.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fc/bc/fcbc0f53996faf2b41a43819dc05b623c8758053259f09ca512dd5e70b2594e5.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/77/1e/771ee4927aeef5b2f23d287c3554ff2b83c75ea5c3ca40f3f0a3345b66ef8f3e.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Leveler" src="https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

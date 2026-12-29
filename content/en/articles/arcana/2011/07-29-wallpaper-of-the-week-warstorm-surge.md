@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Raymond Swanland's surge of storm-like war, [Warstorm Surge](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110729000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">&#10;							<img alt="Warstorm Surge" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/765_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bd/fa/bdfa77aa8dc22e7accde90aeb2090ddc4b31a4b474a4fc10c56fc609b10c6904.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bc/83/bc8342b39c791e99aefb560b0f1d2559725b85fdfc7ff073c98ff465b639418a.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e1/04/e104049e1405f7eebc721addbbd8730a1262012e7107239e7bee8305f4e43b08.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Warstorm Surge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Warstorm+Surge"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg"><img alt="Warstorm Surge" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/765_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bd/fa/bdfa77aa8dc22e7accde90aeb2090ddc4b31a4b474a4fc10c56fc609b10c6904.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bc/83/bc8342b39c791e99aefb560b0f1d2559725b85fdfc7ff073c98ff465b639418a.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e1/04/e104049e1405f7eebc721addbbd8730a1262012e7107239e7bee8305f4e43b08.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Warstorm Surge" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Warstorm+Surge"></figure>
+</div>
 
   
   

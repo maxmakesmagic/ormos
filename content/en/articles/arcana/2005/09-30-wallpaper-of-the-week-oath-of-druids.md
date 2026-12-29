@@ -83,6 +83,16 @@ This week we set the way-back machine to *Exodus* for a look at the classic powe
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/73/2f/732f2b99826cc8864c0868cd708f76dbeeb36de51609bfb369e0d3680ae8d5c8.jpg"><img alt="Oath of Druids (1280x960)" src="https://i.ormos.uk/78/7b/787bed8966b12728fe43d4c286c642b680039bb39e69505a232f30005f97ba40.jpg"></a><br><a href="https://i.ormos.uk/73/2f/732f2b99826cc8864c0868cd708f76dbeeb36de51609bfb369e0d3680ae8d5c8.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/23/f4/23f4aa483597cfa6b473fa525c84a20414e707727829faa61ea2127575623910.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/7b/42/7b42552cba126ec3fc8c85b20212835000d52f870e20cc362b7de7ea2aecfc44.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/73/2f/732f2b99826cc8864c0868cd708f76dbeeb36de51609bfb369e0d3680ae8d5c8.jpg"><img alt="Oath of Druids (1280x960)" src="https://i.ormos.uk/78/7b/787bed8966b12728fe43d4c286c642b680039bb39e69505a232f30005f97ba40.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/73/2f/732f2b99826cc8864c0868cd708f76dbeeb36de51609bfb369e0d3680ae8d5c8.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/23/f4/23f4aa483597cfa6b473fa525c84a20414e707727829faa61ea2127575623910.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7b/42/7b42552cba126ec3fc8c85b20212835000d52f870e20cc362b7de7ea2aecfc44.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

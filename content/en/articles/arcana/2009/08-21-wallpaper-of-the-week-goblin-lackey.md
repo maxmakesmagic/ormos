@@ -73,7 +73,19 @@ In honor of Exiled Week, this week's desktop wallpaper features Christopher Moel
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/58/ec/58ecb949be4609bb71d543440ccf71d9225dada252baaec56edac1e0cd53f226.jpg">&#10;        <img alt="Goblin Lackey" src="https://i.ormos.uk/34/52/3452fe9e0d9c8097fcf0a038976e77f7fc827526cad2a3315bb379a43a2ebf9a.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/5f/92/5f92d78d312c4b16f2b0b2662abe92ffd66520ac28bbd03cbc84fc90ef6dae62.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/58/ec/58ecb949be4609bb71d543440ccf71d9225dada252baaec56edac1e0cd53f226.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/36/dc/36dcbb31f1737346a9c0881719e4bc6fe418806692d67140cc354583b73287f0.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/71/01/7101ce9fde5d21d9b0c06ca933ec1601c1130dde925e77ddcdd9f7c1dbd953ab.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e0/69/e069b60d0e2ac335d1e457b5e8be85b6782c52a42325901676ec0dbe6a3a5071.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a>&#10;        <img alt="Goblin Lackey" src="https://i.ormos.uk/6a/47/6a4710a2ebba49177b2cc280c28e1ca7c12089f55eed8a70998ff157d8e493af.jpg">&#10;      </a>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/58/ec/58ecb949be4609bb71d543440ccf71d9225dada252baaec56edac1e0cd53f226.jpg"><img alt="Goblin Lackey" src="https://i.ormos.uk/34/52/3452fe9e0d9c8097fcf0a038976e77f7fc827526cad2a3315bb379a43a2ebf9a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5f/92/5f92d78d312c4b16f2b0b2662abe92ffd66520ac28bbd03cbc84fc90ef6dae62.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/58/ec/58ecb949be4609bb71d543440ccf71d9225dada252baaec56edac1e0cd53f226.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/36/dc/36dcbb31f1737346a9c0881719e4bc6fe418806692d67140cc354583b73287f0.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/71/01/7101ce9fde5d21d9b0c06ca933ec1601c1130dde925e77ddcdd9f7c1dbd953ab.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e0/69/e069b60d0e2ac335d1e457b5e8be85b6782c52a42325901676ec0dbe6a3a5071.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Goblin Lackey" src="https://i.ormos.uk/6a/47/6a4710a2ebba49177b2cc280c28e1ca7c12089f55eed8a70998ff157d8e493af.jpg"></figure>
+</div>
 
   
   

@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is John Avon's **Slithery Stalker** from *Torment*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1280x960.jpg&amp;origin=mtgcom_arcana_527"><img alt="Slithery Stalker (1280x960)" src="https://i.ormos.uk/9f/58/9f58fe99839639d5f835e04643dc5e4f34d63f6463695e462d4fbc166dfca403.jpg"></a><br><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1280x960.jpg&amp;origin=mtgcom_arcana_527">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1024x768.jpg&amp;origin=mtgcom_arcana_527">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_800x600.jpg&amp;origin=mtgcom_arcana_527">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Slithery Stalker" src="https://i.ormos.uk/9b/fa/9bfa8673d766f3a0ec46cf35815403382625d3377bbe539a478934aabc8fac71.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1280x960.jpg&amp;origin=mtgcom_arcana_527"><img alt="Slithery Stalker (1280x960)" src="https://i.ormos.uk/9f/58/9f58fe99839639d5f835e04643dc5e4f34d63f6463695e462d4fbc166dfca403.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1280x960.jpg&amp;origin=mtgcom_arcana_527">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_1024x768.jpg&amp;origin=mtgcom_arcana_527">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040319000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SlitheryStalker_800x600.jpg&amp;origin=mtgcom_arcana_527">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Slithery Stalker" src="https://i.ormos.uk/9b/fa/9bfa8673d766f3a0ec46cf35815403382625d3377bbe539a478934aabc8fac71.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

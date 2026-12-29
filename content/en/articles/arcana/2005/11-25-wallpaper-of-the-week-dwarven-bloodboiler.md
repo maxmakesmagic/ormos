@@ -83,6 +83,16 @@ This week's desktop wallpaper is *Judgment's* **Dwarven Bloodboiler** by Arnie S
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/d2/0a/d20ac3793a62424b8b0167545b11b4204ac73f877641af27ddad3421ef1e9415.jpg"><img alt="Dwarven Bloodboiler (1280x1024)" src="https://i.ormos.uk/95/cf/95cf9a5633a5e723c8e46e034e91065fdead0f5275c78293d17617a4ddd422cc.jpg"></a><br><a href="https://i.ormos.uk/d2/0a/d20ac3793a62424b8b0167545b11b4204ac73f877641af27ddad3421ef1e9415.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/d3/aa/d3aaacc507be59fb86778540714d367c72f1db35184bb3a2c890a51eef742657.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/47/84/47849ccbdfc52800ef9d28e2179a6db4e608f33dc3d08906eab9ea4ee382dfea.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Dwarven Bloodboiler" src="https://i.ormos.uk/57/ff/57ff9f77be955a9debe90cf0ed48a0df4cf71dd2e761cb43feea616eff8b7e47.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d2/0a/d20ac3793a62424b8b0167545b11b4204ac73f877641af27ddad3421ef1e9415.jpg"><img alt="Dwarven Bloodboiler (1280x1024)" src="https://i.ormos.uk/95/cf/95cf9a5633a5e723c8e46e034e91065fdead0f5275c78293d17617a4ddd422cc.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/d2/0a/d20ac3793a62424b8b0167545b11b4204ac73f877641af27ddad3421ef1e9415.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d3/aa/d3aaacc507be59fb86778540714d367c72f1db35184bb3a2c890a51eef742657.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/47/84/47849ccbdfc52800ef9d28e2179a6db4e608f33dc3d08906eab9ea4ee382dfea.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Dwarven Bloodboiler" src="https://i.ormos.uk/57/ff/57ff9f77be955a9debe90cf0ed48a0df4cf71dd2e761cb43feea616eff8b7e47.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

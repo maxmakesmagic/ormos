@@ -88,6 +88,16 @@ This week's desktop wallpaper is a *Ravnica* basic **Swamp** by Anthony S. Water
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/95/28/95286dd4cb45ae3d0f014f4ff276bfed94033aa4363ce95917a4ea5b4cff4a38.jpg"><img alt="Swamp (1280x1024)" src="https://i.ormos.uk/2d/5d/2d5daf3c9e90d6b883eca73d797dba9ec1328eaade809058026c0c7814f5215b.jpg"></a><br><a href="https://i.ormos.uk/95/28/95286dd4cb45ae3d0f014f4ff276bfed94033aa4363ce95917a4ea5b4cff4a38.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/24/a8/24a820b8b5e41fa44daea0c014dc991ea3be957be7b59e0b76eeccf523303533.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/46/5f/465f9fe8f0619ba01166f9157497a78299b2df4977558e8eccc9af1569edc5fb.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/ed/ef/edeff8fed25da369b768e593ba4821fceaa355e71b3b0ec3d08aa5d6bebbac90.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/95/28/95286dd4cb45ae3d0f014f4ff276bfed94033aa4363ce95917a4ea5b4cff4a38.jpg"><img alt="Swamp (1280x1024)" src="https://i.ormos.uk/2d/5d/2d5daf3c9e90d6b883eca73d797dba9ec1328eaade809058026c0c7814f5215b.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/95/28/95286dd4cb45ae3d0f014f4ff276bfed94033aa4363ce95917a4ea5b4cff4a38.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/24/a8/24a820b8b5e41fa44daea0c014dc991ea3be957be7b59e0b76eeccf523303533.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/46/5f/465f9fe8f0619ba01166f9157497a78299b2df4977558e8eccc9af1569edc5fb.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/ed/ef/edeff8fed25da369b768e593ba4821fceaa355e71b3b0ec3d08aa5d6bebbac90.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

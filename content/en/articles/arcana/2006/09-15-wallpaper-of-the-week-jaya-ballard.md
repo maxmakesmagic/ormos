@@ -84,6 +84,16 @@ T this week's desktop wallpaper is Matt Cavotta's **Jaya Ballard, Task Mage** fr
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/89/fe/89fede617929637a4940793729db948b502210919b5ae49632fbb6140694ec91.jpg">&#10;        <img alt="Jaya Ballard (1280x1024)" src="https://i.ormos.uk/a2/6f/a26f0108939b1c5b130f7ed1664447157cc05ac167c2761292705f40788b8bed.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/89/fe/89fede617929637a4940793729db948b502210919b5ae49632fbb6140694ec91.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4b/88/4b88e0b2619e242948975abfe40a4abf32842bdce05c3f8a706ad058bc443c46.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f2/69/f269d4885f94a164a331006df4e282603720bcd86bf18583f74687532c07bf77.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Jaya Ballard" src="https://i.ormos.uk/af/d8/afd88d3dc4a9c12e2540f0566ba1713f3acaf7f4641bc19f6b14777924b00f02.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/89/fe/89fede617929637a4940793729db948b502210919b5ae49632fbb6140694ec91.jpg"><img alt="Jaya Ballard (1280x1024)" src="https://i.ormos.uk/a2/6f/a26f0108939b1c5b130f7ed1664447157cc05ac167c2761292705f40788b8bed.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/89/fe/89fede617929637a4940793729db948b502210919b5ae49632fbb6140694ec91.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4b/88/4b88e0b2619e242948975abfe40a4abf32842bdce05c3f8a706ad058bc443c46.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f2/69/f269d4885f94a164a331006df4e282603720bcd86bf18583f74687532c07bf77.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Jaya Ballard" src="https://i.ormos.uk/af/d8/afd88d3dc4a9c12e2540f0566ba1713f3acaf7f4641bc19f6b14777924b00f02.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

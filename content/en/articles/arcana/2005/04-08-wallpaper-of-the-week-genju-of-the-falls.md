@@ -83,6 +83,16 @@ This week's desktop wallpaper is Glen Angus's **Genju of the Falls** from *Betra
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/87/ee/87ee0c9c61f31dbdb73ca7d211482763074aa3631b8e7af6643fbc25f5a23fa7.jpg"><img alt="Genju of the Falls (1280x960)" src="https://i.ormos.uk/1d/42/1d42003224c09c78d0fbcd42905009d5e5dee7c0a2250712ae56f6749915f5f7.jpg"></a><br><a href="https://i.ormos.uk/87/ee/87ee0c9c61f31dbdb73ca7d211482763074aa3631b8e7af6643fbc25f5a23fa7.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/89/e8/89e837cd8c96aefc4f91c1ce1820cc0965e73751b4639399e06382723a23b493.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/62/8b/628bffc702a4deb9e7e2cc696dbb494523d21ba783a5c3348e7fb6dc6f9756f8.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/87/ee/87ee0c9c61f31dbdb73ca7d211482763074aa3631b8e7af6643fbc25f5a23fa7.jpg"><img alt="Genju of the Falls (1280x960)" src="https://i.ormos.uk/1d/42/1d42003224c09c78d0fbcd42905009d5e5dee7c0a2250712ae56f6749915f5f7.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/87/ee/87ee0c9c61f31dbdb73ca7d211482763074aa3631b8e7af6643fbc25f5a23fa7.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/89/e8/89e837cd8c96aefc4f91c1ce1820cc0965e73751b4639399e06382723a23b493.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/62/8b/628bffc702a4deb9e7e2cc696dbb494523d21ba783a5c3348e7fb6dc6f9756f8.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

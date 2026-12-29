@@ -75,10 +75,30 @@ As a bonus, we bring you a wallpaper of **Crown of Convergence**, a *Ravnica* ca
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/c5/d7/c5d7830f1a5d5a5b3077270e052ddd775a7a6bd6d11e18df9870cb83417605cb.jpg">&#10;        <img alt="Agrus Kos, Wojek Veteran (1280x960)" src="https://i.ormos.uk/f3/6b/f36bdc71b17100cef0d4983b05190dd5f824f3befab68cb0bde2b5a7dfa660de.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c5/d7/c5d7830f1a5d5a5b3077270e052ddd775a7a6bd6d11e18df9870cb83417605cb.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e2/4f/e24f5a81cd62065a2ca39b75834c0521d661372b37a892c5f758a7c621c89d28.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e9/09/e909596454ae3e9ad830d791f0b013e05c8ceabb7be8dc8e09a687501ca17040.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Agrus Kos, Wojek Veteran" src="https://i.ormos.uk/a6/b0/a6b0527028e7c8cac6a5112fa2312cbe91b0e78f16f4d40c65b076f43bc88c35.jpg" title="Agrus Kos, Wojek Veteran">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c5/d7/c5d7830f1a5d5a5b3077270e052ddd775a7a6bd6d11e18df9870cb83417605cb.jpg"><img alt="Agrus Kos, Wojek Veteran (1280x960)" src="https://i.ormos.uk/f3/6b/f36bdc71b17100cef0d4983b05190dd5f824f3befab68cb0bde2b5a7dfa660de.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c5/d7/c5d7830f1a5d5a5b3077270e052ddd775a7a6bd6d11e18df9870cb83417605cb.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e2/4f/e24f5a81cd62065a2ca39b75834c0521d661372b37a892c5f758a7c621c89d28.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e9/09/e909596454ae3e9ad830d791f0b013e05c8ceabb7be8dc8e09a687501ca17040.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Agrus Kos, Wojek Veteran" src="https://i.ormos.uk/a6/b0/a6b0527028e7c8cac6a5112fa2312cbe91b0e78f16f4d40c65b076f43bc88c35.jpg" title="Agrus Kos, Wojek Veteran"></figure>
+</div>
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/19/ca/19ca6e7727120ac79bb6122083064756800040d8b1b3c2f2d520ee51f0519978.jpg">&#10;        <img alt="Crown of Convergence (1280x960)" src="https://i.ormos.uk/4b/ec/4bec3dcb40b57bfa8b3136fcf96930e9082aac79ccf1e272027f1dab9a190507.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/19/ca/19ca6e7727120ac79bb6122083064756800040d8b1b3c2f2d520ee51f0519978.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a5/b3/a5b3accc91b41696f2ecf75a128b38b5323a61c988e25f9dd873d24a1bd1a4e0.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fb/97/fb974f92d743cf0904e6800c8c4965073602216d87f6566605b2776223ab411f.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20131012140921/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases">&#10;        <img alt="Ravnica: City of Guilds" src="https://i.ormos.uk/e4/e7/e4e714373027088f8ee0cd7b43b7f4def8202084e4dfa22284fb13a09a63ec4b.jpg" title="Ravnica: City of Guilds">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/19/ca/19ca6e7727120ac79bb6122083064756800040d8b1b3c2f2d520ee51f0519978.jpg"><img alt="Crown of Convergence (1280x960)" src="https://i.ormos.uk/4b/ec/4bec3dcb40b57bfa8b3136fcf96930e9082aac79ccf1e272027f1dab9a190507.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/19/ca/19ca6e7727120ac79bb6122083064756800040d8b1b3c2f2d520ee51f0519978.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a5/b3/a5b3accc91b41696f2ecf75a128b38b5323a61c988e25f9dd873d24a1bd1a4e0.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fb/97/fb974f92d743cf0904e6800c8c4965073602216d87f6566605b2776223ab411f.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><a href="https://web.archive.org/web/20131012140921/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases"><img alt="Ravnica: City of Guilds" src="https://i.ormos.uk/e4/e7/e4e714373027088f8ee0cd7b43b7f4def8202084e4dfa22284fb13a09a63ec4b.jpg" title="Ravnica: City of Guilds"></a></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

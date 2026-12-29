@@ -83,6 +83,16 @@ This week's desktop wallpaper is Glen Angus's **Glass Golem** from *Ravnica: Cit
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/97/f4/97f4c1368c13c7e1419baaece0c35c598c1a98032e5cfbd3c3d81f5e839cb7df.jpg"><img alt="Glass Golem (1280x1024)" src="https://i.ormos.uk/f0/1e/f01ec2c87b8d7bebcb0050264c0e310c59b4aa7961def585618faad6f0ac9d78.jpg"></a><br><a href="https://i.ormos.uk/97/f4/97f4c1368c13c7e1419baaece0c35c598c1a98032e5cfbd3c3d81f5e839cb7df.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/dd/52/dd526013bedbf08ceb35f58f66df5d5eb958aaebd7acfa23c5814b3a1e146b27.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/4a/4e/4a4ef1968a9bc979c5be07991237b40a9e27308bc47d48de1b210d4a01167141.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Glass Golem" src="https://i.ormos.uk/41/ef/41efac11227605c85c75c379f65a58e0c9f5625cc0934dac15e7b952a836a6d8.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/97/f4/97f4c1368c13c7e1419baaece0c35c598c1a98032e5cfbd3c3d81f5e839cb7df.jpg"><img alt="Glass Golem (1280x1024)" src="https://i.ormos.uk/f0/1e/f01ec2c87b8d7bebcb0050264c0e310c59b4aa7961def585618faad6f0ac9d78.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/97/f4/97f4c1368c13c7e1419baaece0c35c598c1a98032e5cfbd3c3d81f5e839cb7df.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/dd/52/dd526013bedbf08ceb35f58f66df5d5eb958aaebd7acfa23c5814b3a1e146b27.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4a/4e/4a4ef1968a9bc979c5be07991237b40a9e27308bc47d48de1b210d4a01167141.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Glass Golem" src="https://i.ormos.uk/41/ef/41efac11227605c85c75c379f65a58e0c9f5625cc0934dac15e7b952a836a6d8.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

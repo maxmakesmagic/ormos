@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Rebecca Guay's **Cloak of Feathers** from *Portal*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537"><img alt="Cloak of Feathers (1280x960)" src="https://i.ormos.uk/07/c6/07c6efa98af89523178d49fe3976bc7be7439603010eb547a1e097015d590d92.jpg"></a><br><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1024x768.jpg&amp;origin=mtgcom_arcana_537">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_800x600.jpg&amp;origin=mtgcom_arcana_537">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Cloak of Feathers" src="https://i.ormos.uk/50/36/50361b79ed825c1e3710471fb7ce76abc0c26b894b3847528e1886b5edbf1360.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537"><img alt="Cloak of Feathers (1280x960)" src="https://i.ormos.uk/07/c6/07c6efa98af89523178d49fe3976bc7be7439603010eb547a1e097015d590d92.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1024x768.jpg&amp;origin=mtgcom_arcana_537">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_800x600.jpg&amp;origin=mtgcom_arcana_537">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Cloak of Feathers" src="https://i.ormos.uk/50/36/50361b79ed825c1e3710471fb7ce76abc0c26b894b3847528e1886b5edbf1360.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

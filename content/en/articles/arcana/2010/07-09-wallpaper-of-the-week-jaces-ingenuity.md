@@ -72,7 +72,19 @@ This week's wallpaper features Igor Kieryluk's Jace's Ingenuity artwork from *[*
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg">&#10;        <img alt="Jace's Ingenuity" src="http://media.wizards.com/images/magic/daily/arcana/490_thumb.jpg" title="Jace's Ingenuity">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ad/f3/adf3a07b153bc59c804c4b2eab930d5799521bcd145124db0b46c4cbecd5226c.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e7/46/e7463cb5df9948acb21e31040e1fcd96a4ee45c999168f9310d3ca43a6237bdb.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a5/47/a547beca04158c6e3850a77d2bdf7cd48e43b7edb6717ae00dee3a6a469de355.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d3/7c/d37cdf4efd1a1a2f076108f8b2f65090751f838a7461910c5bf8057e4d0a0c8e.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Jace's Ingenuity" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Jace%27s%20Ingenuity&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg"><img alt="Jace's Ingenuity" src="http://media.wizards.com/images/magic/daily/arcana/490_thumb.jpg" title="Jace's Ingenuity"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ad/f3/adf3a07b153bc59c804c4b2eab930d5799521bcd145124db0b46c4cbecd5226c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/50/89/50894bda28be4b344a78e49cf7a9368c31c114f0d3a0e48b5681d98c444a7297.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e7/46/e7463cb5df9948acb21e31040e1fcd96a4ee45c999168f9310d3ca43a6237bdb.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a5/47/a547beca04158c6e3850a77d2bdf7cd48e43b7edb6717ae00dee3a6a469de355.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d3/7c/d37cdf4efd1a1a2f076108f8b2f65090751f838a7461910c5bf8057e4d0a0c8e.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Jace's Ingenuity" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Jace%27s%20Ingenuity&amp;options="></figure>
+</div>
 
   
   

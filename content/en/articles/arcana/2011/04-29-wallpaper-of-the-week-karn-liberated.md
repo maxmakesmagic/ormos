@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a silver golem that's been around the block a few times: Jason Chan's [Karn Liberated](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) artwork from *New Phyrexia*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/95/73/95733b66f24b1f074deb471d9caeffbc5225063ff7f589dd428c87e329f1c20e.jpg">&#10;							<img alt="Karn, Liberated" src="https://i.ormos.uk/8b/f4/8bf44659fefc425c577f5a656939f3a2290fa07b986060aa569f345bc155e778.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/16/9c/169c59b6cb8618e501070a86546466d893fa314e6ca0232cd192e78d1af27528.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/95/73/95733b66f24b1f074deb471d9caeffbc5225063ff7f589dd428c87e329f1c20e.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e6/2d/e62da3fcdf894131ba7cad2550a9dad724650de47db007fe0a81aab8059e9ee6.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/80/a5/80a51aadca83e13a3e39de6299a945ac2aed4a3125226dd1cb22a7387066cef8.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fb/a0/fba023dc869b692774b759fa0a382adb645d344d8aa18188cee0e5f5fb8605ce.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Karn Liberated" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karn+Liberated"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/95/73/95733b66f24b1f074deb471d9caeffbc5225063ff7f589dd428c87e329f1c20e.jpg"><img alt="Karn, Liberated" src="https://i.ormos.uk/8b/f4/8bf44659fefc425c577f5a656939f3a2290fa07b986060aa569f345bc155e778.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/16/9c/169c59b6cb8618e501070a86546466d893fa314e6ca0232cd192e78d1af27528.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/95/73/95733b66f24b1f074deb471d9caeffbc5225063ff7f589dd428c87e329f1c20e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e6/2d/e62da3fcdf894131ba7cad2550a9dad724650de47db007fe0a81aab8059e9ee6.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/80/a5/80a51aadca83e13a3e39de6299a945ac2aed4a3125226dd1cb22a7387066cef8.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fb/a0/fba023dc869b692774b759fa0a382adb645d344d8aa18188cee0e5f5fb8605ce.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Karn Liberated" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karn+Liberated"></figure>
+</div>
 
   
   

@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Dave Allsop's **[Phyrexian Snowcrusher](https
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/73/21/7321fcb8d059d4f6d3306ac5e835c5ddf15e63a4cf82bf9eba10ce7cfd52c290.jpg"><img alt="Phyrexian Snowcrusher (1280x1024)" src="https://i.ormos.uk/12/76/1276a1fffeacd681a32d100248c0968e4b24c59cbe1f35dbdb0a2d9fb23f53c8.jpg"></a><br><a href="https://i.ormos.uk/73/21/7321fcb8d059d4f6d3306ac5e835c5ddf15e63a4cf82bf9eba10ce7cfd52c290.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/d0/b3/d0b3e34a7a1c4c706c2ffb09eeac1b31a72646714cb2fba217aec9cc3af0851a.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/2c/8b/2c8b70b7497cb98ecf8d8db605ff6f9cf5afecb7af88aab421da0c6ac626c15e.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Phyrexian Snowcrusher" src="https://i.ormos.uk/4d/d7/4dd7017c4787f63c161f69a15aac80cf07cc5dadda985473fdd03f9ca3061138.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/73/21/7321fcb8d059d4f6d3306ac5e835c5ddf15e63a4cf82bf9eba10ce7cfd52c290.jpg"><img alt="Phyrexian Snowcrusher (1280x1024)" src="https://i.ormos.uk/12/76/1276a1fffeacd681a32d100248c0968e4b24c59cbe1f35dbdb0a2d9fb23f53c8.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/73/21/7321fcb8d059d4f6d3306ac5e835c5ddf15e63a4cf82bf9eba10ce7cfd52c290.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d0/b3/d0b3e34a7a1c4c706c2ffb09eeac1b31a72646714cb2fba217aec9cc3af0851a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2c/8b/2c8b70b7497cb98ecf8d8db605ff6f9cf5afecb7af88aab421da0c6ac626c15e.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Phyrexian Snowcrusher" src="https://i.ormos.uk/4d/d7/4dd7017c4787f63c161f69a15aac80cf07cc5dadda985473fdd03f9ca3061138.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

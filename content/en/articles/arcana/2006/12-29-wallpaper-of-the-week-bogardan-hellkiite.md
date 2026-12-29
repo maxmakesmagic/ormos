@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Scott M. Fischer's **[Bogardan Hellkite](http
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg"><img alt="Bogardan Hellkite (1280x1024)" src="https://i.ormos.uk/9f/83/9f83d4b2b8eae89df85f4f18e93f4d4d762d564d81832fe7d2c5fa21d0c964cf.jpg"></a><br><a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/38/6c/386c68145d6f0899379b79974978bd4a6508431f1aceed4680fcbca74d3e08e4.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/20/01/2001455f00b23d41711b072eb638c8bd61ac3caccd1e3e5ffadab4500535d23a.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Bogardan Hellkite" src="https://i.ormos.uk/26/2b/262bc5391c395a6056aceb6c0c5e0b4cccc833482e6ed44cf8bbd813828c4b54.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg"><img alt="Bogardan Hellkite (1280x1024)" src="https://i.ormos.uk/9f/83/9f83d4b2b8eae89df85f4f18e93f4d4d762d564d81832fe7d2c5fa21d0c964cf.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/38/6c/386c68145d6f0899379b79974978bd4a6508431f1aceed4680fcbca74d3e08e4.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/20/01/2001455f00b23d41711b072eb638c8bd61ac3caccd1e3e5ffadab4500535d23a.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Bogardan Hellkite" src="https://i.ormos.uk/26/2b/262bc5391c395a6056aceb6c0c5e0b4cccc833482e6ed44cf8bbd813828c4b54.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080512024537/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

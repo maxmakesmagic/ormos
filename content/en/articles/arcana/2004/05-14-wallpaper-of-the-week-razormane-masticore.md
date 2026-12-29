@@ -78,4 +78,14 @@ This week's desktop wallpaper is Jim Murray's **Razormane Masticore** from the u
 
 this needs to be commented in after 5DN prerelease
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/52/f9/52f98ae8017565b83823c0b6c2fc3a6c6c4c1b26363c9ca8582f32eb01413e79.jpg">&#10;        <img alt="Razormane Masticore (1280x960)" src="https://i.ormos.uk/a2/0b/a20b4e6d677b3922feff15a79f81d75d287b3f6cf1e3a16bdc542b8f4307d531.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/52/f9/52f98ae8017565b83823c0b6c2fc3a6c6c4c1b26363c9ca8582f32eb01413e79.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e5/2e/e52ea7317e883e7137f5ac1f8ad83d2dd5e8a88259c2b0e2408e128de3c00716.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/77/02/77022e523946a879662d6b3e2f335469159479b8957daec9314bfb8734f6698f.jpg">800x600 pixels</a>&#10;    </td><td> </td><td><div><div><a><img alt="Razormane Masticore" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Razormane%20Masticore&amp;options="></a></div></div></td></tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/52/f9/52f98ae8017565b83823c0b6c2fc3a6c6c4c1b26363c9ca8582f32eb01413e79.jpg"><img alt="Razormane Masticore (1280x960)" src="https://i.ormos.uk/a2/0b/a20b4e6d677b3922feff15a79f81d75d287b3f6cf1e3a16bdc542b8f4307d531.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/52/f9/52f98ae8017565b83823c0b6c2fc3a6c6c4c1b26363c9ca8582f32eb01413e79.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e5/2e/e52ea7317e883e7137f5ac1f8ad83d2dd5e8a88259c2b0e2408e128de3c00716.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/77/02/77022e523946a879662d6b3e2f335469159479b8957daec9314bfb8734f6698f.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Razormane Masticore" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Razormane%20Masticore&amp;options="></figure>
+</div>

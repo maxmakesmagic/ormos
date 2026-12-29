@@ -83,6 +83,16 @@ This week's desktop wallpaper is Rebecca Guay's **Aven Mindcensor** from the *Fu
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/0d/46/0d4666266e2241c4cdeebe23842605f020b3dfa1b9fc845c533f7f0545a2c2c3.jpg"><img alt="Aven Mindcensor(1280x1024)" src="https://i.ormos.uk/8f/7c/8f7c068cd99f55c992031dec1d58c6aa8b90c5ba42df7da390e6d697d749eb0d.jpg"></a><br><a href="https://i.ormos.uk/0d/46/0d4666266e2241c4cdeebe23842605f020b3dfa1b9fc845c533f7f0545a2c2c3.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/81/a8/81a85098233f9859ae6ca8c2b2b2d41eae4d0c00b707383dfaccae16ac0e46ee.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/99/75/99752640c14e2baefde948325e5162481b3e32405216a6470361de83cccdc975.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Aven Mindcensor" src="https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/0d/46/0d4666266e2241c4cdeebe23842605f020b3dfa1b9fc845c533f7f0545a2c2c3.jpg"><img alt="Aven Mindcensor(1280x1024)" src="https://i.ormos.uk/8f/7c/8f7c068cd99f55c992031dec1d58c6aa8b90c5ba42df7da390e6d697d749eb0d.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/0d/46/0d4666266e2241c4cdeebe23842605f020b3dfa1b9fc845c533f7f0545a2c2c3.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/81/a8/81a85098233f9859ae6ca8c2b2b2d41eae4d0c00b707383dfaccae16ac0e46ee.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/99/75/99752640c14e2baefde948325e5162481b3e32405216a6470361de83cccdc975.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Aven Mindcensor" src="https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080419105603/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

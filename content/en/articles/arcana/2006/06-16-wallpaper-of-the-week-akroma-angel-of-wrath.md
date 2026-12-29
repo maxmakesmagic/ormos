@@ -94,6 +94,16 @@ T this week's desktop wallpaper is Ron Spears' **[Akroma, Angel of Wrath](https:
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/d2/ee/d2eed2cf91a0e33a290a3c1de768d29005fe171086478f49dac08ce27afab52e.jpg"><img alt="Akroma (1280x1024)" src="https://i.ormos.uk/d1/68/d168e89ec53a1eee6a456da837d95eeeae46a3c87cc0e1645a75d2748f5b9856.jpg"></a><br><a href="https://i.ormos.uk/d2/ee/d2eed2cf91a0e33a290a3c1de768d29005fe171086478f49dac08ce27afab52e.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/ac/a9/aca9cd44fa857c792e2ec999e586eaefbbfcb0b0eb039cac15421b0187d7b545.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/e6/f3/e6f35c3b3c18f935b260950f48fddf344d910f7d3fd145e9a3e11eee1187559e.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d2/ee/d2eed2cf91a0e33a290a3c1de768d29005fe171086478f49dac08ce27afab52e.jpg"><img alt="Akroma (1280x1024)" src="https://i.ormos.uk/d1/68/d168e89ec53a1eee6a456da837d95eeeae46a3c87cc0e1645a75d2748f5b9856.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/d2/ee/d2eed2cf91a0e33a290a3c1de768d29005fe171086478f49dac08ce27afab52e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ac/a9/aca9cd44fa857c792e2ec999e586eaefbbfcb0b0eb039cac15421b0187d7b545.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e6/f3/e6f35c3b3c18f935b260950f48fddf344d910f7d3fd145e9a3e11eee1187559e.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080512024537/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

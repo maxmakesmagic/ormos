@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Donato Giancola's **Mirari** from the *Odyssey* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585"><img alt="Mirari (1280x960)" src="https://i.ormos.uk/ba/b5/bab505451bfb30133d9e25bcd653a1ac78dd41e46a93a731c7558fdc11608709.jpg"></a><br><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1024x768.jpg&amp;origin=mtgcom_arcana_585">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_800x600.jpg&amp;origin=mtgcom_arcana_585">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585"><img alt="Mirari (1280x960)" src="https://i.ormos.uk/ba/b5/bab505451bfb30133d9e25bcd653a1ac78dd41e46a93a731c7558fdc11608709.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1024x768.jpg&amp;origin=mtgcom_arcana_585">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_800x600.jpg&amp;origin=mtgcom_arcana_585">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

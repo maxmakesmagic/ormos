@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Greg Staples's **[Ghost Council of Orzhova](h
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/5a/30/5a305fcb95184cf1089df9d748f8d8eeee00f410b43492f2ef5920f44e3436cf.jpg"><img alt="Ghost Council of Orzhova (1280x1024)" src="https://i.ormos.uk/d2/55/d255b6e3bd92e96ec1372f7f50248365adabd09675204c5c2be800c54f7e792f.jpg"></a><br><a href="https://i.ormos.uk/5a/30/5a305fcb95184cf1089df9d748f8d8eeee00f410b43492f2ef5920f44e3436cf.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/c9/23/c92362811e3f74256477f24b2201878c39129073b6c80655652f39c783e02016.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/b1/4a/b14a9e2ca7e1107166e0a1c9266d013b7bdfffdc99a4b5cd06fb05360d9df8d2.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ghost Council of Orzhova" src="https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/5a/30/5a305fcb95184cf1089df9d748f8d8eeee00f410b43492f2ef5920f44e3436cf.jpg"><img alt="Ghost Council of Orzhova (1280x1024)" src="https://i.ormos.uk/d2/55/d255b6e3bd92e96ec1372f7f50248365adabd09675204c5c2be800c54f7e792f.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5a/30/5a305fcb95184cf1089df9d748f8d8eeee00f410b43492f2ef5920f44e3436cf.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/23/c92362811e3f74256477f24b2201878c39129073b6c80655652f39c783e02016.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b1/4a/b14a9e2ca7e1107166e0a1c9266d013b7bdfffdc99a4b5cd06fb05360d9df8d2.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Ghost Council of Orzhova" src="https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080425203334/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

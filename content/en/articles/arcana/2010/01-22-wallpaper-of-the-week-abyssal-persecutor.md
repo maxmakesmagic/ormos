@@ -72,7 +72,19 @@ This week's desktop wallpaper features Chippy's Abyssal Persecutor art from *Wor
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/e5/af/e5afebbd26b4407ba24c632c49c336530153850ce8a984a49f5362e6b6c1954f.jpg">&#10;        <img alt="Abyssal Persecutor" src="https://i.ormos.uk/09/44/09446981a404f1d64669f6b6259bab3f080bad6918570b55bf83379111940566.jpg" title="Abyssal Persecutor">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4c/5c/4c5cf649d0c62fc29e0a4c22a98917c9875c3ce7e4778b9e04ee98283f88c5c1.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e5/af/e5afebbd26b4407ba24c632c49c336530153850ce8a984a49f5362e6b6c1954f.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f4/6b/f46b6dd0fec43bb8fae7621bc3f474717b22b900117b1ff73dbe1b0703923e0e.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/af/3e/af3e54923ec0e16d2f608163e6974c7ea0c12a0658ff8810bc19b96430c5d630.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/bd/d9/bdd98b176700d0926ca00be30d49a29a68df0975af1f60c5803752e8c1f23b89.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c9/a4/c9a478b51e31d68a910a5d69e255d1d310cc1a1974068870956421176a89fe15.jpg">&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/e5/af/e5afebbd26b4407ba24c632c49c336530153850ce8a984a49f5362e6b6c1954f.jpg"><img alt="Abyssal Persecutor" src="https://i.ormos.uk/09/44/09446981a404f1d64669f6b6259bab3f080bad6918570b55bf83379111940566.jpg" title="Abyssal Persecutor"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/4c/5c/4c5cf649d0c62fc29e0a4c22a98917c9875c3ce7e4778b9e04ee98283f88c5c1.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e5/af/e5afebbd26b4407ba24c632c49c336530153850ce8a984a49f5362e6b6c1954f.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f4/6b/f46b6dd0fec43bb8fae7621bc3f474717b22b900117b1ff73dbe1b0703923e0e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/af/3e/af3e54923ec0e16d2f608163e6974c7ea0c12a0658ff8810bc19b96430c5d630.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bd/d9/bdd98b176700d0926ca00be30d49a29a68df0975af1f60c5803752e8c1f23b89.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img src="https://i.ormos.uk/c9/a4/c9a478b51e31d68a910a5d69e255d1d310cc1a1974068870956421176a89fe15.jpg"></figure>
+</div>
 
   
   

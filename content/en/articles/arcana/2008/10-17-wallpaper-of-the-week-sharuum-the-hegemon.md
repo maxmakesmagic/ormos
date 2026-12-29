@@ -70,4 +70,15 @@ This week's desktop wallpaper is Izzy's **Sharuum the Hegemon** from the *Shards
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/37/01/37010667bc3285b583f56b3dd7c3af6ef391907b9820a13f97de0c2acbead57e.jpg">&#10;        <img src="https://i.ormos.uk/5f/91/5f9154efd19a640a81f2ff301a3ab58ab0bd0761764595fca2400bca25ba77ba.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/37/01/37010667bc3285b583f56b3dd7c3af6ef391907b9820a13f97de0c2acbead57e.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1a/4b/1a4bf83cb9dc6752801905683069a4ac97826ad2c865955c1af326f0732012bc.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/de/03/de03f8eaf5f53dcbf60a242834f94a88e8e4d87a3ade2281143a6a470470ab16.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/9d/4e/9d4ef72aaae383d07381dd2528d940d53c59426995858d5002a00422576ecb1e.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Sharuum the Hegemon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sharuum%20the%20Hegemon&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/37/01/37010667bc3285b583f56b3dd7c3af6ef391907b9820a13f97de0c2acbead57e.jpg"><img src="https://i.ormos.uk/5f/91/5f9154efd19a640a81f2ff301a3ab58ab0bd0761764595fca2400bca25ba77ba.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/37/01/37010667bc3285b583f56b3dd7c3af6ef391907b9820a13f97de0c2acbead57e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1a/4b/1a4bf83cb9dc6752801905683069a4ac97826ad2c865955c1af326f0732012bc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/de/03/de03f8eaf5f53dcbf60a242834f94a88e8e4d87a3ade2281143a6a470470ab16.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9d/4e/9d4ef72aaae383d07381dd2528d940d53c59426995858d5002a00422576ecb1e.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Sharuum the Hegemon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sharuum%20the%20Hegemon&amp;options="></figure>
+</div>

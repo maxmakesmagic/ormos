@@ -93,6 +93,16 @@ render_recovery:
 
 This week's desktop wallpaper is Ron Spears's **Brothers Yamazaki** from the [*Champions of Kamigawa*](https://web.archive.org/web/20080622015859/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg"></a><br><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666">1280x960 pixels</a><br><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1024x768.jpg&amp;origin=mtgcom_arcana_666">1024x768 pixels</a><br><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_800x600.jpg&amp;origin=mtgcom_arcana_666">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Brothers Yamazaki" src="https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1024x768.jpg&amp;origin=mtgcom_arcana_666">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_800x600.jpg&amp;origin=mtgcom_arcana_666">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Brothers Yamazaki" src="https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

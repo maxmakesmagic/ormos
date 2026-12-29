@@ -76,4 +76,14 @@ render_recovery:
 ---
 This week's desktop wallpaper is Ittoku's **Azami, Lady of Scrolls** from the [*Champions of Kamigawa*](https://web.archive.org/web/20130630120442/https://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg">&#10;        <img alt="Azami, Lady of Scrolls (1280x960)" src="https://i.ormos.uk/5d/ff/5dff99723a048323b73fabb5651cbfc684055bcd22251f6bb1bddf781d65f3fd.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d5/96/d596dd0475d55476d531bc8cbbbdee986328d9d463770e9048ce6637598072e8.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/6d/53/6d53715026f487c63c452cb8b3393813a988ed79c49401cdc3bb00117f830e2d.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Takeno, Master Samurai" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Takeno,%20Master%20Samurai&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg"><img alt="Azami, Lady of Scrolls (1280x960)" src="https://i.ormos.uk/5d/ff/5dff99723a048323b73fabb5651cbfc684055bcd22251f6bb1bddf781d65f3fd.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d5/96/d596dd0475d55476d531bc8cbbbdee986328d9d463770e9048ce6637598072e8.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6d/53/6d53715026f487c63c452cb8b3393813a988ed79c49401cdc3bb00117f830e2d.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Takeno, Master Samurai" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Takeno,%20Master%20Samurai&amp;options="></figure>
+</div>

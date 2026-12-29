@@ -73,6 +73,16 @@ This week's desktop wallpaper is Scott M. Fischer's **[Telling Time](/en/article
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/6d/10/6d107038070134db02c00c19dfcf4cfabc99f60f8796d818b7ac748606c8c52d.jpg">&#10;        <img alt="Telling Time (1280x960)" src="https://i.ormos.uk/ae/d5/aed56a2b47e9a43089ac120a29e117fa261aadff185b2c8596e14949f58f50bf.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/6d/10/6d107038070134db02c00c19dfcf4cfabc99f60f8796d818b7ac748606c8c52d.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0b/91/0b91ae3dc0eb8f18421760a6e5beb034428ba1287b395acff2f6f26401dbd8af.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1d/8b/1d8bf61c92f7ce73a58f985ac0bd32ed9dbdf78b6a632716e81b28839fc4f559.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/56/44/56441b86b4453582856cf4119058bd8e7cd406e7ab9487f8cb84c0d8481c9c0b.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/6d/10/6d107038070134db02c00c19dfcf4cfabc99f60f8796d818b7ac748606c8c52d.jpg"><img alt="Telling Time (1280x960)" src="https://i.ormos.uk/ae/d5/aed56a2b47e9a43089ac120a29e117fa261aadff185b2c8596e14949f58f50bf.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/6d/10/6d107038070134db02c00c19dfcf4cfabc99f60f8796d818b7ac748606c8c52d.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0b/91/0b91ae3dc0eb8f18421760a6e5beb034428ba1287b395acff2f6f26401dbd8af.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1d/8b/1d8bf61c92f7ce73a58f985ac0bd32ed9dbdf78b6a632716e81b28839fc4f559.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img src="https://i.ormos.uk/56/44/56441b86b4453582856cf4119058bd8e7cd406e7ab9487f8cb84c0d8481c9c0b.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -88,6 +88,16 @@ This week's desktop wallpaper is the *Mirage* (and *Ninth Edition*) classic, **M
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/8b/9b/8b9bf7f3562c267935378738fa97efbf3df0d9d1bdf220ee91251910033c51ab.jpg"><img alt="Maro (1280x960)" src="https://i.ormos.uk/2e/0f/2e0f73eb5ae1c0155010fd7908fb59a0d81d3bb87feba346d0219ae6bfbeef07.jpg"></a><br><a href="https://i.ormos.uk/8b/9b/8b9bf7f3562c267935378738fa97efbf3df0d9d1bdf220ee91251910033c51ab.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/58/15/5815775e89c268f8887c9dc4938916cab500cf48f83424a059b3654791251ca6.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/78/98/78981f792dceda7f3790d43a38d933c5707f186ba2a71de96d27e6d2406d475c.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/bc/f2/bcf26edf5b6d7421ebdeadba2a783f3f9f8399f59269738aff5680c0b63a6b5d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/8b/9b/8b9bf7f3562c267935378738fa97efbf3df0d9d1bdf220ee91251910033c51ab.jpg"><img alt="Maro (1280x960)" src="https://i.ormos.uk/2e/0f/2e0f73eb5ae1c0155010fd7908fb59a0d81d3bb87feba346d0219ae6bfbeef07.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/8b/9b/8b9bf7f3562c267935378738fa97efbf3df0d9d1bdf220ee91251910033c51ab.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/58/15/5815775e89c268f8887c9dc4938916cab500cf48f83424a059b3654791251ca6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/78/98/78981f792dceda7f3790d43a38d933c5707f186ba2a71de96d27e6d2406d475c.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/bc/f2/bcf26edf5b6d7421ebdeadba2a783f3f9f8399f59269738aff5680c0b63a6b5d.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Carl Critchlow's **Cursed Ronin** from *Champions of Kamigawa*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1280x960.jpg&amp;origin=mtgcom_arcana_755"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/13/86/1386e9ab1274dfadfc390e5f30f39bf1f0b8c1e606d2e217f3c7c50143dc3763.jpg"></a><br><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1280x960.jpg&amp;origin=mtgcom_arcana_755">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1024x768.jpg&amp;origin=mtgcom_arcana_755">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_800x600.jpg&amp;origin=mtgcom_arcana_755">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Cursed Ronin" src="https://i.ormos.uk/21/21/212184a3e73aceaef4cc11eb3de8f9757104276747de4609a27aa51fdcec000e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1280x960.jpg&amp;origin=mtgcom_arcana_755"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/13/86/1386e9ab1274dfadfc390e5f30f39bf1f0b8c1e606d2e217f3c7c50143dc3763.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1280x960.jpg&amp;origin=mtgcom_arcana_755">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_1024x768.jpg&amp;origin=mtgcom_arcana_755">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050211000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CursedRonin_800x600.jpg&amp;origin=mtgcom_arcana_755">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Cursed Ronin" src="https://i.ormos.uk/21/21/212184a3e73aceaef4cc11eb3de8f9757104276747de4609a27aa51fdcec000e.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

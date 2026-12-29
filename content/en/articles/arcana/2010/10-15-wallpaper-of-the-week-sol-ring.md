@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Mike Bierek's [Sol Ring](https://web.archive.org/web/20101015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) artwork from *[From the Vault: Relics](https://web.archive.org/web/20101015000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/ftvrelics/productinfo)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/ca/41/ca4135714c5ab5017f2c6bf7fe2775477642da1abf221eccaa3ef574e02cb7ba.jpg">&#10;							<img alt="Sol Ring" src="https://i.ormos.uk/b1/d5/b1d53629affeb1be5b8450b778538310250ce3069237b680329f717cee2cd450.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/53/21/53210c5075b310c1a6008ee9e9919c2f3365c2a9f80697eee265b1de11cb4375.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ca/41/ca4135714c5ab5017f2c6bf7fe2775477642da1abf221eccaa3ef574e02cb7ba.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/30/25/3025ba14bc1344a936c994bae4caf7fdf2bb32aa0c40a0f3e8c0362dba212008.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/2d/e1/2de136a8f52365e26f6e5f40c2b452a68225fdb0393d0e965320a068bba63171.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/22/9b/229bcfddebffba85482591b35653aadfea44fdf8320d0eb98562ea7f8e844e88.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Sol Ring" src="https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ca/41/ca4135714c5ab5017f2c6bf7fe2775477642da1abf221eccaa3ef574e02cb7ba.jpg"><img alt="Sol Ring" src="https://i.ormos.uk/b1/d5/b1d53629affeb1be5b8450b778538310250ce3069237b680329f717cee2cd450.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/53/21/53210c5075b310c1a6008ee9e9919c2f3365c2a9f80697eee265b1de11cb4375.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ca/41/ca4135714c5ab5017f2c6bf7fe2775477642da1abf221eccaa3ef574e02cb7ba.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/30/25/3025ba14bc1344a936c994bae4caf7fdf2bb32aa0c40a0f3e8c0362dba212008.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2d/e1/2de136a8f52365e26f6e5f40c2b452a68225fdb0393d0e965320a068bba63171.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/22/9b/229bcfddebffba85482591b35653aadfea44fdf8320d0eb98562ea7f8e844e88.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Sol Ring" src="https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg"></figure>
+</div>
 
   
   

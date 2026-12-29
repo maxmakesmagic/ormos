@@ -173,6 +173,30 @@ h3 { font-size: 1.33rem; }
 .archive-image-links p:only-child { flex-basis: auto; }
 .archive-image-links img { vertical-align: middle; margin-bottom: .35rem; }
 
+.archive-wallpaper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5rem 2rem;
+  margin-block: 1.5rem;
+  text-align: center;
+}
+.archive-wallpaper > * { min-width: 0; width: 15rem; max-width: 100%; }
+.archive-wallpaper figure { margin: 0; }
+.archive-wallpaper figure:has(ul) { width: 350px; }
+.archive-wallpaper img { display: block; margin-inline: auto; }
+.archive-wallpaper ul {
+  margin: .5rem 0 0;
+  padding: 0;
+  list-style: none;
+  font: 1rem/1.5 var(--sans);
+}
+.archive-wallpaper li a { display: block; padding-block: .4rem; }
+@media (max-width: 35rem) {
+  .archive-wallpaper { flex-direction: column; align-items: center; }
+  .archive-wallpaper figure:has(ul) { order: -1; }
+}
+
 /* Wizards' illustrated links use the left edge of each banner for the artwork. */
 .archive-section-links {
   clear: both;

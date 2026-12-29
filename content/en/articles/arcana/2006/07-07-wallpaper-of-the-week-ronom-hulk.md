@@ -84,6 +84,16 @@ T this week's desktop wallpaper is Boros & Szikszai's **Ronom Hulk** from the *C
 
 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/69/df/69dfdfec3c4671f1852aad305becebdc4d2cd48dedba617daee7513a62d6b419.jpg">&#10;        <img alt="Ronom Hulk (1280x1024)" src="https://i.ormos.uk/6e/dc/6edc79484b43d83ee31f850a350e1bd6f7e42469482ce2819d4b9dae1631a3da.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/69/df/69dfdfec3c4671f1852aad305becebdc4d2cd48dedba617daee7513a62d6b419.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a6/d0/a6d017976fe5d1952abe5be764f402227f3fc65b511150d1c33175e5afb8143c.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/2a/31/2a31b2cdc2e2a5abde57a5c7bbf5855501b2c3a04560f4bdbe9fe502edcabdbd.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/38/bd/38bd3d6c790d4c392f99885d68cea22686cb0e4a44a7e277d7de437b7d61376a.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/69/df/69dfdfec3c4671f1852aad305becebdc4d2cd48dedba617daee7513a62d6b419.jpg"><img alt="Ronom Hulk (1280x1024)" src="https://i.ormos.uk/6e/dc/6edc79484b43d83ee31f850a350e1bd6f7e42469482ce2819d4b9dae1631a3da.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/69/df/69dfdfec3c4671f1852aad305becebdc4d2cd48dedba617daee7513a62d6b419.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a6/d0/a6d017976fe5d1952abe5be764f402227f3fc65b511150d1c33175e5afb8143c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2a/31/2a31b2cdc2e2a5abde57a5c7bbf5855501b2c3a04560f4bdbe9fe502edcabdbd.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img src="https://i.ormos.uk/38/bd/38bd3d6c790d4c392f99885d68cea22686cb0e4a44a7e277d7de437b7d61376a.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

@@ -94,6 +94,16 @@ This week's desktop wallpaper is Dan Scott's **[Gelectrode](https://web.archive.
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/88/92/8892945c8b6f5218fc4ef83b4256c3292c8c643d9c39906f5a7651427db2fb16.jpg"><img alt="Gelectrode (1280x1024)" src="https://i.ormos.uk/30/2f/302fa3a2c741901a16de4953773452499c9d970c9a03e742e27bd83ebc081f18.jpg"></a><br><a href="https://i.ormos.uk/88/92/8892945c8b6f5218fc4ef83b4256c3292c8c643d9c39906f5a7651427db2fb16.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/67/22/6722c0ed9326845ff379c3def8e0620bdf8e6144c5a13e651d1f93d2de1c1cc6.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/84/e7/84e7bf6950b490f6e7f467cf065e449dbca2e45fa51f3a52eedc5bfad6d19054.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Gelectrode" src="https://i.ormos.uk/d2/fc/d2fc71ba000c918e69b862a2e4caa8b7a509de480e3a5d45d8e76495567b0c09.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/88/92/8892945c8b6f5218fc4ef83b4256c3292c8c643d9c39906f5a7651427db2fb16.jpg"><img alt="Gelectrode (1280x1024)" src="https://i.ormos.uk/30/2f/302fa3a2c741901a16de4953773452499c9d970c9a03e742e27bd83ebc081f18.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/88/92/8892945c8b6f5218fc4ef83b4256c3292c8c643d9c39906f5a7651427db2fb16.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/67/22/6722c0ed9326845ff379c3def8e0620bdf8e6144c5a13e651d1f93d2de1c1cc6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/84/e7/84e7bf6950b490f6e7f467cf065e449dbca2e45fa51f3a52eedc5bfad6d19054.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Gelectrode" src="https://i.ormos.uk/d2/fc/d2fc71ba000c918e69b862a2e4caa8b7a509de480e3a5d45d8e76495567b0c09.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

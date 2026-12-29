@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Ryan Yee's Moonmist, from [*Innistrad*](https://web.archive.org/web/20110902000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg">&#10;							<img alt="Moonmist" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/790_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/86/a8/86a8bfd8e2dc5c2965a36c58aca2bbfd93ce5d9eac56dc7983b68d34633c9cd2.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ff/c6/ffc654b05fcc9ccad787b40fe9043600e6e4fdb0fe8ec81e7cf7ad4d263090fe.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/f0/d3/f0d38a73d381f84f5411a2e447c1f6ee43cc199580a5a7de87522c6dba999ca2.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/54/af/54afd667e6a7826c15169c34cd506b11361133c25e8944ff02ba9e98f86e1008.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><img alt="Moonmist" src="https://i.ormos.uk/4f/b4/4fb4b34d1c5ac6716b615946242cf575cf6522db507a56537e863141dcfce868.jpg"></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg"><img alt="Moonmist" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/790_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/86/a8/86a8bfd8e2dc5c2965a36c58aca2bbfd93ce5d9eac56dc7983b68d34633c9cd2.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ff/c6/ffc654b05fcc9ccad787b40fe9043600e6e4fdb0fe8ec81e7cf7ad4d263090fe.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f0/d3/f0d38a73d381f84f5411a2e447c1f6ee43cc199580a5a7de87522c6dba999ca2.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/54/af/54afd667e6a7826c15169c34cd506b11361133c25e8944ff02ba9e98f86e1008.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Moonmist" src="https://i.ormos.uk/4f/b4/4fb4b34d1c5ac6716b615946242cf575cf6522db507a56537e863141dcfce868.jpg"></figure>
+</div>
 
   
   

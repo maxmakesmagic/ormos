@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Mark Tedin's **[Experiment Kraj](https://web.
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/9b/96/9b96ac4bda5570179c97b71247771ea25be2cbd802df3280204ffa44a9ccc95b.jpg"><img alt="Experiment Kraj (1280x1024)" src="https://i.ormos.uk/fe/9b/fe9bad6dbfc0b1c7d5dd3fe8546fd58d8904fae3b6ea77e13537fd10ff455f48.jpg"></a><br><a href="https://i.ormos.uk/9b/96/9b96ac4bda5570179c97b71247771ea25be2cbd802df3280204ffa44a9ccc95b.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/24/87/248794338b125416e7ab6a3d384a20df5c212d989b57993c284b7d5411520802.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/d9/d3/d9d36b6fe4b66001c4e670a83d84de685577d1dffe48f2282271f47882dad79b.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Experiment Kraj" src="https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/9b/96/9b96ac4bda5570179c97b71247771ea25be2cbd802df3280204ffa44a9ccc95b.jpg"><img alt="Experiment Kraj (1280x1024)" src="https://i.ormos.uk/fe/9b/fe9bad6dbfc0b1c7d5dd3fe8546fd58d8904fae3b6ea77e13537fd10ff455f48.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/9b/96/9b96ac4bda5570179c97b71247771ea25be2cbd802df3280204ffa44a9ccc95b.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/24/87/248794338b125416e7ab6a3d384a20df5c212d989b57993c284b7d5411520802.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d9/d3/d9d36b6fe4b66001c4e670a83d84de685577d1dffe48f2282271f47882dad79b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Experiment Kraj" src="https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

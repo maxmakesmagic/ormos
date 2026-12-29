@@ -92,6 +92,16 @@ This week's desktop wallpaper is Mark Zug's **[Vorosh, the Hunter](https://web.a
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg"><img alt="Vorosh, the Hunter (1280x1024)" src="https://i.ormos.uk/38/ba/38ba6d53f793f8d698ba18b2f8aba60f9aa9c1db7944a255a419e643b6ba4dfe.jpg" title="Vorosh, the Hunter (1280x1024)"></a><br><br><a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/3f/95/3f954d9a415289e05360103bdfbfc70d2748f1f7ea0846b3ca0733facde5593f.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/72/ae/72aed9ff8cf8909e66a6403abd9d1d0faecd2200e6e27268c6742141b59f34e7.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Vorosh, the Hunter" src="https://i.ormos.uk/e1/a6/e1a6033a47a8c41340459fa91851b16f889712857dd7f315732215a70c5198a2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg"><img alt="Vorosh, the Hunter (1280x1024)" src="https://i.ormos.uk/38/ba/38ba6d53f793f8d698ba18b2f8aba60f9aa9c1db7944a255a419e643b6ba4dfe.jpg" title="Vorosh, the Hunter (1280x1024)"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3f/95/3f954d9a415289e05360103bdfbfc70d2748f1f7ea0846b3ca0733facde5593f.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/72/ae/72aed9ff8cf8909e66a6403abd9d1d0faecd2200e6e27268c6742141b59f34e7.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Vorosh, the Hunter" src="https://i.ormos.uk/e1/a6/e1a6033a47a8c41340459fa91851b16f889712857dd7f315732215a70c5198a2.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

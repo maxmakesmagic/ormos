@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a much-requested card: Jaime Jones's [Seething Song](https://web.archive.org/web/20110408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) artwork from [*Duel Decks: Knights vs. Dragons*](https://web.archive.org/web/20110408000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/knightsvsdragons/productinfo). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg">&#10;							<img alt="Seething Song" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/685_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/c0/7c/c07c2f7df38df920be20c399a7c5a3d95b0df363411f440d2ac514b0851f41fb.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/78/53/7853dab2033ed0331cadd72c140e6e960a985f6fc0226378f9c55322d964d6aa.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/cb/4c/cb4c13c51ee2705d4750f62c6ae5cd7e689a912ff68bdefef9c3fa3ccf31fe80.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/2e/3f/2e3f299965b28b4e350f5cfc2e242d3071b55baa2107b10317a026a3d6036b8d.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Seething Song" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seething+Song"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg"><img alt="Seething Song" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/685_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c0/7c/c07c2f7df38df920be20c399a7c5a3d95b0df363411f440d2ac514b0851f41fb.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/78/53/7853dab2033ed0331cadd72c140e6e960a985f6fc0226378f9c55322d964d6aa.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/cb/4c/cb4c13c51ee2705d4750f62c6ae5cd7e689a912ff68bdefef9c3fa3ccf31fe80.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2e/3f/2e3f299965b28b4e350f5cfc2e242d3071b55baa2107b10317a026a3d6036b8d.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Seething Song" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seething+Song"></figure>
+</div>
 
   
   

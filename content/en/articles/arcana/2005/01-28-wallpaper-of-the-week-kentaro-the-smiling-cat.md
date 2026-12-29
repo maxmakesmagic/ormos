@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Donato Giancola's **Kentaro, the Smiling Cat** from *Betrayers of Kamigawa*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg&amp;origin=mtgcom_arcana_745"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/a6/cf/a6cfa44fa4d0b172128dbe96cdc94cf9f5fc4e94e0e7645c384300d6938356ee.jpg"></a><br><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg&amp;origin=mtgcom_arcana_745">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1024x768.jpg&amp;origin=mtgcom_arcana_745">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_800x600.jpg&amp;origin=mtgcom_arcana_745">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Kentaro, the Smiling Cat" src="https://i.ormos.uk/d6/48/d64868167de0e75ea8a329773841afd489520c7714ca050f016c587e8e79aee5.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg&amp;origin=mtgcom_arcana_745"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/a6/cf/a6cfa44fa4d0b172128dbe96cdc94cf9f5fc4e94e0e7645c384300d6938356ee.jpg"></a>
+    <ul>
+      <li><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg&amp;origin=mtgcom_arcana_745">1280x960 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1024x768.jpg&amp;origin=mtgcom_arcana_745">1024x768 pixels</a></li>
+      <li><a href="https://web.archive.org/web/20050128000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_800x600.jpg&amp;origin=mtgcom_arcana_745">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Kentaro, the Smiling Cat" src="https://i.ormos.uk/d6/48/d64868167de0e75ea8a329773841afd489520c7714ca050f016c587e8e79aee5.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

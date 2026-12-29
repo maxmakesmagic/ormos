@@ -72,4 +72,15 @@ This week's desktop wallpaper is Volkan Baga's **Elspeth, Knight-Errant** from t
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/e5/85/e585bba0c1406d6b7b12f3dd0033253cd7e9249457425b01ddf820b400d2b8bd.jpg">&#10;        <img src="https://i.ormos.uk/88/da/88dac638b2bbdc17ec4551b1f08c7baba41ff3683a75067bf0bfb8f2eeac864a.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e5/85/e585bba0c1406d6b7b12f3dd0033253cd7e9249457425b01ddf820b400d2b8bd.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/88/7c/887c7b9b03ccc137ffdc49e521c73b49e813de1883e219e8ea0307b701cab7f4.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/52/9a/529a9309b82e9847508628c2fc88186b691afda58f6aab7ee7d6cde5173567b8.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/66/b1/66b14fcc86d1f2861ae200f0b28c3dd8aea3541b88e976e919e5a848f0c8bd3d.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Elspeth, Knight-Errant" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Elspeth,%20Knight-Errant&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/e5/85/e585bba0c1406d6b7b12f3dd0033253cd7e9249457425b01ddf820b400d2b8bd.jpg"><img src="https://i.ormos.uk/88/da/88dac638b2bbdc17ec4551b1f08c7baba41ff3683a75067bf0bfb8f2eeac864a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/e5/85/e585bba0c1406d6b7b12f3dd0033253cd7e9249457425b01ddf820b400d2b8bd.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/88/7c/887c7b9b03ccc137ffdc49e521c73b49e813de1883e219e8ea0307b701cab7f4.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/52/9a/529a9309b82e9847508628c2fc88186b691afda58f6aab7ee7d6cde5173567b8.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/66/b1/66b14fcc86d1f2861ae200f0b28c3dd8aea3541b88e976e919e5a848f0c8bd3d.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Elspeth, Knight-Errant" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Elspeth,%20Knight-Errant&amp;options="></figure>
+</div>

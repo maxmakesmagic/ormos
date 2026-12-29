@@ -94,6 +94,16 @@ This week's desktop wallpaper is Alex Horley-Orlandelli's **[Martyred Rusalka](h
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/71/04/7104282573a9572e09ae1a1225b8135952e9d4e0c9669ad6536f65a4559866d2.jpg"><img alt="Martyred Rusalka (1280x1024)" src="https://i.ormos.uk/11/87/1187e63b5a87e3f3b3a44db6d0e946ed44f69f53f863a351f8981d837593d68f.jpg"></a><br><a href="https://i.ormos.uk/71/04/7104282573a9572e09ae1a1225b8135952e9d4e0c9669ad6536f65a4559866d2.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/61/d3/61d3391c1559dc15318b98f5ffa0890cf9cb3d8e28cde4434829f0f79d036521.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/24/23/2423c3dd287fcbfd3f4826fff1a6d5442e8beb358bebebc5a9298cd6dc4da1d1.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Martyred Rusalka" src="https://i.ormos.uk/90/a0/90a0d80754dc8274948e4bb4ebe3666cbf35d91fbba01ba8e3ad5031680055a7.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/71/04/7104282573a9572e09ae1a1225b8135952e9d4e0c9669ad6536f65a4559866d2.jpg"><img alt="Martyred Rusalka (1280x1024)" src="https://i.ormos.uk/11/87/1187e63b5a87e3f3b3a44db6d0e946ed44f69f53f863a351f8981d837593d68f.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/71/04/7104282573a9572e09ae1a1225b8135952e9d4e0c9669ad6536f65a4559866d2.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/61/d3/61d3391c1559dc15318b98f5ffa0890cf9cb3d8e28cde4434829f0f79d036521.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/24/23/2423c3dd287fcbfd3f4826fff1a6d5442e8beb358bebebc5a9298cd6dc4da1d1.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Martyred Rusalka" src="https://i.ormos.uk/90/a0/90a0d80754dc8274948e4bb4ebe3666cbf35d91fbba01ba8e3ad5031680055a7.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)
