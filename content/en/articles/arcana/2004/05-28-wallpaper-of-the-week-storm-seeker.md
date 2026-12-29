@@ -83,11 +83,11 @@ This week's desktop wallpaper is Mark Poole's **Storm Seeker** from the *Legends
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040528000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_StormSeeker_1280x960.jpg&amp;origin=mtgcom_arcana_575"><img alt="StormSeeker (1280x960)" src="https://i.ormos.uk/ca/dc/cadceabb137568d7c1e2ef268707fb856a2e0d50479facc592a5febf89022a0e.jpg"></a>
+    <a href="https://i.ormos.uk/b9/bc/b9bc61bdb628bf246e8658f0e9185960508393b91bf833f52add88d0df0030e9.jpg"><img alt="StormSeeker (1280x960)" src="https://i.ormos.uk/ca/dc/cadceabb137568d7c1e2ef268707fb856a2e0d50479facc592a5febf89022a0e.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040528000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_StormSeeker_1280x960.jpg&amp;origin=mtgcom_arcana_575">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040528000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_StormSeeker_1024x768.jpg&amp;origin=mtgcom_arcana_575">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040528000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_StormSeeker_800x600.jpg&amp;origin=mtgcom_arcana_575">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b9/bc/b9bc61bdb628bf246e8658f0e9185960508393b91bf833f52add88d0df0030e9.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/ea/a3ea1d7eb3869c4bbc7e4fcc1f1e84b6915deb42d065862d19e3398beeaacdaa.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7a/a2/7aa2f5507d5f6d19b84aefe5585f82fa9989a3f3f50784e95c1cb554581722a5.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Storm Seeker" src="https://i.ormos.uk/3a/c9/3ac9f0ca8e161ca5e2f6283cd1cd43c993a1818ad2274b4c9738015af3e29723.jpg"></figure>

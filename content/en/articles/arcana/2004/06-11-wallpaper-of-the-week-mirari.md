@@ -83,11 +83,11 @@ This week's desktop wallpaper is Donato Giancola's **Mirari** from the *Odyssey*
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585"><img alt="Mirari (1280x960)" src="https://i.ormos.uk/ba/b5/bab505451bfb30133d9e25bcd653a1ac78dd41e46a93a731c7558fdc11608709.jpg"></a>
+    <a href="https://i.ormos.uk/36/11/3611c3672a508a83519387cbb51ca52f1e4033a0eaf6dc3d28ebeee9259792fa.jpg"><img alt="Mirari (1280x960)" src="https://i.ormos.uk/ba/b5/bab505451bfb30133d9e25bcd653a1ac78dd41e46a93a731c7558fdc11608709.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1280x960.jpg&amp;origin=mtgcom_arcana_585">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_1024x768.jpg&amp;origin=mtgcom_arcana_585">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040611000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Mirari_800x600.jpg&amp;origin=mtgcom_arcana_585">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/36/11/3611c3672a508a83519387cbb51ca52f1e4033a0eaf6dc3d28ebeee9259792fa.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/dd/e1/dde1be8b79350f6d0392ce942faa0ddfbbd3a4384015c4fa232787281c598a86.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/80/c0/80c037a8657b7726072ad2fa7facb4a5a7cf24456417f00a266932c3ae565cc4.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></figure>

@@ -81,11 +81,11 @@ This week's desktop wallpaper is John Bolton's **Horobi, Death's Wail** from the
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040917000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1280x960.jpg&amp;origin=mtgcom_arcana_652"><img alt="Horobi, Death's Wail (1280x960)" src="https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg"></a>
+    <a href="https://i.ormos.uk/b6/ea/b6ea5102127a15de540c1bdfdb2ffccce571ee0895f9edf01a790bb2b03edcd5.jpg"><img alt="Horobi, Death's Wail (1280x960)" src="https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040917000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1280x960.jpg&amp;origin=mtgcom_arcana_652">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040917000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1024x768.jpg&amp;origin=mtgcom_arcana_652">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040917000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_800x600.jpg&amp;origin=mtgcom_arcana_652">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b6/ea/b6ea5102127a15de540c1bdfdb2ffccce571ee0895f9edf01a790bb2b03edcd5.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0c/77/0c77d9666a65f72610066a3ed45c3df7f4d9abb84a61da891adc5f0e8f90db9a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/51/43/51436df4a174273bff03b1914e3cc3a199881f84870b5a257375efd09e5a9999.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Horobi, Death's Wail" src="https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg"></figure>

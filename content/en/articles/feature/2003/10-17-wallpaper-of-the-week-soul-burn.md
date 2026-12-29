@@ -65,7 +65,7 @@ This week's desktop wallpaper is Rob Alexander's desolate **[Soul Burn](https://
 
 ![](https://i.ormos.uk/88/34/883458332121f745689d8c2330171a806f40a30fc7d4cf1f306a4208e86fd7c0.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031017000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SoulBurn_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031017000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SoulBurn_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/40/48/4048d62cbd40598b0ab5c42744a6ad2aed39ee5730f5c5947dfa2167db6e0887.jpg)\
+[800x600 pixels](https://i.ormos.uk/7f/64/7f640d4d26d824f3284e5ad446cb741c157ca76dbca19ddf4bd11c3b771da9ba.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031017000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

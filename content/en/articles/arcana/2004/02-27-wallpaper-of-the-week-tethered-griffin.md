@@ -83,11 +83,11 @@ This week's desktop wallpaper is Matthew Wilson's **Tethered Griffin** from *Urz
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040227000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_TetheredGriffin_1280x960.jpg&amp;origin=mtgcom_arcana_512"><img alt="Tethered Griffin (1280x960)" src="https://i.ormos.uk/7f/57/7f57d3eb63e2f0bd2ce2697e11a5fc6983c334d292f719f33737a145bbdfd31a.jpg"></a>
+    <a href="https://i.ormos.uk/8d/b6/8db6463571794ca94554f233fe2e190180e08eacba0dcd2d7783896caeb65a5f.jpg"><img alt="Tethered Griffin (1280x960)" src="https://i.ormos.uk/7f/57/7f57d3eb63e2f0bd2ce2697e11a5fc6983c334d292f719f33737a145bbdfd31a.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040227000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_TetheredGriffin_1280x960.jpg&amp;origin=mtgcom_arcana_512">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040227000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_TetheredGriffin_1024x768.jpg&amp;origin=mtgcom_arcana_512">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040227000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_TetheredGriffin_800x600.jpg&amp;origin=mtgcom_arcana_512">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8d/b6/8db6463571794ca94554f233fe2e190180e08eacba0dcd2d7783896caeb65a5f.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/25/f9/25f97ac6bbb881a2888f4bedc2a2bdfd00b5b6ea36a7bec4a78929965f6205bf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1c/a0/1ca0796e7242812cbc1fe3194b7ba84dd55d9118fa7341d22dba88752ce41764.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Tethered Griffin" src="https://i.ormos.uk/75/51/7551e58fe7e80b88f959e4bcb9dd13ad874486d324343518c14acf8c2566c88c.jpg"></figure>

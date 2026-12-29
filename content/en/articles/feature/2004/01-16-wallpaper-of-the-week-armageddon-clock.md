@@ -65,8 +65,8 @@ This week's desktop wallpaper is Amy Weber's **[Armageddon Clock](https://web.ar
 
 ![](https://i.ormos.uk/e5/23/e523ce9736abf7112b040d7b948e071e388e121526d72ee3718518bfab54821f.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_ArmageddonClock_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_ArmageddonClock_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/25/a9/25a9711af5920e948a54e6ec17f6908bfb39517b9ac368f868da0c577c7f517c.jpg)\
+[800x600 pixels](https://i.ormos.uk/0c/99/0c993435767d553f180630517e85f0de207363101a2c2c41e7450d2823d4b4c4.jpg)
 
 ![Armageddon Clock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon+Clock)
 

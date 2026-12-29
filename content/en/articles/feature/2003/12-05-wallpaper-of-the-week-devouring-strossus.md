@@ -65,7 +65,7 @@ This week's desktop wallpaper is D. Alexander Gregory's **[Devouring Strossus](h
 
 ![](https://i.ormos.uk/70/32/7032fd0a799565399ec60d72efa010273afdf653342f6220b79381bca312a7c1.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevouringStrossus_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevouringStrossus_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/e8/e3/e8e37bfd8ba41a447499ff6cb5c0e4a4f169353334099960081643feb9547941.jpg)\
+[800x600 pixels](https://i.ormos.uk/fc/c4/fcc48abded9f1bab9bb299edcd67c20f1c65b1da79ce2d30febba0a3c2d27d6c.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031205000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -83,11 +83,11 @@ This week's desktop wallpaper is Kev Walker's **Dauthi Warlord** from *Exodus*. 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040213000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DauthiWarlord_1280x960.jpg&amp;origin=mtgcom_arcana_502"><img alt="Dauthi Warlord (1280x960)" src="https://i.ormos.uk/2c/d7/2cd7ab755d3aba5c1c34b9cf0f061d4dce203437ce039970076cace747920682.jpg"></a>
+    <a href="https://i.ormos.uk/97/76/977658005dd978cebafbdcc22ef05f18e96edec409ccb6dafa9a8b1fc16c2d24.jpg"><img alt="Dauthi Warlord (1280x960)" src="https://i.ormos.uk/2c/d7/2cd7ab755d3aba5c1c34b9cf0f061d4dce203437ce039970076cace747920682.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040213000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DauthiWarlord_1280x960.jpg&amp;origin=mtgcom_arcana_502">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040213000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DauthiWarlord_1024x768.jpg&amp;origin=mtgcom_arcana_502">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040213000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DauthiWarlord_800x600.jpg&amp;origin=mtgcom_arcana_502">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/97/76/977658005dd978cebafbdcc22ef05f18e96edec409ccb6dafa9a8b1fc16c2d24.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/83/ed/83eda52e616c314174643aa98daa05dcac5dc8be45cd48b494bb698c89d57076.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/93/b5/93b5c5bc2f0a7702b3a3c1b5bc4afde7ca6bdc891bdbce683cefcd17506802d9.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Dauthi Warlord" src="https://i.ormos.uk/ab/9e/ab9ed60fec5d9ae3278ce5b2b2ea0a7409d33ba88c575165bc9805f9e80a77a0.jpg"></figure>

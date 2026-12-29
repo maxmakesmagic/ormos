@@ -83,11 +83,11 @@ This week's desktop wallpaper, heading back into past sets for a bit, is rk post
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20041105000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JeskaWarriorAdept_1280x960.jpg&amp;origin=mtgcom_arcana_686"><img alt="Jeska, Warrior Adept (1280x960)" src="https://i.ormos.uk/a9/0c/a90c423dec05cd2d82992c3f9faeee45008d69c6086d60712ceada157cd01ecf.jpg"></a>
+    <a href="https://i.ormos.uk/76/c3/76c3a5196772547f679a7e7d13dfec169b4a0c872b747a2a4d38db873cb717e3.jpg"><img alt="Jeska, Warrior Adept (1280x960)" src="https://i.ormos.uk/a9/0c/a90c423dec05cd2d82992c3f9faeee45008d69c6086d60712ceada157cd01ecf.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20041105000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JeskaWarriorAdept_1280x960.jpg&amp;origin=mtgcom_arcana_686">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041105000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JeskaWarriorAdept_1024x768.jpg&amp;origin=mtgcom_arcana_686">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041105000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JeskaWarriorAdept_800x600.jpg&amp;origin=mtgcom_arcana_686">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/76/c3/76c3a5196772547f679a7e7d13dfec169b4a0c872b747a2a4d38db873cb717e3.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2e/44/2e448bc1d7ad5b97b2258974f3f0885c106acf2efbbad1fac2f950b671c41410.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/96/f0/96f0e4bf1bf62f891bb171c186fcb73bb756b68cbeb53baa4906e258fe009b65.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/a9/a1/a9a17c0c4f5f859cbc2ae83eb709a6d789afaeb5a902d30fad31ff2d0c8856c3.jpg"></figure>

@@ -65,7 +65,7 @@ This week's desktop wallpaper is the white Spellshaper Legend from *Prophecy*, [
 
 ![](https://i.ormos.uk/77/8e/778eba87d668733abe56d36a06cf5f279a44ef02f5363f0d8dab843bc81ed3f9.jpg)
 
-[1024x768](https://web.archive.org/web/20030905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_Mageta_1024x768.jpg)  
-[800x600](https://web.archive.org/web/20030905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_Mageta_800x600.jpg)
+[1024x768](https://i.ormos.uk/23/8f/238f6857d77c0f78d36f9434e225e7f1d7bea38042ee7cf5f62911450d316532.jpg)\
+[800x600](https://i.ormos.uk/f4/f8/f4f81492e99401df73498e1035fbdfa26e7d0039767e12df476b2e4512d179a0.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20030905000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

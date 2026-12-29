@@ -83,11 +83,11 @@ This week's desktop wallpaper is Greg Staples's **Seton, Krosan Protector** from
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040730000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SetonKrosanProtector_1280x960.jpg&amp;origin=mtgcom_arcana_618"><img alt="SetonKrosanProtector (1280x960)" src="https://i.ormos.uk/7b/da/7bda5ec92fbe5006d68fe765df4ce1aef348eca6b03b5a101f199dc004e3678f.jpg"></a>
+    <a href="https://i.ormos.uk/ec/a9/eca98e437e100c81cf697b8f30405f8b02f7d2b0a846712f64565b12e14ec7d2.jpg"><img alt="SetonKrosanProtector (1280x960)" src="https://i.ormos.uk/7b/da/7bda5ec92fbe5006d68fe765df4ce1aef348eca6b03b5a101f199dc004e3678f.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040730000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SetonKrosanProtector_1280x960.jpg&amp;origin=mtgcom_arcana_618">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040730000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SetonKrosanProtector_1024x768.jpg&amp;origin=mtgcom_arcana_618">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040730000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SetonKrosanProtector_800x600.jpg&amp;origin=mtgcom_arcana_618">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ec/a9/eca98e437e100c81cf697b8f30405f8b02f7d2b0a846712f64565b12e14ec7d2.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/87/b2/87b223b1d3a8c46d4c46811cb57f704bc13716a3ef5d0f6e98b0a4bf980769ce.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/67/45/6745d8f433b7e519bc47043728f6e00d136f6e0c658aff9d2174d34e12cadef7.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Seton, Krosan Protector" src="https://i.ormos.uk/68/19/6819b3ef8d1d095150af8fa5f6ca93e8eb0860b90dbad5bca4407bc4e8cb7a02.jpg"></figure>

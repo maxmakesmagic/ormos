@@ -83,10 +83,10 @@ This week's desktop wallpaper is Terese Nielsen's **Gaea's Skyfolk** from *Apoca
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg"></a>
+    <a href="https://i.ormos.uk/b8/f7/b8f787c288a499f377b0ccc5dc9808af10254168bd7d3c061a570f6f729949e2.jpg"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg&amp;origin=mtgcom_arcana_488">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_800x600.jpg&amp;origin=mtgcom_arcana_488">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b8/f7/b8f787c288a499f377b0ccc5dc9808af10254168bd7d3c061a570f6f729949e2.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/11/c3/11c3f2b96d3abb11ce444842c14fb8994414d2b10f44fa4f53b280d059b18c0f.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Gaea's Skyfolk" src="https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg"></figure>

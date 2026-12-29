@@ -89,11 +89,11 @@ This week's desktop wallpaper is Justin Sweet's **Arcanis the Omnipotent** from 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040507000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_arcanis_1280x960.jpg&amp;origin=mtgcom_arcana_560"><img alt="Arcanis the Omnipotent (1280x960)" src="https://i.ormos.uk/24/8d/248dc45d195eb734cd3e6c5b313bf4018125e5acdfba752f6012662796c10258.jpg"></a>
+    <a href="https://i.ormos.uk/e6/90/e6906ff134c6febfe500aea442ab9450ecc9c3c16d99e9b9d5e31e5bc5c8eec1.jpg"><img alt="Arcanis the Omnipotent (1280x960)" src="https://i.ormos.uk/24/8d/248dc45d195eb734cd3e6c5b313bf4018125e5acdfba752f6012662796c10258.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040507000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_arcanis_1280x960.jpg&amp;origin=mtgcom_arcana_560">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040507000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_arcanis_1024x768.jpg&amp;origin=mtgcom_arcana_560">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040507000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_arcanis_800x600.jpg&amp;origin=mtgcom_arcana_560">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e6/90/e6906ff134c6febfe500aea442ab9450ecc9c3c16d99e9b9d5e31e5bc5c8eec1.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9b/5d/9b5d07bee6bcf38f43ead0210b542e70f5d0e5407b2acf8eee50e9ad74d7fbed.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ed/9a/ed9ace6effdcda1048dda3c28f6348f21be595a496df35650a6808d7c1fd80c3.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Arcanis The Omnipotent" src="https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg"></figure>

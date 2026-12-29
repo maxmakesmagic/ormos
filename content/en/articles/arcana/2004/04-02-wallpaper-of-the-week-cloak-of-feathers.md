@@ -83,11 +83,11 @@ This week's desktop wallpaper is Rebecca Guay's **Cloak of Feathers** from *Port
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537"><img alt="Cloak of Feathers (1280x960)" src="https://i.ormos.uk/07/c6/07c6efa98af89523178d49fe3976bc7be7439603010eb547a1e097015d590d92.jpg"></a>
+    <a href="https://i.ormos.uk/b9/38/b938adc25e990b874ea64b447a337bbb3aead8d95317898ff84a4e42f2e2fdd6.jpg"><img alt="Cloak of Feathers (1280x960)" src="https://i.ormos.uk/07/c6/07c6efa98af89523178d49fe3976bc7be7439603010eb547a1e097015d590d92.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1280x960.jpg&amp;origin=mtgcom_arcana_537">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_1024x768.jpg&amp;origin=mtgcom_arcana_537">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040402000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CloakOfFeathers_800x600.jpg&amp;origin=mtgcom_arcana_537">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b9/38/b938adc25e990b874ea64b447a337bbb3aead8d95317898ff84a4e42f2e2fdd6.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c5/83/c583bf7e555ccf2854e03cf13d94d3508c02c7a986c91d96d9b4a5788e327073.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8b/ff/8bffd22e58a5eb9a8b455c171bf46114fb48acf217af156d0779b1325b0d91cd.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Cloak of Feathers" src="https://i.ormos.uk/50/36/50361b79ed825c1e3710471fb7ce76abc0c26b894b3847528e1886b5edbf1360.jpg"></figure>

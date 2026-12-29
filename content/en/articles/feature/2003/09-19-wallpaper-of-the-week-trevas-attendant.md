@@ -65,7 +65,7 @@ This week's desktop wallpaper is the *Invasion* artifact creature [Treva's Atten
 
 ![](https://i.ormos.uk/b8/9c/b89cca01112864958e679ff4fcd43215b61cbe21881688324872681e04ae4840.jpg)
 
-[1024x768](https://web.archive.org/web/20030919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_TrevasAttendant_1024x768.jpg)  
-[800x600](https://web.archive.org/web/20030919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_TrevasAttendant_800x600.jpg)
+[1024x768](https://i.ormos.uk/6c/ff/6cff1dbc2cfe8fa9cae3f7f7be7be55a7d15f90217e79d314cc67833f9345b72.jpg)\
+[800x600](https://i.ormos.uk/30/6f/306f95113c9ced2546b2b71196632b2b5780ee76ec07f8d614cc552dc7ac6d07.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20030919000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

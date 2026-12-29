@@ -83,11 +83,11 @@ This week's desktop wallpaper is Luca Zontini's **Hearth Kami** from *Champions 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20050311000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HearthKami_1280x960.jpg&amp;origin=mtgcom_arcana_775"><img alt="Hearth Kami (1280x960)" src="https://i.ormos.uk/70/1a/701a49f7e8181e3f6d7e180908921e7c36abc46cc8f254a2724a1e56067c486b.jpg"></a>
+    <a href="https://i.ormos.uk/99/93/999393dce8dae70c64e7a9e487dfc0c61cc687906f6495407375e9da6dea48e8.jpg"><img alt="Hearth Kami (1280x960)" src="https://i.ormos.uk/70/1a/701a49f7e8181e3f6d7e180908921e7c36abc46cc8f254a2724a1e56067c486b.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20050311000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HearthKami_1280x960.jpg&amp;origin=mtgcom_arcana_775">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050311000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HearthKami_1024x768.jpg&amp;origin=mtgcom_arcana_775">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050311000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HearthKami_800x600.jpg&amp;origin=mtgcom_arcana_775">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/99/93/999393dce8dae70c64e7a9e487dfc0c61cc687906f6495407375e9da6dea48e8.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4d/16/4d16df4ccb848803e20954cebdcb64788d0a173239a137be5343a1acfecb2155.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a4/cb/a4cbadc2119e541a9c3e9569c8df8a56d38a5dfbbc10974d2b414ce2038d7fca.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Hearth Kami" src="https://i.ormos.uk/10/42/1042686edaf698cf179ed8093433c39dfa27e9e81fdedd19ee8194a7c4671447.jpg"></figure>
