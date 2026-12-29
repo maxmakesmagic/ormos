@@ -72,7 +72,19 @@ This week's desktop wallpaper features D. Alexander Gregory's Kalastria Highborn
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/07/36/0736ea0a29a347edb706a6c5b7eaec636e4e09d136ae77a3464e69c4a90ec50d.jpg">&#10;        <img alt="Kalastria Highborn" src="https://i.ormos.uk/1b/dd/1bdd52a2b856b62257b4a8d447bafdbeb59d0eaf2ca90bce9089085f78456570.jpg" title="Kalastria Highborn">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/66/4e/664e94bc2175566efe8a8d9e5abf4c0f79a569cdf1eccd006502f877d788d587.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/07/36/0736ea0a29a347edb706a6c5b7eaec636e4e09d136ae77a3464e69c4a90ec50d.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/da/4d/da4d7bdf51da5168788b566f3624b70793149a4703cff75baee4b9f7d9d6818f.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a7/9d/a79d00cad0067dc9a2d2705c26c93c1373ec46959f0a008a2b1682ad72bfd725.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/7b/5d/7b5d97e088fd21ff7d004e14896cab00a8fe1ab35f02f244e8354d0da72fb272.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Kalastria Highborn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Kalastria%20Highborn&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/07/36/0736ea0a29a347edb706a6c5b7eaec636e4e09d136ae77a3464e69c4a90ec50d.jpg"><img alt="Kalastria Highborn" src="https://i.ormos.uk/1b/dd/1bdd52a2b856b62257b4a8d447bafdbeb59d0eaf2ca90bce9089085f78456570.jpg" title="Kalastria Highborn"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/66/4e/664e94bc2175566efe8a8d9e5abf4c0f79a569cdf1eccd006502f877d788d587.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/07/36/0736ea0a29a347edb706a6c5b7eaec636e4e09d136ae77a3464e69c4a90ec50d.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/da/4d/da4d7bdf51da5168788b566f3624b70793149a4703cff75baee4b9f7d9d6818f.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a7/9d/a79d00cad0067dc9a2d2705c26c93c1373ec46959f0a008a2b1682ad72bfd725.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7b/5d/7b5d97e088fd21ff7d004e14896cab00a8fe1ab35f02f244e8354d0da72fb272.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Kalastria Highborn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Kalastria%20Highborn&amp;options="></figure>
+</div>
 
   
   

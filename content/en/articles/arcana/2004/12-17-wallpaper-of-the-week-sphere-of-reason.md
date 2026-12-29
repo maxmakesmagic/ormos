@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Christopher Moeller's **Sphere of Reason** from the *Odyssey* set. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20041217000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SphereofReason_1280x960.jpg&amp;origin=mtgcom_arcana_715"><img alt="Sphere of Reason (1280x960)" src="https://i.ormos.uk/a7/b4/a7b466e81f30f908ffcca7d255f907e3a10dac2d064c54ca31e5a226c1b270e7.jpg"></a><br><a href="https://web.archive.org/web/20041217000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SphereofReason_1280x960.jpg&amp;origin=mtgcom_arcana_715">1280x960 pixels</a><br><a href="https://web.archive.org/web/20041217000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SphereofReason_1024x768.jpg&amp;origin=mtgcom_arcana_715">1024x768 pixels</a><br><a href="https://web.archive.org/web/20041217000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_SphereofReason_800x600.jpg&amp;origin=mtgcom_arcana_715">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Sphere of Reason" src="https://i.ormos.uk/09/2d/092d25bfa66ec36ac1f0336b783f40e27111b228663ce4dedf38662bc9a7573d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/fa/26/fa2655711e492629a675cff9b60b5d18f454248d3c396d7b0c6fed87d959d484.jpg"><img alt="Sphere of Reason (1280x960)" src="https://i.ormos.uk/a7/b4/a7b466e81f30f908ffcca7d255f907e3a10dac2d064c54ca31e5a226c1b270e7.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fa/26/fa2655711e492629a675cff9b60b5d18f454248d3c396d7b0c6fed87d959d484.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c8/4c/c84c8914fb158996dd755a9babf5a42b70895aeee3605949de05934259c191a7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/46/c2/46c2751a260199e8ce05c833299a169d7a9e3a3720bf5fe081626c18f0c923c7.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Sphere of Reason" src="https://i.ormos.uk/09/2d/092d25bfa66ec36ac1f0336b783f40e27111b228663ce4dedf38662bc9a7573d.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

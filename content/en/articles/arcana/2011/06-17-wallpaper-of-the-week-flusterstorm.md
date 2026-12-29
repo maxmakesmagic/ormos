@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Erica Yang's [Flusterstorm](/en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery) from [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110617000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo), which goes on sale ... today! And the [Launch Parties](/en/articles/event-coverage/undated/magic-the-gathering-commander-launch-parties) go on all weekend. All the way to Monday in some locations! Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg">&#10;							<img alt="Flusterstorm" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/735_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/b9/fa/b9faebc5961c2db37f398f4c2e4f835b9e0a6830f79df322cd9425a1fdf1265e.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/6c/cf/6ccf9b0bc5d5df35a771edc5d88d4d45f44e03d482fd4a57b1a5877012d3e0ad.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b5/ab/b5ab7b2192ff81397351700d605a3549f18bf19739c63234bde904c20247207e.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/17/be/17be219b83b7f34720aeaa8ea09294a2efd53ef35d5e7c27de7513cc17ec0b64.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<img alt="Flusterstorm" src="https://i.ormos.uk/f7/77/f777728f7603ae04b14747f7939e53b03a21c85bf13332fd0ecae660b31ff599.jpg"></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg"><img alt="Flusterstorm" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/735_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/b9/fa/b9faebc5961c2db37f398f4c2e4f835b9e0a6830f79df322cd9425a1fdf1265e.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6c/cf/6ccf9b0bc5d5df35a771edc5d88d4d45f44e03d482fd4a57b1a5877012d3e0ad.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b5/ab/b5ab7b2192ff81397351700d605a3549f18bf19739c63234bde904c20247207e.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/17/be/17be219b83b7f34720aeaa8ea09294a2efd53ef35d5e7c27de7513cc17ec0b64.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Flusterstorm" src="https://i.ormos.uk/f7/77/f777728f7603ae04b14747f7939e53b03a21c85bf13332fd0ecae660b31ff599.jpg"></figure>
+</div>
 
   
   

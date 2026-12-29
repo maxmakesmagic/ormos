@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Erica Yang's [Darksteel Sentinel](https://web.archive.org/web/20101105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Sentinel) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101105000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/2d/d1/2dd141d2d8a1e7f63bb2728ee7e21decfffa90b5f6f8e15e8a894cb00d36a546.jpg">&#10;							<img alt="Darksteel Sentinel" src="https://i.ormos.uk/0d/67/0d6732a706a6de69b43b807f1fdcb80ea3ed1b3565291d4fc360c503da4dae49.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/1e/ea/1eea82202d757674cb9bb2ba8ead6a20412a41b31bd91401432dbe2909676ec9.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/2d/d1/2dd141d2d8a1e7f63bb2728ee7e21decfffa90b5f6f8e15e8a894cb00d36a546.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/91/d0/91d0f8f4c994cbd2e4039a3336749f6f4fbc570f4ac87b2f00dc7a2900809a1e.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/2d/ef/2defb7ea67a7be9a95389332658b0b28c3f20eff85d2d375a5ca6ce5f6697b20.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/f0/43/f043c21e40f3ca5819bb0c6f04c00e349ed3767e4083a281d32f69483c4ded11.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Darksteel Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Sentinel"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/2d/d1/2dd141d2d8a1e7f63bb2728ee7e21decfffa90b5f6f8e15e8a894cb00d36a546.jpg"><img alt="Darksteel Sentinel" src="https://i.ormos.uk/0d/67/0d6732a706a6de69b43b807f1fdcb80ea3ed1b3565291d4fc360c503da4dae49.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/1e/ea/1eea82202d757674cb9bb2ba8ead6a20412a41b31bd91401432dbe2909676ec9.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2d/d1/2dd141d2d8a1e7f63bb2728ee7e21decfffa90b5f6f8e15e8a894cb00d36a546.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/91/d0/91d0f8f4c994cbd2e4039a3336749f6f4fbc570f4ac87b2f00dc7a2900809a1e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2d/ef/2defb7ea67a7be9a95389332658b0b28c3f20eff85d2d375a5ca6ce5f6697b20.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f0/43/f043c21e40f3ca5819bb0c6f04c00e349ed3767e4083a281d32f69483c4ded11.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Darksteel Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Sentinel"></figure>
+</div>
 
   
   

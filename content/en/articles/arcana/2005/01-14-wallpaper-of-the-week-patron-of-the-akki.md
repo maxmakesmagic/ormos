@@ -78,6 +78,21 @@ render_recovery:
 ---
 This week's desktop wallpaper is Jim Nelson's **Patron of the Akki** from the upcoming *Betrayers of Kamigawa* set. Enjoy.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg">&#10;        <img alt="Patron of the Akki (1280x960)" src="https://i.ormos.uk/1c/e3/1ce33febdc6d91524dbea07081b4c2db849afc7ef74527bfd7e0d47586679376.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c5/8b/c58b11fc5b15142dfbe5789a211126e67a0ad8db10ab8376cb2118afd948e94b.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b3/b0/b3b03abcce08d880fc83add222d57df8198fc56ac1a4f35244b497b754f172db.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20131012140921/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases">&#10;        <img alt="Betrayers of Kamigawa prerelease tournaments" src="https://i.ormos.uk/da/37/da37e7c5aa298d4f47bd00cd89858155714678340293ec1c7931c04084415e29.jpg" title="Betrayers of Kamigawa prerelease tournaments">&#10;        <br>&#10;        <i>Betrayers of Kamigawa</i> prerelease tournaments coming to a venue near you, January 22-23!</a>&#10;      &#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg"><img alt="Patron of the Akki (1280x960)" src="https://i.ormos.uk/1c/e3/1ce33febdc6d91524dbea07081b4c2db849afc7ef74527bfd7e0d47586679376.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c5/8b/c58b11fc5b15142dfbe5789a211126e67a0ad8db10ab8376cb2118afd948e94b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b3/b0/b3b03abcce08d880fc83add222d57df8198fc56ac1a4f35244b497b754f172db.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <a href="https://web.archive.org/web/20131012140921/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/prereleases">
+    <figure>
+      <img alt="Betrayers of Kamigawa prerelease tournaments" src="https://i.ormos.uk/da/37/da37e7c5aa298d4f47bd00cd89858155714678340293ec1c7931c04084415e29.jpg" title="Betrayers of Kamigawa prerelease tournaments">
+      <figcaption><i>Betrayers of Kamigawa</i> prerelease tournaments coming to a venue near you, January 22-23!</figcaption>
+    </figure>
+  </a>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

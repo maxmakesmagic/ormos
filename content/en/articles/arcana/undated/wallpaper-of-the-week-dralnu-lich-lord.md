@@ -66,6 +66,16 @@ This week's desktop wallpaper is Greg Staples' **Dralnu, Lich Lord** from the *T
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg">&#10;        <img alt="Dralnu, Lich Lord (1280x1024)" src="http://www.wizards.com/global/images/mtgcom_arcana_2009_pic1_en.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/06/e3/06e345c88d000adab794668527d1426229cb2d0e8fa3f9bc62e391d5de504e15.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/64/4f/644fef0373c8cb52c10f09382eed20223b771b828fbd629df7f3b7a430401fc3.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Dralnu, Lich Lord" src="https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg"><img alt="Dralnu, Lich Lord (1280x1024)" src="http://www.wizards.com/global/images/mtgcom_arcana_2009_pic1_en.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/06/e3/06e345c88d000adab794668527d1426229cb2d0e8fa3f9bc62e391d5de504e15.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/64/4f/644fef0373c8cb52c10f09382eed20223b771b828fbd629df7f3b7a430401fc3.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Dralnu, Lich Lord" src="https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20090116095107/http://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

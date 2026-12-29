@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is Thomas M. Baxa's **Blizzard Elemental** from *Urza's Destiny*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20031212000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_BlizzardElemental_1024x768.jpg&amp;origin=mtgcom_arcana_469"><img alt="Blizzard Elemental (1024x768)" src="https://i.ormos.uk/27/96/27966bca4a38644dd9b8045ce63be4614499769676c0110045fccd2af891c31e.jpg"></a><br><a href="https://web.archive.org/web/20031212000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_BlizzardElemental_1024x768.jpg&amp;origin=mtgcom_arcana_469">1024x768 pixels</a><br><a href="https://web.archive.org/web/20031212000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_BlizzardElemental_800x600.jpg&amp;origin=mtgcom_arcana_469">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Blizzard Elemental" src="https://i.ormos.uk/1e/ae/1eae0ebe3afbff6617d1751fe9288e25b0155e6d17d7731b4735f66a26e7c8c0.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/a9/bd/a9bd50aba6d29cc0eefc06bb043c5cf3def6e579c680376ad0b4581ffedd23fc.jpg"><img alt="Blizzard Elemental (1024x768)" src="https://i.ormos.uk/27/96/27966bca4a38644dd9b8045ce63be4614499769676c0110045fccd2af891c31e.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a9/bd/a9bd50aba6d29cc0eefc06bb043c5cf3def6e579c680376ad0b4581ffedd23fc.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/f3/c9f3b2dc8b18b03a914e4c7c432d9f43e617920d98d89e6e38ea5b6400f38469.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Blizzard Elemental" src="https://i.ormos.uk/1e/ae/1eae0ebe3afbff6617d1751fe9288e25b0155e6d17d7731b4735f66a26e7c8c0.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

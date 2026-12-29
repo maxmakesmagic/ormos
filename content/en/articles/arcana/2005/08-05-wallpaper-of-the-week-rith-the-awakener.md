@@ -83,6 +83,16 @@ This week's desktop wallpaper is Carl Critchlow's **Rith, the Awakener** from th
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/fa/c0/fac0742010798424a8b2b6d29178184039eb56462d6d67ebd1ae9567c239af52.jpg"><img alt="Rith, the Awakener (1280x960)" src="https://i.ormos.uk/96/c6/96c665c22005809fe8a869f3bd4c799e63afda63010d7b9b4275608701a306f4.jpg"></a><br><a href="https://i.ormos.uk/fa/c0/fac0742010798424a8b2b6d29178184039eb56462d6d67ebd1ae9567c239af52.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/d7/4e/d74eb35dc22ae14af92e586b0bdeb27429e50894a2b5f8f7ea88a495946d03c0.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/c9/c9/c9c9e58428b9aa1c223eaffd871209fd0d95aebead66c573f350ab2c28520452.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Rith, the Awakener" src="https://i.ormos.uk/4c/4a/4c4abb6f32c76360baf9c64975926efd1b4718de55554a6ceb4be06ab7b62a64.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/fa/c0/fac0742010798424a8b2b6d29178184039eb56462d6d67ebd1ae9567c239af52.jpg"><img alt="Rith, the Awakener (1280x960)" src="https://i.ormos.uk/96/c6/96c665c22005809fe8a869f3bd4c799e63afda63010d7b9b4275608701a306f4.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fa/c0/fac0742010798424a8b2b6d29178184039eb56462d6d67ebd1ae9567c239af52.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d7/4e/d74eb35dc22ae14af92e586b0bdeb27429e50894a2b5f8f7ea88a495946d03c0.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/c9/c9c9e58428b9aa1c223eaffd871209fd0d95aebead66c573f350ab2c28520452.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Rith, the Awakener" src="https://i.ormos.uk/4c/4a/4c4abb6f32c76360baf9c64975926efd1b4718de55554a6ceb4be06ab7b62a64.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

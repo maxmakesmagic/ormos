@@ -73,6 +73,16 @@ This week's desktop wallpaper is Kev Walker's **Grim Poppet** from the *Shadowmo
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/e3/80/e380768f15df4cdb4c3371e49cfd960a3eb4c94db7bc6f15191ffc3285e8c89c.jpg">&#10;        <img alt="Grim Poppet(1280x1024)" src="https://i.ormos.uk/cf/89/cf89ef145c539a86adccc6ec1529afee77dd0b09430fb77f519b55794a9d0e76.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e3/80/e380768f15df4cdb4c3371e49cfd960a3eb4c94db7bc6f15191ffc3285e8c89c.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/29/50/295044d68376f1777a265342631e3f58ed2c3930e89674186512f23289142d68.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/45/ec/45ec9834b7bd3643bec7d432ccd5a8eb3063494ac9791861c9f92bddad0b6d2c.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Grim Poppet" src="https://i.ormos.uk/8f/c0/8fc0ff18b9f2c4eda04befc66193723e9e3cc6e49c1abce3486f1c213a74d0a1.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/e3/80/e380768f15df4cdb4c3371e49cfd960a3eb4c94db7bc6f15191ffc3285e8c89c.jpg"><img alt="Grim Poppet(1280x1024)" src="https://i.ormos.uk/cf/89/cf89ef145c539a86adccc6ec1529afee77dd0b09430fb77f519b55794a9d0e76.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/e3/80/e380768f15df4cdb4c3371e49cfd960a3eb4c94db7bc6f15191ffc3285e8c89c.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/29/50/295044d68376f1777a265342631e3f58ed2c3930e89674186512f23289142d68.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/45/ec/45ec9834b7bd3643bec7d432ccd5a8eb3063494ac9791861c9f92bddad0b6d2c.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Grim Poppet" src="https://i.ormos.uk/8f/c0/8fc0ff18b9f2c4eda04befc66193723e9e3cc6e49c1abce3486f1c213a74d0a1.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

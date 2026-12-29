@@ -94,6 +94,16 @@ T this week's desktop wallpaper is Matt Cavotta's **[Protean Hulk](https://web.a
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/12/7e/127e4bf1a7bef8256b6d7dee20d45eb5f5ac2e67e3c4266cda403e11faf95944.jpg"><img alt="Protean Hulk (1280x1024)" src="https://i.ormos.uk/f9/6b/f96be96eeb0cb96e08e0275f9ff8f2eff1ec6b1d2eeafe208ab06e8f5fca3098.jpg"></a><br><a href="https://i.ormos.uk/12/7e/127e4bf1a7bef8256b6d7dee20d45eb5f5ac2e67e3c4266cda403e11faf95944.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/ff/b8/ffb85e50e3f6946ef5566723e5e09f3fc9d202e84679075b806d9efe809c8c54.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/71/39/7139180f042461fc1fb21586807c2edfc12fc99cda7e007065bff3915be408f1.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Protean Hulk" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/12/7e/127e4bf1a7bef8256b6d7dee20d45eb5f5ac2e67e3c4266cda403e11faf95944.jpg"><img alt="Protean Hulk (1280x1024)" src="https://i.ormos.uk/f9/6b/f96be96eeb0cb96e08e0275f9ff8f2eff1ec6b1d2eeafe208ab06e8f5fca3098.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/12/7e/127e4bf1a7bef8256b6d7dee20d45eb5f5ac2e67e3c4266cda403e11faf95944.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ff/b8/ffb85e50e3f6946ef5566723e5e09f3fc9d202e84679075b806d9efe809c8c54.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/71/39/7139180f042461fc1fb21586807c2edfc12fc99cda7e007065bff3915be408f1.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Protean Hulk" src="https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

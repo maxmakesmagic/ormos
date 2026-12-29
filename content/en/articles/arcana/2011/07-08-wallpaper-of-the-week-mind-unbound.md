@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Jason Felix's head-explodingly good [Mind Unbound](https://web.archive.org/web/20110708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound) from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110708000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg">&#10;							<img alt="Mind Unbound" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/750_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/da/cf/dacf2ca77bfb830e479717c94e0dc2c3cbcae5e96ebf564f5abf8cdc1e841e4a.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/56/98/5698aaa47548141a9131c0736b45b91ae390900bafedb75c58ae621912277634.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/14/e4/14e45d7f2d9eb033f723a6c231cbedbf4ab34d8fdeee26d057ddd1fdea48d27d.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ea/e7/eae7d4a4f36b5e1d0d3652625bb74598006a28f807da4f809b0ab81e5ff57768.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Mind Unbound" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mind+Unbound"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg"><img alt="Mind Unbound" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/750_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/da/cf/dacf2ca77bfb830e479717c94e0dc2c3cbcae5e96ebf564f5abf8cdc1e841e4a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/56/98/5698aaa47548141a9131c0736b45b91ae390900bafedb75c58ae621912277634.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/14/e4/14e45d7f2d9eb033f723a6c231cbedbf4ab34d8fdeee26d057ddd1fdea48d27d.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ea/e7/eae7d4a4f36b5e1d0d3652625bb74598006a28f807da4f809b0ab81e5ff57768.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Mind Unbound" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mind+Unbound"></figure>
+</div>
 
   
   

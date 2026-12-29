@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Jason Chan's [Sunpetal Grove](https://web.archive.org/web/20100924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunpetal+Grove) artwork from *[**Magic** 2011](https://web.archive.org/web/20100924000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2011)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg">&#10;							<img alt="Sunpetal Grove" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/545_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/8a/09/8a09127b3c38f6e2295571299f77c94245b2cbbcc843fc29167102cebe642589.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/61/a1/61a163e39e181c085c80ab8170f96d6985540d4f667c39321c60aa438b7bacf4.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/0d/b8/0db8a81c37d506f502555d7b84945a9845e7cb9d84129ef4c26f2d96fbcb1f16.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/89/f8/89f80ba9b36d451e1ccbdbe9350568c7e9355f245ee0592f41ad8152f419d56b.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Sunpetal Grove" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sunpetal+Grove"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg"><img alt="Sunpetal Grove" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/545_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/8a/09/8a09127b3c38f6e2295571299f77c94245b2cbbcc843fc29167102cebe642589.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/61/a1/61a163e39e181c085c80ab8170f96d6985540d4f667c39321c60aa438b7bacf4.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0d/b8/0db8a81c37d506f502555d7b84945a9845e7cb9d84129ef4c26f2d96fbcb1f16.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/89/f8/89f80ba9b36d451e1ccbdbe9350568c7e9355f245ee0592f41ad8152f419d56b.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Sunpetal Grove" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sunpetal+Grove"></figure>
+</div>
 
   
   

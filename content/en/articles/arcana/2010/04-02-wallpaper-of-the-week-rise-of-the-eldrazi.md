@@ -65,7 +65,19 @@ This week's desktop wallpaper features Austin Hsu's artwork from the *Rise of th
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/3a/70/3a7050296e5dcfabc5e3bda567f7c49bd9de169a6395f228bfbd9dde73e0c648.jpg">&#10;        <img alt="Pathrazer of Ulamog" src="https://i.ormos.uk/b0/58/b05824d9c2ab17d942615295dbe3d35e246a74ba6b246cb530929195d7d9ed66.jpg" title="Pathrazer of Ulamog">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/21/17/2117f11132d774b9965dd4d88cbe8a0ca8761111b695af69035bd9035788c05b.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/3a/70/3a7050296e5dcfabc5e3bda567f7c49bd9de169a6395f228bfbd9dde73e0c648.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/2f/d2/2fd2c7452ad4eef57bf5d3759da20b58ce17a66b4c73595fecfc0c81962fe7ee.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/8e/21/8e21c6e3a4d94e8f0630636827272608f2c76ae89ac20da3eab0dc896212f744.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/68/ef/68efe8eecebc72ed0746f8bc6810186276d5e2b46b6564da78bc1a4633e188a5.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Pathrazer of Ulamog" src="https://i.ormos.uk/2b/c8/2bc871fc38d0711a88da88f57d24a17668c00105149caf7b4d09a5f5b868ebdb.jpg" title="Pathrazer of Ulamog">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/3a/70/3a7050296e5dcfabc5e3bda567f7c49bd9de169a6395f228bfbd9dde73e0c648.jpg"><img alt="Pathrazer of Ulamog" src="https://i.ormos.uk/b0/58/b05824d9c2ab17d942615295dbe3d35e246a74ba6b246cb530929195d7d9ed66.jpg" title="Pathrazer of Ulamog"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/21/17/2117f11132d774b9965dd4d88cbe8a0ca8761111b695af69035bd9035788c05b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3a/70/3a7050296e5dcfabc5e3bda567f7c49bd9de169a6395f228bfbd9dde73e0c648.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2f/d2/2fd2c7452ad4eef57bf5d3759da20b58ce17a66b4c73595fecfc0c81962fe7ee.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8e/21/8e21c6e3a4d94e8f0630636827272608f2c76ae89ac20da3eab0dc896212f744.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/68/ef/68efe8eecebc72ed0746f8bc6810186276d5e2b46b6564da78bc1a4633e188a5.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Pathrazer of Ulamog" src="https://i.ormos.uk/2b/c8/2bc871fc38d0711a88da88f57d24a17668c00105149caf7b4d09a5f5b868ebdb.jpg" title="Pathrazer of Ulamog"></figure>
+</div>
 
   
   

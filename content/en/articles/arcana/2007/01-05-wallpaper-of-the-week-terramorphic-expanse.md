@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Dan Scott's **[Terramorphic Expanse](https://
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/9d/a8/9da8532c38ecdec78441de2cadd3476506efc40292273e63de3230e96cd0fb51.jpg"><img alt="Terramorphic Expanse (1280x1024)" src="https://i.ormos.uk/2b/86/2b8682da88780483c4088f0ae2b6e6a03238c945f538693e91d0a4c8a1234a8c.jpg"></a><br><a href="https://i.ormos.uk/9d/a8/9da8532c38ecdec78441de2cadd3476506efc40292273e63de3230e96cd0fb51.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/01/a7/01a7fc7f24a510dfdfbe54d8d8ca02946a0064566ce3f97c31476d3155a9b01d.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/47/9d/479dd233ca56ddec89725f109b921130f7095c4c0ab872c43c936006cb841334.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Terramorphic Expanse" src="https://i.ormos.uk/e5/c3/e5c39a0aeb08561f180b748d81809c7ec16efaeaca17f14cfcbd285ff4921dce.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/9d/a8/9da8532c38ecdec78441de2cadd3476506efc40292273e63de3230e96cd0fb51.jpg"><img alt="Terramorphic Expanse (1280x1024)" src="https://i.ormos.uk/2b/86/2b8682da88780483c4088f0ae2b6e6a03238c945f538693e91d0a4c8a1234a8c.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/9d/a8/9da8532c38ecdec78441de2cadd3476506efc40292273e63de3230e96cd0fb51.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/01/a7/01a7fc7f24a510dfdfbe54d8d8ca02946a0064566ce3f97c31476d3155a9b01d.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/47/9d/479dd233ca56ddec89725f109b921130f7095c4c0ab872c43c936006cb841334.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Terramorphic Expanse" src="https://i.ormos.uk/e5/c3/e5c39a0aeb08561f180b748d81809c7ec16efaeaca17f14cfcbd285ff4921dce.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

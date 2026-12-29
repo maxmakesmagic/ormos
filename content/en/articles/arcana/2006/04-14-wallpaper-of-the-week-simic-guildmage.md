@@ -91,7 +91,17 @@ T this week's desktop wallpaper is Aleksi Briclot's **[Simic Guildmage](https://
 
 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/0b/7f/0b7feb06e3ce070995d45c69d5f581876aca466c40e316a3cb443ec769cfc3e2.jpg">&#10;        <img alt="Simic Guildmage (1280x1024)" src="https://i.ormos.uk/3a/bc/3abc84242ecf56ba93d74484b65bbe068644c0c2355e5cbc87339b3462b1f209.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0b/7f/0b7feb06e3ce070995d45c69d5f581876aca466c40e316a3cb443ec769cfc3e2.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/68/19/6819373590cce9bd152c9463bec7a9068a51c1718d7d24ab9e5673f679d9e7ab.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/da/9f/da9fbbd36fa0a13ec14c785b6e6a285294583594ec21b6ba098ddfdcbc0fb362.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Simic Guildmage" src="https://i.ormos.uk/f4/45/f445dd71fd6fdec71be40cd5d8c267d746606b9b052cff7fbebd03112ab93987.jpg" title="Simic Guildmage">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/0b/7f/0b7feb06e3ce070995d45c69d5f581876aca466c40e316a3cb443ec769cfc3e2.jpg"><img alt="Simic Guildmage (1280x1024)" src="https://i.ormos.uk/3a/bc/3abc84242ecf56ba93d74484b65bbe068644c0c2355e5cbc87339b3462b1f209.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/0b/7f/0b7feb06e3ce070995d45c69d5f581876aca466c40e316a3cb443ec769cfc3e2.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/68/19/6819373590cce9bd152c9463bec7a9068a51c1718d7d24ab9e5673f679d9e7ab.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/da/9f/da9fbbd36fa0a13ec14c785b6e6a285294583594ec21b6ba098ddfdcbc0fb362.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Simic Guildmage" src="https://i.ormos.uk/f4/45/f445dd71fd6fdec71be40cd5d8c267d746606b9b052cff7fbebd03112ab93987.jpg" title="Simic Guildmage"></figure>
+</div>
 
 [![Dissension Prerelease - Click for details](https://i.ormos.uk/b1/4f/b14ff8851a677e2126e4c9bad42c8ac706fc39ed89b90d0e38bdc674ef785106.jpg "Dissension Prerelease - Click for details")](https://web.archive.org/web/20130630174042/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/dissension)
 

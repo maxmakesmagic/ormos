@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Kev Walker's **Argothian Wurm** from the *Urza's Saga* set. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20041210000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ArgothianWurm_1280x960.jpg&amp;origin=mtgcom_arcana_710"><img alt="Argothian Wurm (1280x960)" src="https://i.ormos.uk/29/fb/29fb67d882c5dc1fbe6ceec459aee8d7a847bcb98ae14fda8735bd0fe934fbac.jpg"></a><br><a href="https://web.archive.org/web/20041210000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ArgothianWurm_1280x960.jpg&amp;origin=mtgcom_arcana_710">1280x960 pixels</a><br><a href="https://web.archive.org/web/20041210000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ArgothianWurm_1024x768.jpg&amp;origin=mtgcom_arcana_710">1024x768 pixels</a><br><a href="https://web.archive.org/web/20041210000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ArgothianWurm_800x600.jpg&amp;origin=mtgcom_arcana_710">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Argothian Wurm" src="https://i.ormos.uk/5b/91/5b912a81530c9afd9f74f8dad04a7afaab56fdfb3fe416caa0815d9a4d3df17c.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/4d/a1/4da11a65402be20ad2805e0b95d3b89d3b801cc781bde6a5cb073166129d2d95.jpg"><img alt="Argothian Wurm (1280x960)" src="https://i.ormos.uk/29/fb/29fb67d882c5dc1fbe6ceec459aee8d7a847bcb98ae14fda8735bd0fe934fbac.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/4d/a1/4da11a65402be20ad2805e0b95d3b89d3b801cc781bde6a5cb073166129d2d95.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/eb/0d/eb0d960c01ea7fc9ce7267d6f46f87be35858fd281372252445086089354de28.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ae/04/ae041f8c4b8b706de8746d1cba4ca03a69d6c10de6a35b03bc3334f25e8788e3.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Argothian Wurm" src="https://i.ormos.uk/5b/91/5b912a81530c9afd9f74f8dad04a7afaab56fdfb3fe416caa0815d9a4d3df17c.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

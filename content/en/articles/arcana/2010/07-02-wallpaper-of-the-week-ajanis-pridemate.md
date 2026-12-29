@@ -65,7 +65,19 @@ This week's wallpaper features Svetlin Velinov's Ajani's Pridemate artwork from 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg">&#10;        <img alt="Ajani's Pridemate" src="http://media.wizards.com/images/magic/daily/arcana/485_thumb.jpg" title="Ajani's Pridemate">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fb/2c/fb2c3ab25b3b5eebe23ac6b82ac772d4848a4824f4c4596fea241451bc87a9ac.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/28/02/2802bc3bea96b17b4daeb5fb27c1e06867b96f1f1a65c1cfc68d0ff3478c554f.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/88/a1/88a13607884e8b91ff915d414b4e8ac3a63f32eaa0e3b68cf843c68c8ed76464.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c8/13/c8138de35f53c4c68a6195ec5e34dc93bce43711023c6ebe7228263563e84f9d.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/M11/perra8nr45_EN.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg"><img alt="Ajani's Pridemate" src="http://media.wizards.com/images/magic/daily/arcana/485_thumb.jpg" title="Ajani's Pridemate"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fb/2c/fb2c3ab25b3b5eebe23ac6b82ac772d4848a4824f4c4596fea241451bc87a9ac.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b0/fb/b0fb9effcacd151087b01428e8ec6299e23f2beda5fc4884674ccfa6521eeb7e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/28/02/2802bc3bea96b17b4daeb5fb27c1e06867b96f1f1a65c1cfc68d0ff3478c554f.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/88/a1/88a13607884e8b91ff915d414b4e8ac3a63f32eaa0e3b68cf843c68c8ed76464.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c8/13/c8138de35f53c4c68a6195ec5e34dc93bce43711023c6ebe7228263563e84f9d.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img src="http://media.wizards.com/images/magic/M11/perra8nr45_EN.jpg"></figure>
+</div>
 
   
   

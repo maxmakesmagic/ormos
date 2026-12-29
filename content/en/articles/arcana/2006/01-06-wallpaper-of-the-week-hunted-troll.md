@@ -83,6 +83,16 @@ This week's desktop wallpaper is Greg Staples's **Hunted Troll** from *Ravnica: 
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/a7/e8/a7e8d42cbcba7c4c7db9ed08bd484e259838eee3f4b0250ceba224f33fefa94a.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/fd/07/fd079a25503c0d8a70a3bcd0f7b0b4a1bbab9054069e46d3ea16758f928f492c.jpg"></a><br><a href="https://i.ormos.uk/a7/e8/a7e8d42cbcba7c4c7db9ed08bd484e259838eee3f4b0250ceba224f33fefa94a.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/bd/0d/bd0d781a6a3b7912d9b32696ce428bf981ea18b879c4eaa4fb0da5a26799a960.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/35/6a/356aca493f73d847e8a5b108a851512c6e36b735efdb97601158886adb296f32.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Hunted Troll" src="https://i.ormos.uk/9c/07/9c0726203cd6d5c4450c3474c73b4bb46d45eace31d2c152ffbaff26341e525a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/a7/e8/a7e8d42cbcba7c4c7db9ed08bd484e259838eee3f4b0250ceba224f33fefa94a.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/fd/07/fd079a25503c0d8a70a3bcd0f7b0b4a1bbab9054069e46d3ea16758f928f492c.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a7/e8/a7e8d42cbcba7c4c7db9ed08bd484e259838eee3f4b0250ceba224f33fefa94a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bd/0d/bd0d781a6a3b7912d9b32696ce428bf981ea18b879c4eaa4fb0da5a26799a960.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/35/6a/356aca493f73d847e8a5b108a851512c6e36b735efdb97601158886adb296f32.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Hunted Troll" src="https://i.ormos.uk/9c/07/9c0726203cd6d5c4450c3474c73b4bb46d45eace31d2c152ffbaff26341e525a.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

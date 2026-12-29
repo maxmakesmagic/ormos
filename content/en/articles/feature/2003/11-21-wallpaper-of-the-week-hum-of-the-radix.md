@@ -65,7 +65,7 @@ This week's desktop wallpaper is John Avon's **[Hum of the Radix](https://web.ar
 
 ![](https://i.ormos.uk/02/f1/02f19092b15af2a6e2ac97aea7770d953633077be4cad7abe1ccb0f1716c95d9.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_HumRadix_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_HumRadix_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/eb/a9/eba9fa783c71e7c630ef2e444ad85c05df69639330f1ed9bb80063aa4f27892b.jpg)\
+[800x600 pixels](https://i.ormos.uk/2e/13/2e134bcb0e5a64f34f0bd813c3df63f565a69a37ed07909659977cd41b4e50b4.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031121000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

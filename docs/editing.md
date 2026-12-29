@@ -81,6 +81,8 @@ Use the captured page to decide where the text belongs. For an illustration with
 
 For a row of thumbnails with labels underneath, put each link in its own paragraph inside `<div class="archive-image-links">`. Keep the `<br>` inside the link between the image and its label. See [Eventide](../sets/eventide/minisite/explore.md).
 
+For a wallpaper and a card, put two figures inside `<div class="archive-wallpaper">` in their original order. Keep the linked preview and the list of sizes together in one figure. The preview can link to a file outside the list. Put the card and any caption in the other figure. On narrow screens the downloads come first. See [Yavimaya Wurm](../content/en/articles/arcana/2010/08-13-wallpaper-of-the-week-yavimaya-wurm.md).
+
 For the illustrated buttons on product pages, put a row of links in one paragraph inside `<div class="archive-section-links">`. Leave a blank line between the paragraph and each div tag so the builder parses the Markdown. See [Shadows over Innistrad](../sets/shadows-over-innistrad/index.md).
 
 ## Search index

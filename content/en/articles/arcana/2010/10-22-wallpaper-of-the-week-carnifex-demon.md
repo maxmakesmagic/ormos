@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Aleksi Briclot's [Carnifex Demon](https://web.archive.org/web/20101022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101022000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/scarsofmirrodin)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg">&#10;							<img alt="Carnifex Demon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/565_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/16/b8/16b89873ea26edee82b40e12758cb369b2976be71f3ffeb2f9e300290f564048.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/be/9c/be9c1510fbdaf6988d4987c8f5035ff3b7ebfaf91fc43b788b8de96f518025fb.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fd/9e/fd9e16b4c0812a26f709d967892246f0dc547e3523a82c710fe2d37d6f6fc1cf.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c3/83/c383b5b54a7899613dd1a54a02189dd0c01be4ace5f0fe4f23cd1b4b8fea0a15.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Carnifex Demon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Carnifex+Demon"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg"><img alt="Carnifex Demon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/565_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/16/b8/16b89873ea26edee82b40e12758cb369b2976be71f3ffeb2f9e300290f564048.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/be/9c/be9c1510fbdaf6988d4987c8f5035ff3b7ebfaf91fc43b788b8de96f518025fb.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fd/9e/fd9e16b4c0812a26f709d967892246f0dc547e3523a82c710fe2d37d6f6fc1cf.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c3/83/c383b5b54a7899613dd1a54a02189dd0c01be4ace5f0fe4f23cd1b4b8fea0a15.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Carnifex Demon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Carnifex+Demon"></figure>
+</div>
 
   
   

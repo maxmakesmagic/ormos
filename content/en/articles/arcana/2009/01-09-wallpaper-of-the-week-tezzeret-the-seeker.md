@@ -72,4 +72,14 @@ This week's desktop wallpaper is Anthony Francisco's **Tezzeret the Seeker** fro
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/11/ca/11cac741227748e4a9b9f8d49e26048acce55a94415137ef362b7df71f285180.jpg">&#10;        <img src="https://i.ormos.uk/80/7a/807a4f72d0713f587b115c3e0eddb0936cee339aa03d39cbbf321a167d466f32.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/11/ca/11cac741227748e4a9b9f8d49e26048acce55a94415137ef362b7df71f285180.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a1/82/a1823b4a3818ec8b34562cec7880f525fe9f534adc26ae34e3efc539ed4bb9e2.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d1/20/d1202a8370443b40193dba545f4c354eccda2f32d6a598a0411af387f3ca98e7.jpg">iPhone (320x480 pixels)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Tezzeret the Seeker" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tezzeret%20the%20Seeker&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/11/ca/11cac741227748e4a9b9f8d49e26048acce55a94415137ef362b7df71f285180.jpg"><img src="https://i.ormos.uk/80/7a/807a4f72d0713f587b115c3e0eddb0936cee339aa03d39cbbf321a167d466f32.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/11/ca/11cac741227748e4a9b9f8d49e26048acce55a94415137ef362b7df71f285180.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a1/82/a1823b4a3818ec8b34562cec7880f525fe9f534adc26ae34e3efc539ed4bb9e2.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d1/20/d1202a8370443b40193dba545f4c354eccda2f32d6a598a0411af387f3ca98e7.jpg">iPhone (320x480 pixels)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Tezzeret the Seeker" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tezzeret%20the%20Seeker&amp;options="></figure>
+</div>

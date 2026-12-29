@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Jaime Jones's riotous [Rally the Peasants](https://web.archive.org/web/20111111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Peasants), from [*Innistrad*](https://web.archive.org/web/20111111000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg">&#10;							<img alt="Rally the Peasants" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/840_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/a5/62/a562796dac54e7ce6104943705643405510d4412990f9d3f7bcc3ed70723faa6.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/1e/f6/1ef6a8663315d7fcf84216cdcf25030087acf72d41eb6e3a350796610cf69b86.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/47/09/4709e86a70d8bdb244d53aa4217c1b42c261644938578bc527b02bc3deb94b9a.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c2/27/c2274bbfb0b3fd83d2970261076af99e6f6f85690de17acea1253604b8754845.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Rally the Peasants" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rally+the+Peasants"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg"><img alt="Rally the Peasants" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/840_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a5/62/a562796dac54e7ce6104943705643405510d4412990f9d3f7bcc3ed70723faa6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1e/f6/1ef6a8663315d7fcf84216cdcf25030087acf72d41eb6e3a350796610cf69b86.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/47/09/4709e86a70d8bdb244d53aa4217c1b42c261644938578bc527b02bc3deb94b9a.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c2/27/c2274bbfb0b3fd83d2970261076af99e6f6f85690de17acea1253604b8754845.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Rally the Peasants" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rally+the+Peasants"></figure>
+</div>
 
   
   

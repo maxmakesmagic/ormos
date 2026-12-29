@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Jason Chan's [Koth of the Hammer](https://web.archive.org/web/20101210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20101210000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/scarsofmirrodin/productinfo)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/c0/c8/c0c811e76447c7442d45dba54b6ab544d80ad270510a106c871ef14003e625dd.jpg">&#10;							<img alt="Koth of the Hammer" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/600_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/de/f5/def5ada48fe01b0137fae938cee3f54e1c0e8e21182c91e7a73a2bec9a3b2e44.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c0/c8/c0c811e76447c7442d45dba54b6ab544d80ad270510a106c871ef14003e625dd.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/cc/11/cc11ce25a91f344b59dceef4ec1d4fed7f5f9ed3581a5e9efa772800550b54a9.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/69/50/6950b2700c1b17fac2692542cd0fa5ce7ce20bbb8ff095a1c373948d3a4dbda8.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e7/40/e7409ec9d8d690e15d2bfe3be0886ec796356a40b920a5d4caa7d1c6e10de030.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Koth of the Hammer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Koth+of+the+Hammer"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c0/c8/c0c811e76447c7442d45dba54b6ab544d80ad270510a106c871ef14003e625dd.jpg"><img alt="Koth of the Hammer" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/600_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/de/f5/def5ada48fe01b0137fae938cee3f54e1c0e8e21182c91e7a73a2bec9a3b2e44.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c0/c8/c0c811e76447c7442d45dba54b6ab544d80ad270510a106c871ef14003e625dd.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/cc/11/cc11ce25a91f344b59dceef4ec1d4fed7f5f9ed3581a5e9efa772800550b54a9.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/69/50/6950b2700c1b17fac2692542cd0fa5ce7ce20bbb8ff095a1c373948d3a4dbda8.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e7/40/e7409ec9d8d690e15d2bfe3be0886ec796356a40b920a5d4caa7d1c6e10de030.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Koth of the Hammer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Koth+of+the+Hammer"></figure>
+</div>
 
   
   

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a frequently requested piece of equipment: Terese Nielsen's [Silverskin Armor](https://web.archive.org/web/20110218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverskin+Armor) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110218000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg">&#10;							<img alt="Silverskin Armor" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/650_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/ce/b7/ceb79f896a0b544f786fde24802253b0dfea8d24b0e9295b7ca2d05e3b877385.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/16/22/16224540cff6531aeac304fdba3d7262b2429096a8b30a3a0752be21641f463e.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/75/73/7573760202fb066e299d9f5c23019a62d1708caffe385992e3d63b69974cc629.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/03/12/03120428cb1a526b20ee328e53ade53891c6004d0afc5de3c7b74836a20997c0.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Silverskin Armor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Silverskin+Armor"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg"><img alt="Silverskin Armor" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/650_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ce/b7/ceb79f896a0b544f786fde24802253b0dfea8d24b0e9295b7ca2d05e3b877385.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/16/22/16224540cff6531aeac304fdba3d7262b2429096a8b30a3a0752be21641f463e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/75/73/7573760202fb066e299d9f5c23019a62d1708caffe385992e3d63b69974cc629.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/03/12/03120428cb1a526b20ee328e53ade53891c6004d0afc5de3c7b74836a20997c0.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Silverskin Armor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Silverskin+Armor"></figure>
+</div>
 
   
   

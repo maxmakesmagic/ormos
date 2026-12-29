@@ -70,4 +70,15 @@ This week's desktop wallpaper is Jim Murray's **Godsire** from the *Shards of Al
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/f3/f3/f3f3ea4a7c454ef340ddaef723db0b165045d3a253dc6f290817065cfa7e063f.jpg">&#10;        <img src="https://i.ormos.uk/f6/4e/f64ef734656d6e2ce79959c4ff8bd57e2a3abf7c81ed28ed484a922388e0a884.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f3/f3/f3f3ea4a7c454ef340ddaef723db0b165045d3a253dc6f290817065cfa7e063f.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/02/37/0237b2989fca99e88e3cd6e0eb71559e8b9a13bb68cb93f32621265fda4c7ac0.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b4/23/b4231a4fe2ac91fd35289d5a6647ca415b8b255913b7326839bc9198dc762a6b.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/14/2e/142e9e10be7aebd87697d04dc2e53183073d0ea1d89de2dcb9d1a891c4544064.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Godsire" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Godsire&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f3/f3/f3f3ea4a7c454ef340ddaef723db0b165045d3a253dc6f290817065cfa7e063f.jpg"><img src="https://i.ormos.uk/f6/4e/f64ef734656d6e2ce79959c4ff8bd57e2a3abf7c81ed28ed484a922388e0a884.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f3/f3/f3f3ea4a7c454ef340ddaef723db0b165045d3a253dc6f290817065cfa7e063f.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/02/37/0237b2989fca99e88e3cd6e0eb71559e8b9a13bb68cb93f32621265fda4c7ac0.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b4/23/b4231a4fe2ac91fd35289d5a6647ca415b8b255913b7326839bc9198dc762a6b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/14/2e/142e9e10be7aebd87697d04dc2e53183073d0ea1d89de2dcb9d1a891c4544064.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Godsire" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Godsire&amp;options="></figure>
+</div>

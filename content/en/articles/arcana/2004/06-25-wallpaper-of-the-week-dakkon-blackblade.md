@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is Richard Kane Ferguson's **Dakkon Blackblade** from the *Legends* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040625000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DakkonBlackblade_1024x768.jpg&amp;origin=mtgcom_arcana_594"><img alt="Dakkon Blackblade (1024x768)" src="https://i.ormos.uk/b0/c4/b0c4c8360ab89832d91359b93c90d91b055baff0cd59eb71a1bffef57561b547.jpg"></a><br><a href="https://web.archive.org/web/20040625000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DakkonBlackblade_1024x768.jpg&amp;origin=mtgcom_arcana_594">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040625000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DakkonBlackblade_800x600.jpg&amp;origin=mtgcom_arcana_594">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Dakkon Blackblade" src="https://i.ormos.uk/66/7d/667d640b4c00d5f28218c04f30472d57e4f704f6223622caf92f4a0e12d8c0a8.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/a2/75/a2755fd3f4d46f45d819a5ad5b12e62094af97f86ad4b3435544d2fe8bd5cad5.jpg"><img alt="Dakkon Blackblade (1024x768)" src="https://i.ormos.uk/b0/c4/b0c4c8360ab89832d91359b93c90d91b055baff0cd59eb71a1bffef57561b547.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a2/75/a2755fd3f4d46f45d819a5ad5b12e62094af97f86ad4b3435544d2fe8bd5cad5.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ec/f7/ecf707bb1dc2d3e0c0e4b60b4f3ecea2e57aee928d17c938a29fa23a61b77ddf.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Dakkon Blackblade" src="https://i.ormos.uk/66/7d/667d640b4c00d5f28218c04f30472d57e4f704f6223622caf92f4a0e12d8c0a8.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a faithful hound: David Rapoza's [Dross Ripper](https://web.archive.org/web/20110318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Ripper) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110318000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/ec/bc/ecbc4e2bd8ba6310e9ba43e546f68d36c4da65dc91d2ed8ed72a6a6faaaee76a.jpg">&#10;							<img alt="Dross Ripper" src="https://i.ormos.uk/59/aa/59aaeed96c3852d5b6935652f2cdcd645b168b21d594595ca000130b6ea2f966.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/5c/57/5c57d84483766b04f8239bc9bc8955fb0008468177590cb70a706b8541acb00f.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ec/bc/ecbc4e2bd8ba6310e9ba43e546f68d36c4da65dc91d2ed8ed72a6a6faaaee76a.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/56/a7/56a77337df714556a3920db633286649bde3aa030352869f3c6839d13132f965.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c7/88/c78836b5eba2814533245e1de673bb953ec2de70c29f38303ae6280a2a827737.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c1/8b/c18baeab6137133f7e31479ab50d9c7e08e49e31fe8272c5380371f1718f40cd.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Dross Ripper" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dross+Ripper"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ec/bc/ecbc4e2bd8ba6310e9ba43e546f68d36c4da65dc91d2ed8ed72a6a6faaaee76a.jpg"><img alt="Dross Ripper" src="https://i.ormos.uk/59/aa/59aaeed96c3852d5b6935652f2cdcd645b168b21d594595ca000130b6ea2f966.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5c/57/5c57d84483766b04f8239bc9bc8955fb0008468177590cb70a706b8541acb00f.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ec/bc/ecbc4e2bd8ba6310e9ba43e546f68d36c4da65dc91d2ed8ed72a6a6faaaee76a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/56/a7/56a77337df714556a3920db633286649bde3aa030352869f3c6839d13132f965.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c7/88/c78836b5eba2814533245e1de673bb953ec2de70c29f38303ae6280a2a827737.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c1/8b/c18baeab6137133f7e31479ab50d9c7e08e49e31fe8272c5380371f1718f40cd.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Dross Ripper" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dross+Ripper"></figure>
+</div>
 
   
   

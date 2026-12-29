@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is John Avon's **Centaur Garden** from *Odyssey*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040109000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_CentaurGarden_1024x768.jpg&amp;origin=mtgcom_arcana_479"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/cf/b3/cfb33ca709e4c6b1c4c03853de2e40df79902d36b659b2671734ea989e269477.jpg"></a><br><a href="https://web.archive.org/web/20040109000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_CentaurGarden_1024x768.jpg&amp;origin=mtgcom_arcana_479">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040109000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_CentaurGarden_800x600.jpg&amp;origin=mtgcom_arcana_479">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Centaur Garden" src="https://i.ormos.uk/54/45/54452d901ceae610146a6145387e21d31c890ab0d6e8b67a2927611f578bf754.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/a7/4b/a74b2abde52266c57d0f647e818c9c52072cdff85723ccb1c49e5d9f6734d5e3.jpg"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/cf/b3/cfb33ca709e4c6b1c4c03853de2e40df79902d36b659b2671734ea989e269477.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/a7/4b/a74b2abde52266c57d0f647e818c9c52072cdff85723ccb1c49e5d9f6734d5e3.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/06/0e/060e55ca26d47d4f7d325d5db19d5b1c82129e4cc4c05c67eed0e78b07955a25.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Centaur Garden" src="https://i.ormos.uk/54/45/54452d901ceae610146a6145387e21d31c890ab0d6e8b67a2927611f578bf754.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

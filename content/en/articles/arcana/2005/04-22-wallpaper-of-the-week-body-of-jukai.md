@@ -83,6 +83,16 @@ This week's desktop wallpaper is Luca Zontini's 8/5 trampler, **Body of Jukai** 
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/8e/3b/8e3b4b7e267cfcc3691aa6899e731e13fd7c5fc5bd5cbe3446446f2b0e745d05.jpg"><img alt="Body of Jukai (1280x960)" src="https://i.ormos.uk/c9/18/c918a8edb5d1256027b28195553ce950b55fe00bcf2c91edaed048fcbdc99ecf.jpg"></a><br><a href="https://i.ormos.uk/8e/3b/8e3b4b7e267cfcc3691aa6899e731e13fd7c5fc5bd5cbe3446446f2b0e745d05.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/92/fe/92feb4c5d1243630cc9576e9de0d985a5d9a518d54b046220410c961477e0d3d.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/6d/41/6d4179c3caa78b24747e65bdc40a6161dd36e3557b74d589586dfafb09ae82a5.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Body of Jukai" src="https://i.ormos.uk/ec/e3/ece3465f5336282bc5a9e399fe86057b8306b29611af126399c031156a78d3eb.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/8e/3b/8e3b4b7e267cfcc3691aa6899e731e13fd7c5fc5bd5cbe3446446f2b0e745d05.jpg"><img alt="Body of Jukai (1280x960)" src="https://i.ormos.uk/c9/18/c918a8edb5d1256027b28195553ce950b55fe00bcf2c91edaed048fcbdc99ecf.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/8e/3b/8e3b4b7e267cfcc3691aa6899e731e13fd7c5fc5bd5cbe3446446f2b0e745d05.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/92/fe/92feb4c5d1243630cc9576e9de0d985a5d9a518d54b046220410c961477e0d3d.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6d/41/6d4179c3caa78b24747e65bdc40a6161dd36e3557b74d589586dfafb09ae82a5.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Body of Jukai" src="https://i.ormos.uk/ec/e3/ece3465f5336282bc5a9e399fe86057b8306b29611af126399c031156a78d3eb.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

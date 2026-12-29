@@ -72,7 +72,19 @@ This week's desktop wallpaper features Jung Park's Comet Storm art from *Worldwa
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/2b/fd/2bfd789bb2eacfc2b55713a9af6df66f2e1531e490ea1038647b4d220f36e27e.jpg">&#10;        <img alt="Comet Storm" src="https://i.ormos.uk/57/15/5715100dc8ffc72c10efbbd1175863e9dba6f99f9d98d603f9d997088a247f87.jpg" title="Comet Storm">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/02/27/022765f98f11cb0028d8b2beff0397bf6ad851464037c9e4271e666c9a34cb3b.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/2b/fd/2bfd789bb2eacfc2b55713a9af6df66f2e1531e490ea1038647b4d220f36e27e.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4c/78/4c781a736c3188666a177cb6532dff69f778ea458e4d8a27fe709a8f1225644c.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/3e/3e/3e3e464280bae86cd4863c4e3c1b72a7772ab77c1477bdca2012fc172b27caa8.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0e/7b/0e7b5a7fcce483c128c4786b27368d8add8653109240fa681dbc358e6b3243de.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Comet Storm" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Comet%20Storm&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/2b/fd/2bfd789bb2eacfc2b55713a9af6df66f2e1531e490ea1038647b4d220f36e27e.jpg"><img alt="Comet Storm" src="https://i.ormos.uk/57/15/5715100dc8ffc72c10efbbd1175863e9dba6f99f9d98d603f9d997088a247f87.jpg" title="Comet Storm"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/02/27/022765f98f11cb0028d8b2beff0397bf6ad851464037c9e4271e666c9a34cb3b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2b/fd/2bfd789bb2eacfc2b55713a9af6df66f2e1531e490ea1038647b4d220f36e27e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4c/78/4c781a736c3188666a177cb6532dff69f778ea458e4d8a27fe709a8f1225644c.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3e/3e/3e3e464280bae86cd4863c4e3c1b72a7772ab77c1477bdca2012fc172b27caa8.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0e/7b/0e7b5a7fcce483c128c4786b27368d8add8653109240fa681dbc358e6b3243de.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Comet Storm" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Comet%20Storm&amp;options="></figure>
+</div>
 
   
   

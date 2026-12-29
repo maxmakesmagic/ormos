@@ -72,4 +72,15 @@ This week's desktop wallpaper is Jaime Jones's **Goblin Assault** from the *Shar
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/20/d7/20d7bc70d053f5de8f697e143de1006181091c6062e520831c6a3c7895e3b439.jpg">&#10;        <img src="https://i.ormos.uk/d9/aa/d9aad8e4fbafa8d10f708ec60176537d20df4414c4648eb10e514271671e5556.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/20/d7/20d7bc70d053f5de8f697e143de1006181091c6062e520831c6a3c7895e3b439.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b1/83/b1836cbfc24b1f6754e6357b331d85f0c18487c50ffe39b8ea353ba22b3e37de.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/5b/85/5b8524213391de7554828920d6ddf7ce162244b6c316c14894eac1f012f54005.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fa/57/fa574d5c85e955ae63a52571b8e6b30241a3feac33a552b5c5eecfc8493b4d56.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Goblin Assault" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Goblin%20Assault&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/20/d7/20d7bc70d053f5de8f697e143de1006181091c6062e520831c6a3c7895e3b439.jpg"><img src="https://i.ormos.uk/d9/aa/d9aad8e4fbafa8d10f708ec60176537d20df4414c4648eb10e514271671e5556.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/20/d7/20d7bc70d053f5de8f697e143de1006181091c6062e520831c6a3c7895e3b439.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b1/83/b1836cbfc24b1f6754e6357b331d85f0c18487c50ffe39b8ea353ba22b3e37de.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5b/85/5b8524213391de7554828920d6ddf7ce162244b6c316c14894eac1f012f54005.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fa/57/fa574d5c85e955ae63a52571b8e6b30241a3feac33a552b5c5eecfc8493b4d56.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Goblin Assault" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Goblin%20Assault&amp;options="></figure>
+</div>

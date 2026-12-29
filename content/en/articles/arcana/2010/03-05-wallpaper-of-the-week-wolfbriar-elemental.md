@@ -72,7 +72,19 @@ This week's desktop wallpaper features Chippy's Wolfbriar Elemental art from *Wo
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/6d/5e/6d5ec94e0120257bd51e9cc8d022289c92a2b7c749df47668bd64a933178c3a8.jpg">&#10;        <img alt="Wolfbriar Elemental" src="https://i.ormos.uk/f1/38/f138dbc71301b44e13ba925801527a804300be9f2ca4ce6e4755beac9bf89a60.jpg" title="Wolfbriar Elemental">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c5/f5/c5f575e4125da16c64a6b1d76e86f364ee2da6baa4550007d4488d82c25dc0fd.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/6d/5e/6d5ec94e0120257bd51e9cc8d022289c92a2b7c749df47668bd64a933178c3a8.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0f/9a/0f9afce562adff4f10610910cb6e4f3aced6843a9154129b6ce624db2ab6b119.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0a/33/0a333c6974be6ea09ec6222966246906f4c6da8a5f88befafacf5bb61845409d.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/8e/59/8e595edeff4d909ea75317824fd63d61c1921fbc49d0cfccb77857b527ce6fcb.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Wolfbriar Elemental" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wolfbriar%20Elemental&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/6d/5e/6d5ec94e0120257bd51e9cc8d022289c92a2b7c749df47668bd64a933178c3a8.jpg"><img alt="Wolfbriar Elemental" src="https://i.ormos.uk/f1/38/f138dbc71301b44e13ba925801527a804300be9f2ca4ce6e4755beac9bf89a60.jpg" title="Wolfbriar Elemental"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c5/f5/c5f575e4125da16c64a6b1d76e86f364ee2da6baa4550007d4488d82c25dc0fd.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6d/5e/6d5ec94e0120257bd51e9cc8d022289c92a2b7c749df47668bd64a933178c3a8.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0f/9a/0f9afce562adff4f10610910cb6e4f3aced6843a9154129b6ce624db2ab6b119.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0a/33/0a333c6974be6ea09ec6222966246906f4c6da8a5f88befafacf5bb61845409d.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8e/59/8e595edeff4d909ea75317824fd63d61c1921fbc49d0cfccb77857b527ce6fcb.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Wolfbriar Elemental" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Wolfbriar%20Elemental&amp;options="></figure>
+</div>
 
   
   

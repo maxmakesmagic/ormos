@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Christopher Moeller's **Copper-Leaf Angel** from *Prophecy*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040220000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CopperLeafAngel_1280x960.jpg&amp;origin=mtgcom_arcana_507"><img alt="Copper-Leaf Angel (1280x960)" src="https://i.ormos.uk/65/46/6546ff59af1f6e8644e21b144a176765421cb9e48cdfaca27d1ea53e06677cf0.jpg"></a><br><a href="https://web.archive.org/web/20040220000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CopperLeafAngel_1280x960.jpg&amp;origin=mtgcom_arcana_507">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040220000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CopperLeafAngel_1024x768.jpg&amp;origin=mtgcom_arcana_507">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040220000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_CopperLeafAngel_800x600.jpg&amp;origin=mtgcom_arcana_507">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Copper-Leaf Angel" src="https://i.ormos.uk/d6/58/d658c08b5765512f84bdac4858da4d0bebadeeec3500bde4bcba9d17e7aee178.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/18/04/18045e0613c3e6410874b0157fb1c15138f44cc28c3132b9e858cc21bc6b15f4.jpg"><img alt="Copper-Leaf Angel (1280x960)" src="https://i.ormos.uk/65/46/6546ff59af1f6e8644e21b144a176765421cb9e48cdfaca27d1ea53e06677cf0.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/18/04/18045e0613c3e6410874b0157fb1c15138f44cc28c3132b9e858cc21bc6b15f4.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b6/ed/b6eda43aeb120e0bd3529041aa2e797cc5645238c9e2bdae5bccc0e4fad31d89.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/10/10/101009d36fa66ea5fc95b7903c5248a1c0c501b2eba7217bccd0089fc5908f62.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Copper-Leaf Angel" src="https://i.ormos.uk/d6/58/d658c08b5765512f84bdac4858da4d0bebadeeec3500bde4bcba9d17e7aee178.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080506161205/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

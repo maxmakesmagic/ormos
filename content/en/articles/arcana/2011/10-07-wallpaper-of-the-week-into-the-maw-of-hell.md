@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Raymond Swanland's apocalyptic [Into the Maw of Hell](https://web.archive.org/web/20111007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Maw+of+Hell), from [*Innistrad*](https://web.archive.org/web/20111007000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg">&#10;							<img alt="Into the Maw of Hell" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/815_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/85/42/8542391c2c15fd709f8085d11b8a284128ac6c3fa163321e3b98d97fc3a9b7a7.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/0a/9b/0a9b4fa95be096fa5de6e54b98cc92b58b947e2b74b8b565d7c1743099d4fcba.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/40/ce/40cea96f1021e29af4155a0d90bf94653ac407ad18c3863d91512d3846e16b35.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/82/2b/822b5865aef62673745260ce04521e69a726b1fac54a417a90ec1928aa37c29d.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Into the Maw of Hell" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Into+the+Maw+of+Hell"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg"><img alt="Into the Maw of Hell" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/815_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/85/42/8542391c2c15fd709f8085d11b8a284128ac6c3fa163321e3b98d97fc3a9b7a7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0a/9b/0a9b4fa95be096fa5de6e54b98cc92b58b947e2b74b8b565d7c1743099d4fcba.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/40/ce/40cea96f1021e29af4155a0d90bf94653ac407ad18c3863d91512d3846e16b35.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/82/2b/822b5865aef62673745260ce04521e69a726b1fac54a417a90ec1928aa37c29d.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Into the Maw of Hell" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Into+the+Maw+of+Hell"></figure>
+</div>
 
   
   

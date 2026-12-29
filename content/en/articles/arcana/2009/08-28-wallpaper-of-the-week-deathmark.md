@@ -73,7 +73,19 @@ This week's desktop wallpaper features Steven Belledin's Deathmark art from ***M
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/1c/d7/1cd78cbf983dc7b30fb0b630b9096f0be9d7f765890cb8028545e438f8eca8af.jpg">&#10;        <img alt="Deathmark" src="https://i.ormos.uk/41/88/4188b2e2f4b48d06ebe14215688f2710a80352b78d7d5376dffe280edfc5a77e.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/71/eb/71eb73d7e903032670aa00e83cf9bf0d3d10e0676ff96471a4361ab09050ffbf.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1c/d7/1cd78cbf983dc7b30fb0b630b9096f0be9d7f765890cb8028545e438f8eca8af.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/c3/cf/c3cf69a0f32f718be8da99484ab18ed7f576d6370ba7ee06a61330a271bcc8e8.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/15/08/1508956101f1822772d0f8928d01b5d0bb41396ecdbe6a5e4aa0292d14e24b3a.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/94/16/94165f392b5bdd327e9ce0ba7fe11f231b359029b7b2eed2ffeb141f1690ae3a.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Deathmark" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Deathmark&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/1c/d7/1cd78cbf983dc7b30fb0b630b9096f0be9d7f765890cb8028545e438f8eca8af.jpg"><img alt="Deathmark" src="https://i.ormos.uk/41/88/4188b2e2f4b48d06ebe14215688f2710a80352b78d7d5376dffe280edfc5a77e.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/71/eb/71eb73d7e903032670aa00e83cf9bf0d3d10e0676ff96471a4361ab09050ffbf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1c/d7/1cd78cbf983dc7b30fb0b630b9096f0be9d7f765890cb8028545e438f8eca8af.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c3/cf/c3cf69a0f32f718be8da99484ab18ed7f576d6370ba7ee06a61330a271bcc8e8.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/15/08/1508956101f1822772d0f8928d01b5d0bb41396ecdbe6a5e4aa0292d14e24b3a.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/94/16/94165f392b5bdd327e9ce0ba7fe11f231b359029b7b2eed2ffeb141f1690ae3a.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Deathmark" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Deathmark&amp;options="></figure>
+</div>
 
   
   

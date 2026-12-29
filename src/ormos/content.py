@@ -130,6 +130,7 @@ _BODY_CLEANER = nh3.Cleaner(
                 "archive-image-links",
                 "archive-note",
                 "archive-section-links",
+                "archive-wallpaper",
                 "archive-deck-group",
                 "archive-deck-groups",
                 "archive-deck-extra",

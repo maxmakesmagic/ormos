@@ -92,6 +92,16 @@ This week's desktop wallpaper is Wayne Reynolds's **[Skeletal Vampire](https://w
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/16/e3/16e3c9fe38be2f888f5b70f8867e488f864056ca66e52717d48a75a63bfe03bf.jpg"><img alt="Skeletal Vampire (1280x1024)" src="https://i.ormos.uk/fe/05/fe05cba37a02444f7d5314b3683f71abae27e4b86b682098209269e470327f99.jpg"></a><br><a href="https://i.ormos.uk/16/e3/16e3c9fe38be2f888f5b70f8867e488f864056ca66e52717d48a75a63bfe03bf.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/90/59/905974c2b7d997f655a879e8d5805bc58e4ebf8cceba17a1afd912182daf4ed4.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/c9/a3/c9a3a068558e080cd8b13b978257bde4db5d6921a1be775beaf1fe0a602c9bc5.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Skeletal Vampire" src="https://i.ormos.uk/1d/0b/1d0ba762aa37c1e96a9f6572cbc330e070f828189f8c595b0dae2b14cb31a4e4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/16/e3/16e3c9fe38be2f888f5b70f8867e488f864056ca66e52717d48a75a63bfe03bf.jpg"><img alt="Skeletal Vampire (1280x1024)" src="https://i.ormos.uk/fe/05/fe05cba37a02444f7d5314b3683f71abae27e4b86b682098209269e470327f99.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/16/e3/16e3c9fe38be2f888f5b70f8867e488f864056ca66e52717d48a75a63bfe03bf.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/90/59/905974c2b7d997f655a879e8d5805bc58e4ebf8cceba17a1afd912182daf4ed4.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/a3/c9a3a068558e080cd8b13b978257bde4db5d6921a1be775beaf1fe0a602c9bc5.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Skeletal Vampire" src="https://i.ormos.uk/1d/0b/1d0ba762aa37c1e96a9f6572cbc330e070f828189f8c595b0dae2b14cb31a4e4.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

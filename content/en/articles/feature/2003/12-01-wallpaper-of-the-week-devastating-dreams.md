@@ -65,7 +65,7 @@ This week's desktop wallpaper is Tony Szczudlo's **[Devastating Dreams](https://
 
 ![](https://i.ormos.uk/6e/d7/6ed731a32d01b032c659308ce42d349025fd1d51c5d6d2d75e000c6b47f6885f.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevastatingDreams_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevastatingDreams_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/98/b4/98b41017ab08b80c193f1bcf40508cf1c3155ff697e9e6dd7cb0937247b61cfd.jpg)\
+[800x600 pixels](https://i.ormos.uk/d8/37/d83786fcbf0a2dcbe76dfe170927e9bdd136f6708f714af91850d6a5c71b6ddd.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031201000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

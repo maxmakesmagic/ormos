@@ -80,6 +80,16 @@ This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's version of **Ov
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/1f/7f/1f7ff55ffec7b6b076276e021687f3df08a3b620df1c6d6768bfb7703ceb6640.jpg">&#10;        <img alt="Overbeing of Myth (1280x1024)" src="https://i.ormos.uk/03/69/03690c7efa5f23a044cf1ebc8a422ceb7dc8953ff7dae97043b08879d30a1635.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1f/7f/1f7ff55ffec7b6b076276e021687f3df08a3b620df1c6d6768bfb7703ceb6640.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/9f/ee/9feef0702b1c1a17ac246d4ead1d9e2a84890358053108eaa4a7ef678f67988b.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/9c/56/9c561b7c4032def2d62c009de91cd7b6d955f4f3a299e0f771f7991ea65f946b.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Overbeing of Myth Prerelease Card" src="https://i.ormos.uk/7c/f7/7cf7b4520ab2b8f60f40a4636a33558035bafb34b8e5a507c9f0589436a2cf9b.jpg" title="Overbeing of Myth Prerelease Card">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/1f/7f/1f7ff55ffec7b6b076276e021687f3df08a3b620df1c6d6768bfb7703ceb6640.jpg"><img alt="Overbeing of Myth (1280x1024)" src="https://i.ormos.uk/03/69/03690c7efa5f23a044cf1ebc8a422ceb7dc8953ff7dae97043b08879d30a1635.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/1f/7f/1f7ff55ffec7b6b076276e021687f3df08a3b620df1c6d6768bfb7703ceb6640.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9f/ee/9feef0702b1c1a17ac246d4ead1d9e2a84890358053108eaa4a7ef678f67988b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9c/56/9c561b7c4032def2d62c009de91cd7b6d955f4f3a299e0f771f7991ea65f946b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Overbeing of Myth Prerelease Card" src="https://i.ormos.uk/7c/f7/7cf7b4520ab2b8f60f40a4636a33558035bafb34b8e5a507c9f0589436a2cf9b.jpg" title="Overbeing of Myth Prerelease Card"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

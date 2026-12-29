@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is David Martin's **Mirari's Wake** from the *Judgment* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040806000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MirarisWake_1280x960.jpg&amp;origin=mtgcom_arcana_622"><img alt="Mirari's Wake (1280x960)" src="https://i.ormos.uk/32/49/324975dd01bbfeb1c5b476f4b5f1c2b7122a2b33ce67ebbf4cbdc876133f1e15.jpg"></a><br><a href="https://web.archive.org/web/20040806000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MirarisWake_1280x960.jpg&amp;origin=mtgcom_arcana_622">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040806000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MirarisWake_1024x768.jpg&amp;origin=mtgcom_arcana_622">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040806000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MirarisWake_800x600.jpg&amp;origin=mtgcom_arcana_622">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c8/d2/c8d24e57908f750d78eb312db469e75f05e8fd19200f12b42ea2b216b8872c39.jpg"><img alt="Mirari's Wake (1280x960)" src="https://i.ormos.uk/32/49/324975dd01bbfeb1c5b476f4b5f1c2b7122a2b33ce67ebbf4cbdc876133f1e15.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c8/d2/c8d24e57908f750d78eb312db469e75f05e8fd19200f12b42ea2b216b8872c39.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/26/7f/267f49b8d8a9a2c8f27817e5bdd898919006c5d67bcd864614d759cc11f52495.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ee/09/ee09a7a4ac0af509509d01f26d44d2b3221a7b1c8108bf3b13ce0fae2b7d0c16.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

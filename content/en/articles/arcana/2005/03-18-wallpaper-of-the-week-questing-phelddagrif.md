@@ -81,6 +81,16 @@ render_recovery:
 
 As a follow-up to last month's [Phelddagrif](/en/articles/arcana/2005/02-18-wallpaper-of-the-week-phelddagrif) wallpaper, this week's desktop wallpaper is Matt Cavotta's **Questing Phelddagrif** from *Planeshift*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050318000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_QuestingPhelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_780"><img alt="Questing Phelddagrif (1280x960)" src="https://i.ormos.uk/ad/1c/ad1cb9387c93320f2b09f9ac1887ad132b9838b78ddaa018646d30a8e6e63e9a.jpg"></a><br><a href="https://web.archive.org/web/20050318000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_QuestingPhelddagrif_1280x960.jpg&amp;origin=mtgcom_arcana_780">1280x960 pixels</a><br><a href="https://web.archive.org/web/20050318000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_QuestingPhelddagrif_1024x768.jpg&amp;origin=mtgcom_arcana_780">1024x768 pixels</a><br><a href="https://web.archive.org/web/20050318000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_QuestingPhelddagrif_800x600.jpg&amp;origin=mtgcom_arcana_780">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Questing Phelddagrif" src="https://i.ormos.uk/e0/ca/e0ca6b20d6b1be4ba8936adbdce81d1d1bfaa24ff8e35c58dfc9e332e1c2d224.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/32/33/3233e4a90d84807b2eaeb0a13596963c1193ef3e700c3ef78426bd87272d5a4a.jpg"><img alt="Questing Phelddagrif (1280x960)" src="https://i.ormos.uk/ad/1c/ad1cb9387c93320f2b09f9ac1887ad132b9838b78ddaa018646d30a8e6e63e9a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/32/33/3233e4a90d84807b2eaeb0a13596963c1193ef3e700c3ef78426bd87272d5a4a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7f/f2/7ff2e07d2dc16c652ea5d3712b6306b5a2c5b89de0cccce8a6d2a19530f7b54e.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/64/9e/649ea323d438f317e8f074c894ca27a7e0180558eb726384f02d4a811be6823f.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Questing Phelddagrif" src="https://i.ormos.uk/e0/ca/e0ca6b20d6b1be4ba8936adbdce81d1d1bfaa24ff8e35c58dfc9e332e1c2d224.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a well-known face thinking about some other well-known faces: Karl Kopinski's [Distant Memories](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Memories) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110204000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg">&#10;							<img alt="Distant Memories" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/640_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/bc/e8/bce8b68d9516802ac50952bd8992eda9c443417912a79b7ddf9cc76b88bbf04c.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/7f/02/7f022fd8c28dc49bf7076dd47a1a95597563bbaa08864f9ec4b73872e85ff5ad.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/0b/b8/0bb82a6e55e9ca216bc9d19fbe08119eb50bbe6ad38022dc8a25646a83accfb1.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/6f/77/6f7742b21704bdd5136bd044fdb794b06e8a0de3dbafabed604fcb5b64854213.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Distant Memories" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Distant+Memories"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg"><img alt="Distant Memories" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/640_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/bc/e8/bce8b68d9516802ac50952bd8992eda9c443417912a79b7ddf9cc76b88bbf04c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7f/02/7f022fd8c28dc49bf7076dd47a1a95597563bbaa08864f9ec4b73872e85ff5ad.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0b/b8/0bb82a6e55e9ca216bc9d19fbe08119eb50bbe6ad38022dc8a25646a83accfb1.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6f/77/6f7742b21704bdd5136bd044fdb794b06e8a0de3dbafabed604fcb5b64854213.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Distant Memories" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Distant+Memories"></figure>
+</div>
 
   
   

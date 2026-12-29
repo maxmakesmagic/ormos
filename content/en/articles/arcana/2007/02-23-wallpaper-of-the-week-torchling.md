@@ -94,6 +94,16 @@ This week's desktop wallpaper is rk post's **[Torchling](https://web.archive.org
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/b5/2b/b52b4b3810e7f5795ac147eff9452705f51adee8dc049c149d91a7ca393eca97.jpg"><img alt="Torchling (1280x1024)" src="https://i.ormos.uk/40/01/4001c38ac9b66e132d1f09cdfc2f264b209956e36d4039378f854c1c91a3ca60.jpg" title="Torchling (1280x1024)"></a><br><br><a href="https://i.ormos.uk/b5/2b/b52b4b3810e7f5795ac147eff9452705f51adee8dc049c149d91a7ca393eca97.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/1e/4c/1e4cb08b60a089bddf8c3178f928b51e209e81299108e25106cd064ddb0a4286.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/44/5b/445bc4cc995ee35794bc264d24fbf7e5c31590723b954edcff543e124989edf7.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Torchling" src="https://i.ormos.uk/27/ab/27abcb2b5d1e7c57fa419fee317e63d78b03939eb36282cab4dc4e33303ea9f6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b5/2b/b52b4b3810e7f5795ac147eff9452705f51adee8dc049c149d91a7ca393eca97.jpg"><img alt="Torchling (1280x1024)" src="https://i.ormos.uk/40/01/4001c38ac9b66e132d1f09cdfc2f264b209956e36d4039378f854c1c91a3ca60.jpg" title="Torchling (1280x1024)"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/b5/2b/b52b4b3810e7f5795ac147eff9452705f51adee8dc049c149d91a7ca393eca97.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1e/4c/1e4cb08b60a089bddf8c3178f928b51e209e81299108e25106cd064ddb0a4286.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/44/5b/445bc4cc995ee35794bc264d24fbf7e5c31590723b954edcff543e124989edf7.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Torchling" src="https://i.ormos.uk/27/ab/27abcb2b5d1e7c57fa419fee317e63d78b03939eb36282cab4dc4e33303ea9f6.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080506161205/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

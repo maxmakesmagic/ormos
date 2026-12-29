@@ -65,8 +65,8 @@ This week's desktop wallpaper is Terese Nielsen's **[Gaea's Skyfolk](https://web
 
 ![](https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20040123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20040123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/b8/f7/b8f787c288a499f377b0ccc5dc9808af10254168bd7d3c061a570f6f729949e2.jpg)\
+[800x600 pixels](https://i.ormos.uk/11/c3/11c3f2b96d3abb11ce444842c14fb8994414d2b10f44fa4f53b280d059b18c0f.jpg)
 
 ![Gaea's Skyfolk](https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg)
 

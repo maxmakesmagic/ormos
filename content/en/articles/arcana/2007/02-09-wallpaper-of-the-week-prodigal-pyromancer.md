@@ -94,6 +94,16 @@ This week's desktop wallpaper is Jeremy Jarvis' **[Prodigal Pyromancer](https://
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/de/01/de0172de938170c1436063b8cc2440f4226f1970de40d0c2e68d21768ee68489.jpg"><img alt="Prodigal Pyromancer (1280x1024)" src="https://i.ormos.uk/b1/99/b19980591cde6dcf9ef950aed7293e24f0285e929335062cb06d76821783c2b4.jpg"></a><br><a href="https://i.ormos.uk/de/01/de0172de938170c1436063b8cc2440f4226f1970de40d0c2e68d21768ee68489.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/06/ee/06eece6e8a1dbe6744f6160a760a00393fa5eafd2ed0ed540492f99f0e0ce668.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/a3/87/a387c3ba117ac00de695e4b49c8734731e0455abe498df7532e0d82bc177b0fd.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Prodigal_Pyromancer" src="https://i.ormos.uk/7f/39/7f3954b3f61b6f67cbd34cc21f4fec9788926430550894b883aa60fc86c4220a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/de/01/de0172de938170c1436063b8cc2440f4226f1970de40d0c2e68d21768ee68489.jpg"><img alt="Prodigal Pyromancer (1280x1024)" src="https://i.ormos.uk/b1/99/b19980591cde6dcf9ef950aed7293e24f0285e929335062cb06d76821783c2b4.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/de/01/de0172de938170c1436063b8cc2440f4226f1970de40d0c2e68d21768ee68489.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/06/ee/06eece6e8a1dbe6744f6160a760a00393fa5eafd2ed0ed540492f99f0e0ce668.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/87/a387c3ba117ac00de695e4b49c8734731e0455abe498df7532e0d82bc177b0fd.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Prodigal_Pyromancer" src="https://i.ormos.uk/7f/39/7f3954b3f61b6f67cbd34cc21f4fec9788926430550894b883aa60fc86c4220a.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

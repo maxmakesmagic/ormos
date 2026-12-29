@@ -83,6 +83,16 @@ This week's desktop wallpaper is the *Ravnica: City of Guilds* card **Shadow of 
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/42/f8/42f81c722a1588eb2a82972a3674a2040237e78aa4c270c52dd547ef7b796a26.jpg"><img alt="Shadow of Doubt (1280x1024)" src="https://i.ormos.uk/ff/5f/ff5f454c7d2962dbc3adcdfa22e7ab5dcd0db44d8f2bd0a6282e1211bfb9bf60.jpg"></a><br><a href="https://i.ormos.uk/42/f8/42f81c722a1588eb2a82972a3674a2040237e78aa4c270c52dd547ef7b796a26.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/a1/01/a10121bdee3d50d71ab593e6c9a7af09cda2258d5ab317485eba8a82225dbde7.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/08/ab/08abf26c0136f4aa28634f2b9a8550b9bdd43c7cf08f919dcb02071773ffca21.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Shadow of Doubt" src="https://i.ormos.uk/0d/04/0d04ac520c44c3b46f7ac937a15655cbf76cce5517f31877ec3b226fa9bcf03c.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/42/f8/42f81c722a1588eb2a82972a3674a2040237e78aa4c270c52dd547ef7b796a26.jpg"><img alt="Shadow of Doubt (1280x1024)" src="https://i.ormos.uk/ff/5f/ff5f454c7d2962dbc3adcdfa22e7ab5dcd0db44d8f2bd0a6282e1211bfb9bf60.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/42/f8/42f81c722a1588eb2a82972a3674a2040237e78aa4c270c52dd547ef7b796a26.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a1/01/a10121bdee3d50d71ab593e6c9a7af09cda2258d5ab317485eba8a82225dbde7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/08/ab/08abf26c0136f4aa28634f2b9a8550b9bdd43c7cf08f919dcb02071773ffca21.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Shadow of Doubt" src="https://i.ormos.uk/0d/04/0d04ac520c44c3b46f7ac937a15655cbf76cce5517f31877ec3b226fa9bcf03c.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080501130156/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

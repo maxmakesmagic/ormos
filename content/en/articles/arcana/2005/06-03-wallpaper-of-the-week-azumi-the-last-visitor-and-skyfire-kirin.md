@@ -95,10 +95,30 @@ And second, in honor of Fire Week, it's **Skyfire Kirin** by Tsutomu Kawade. Enj
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/98/1a/981a3e82b719777a03184f9e7da9b019cf1b72575f16b8635445f2d6533d1c95.jpg"><img alt="Ayumi, the Last Visitor (1280x960)" src="https://i.ormos.uk/db/f2/dbf233f3b8cef8e1d674584c5304c72d7f28f0dc04f317d7a041fc6f4231b749.jpg"></a><br><a href="https://i.ormos.uk/98/1a/981a3e82b719777a03184f9e7da9b019cf1b72575f16b8635445f2d6533d1c95.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/55/b8/55b8ce8b130e48019fe6fc93c9b4a834587d311272d1834ad95a30f2a2987d25.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/01/57/0157425e32c24261ebc3bd131bc6a2b27f5a8e73a338357afeaa569463e6b8a4.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Ayumi, the Last Visitor" src="https://i.ormos.uk/9c/ea/9cea2e4cc92d4a4569d7fc717d01dfb2b8a000efbeb07247a31b01513160a3ec.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/98/1a/981a3e82b719777a03184f9e7da9b019cf1b72575f16b8635445f2d6533d1c95.jpg"><img alt="Ayumi, the Last Visitor (1280x960)" src="https://i.ormos.uk/db/f2/dbf233f3b8cef8e1d674584c5304c72d7f28f0dc04f317d7a041fc6f4231b749.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/98/1a/981a3e82b719777a03184f9e7da9b019cf1b72575f16b8635445f2d6533d1c95.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/55/b8/55b8ce8b130e48019fe6fc93c9b4a834587d311272d1834ad95a30f2a2987d25.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/01/57/0157425e32c24261ebc3bd131bc6a2b27f5a8e73a338357afeaa569463e6b8a4.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Ayumi, the Last Visitor" src="https://i.ormos.uk/9c/ea/9cea2e4cc92d4a4569d7fc717d01dfb2b8a000efbeb07247a31b01513160a3ec.jpg"></figure>
+</div>
 
   
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Skyfire Kirin" src="https://i.ormos.uk/2c/f1/2cf15e9d3c8294a29ebd9a91d8b1e36b752dd820dc1e74efe19fe9f30db1bc78.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td><a href="https://i.ormos.uk/20/37/203775bc071503c82aac522337eb294347e9efb45b49824bc5e3546657ba7764.jpg"><img alt="Skyfire Kirin (1280x960)" src="https://i.ormos.uk/a4/a7/a4a7168530a1630670a078e094bfddd57516900351667055d8dde9c04fad3aa1.jpg"></a><br><a href="https://i.ormos.uk/20/37/203775bc071503c82aac522337eb294347e9efb45b49824bc5e3546657ba7764.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/72/29/7229a4cae35fe840965c80274aaf331521b44e632eaf93a1556733b4e5ebeba8.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/52/3a/523ad9790976eca9140446e35151931333805d5c46c8685e0b90605e4a2846bc.jpg">800x600 pixels</a></td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure class="card-frame"><img alt="Skyfire Kirin" src="https://i.ormos.uk/2c/f1/2cf15e9d3c8294a29ebd9a91d8b1e36b752dd820dc1e74efe19fe9f30db1bc78.jpg"></figure>
+  <figure>
+    <a href="https://i.ormos.uk/20/37/203775bc071503c82aac522337eb294347e9efb45b49824bc5e3546657ba7764.jpg"><img alt="Skyfire Kirin (1280x960)" src="https://i.ormos.uk/a4/a7/a4a7168530a1630670a078e094bfddd57516900351667055d8dde9c04fad3aa1.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/20/37/203775bc071503c82aac522337eb294347e9efb45b49824bc5e3546657ba7764.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/72/29/7229a4cae35fe840965c80274aaf331521b44e632eaf93a1556733b4e5ebeba8.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/52/3a/523ad9790976eca9140446e35151931333805d5c46c8685e0b90605e4a2846bc.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

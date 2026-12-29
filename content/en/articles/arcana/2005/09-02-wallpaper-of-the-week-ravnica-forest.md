@@ -80,6 +80,16 @@ This week's desktop wallpaper, following up on [Monday's](/en/articles/arcana/20
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/82/79/8279b395a3b2750285667e127953c05181844ff79f26e103077a7c2982de9bc9.jpg">&#10;        <img alt="Sword of Fire and Ice (1280x960)" src="https://i.ormos.uk/38/3f/383fb8aee2baea4547d5fd0716ee20f30a518fa8c818c6c90a57e6dee027ed73.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/82/79/8279b395a3b2750285667e127953c05181844ff79f26e103077a7c2982de9bc9.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a3/ec/a3ec481176394cbbd81e55b3913fcf579cfffcca5b1479e3a2b66bbddea92726.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/22/41/2241db49d5e9bc33d0fdb767e9d08492a9039d588bb0426ce254610d0658307c.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <a>&#10;        <img alt="Forest" src="https://i.ormos.uk/9f/26/9f26affbbaf63a19eb33211e283cc488d35e52b518867b6b7a8ba01d88829b07.jpg" title="Forest">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/82/79/8279b395a3b2750285667e127953c05181844ff79f26e103077a7c2982de9bc9.jpg"><img alt="Sword of Fire and Ice (1280x960)" src="https://i.ormos.uk/38/3f/383fb8aee2baea4547d5fd0716ee20f30a518fa8c818c6c90a57e6dee027ed73.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/82/79/8279b395a3b2750285667e127953c05181844ff79f26e103077a7c2982de9bc9.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/ec/a3ec481176394cbbd81e55b3913fcf579cfffcca5b1479e3a2b66bbddea92726.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/22/41/2241db49d5e9bc33d0fdb767e9d08492a9039d588bb0426ce254610d0658307c.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Forest" src="https://i.ormos.uk/9f/26/9f26affbbaf63a19eb33211e283cc488d35e52b518867b6b7a8ba01d88829b07.jpg" title="Forest"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

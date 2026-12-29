@@ -73,6 +73,16 @@ This week's desktop wallpaper is Steve Prescott's **Deep-Slumber Titan** from th
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/fa/53/fa5357461a1e11d73f078d523490a8521980386d153d74f9f8fae24b8421552e.jpg">&#10;        <img alt="Deep-Slumber Titan(1280x1024)" src="https://i.ormos.uk/96/a4/96a4a1fb562dc6447ff645370729fad985740f47dd9d9d036bf5038d57f7e554.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fa/53/fa5357461a1e11d73f078d523490a8521980386d153d74f9f8fae24b8421552e.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f7/9d/f79d7b56e9b0c455043ac8851ea38cadd2d60c6376587d0fb6a7789b00661cdf.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/96/12/96123b4db47b8a6c1e0e345828fa9ffc50313edf8a8a533cf601d6b00921f015.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Deep-Slumber Titan" src="https://i.ormos.uk/89/d1/89d113e26eb803b9ca011c1db9743ee6265fbf712884776d0320e7d4b70eb25a.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/fa/53/fa5357461a1e11d73f078d523490a8521980386d153d74f9f8fae24b8421552e.jpg"><img alt="Deep-Slumber Titan(1280x1024)" src="https://i.ormos.uk/96/a4/96a4a1fb562dc6447ff645370729fad985740f47dd9d9d036bf5038d57f7e554.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fa/53/fa5357461a1e11d73f078d523490a8521980386d153d74f9f8fae24b8421552e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f7/9d/f79d7b56e9b0c455043ac8851ea38cadd2d60c6376587d0fb6a7789b00661cdf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/96/12/96123b4db47b8a6c1e0e345828fa9ffc50313edf8a8a533cf601d6b00921f015.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Deep-Slumber Titan" src="https://i.ormos.uk/89/d1/89d113e26eb803b9ca011c1db9743ee6265fbf712884776d0320e7d4b70eb25a.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

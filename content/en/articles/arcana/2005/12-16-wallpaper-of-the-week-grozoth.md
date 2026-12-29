@@ -83,6 +83,16 @@ This week's desktop wallpaper is Cyril Van Der Haegen's **Grozoth** from *Ravnic
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/ca/0f/ca0fb85ba27184a63793d86fb8532547bebf431ff93c4681c3eaef565eea122a.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/e1/df/e1df02a04319e31110bdbbadce83e55c9156d9de75f659e23f9b2b021d828176.jpg"></a><br><a href="https://i.ormos.uk/ca/0f/ca0fb85ba27184a63793d86fb8532547bebf431ff93c4681c3eaef565eea122a.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/98/1e/981ea211caf9ae64635fb0c08a9e1b0e36fb7d1dd6df0c1cb8f202f43c7f37fc.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/46/50/46501d13920680fe3d871f78be411260ab4689ca95eb3c5caa64f59427eeda44.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Grozoth" src="https://i.ormos.uk/bb/85/bb85274bd639a1c116b3b345b991544263854049aa06cdcd571ac733cf0a3caf.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ca/0f/ca0fb85ba27184a63793d86fb8532547bebf431ff93c4681c3eaef565eea122a.jpg"><img alt="Firemane Angel (1280x1024)" src="https://i.ormos.uk/e1/df/e1df02a04319e31110bdbbadce83e55c9156d9de75f659e23f9b2b021d828176.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ca/0f/ca0fb85ba27184a63793d86fb8532547bebf431ff93c4681c3eaef565eea122a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/98/1e/981ea211caf9ae64635fb0c08a9e1b0e36fb7d1dd6df0c1cb8f202f43c7f37fc.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/46/50/46501d13920680fe3d871f78be411260ab4689ca95eb3c5caa64f59427eeda44.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Grozoth" src="https://i.ormos.uk/bb/85/bb85274bd639a1c116b3b345b991544263854049aa06cdcd571ac733cf0a3caf.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

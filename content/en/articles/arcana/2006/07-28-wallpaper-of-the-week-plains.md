@@ -97,6 +97,16 @@ T this week's desktop wallpaper is Richard Wright's **[Plains](https://web.archi
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/97/23/97238b7fbc79ad0b7cf5539ddea0b7d6e3de7e1e47a2b29be71e8593e5e3cbf0.jpg"><img alt="Plains (1280x1024)" src="https://i.ormos.uk/97/b6/97b6ac79f00ab096078580b16fb58b38097f5f533c6bf32feaea46dd07a058c4.jpg"></a><br><a href="https://i.ormos.uk/97/23/97238b7fbc79ad0b7cf5539ddea0b7d6e3de7e1e47a2b29be71e8593e5e3cbf0.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/f7/8e/f78e1d8c749e3d5264c4d9a3f8fbdbda601bf47690c4ddc2e6aff63a62c9b2da.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/a7/84/a7844b7f8d193a17c8ae7bc13fdb94b7b0673306dbbf8a953993f07fcce43fa3.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/81/04/810429a1491c3031288698293434517d1fe032650f00684b4539c4a10d0cd8cc.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/97/23/97238b7fbc79ad0b7cf5539ddea0b7d6e3de7e1e47a2b29be71e8593e5e3cbf0.jpg"><img alt="Plains (1280x1024)" src="https://i.ormos.uk/97/b6/97b6ac79f00ab096078580b16fb58b38097f5f533c6bf32feaea46dd07a058c4.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/97/23/97238b7fbc79ad0b7cf5539ddea0b7d6e3de7e1e47a2b29be71e8593e5e3cbf0.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f7/8e/f78e1d8c749e3d5264c4d9a3f8fbdbda601bf47690c4ddc2e6aff63a62c9b2da.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a7/84/a7844b7f8d193a17c8ae7bc13fdb94b7b0673306dbbf8a953993f07fcce43fa3.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/81/04/810429a1491c3031288698293434517d1fe032650f00684b4539c4a10d0cd8cc.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080506161205/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -94,6 +94,16 @@ T this week's desktop wallpaper is Kev Walker's **[Rakdos Pit Dragon](https://we
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/f5/21/f52163cb1a646fe3e7b8dfd682dd047c4eeaab68a77a09396e881e40cff873f4.jpg"><img alt="Rakdos Pit Dragon (1280x1024)" src="https://i.ormos.uk/42/1e/421e488a750002e95d9c68d3a938086b6d976a196e30f59a7662712e3a8252ee.jpg"></a><br><a href="https://i.ormos.uk/f5/21/f52163cb1a646fe3e7b8dfd682dd047c4eeaab68a77a09396e881e40cff873f4.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/01/d0/01d05351505ec2fd71cc04e91f5c5359cdf2323e0e60cb723a91b0a7ed336a1b.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/7d/dc/7ddccbbf5f983beff0cfbca880d6a644d11d6538e9414b11721c864770349a61.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Rakdos Pit Dragon" src="https://i.ormos.uk/7f/94/7f94ea879c10d3cbf9f5709bb1f626fca121e6198c5b996b4b9b3e41486b1923.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f5/21/f52163cb1a646fe3e7b8dfd682dd047c4eeaab68a77a09396e881e40cff873f4.jpg"><img alt="Rakdos Pit Dragon (1280x1024)" src="https://i.ormos.uk/42/1e/421e488a750002e95d9c68d3a938086b6d976a196e30f59a7662712e3a8252ee.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f5/21/f52163cb1a646fe3e7b8dfd682dd047c4eeaab68a77a09396e881e40cff873f4.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/01/d0/01d05351505ec2fd71cc04e91f5c5359cdf2323e0e60cb723a91b0a7ed336a1b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7d/dc/7ddccbbf5f983beff0cfbca880d6a644d11d6538e9414b11721c864770349a61.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Rakdos Pit Dragon" src="https://i.ormos.uk/7f/94/7f94ea879c10d3cbf9f5709bb1f626fca121e6198c5b996b4b9b3e41486b1923.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

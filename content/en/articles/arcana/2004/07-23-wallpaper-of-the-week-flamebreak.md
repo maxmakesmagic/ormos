@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Trevor Hairsine's **Flamebreak** from the *Darksteel* set. Enjoy!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040723000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Flamebreak_1280x960.jpg&amp;origin=mtgcom_arcana_613"><img alt="Flamebreak (1280x960)" src="https://i.ormos.uk/f1/db/f1db8c9f9a330deb1f681eca6e1f0f5f7a344eb3fb64c2e25557cfb0d022bbbf.jpg"></a><br><a href="https://web.archive.org/web/20040723000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Flamebreak_1280x960.jpg&amp;origin=mtgcom_arcana_613">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040723000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Flamebreak_1024x768.jpg&amp;origin=mtgcom_arcana_613">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040723000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Flamebreak_800x600.jpg&amp;origin=mtgcom_arcana_613">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Flamebreak" src="https://i.ormos.uk/2b/e1/2be1ab1a0c6cce417a70926ddb2a99470a3b0f36c565e37b670fa5d15ad86f4c.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b0/4d/b04daa7f9a3f721cebb85c45af4c3908150953fdded16040419196b11c37c263.jpg"><img alt="Flamebreak (1280x960)" src="https://i.ormos.uk/f1/db/f1db8c9f9a330deb1f681eca6e1f0f5f7a344eb3fb64c2e25557cfb0d022bbbf.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/b0/4d/b04daa7f9a3f721cebb85c45af4c3908150953fdded16040419196b11c37c263.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/19/d4/19d4331903cb0394cfd35abae3093ff2b5be8712aeda27c842f98634dc0a3b8e.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3c/51/3c51cc74d0328d40b124d852580da6e7aa9a6308b5129ed15ec7619506b06d08.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Flamebreak" src="https://i.ormos.uk/2b/e1/2be1ab1a0c6cce417a70926ddb2a99470a3b0f36c565e37b670fa5d15ad86f4c.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

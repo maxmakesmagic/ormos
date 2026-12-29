@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Scott M. Fischer's **Pristine Angel** from *Darksteel*. This is the first of our reader-selected [Wallpapers of Wonder](/en/articles/arcana/2004/04-23-wallpapers-of-wonder-winners)! Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040430000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_PristineAngel_1280x960.jpg&amp;origin=mtgcom_arcana_556"><img alt="Pristine Angel (1280x960)" src="https://i.ormos.uk/7b/0c/7b0c6c7d2998b4ef9b8bf09b78d7ea24a8638a51939fb52182a48e7c27455fa2.jpg"></a><br><a href="https://web.archive.org/web/20040430000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_PristineAngel_1280x960.jpg&amp;origin=mtgcom_arcana_556">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040430000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_PristineAngel_1024x768.jpg&amp;origin=mtgcom_arcana_556">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040430000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_PristineAngel_800x600.jpg&amp;origin=mtgcom_arcana_556">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Pristine Angel" src="https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/1d/7e/1d7e63cc2430c7f0ad44f4fa4e9db14de9dbc32c8fd8ebc064faf3c02a8fd021.jpg"><img alt="Pristine Angel (1280x960)" src="https://i.ormos.uk/7b/0c/7b0c6c7d2998b4ef9b8bf09b78d7ea24a8638a51939fb52182a48e7c27455fa2.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/1d/7e/1d7e63cc2430c7f0ad44f4fa4e9db14de9dbc32c8fd8ebc064faf3c02a8fd021.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/aa/ea/aaea036ad0f62044db31f54b17a6d5240b586ac6e6d2d9003e89aa9affda20a7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d6/e4/d6e46c9c55e8defe612377c68c31d64764357de203b8208c4833500691e97241.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Pristine Angel" src="https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

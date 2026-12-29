@@ -94,6 +94,16 @@ This week's desktop wallpaper is Chippy's **[Thelonite Hermit](https://web.archi
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/31/1a/311a39923ff1f9a8e6ee6844c0d0c74526f8a6ce111b206d6c3b6d553a0a339d.jpg"><img alt="Thelonite Hermit (1280x1024)" src="https://i.ormos.uk/b4/8a/b48ab85e23992daff08b266538301bf147794d0b88b731d229dff3c027f2a734.jpg"></a><br><a href="https://i.ormos.uk/31/1a/311a39923ff1f9a8e6ee6844c0d0c74526f8a6ce111b206d6c3b6d553a0a339d.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/cc/22/cc2209f1564462e3bd5ff3b1cb1e889814e3ea4c8d40d37dd4cd954d89d290fd.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/40/35/403565d837b2ba9b693e2d734bc6e438e168155926e8d7a1884fc620f5458137.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Thelonite Hermit" src="https://i.ormos.uk/34/58/3458bd196466ba53719dc4ad567f04f601826f9d86e200a49bd7afd3d6b95205.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/31/1a/311a39923ff1f9a8e6ee6844c0d0c74526f8a6ce111b206d6c3b6d553a0a339d.jpg"><img alt="Thelonite Hermit (1280x1024)" src="https://i.ormos.uk/b4/8a/b48ab85e23992daff08b266538301bf147794d0b88b731d229dff3c027f2a734.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/31/1a/311a39923ff1f9a8e6ee6844c0d0c74526f8a6ce111b206d6c3b6d553a0a339d.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/cc/22/cc2209f1564462e3bd5ff3b1cb1e889814e3ea4c8d40d37dd4cd954d89d290fd.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/40/35/403565d837b2ba9b693e2d734bc6e438e168155926e8d7a1884fc620f5458137.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Thelonite Hermit" src="https://i.ormos.uk/34/58/3458bd196466ba53719dc4ad567f04f601826f9d86e200a49bd7afd3d6b95205.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -99,6 +99,16 @@ T this week's desktop wallpaper is Stephan Martiniere's **[Island](https://web.a
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/4c/61/4c618a1fe88a71c1abb5de117d97ee70c25d2ed98b7138092528d5a0318bc02a.jpg"><img alt="Island (1280x1024)" src="https://i.ormos.uk/8a/d7/8ad74e0adaaac725293b711c2e1e810c9ccf168ff31e7dce7d21971d575fea7d.jpg"></a><br><a href="https://i.ormos.uk/4c/61/4c618a1fe88a71c1abb5de117d97ee70c25d2ed98b7138092528d5a0318bc02a.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/75/93/7593316659d405df79f3034bda456b36f250f101218db915c784106636cc2c8a.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/dc/d4/dcd46efc3527f2c6c3c1819bebf3768e49bc392c9f515c1f65f06c7d04b92907.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/25/1d/251da614b7720dbfea8aa5d476168262c990aea230431fda8296d38064a4e721.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/4c/61/4c618a1fe88a71c1abb5de117d97ee70c25d2ed98b7138092528d5a0318bc02a.jpg"><img alt="Island (1280x1024)" src="https://i.ormos.uk/8a/d7/8ad74e0adaaac725293b711c2e1e810c9ccf168ff31e7dce7d21971d575fea7d.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/4c/61/4c618a1fe88a71c1abb5de117d97ee70c25d2ed98b7138092528d5a0318bc02a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/75/93/7593316659d405df79f3034bda456b36f250f101218db915c784106636cc2c8a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/dc/d4/dcd46efc3527f2c6c3c1819bebf3768e49bc392c9f515c1f65f06c7d04b92907.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/25/1d/251da614b7720dbfea8aa5d476168262c990aea230431fda8296d38064a4e721.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080506161205/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

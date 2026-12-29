@@ -99,6 +99,16 @@ T this week's desktop wallpaper is Anthony S. Waters's **[Mountain](https://web.
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/e2/88/e288df5b74fbab63afb4a1d35d36bc11c898e0c964c0b513736261a8713d7ec5.jpg"><img alt="Ravnica Mountain (1280x1024)" src="https://i.ormos.uk/55/30/553053f54ec7cf46c75f63071f46154e177db15b09cec382b7b08f2a6c303a16.jpg"></a><br><a href="https://i.ormos.uk/e2/88/e288df5b74fbab63afb4a1d35d36bc11c898e0c964c0b513736261a8713d7ec5.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/1a/c1/1ac1ef4f53998cf6028e7f7110e9a91f3a667d7e479ae3973ec53371e8f4ee0b.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/60/e0/60e07f01c9055721e9793f7aaae0449c36473750e70ab29029372286e1766ba0.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/64/b0/64b07d4da931f7862183ccb1bf35070b65a6fac695355769c90c4d2a0eb6eb2a.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/e2/88/e288df5b74fbab63afb4a1d35d36bc11c898e0c964c0b513736261a8713d7ec5.jpg"><img alt="Ravnica Mountain (1280x1024)" src="https://i.ormos.uk/55/30/553053f54ec7cf46c75f63071f46154e177db15b09cec382b7b08f2a6c303a16.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/e2/88/e288df5b74fbab63afb4a1d35d36bc11c898e0c964c0b513736261a8713d7ec5.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1a/c1/1ac1ef4f53998cf6028e7f7110e9a91f3a667d7e479ae3973ec53371e8f4ee0b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/60/e0/60e07f01c9055721e9793f7aaae0449c36473750e70ab29029372286e1766ba0.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/64/b0/64b07d4da931f7862183ccb1bf35070b65a6fac695355769c90c4d2a0eb6eb2a.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

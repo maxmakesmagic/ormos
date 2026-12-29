@@ -92,6 +92,16 @@ This week's desktop wallpaper is Todd Lockwood's **[Angel of Despair](https://we
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg"><img alt="Angel of Despair (1280x1024)" src="https://i.ormos.uk/bb/de/bbde7edf899191b04b3580fc5a549cfc80f5cadbf621e3d0d820e3ef3ae784e0.jpg"></a><br><a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/24/6c/246ca0d21ae8dd69a8093660abbd0de9d29394b1896b0e888f2ed7bc988f9dd1.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/e8/85/e8855917c590d2291ec74aa0c99f8585b8f552ca742e70a9f24003e848a5ed73.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Angel of Despair" src="https://i.ormos.uk/a0/c4/a0c4dd3149582e18a1ec766c46eb38474d4be4eb6d0f189ab30946b2698a6006.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg"><img alt="Angel of Despair (1280x1024)" src="https://i.ormos.uk/bb/de/bbde7edf899191b04b3580fc5a549cfc80f5cadbf621e3d0d820e3ef3ae784e0.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/24/6c/246ca0d21ae8dd69a8093660abbd0de9d29394b1896b0e888f2ed7bc988f9dd1.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e8/85/e8855917c590d2291ec74aa0c99f8585b8f552ca742e70a9f24003e848a5ed73.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Angel of Despair" src="https://i.ormos.uk/a0/c4/a0c4dd3149582e18a1ec766c46eb38474d4be4eb6d0f189ab30946b2698a6006.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

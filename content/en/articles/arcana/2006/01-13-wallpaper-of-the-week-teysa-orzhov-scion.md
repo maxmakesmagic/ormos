@@ -80,6 +80,16 @@ This week's desktop wallpaper is Todd Lockwood's **Teysa, Orzhov Scion** from th
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/aa/1b/aa1b2f012660325614b89261b371ccc783a78f3cbeca5c58232375987a14f086.jpg">&#10;        <img alt="Teysa, Orzhov Scion (1280x1024)" src="https://i.ormos.uk/69/83/69832cb73dec01f2073bcdb5f9fa3d039f7c4a7bfff1470702e867675a02c1b3.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/aa/1b/aa1b2f012660325614b89261b371ccc783a78f3cbeca5c58232375987a14f086.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ab/7a/ab7a20fbfcdc988c684bd7dadc422b9ddbf3c078ab05431fcbaa628a260b0430.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/15/24/15248a2d8ee67fddbafbdef8ba57f19c93327cde64ccddf59903d17aead62aeb.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      &#10;      <img alt="Teysa, Orzhov Scion" src="https://i.ormos.uk/60/40/60404834a40fb0beaacf7876c2c2323b26cd1d277e46890acef4df69a980310b.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/aa/1b/aa1b2f012660325614b89261b371ccc783a78f3cbeca5c58232375987a14f086.jpg"><img alt="Teysa, Orzhov Scion (1280x1024)" src="https://i.ormos.uk/69/83/69832cb73dec01f2073bcdb5f9fa3d039f7c4a7bfff1470702e867675a02c1b3.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/aa/1b/aa1b2f012660325614b89261b371ccc783a78f3cbeca5c58232375987a14f086.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ab/7a/ab7a20fbfcdc988c684bd7dadc422b9ddbf3c078ab05431fcbaa628a260b0430.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/15/24/15248a2d8ee67fddbafbdef8ba57f19c93327cde64ccddf59903d17aead62aeb.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Teysa, Orzhov Scion" src="https://i.ormos.uk/60/40/60404834a40fb0beaacf7876c2c2323b26cd1d277e46890acef4df69a980310b.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

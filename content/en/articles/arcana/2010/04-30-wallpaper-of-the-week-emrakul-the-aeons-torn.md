@@ -72,7 +72,19 @@ This week's wallpaper feature Mark Tedin's Emrakul, the Aeons Torn artwork from 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/f4/35/f435ac992c65948c33a1c42c51ad2d26d319dd753b626fc02236b2b7c41acb7c.jpg">&#10;        <img alt="Emrakul, the Aeons Torn" src="https://i.ormos.uk/85/25/8525158f90de26f2e6ace7fac6fa8aa62c95e2e82040c45da0ab7eebcd65f5a6.jpg" title="Emrakul, the Aeons Torn">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/00/64/00643934ebda612079ecfe1b62497e9339c6ab6b8dd4b82e86cb2b26dbf1a682.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f4/35/f435ac992c65948c33a1c42c51ad2d26d319dd753b626fc02236b2b7c41acb7c.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/8b/b6/8bb626020cb13bdb019d61a379ece5149998935fc96e9d7d5162a5a8a456352b.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a7/be/a7be09598c01dd115f1e0c210438632e3a055b156bc028a3e8edabb2b409a8ab.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/db/db/dbdb5d1c762939b2f9e2d67d86672a43b1bda245d90d1096962369bda2a37d15.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Emrakul, the Aeons Torn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Emrakul,%20the%20Aeons%20Torn&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f4/35/f435ac992c65948c33a1c42c51ad2d26d319dd753b626fc02236b2b7c41acb7c.jpg"><img alt="Emrakul, the Aeons Torn" src="https://i.ormos.uk/85/25/8525158f90de26f2e6ace7fac6fa8aa62c95e2e82040c45da0ab7eebcd65f5a6.jpg" title="Emrakul, the Aeons Torn"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/00/64/00643934ebda612079ecfe1b62497e9339c6ab6b8dd4b82e86cb2b26dbf1a682.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f4/35/f435ac992c65948c33a1c42c51ad2d26d319dd753b626fc02236b2b7c41acb7c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8b/b6/8bb626020cb13bdb019d61a379ece5149998935fc96e9d7d5162a5a8a456352b.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a7/be/a7be09598c01dd115f1e0c210438632e3a055b156bc028a3e8edabb2b409a8ab.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/db/db/dbdb5d1c762939b2f9e2d67d86672a43b1bda245d90d1096962369bda2a37d15.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Emrakul, the Aeons Torn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Emrakul,%20the%20Aeons%20Torn&amp;options="></figure>
+</div>
 
   
   

@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Greg Staples's **Mungha Wurm** from *Prophecy*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040305000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MunghaWurm_1280x960.jpg&amp;origin=mtgcom_arcana_517"><img alt="Mungha Wurm (1280x960)" src="https://i.ormos.uk/65/b9/65b90123659114b54bf4898073dc2101c09701232f940b7f30092f099af0678b.jpg"></a><br><a href="https://web.archive.org/web/20040305000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MunghaWurm_1280x960.jpg&amp;origin=mtgcom_arcana_517">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040305000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MunghaWurm_1024x768.jpg&amp;origin=mtgcom_arcana_517">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040305000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_MunghaWurm_800x600.jpg&amp;origin=mtgcom_arcana_517">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Mungha Wurm" src="https://i.ormos.uk/31/e4/31e4a1ce9cd607227ec639fddd6896694904004764b28801019c4731737bfdfc.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c1/97/c197b68e98a370d81cacc9032041ec6c56837f909e1ec052399b71461673836b.jpg"><img alt="Mungha Wurm (1280x960)" src="https://i.ormos.uk/65/b9/65b90123659114b54bf4898073dc2101c09701232f940b7f30092f099af0678b.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c1/97/c197b68e98a370d81cacc9032041ec6c56837f909e1ec052399b71461673836b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b6/f3/b6f37a767061ff5b288f8827c34cb04c8ec05440beae67bda99cb9e4fc9ef8e8.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/97/b8/97b8cdcadf9ed8c07f816cc438ed82b948e4d795598b9701cfaa2920581e72e3.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Mungha Wurm" src="https://i.ormos.uk/31/e4/31e4a1ce9cd607227ec639fddd6896694904004764b28801019c4731737bfdfc.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

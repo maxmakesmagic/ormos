@@ -72,4 +72,15 @@ This week's desktop wallpaper is Matt Cavotta's **Tower Gargoyle** from the *Sha
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/5b/73/5b738715ecb7c411ab507b0d6a407461400d891a8f985c84cd200030828b2288.jpg">&#10;        <img src="https://i.ormos.uk/a4/b5/a4b51eebc383ad930c1ac0ac1ced78f07fd9e23685d48738553254a6a5c76506.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/5b/73/5b738715ecb7c411ab507b0d6a407461400d891a8f985c84cd200030828b2288.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/bd/9c/bd9caf91622ef600aeec936c45316d7342b971ac2aa0f46aa37916e8ecc71915.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/57/56/5756a3526e2e8557cdbdef95dd2d422a1ae6eb8fa2213d6fdaca515d6e2fea13.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/8a/7c/8a7c67c7145099a8bb515d6b4cb562b1f30de1f6e8590bf90d6a674fa5aaed20.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Tower Gargoyle" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tower%20Gargoyle&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/5b/73/5b738715ecb7c411ab507b0d6a407461400d891a8f985c84cd200030828b2288.jpg"><img src="https://i.ormos.uk/a4/b5/a4b51eebc383ad930c1ac0ac1ced78f07fd9e23685d48738553254a6a5c76506.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/5b/73/5b738715ecb7c411ab507b0d6a407461400d891a8f985c84cd200030828b2288.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bd/9c/bd9caf91622ef600aeec936c45316d7342b971ac2aa0f46aa37916e8ecc71915.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/57/56/5756a3526e2e8557cdbdef95dd2d422a1ae6eb8fa2213d6fdaca515d6e2fea13.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8a/7c/8a7c67c7145099a8bb515d6b4cb562b1f30de1f6e8590bf90d6a674fa5aaed20.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Tower Gargoyle" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Tower%20Gargoyle&amp;options="></figure>
+</div>

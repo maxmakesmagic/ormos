@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Terese Nielsen's **Force of Will** from *Alliances*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040130000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ForceofWill_1280x960.jpg&amp;origin=mtgcom_arcana_493"><img alt="Force of Will (1280x960)" src="https://i.ormos.uk/1d/34/1d340bb9658e59a634da59eabc12e2dab8beb0ae12e8f177aabf596f0367d14d.jpg"></a><br><a href="https://web.archive.org/web/20040130000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ForceofWill_1280x960.jpg&amp;origin=mtgcom_arcana_493">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040130000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ForceofWill_1024x768.jpg&amp;origin=mtgcom_arcana_493">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040130000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_ForceofWill_800x600.jpg&amp;origin=mtgcom_arcana_493">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Force of Will" src="https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/82/bb/82bb335f8f94fdd49d9d26fe515536110e3c357db1a8f17b5ca32f1c2a30e05a.jpg"><img alt="Force of Will (1280x960)" src="https://i.ormos.uk/1d/34/1d340bb9658e59a634da59eabc12e2dab8beb0ae12e8f177aabf596f0367d14d.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/82/bb/82bb335f8f94fdd49d9d26fe515536110e3c357db1a8f17b5ca32f1c2a30e05a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/41/b1/41b1f788ace4cacfbf128abb091444fa9e074da5be47e1a980a063d8e87f4fd5.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fe/d6/fed61cc7b946e693d25b1989f36b8496f26902f6846fba01c7775eeac6fa4108.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Force of Will" src="https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

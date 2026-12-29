@@ -94,6 +94,16 @@ This week's desktop wallpaper is Matt Cavotta's **[Blood Knight](https://web.arc
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/91/44/9144e5bda4c8f2cd71f58297e955e75901a7872bc12db2336db3ec62ae40b2d0.jpg"><img alt="Blood Knight (1280x1024)" src="https://i.ormos.uk/d7/6e/d76ed22e9a2ad0a038fcff408b803bfe7394ddb4ca8e0d22c69e2551ed6315cd.jpg" title="Blood Knight (1280x1024)"></a><br><br><a href="https://i.ormos.uk/91/44/9144e5bda4c8f2cd71f58297e955e75901a7872bc12db2336db3ec62ae40b2d0.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/3e/ba/3ebaf18da209625ee515586fa645583afc92464468483daf0568917949c6bd1c.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/5e/60/5e60430df600e7a12cd84fadfd245133a89d1da80a58fa98581df40e86b119f6.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Blood Knight" src="https://i.ormos.uk/ad/6a/ad6a9ae358311ccc2a0a6adf0474be5dd3fac6889d6bbcab3a4426bc23918aa9.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/91/44/9144e5bda4c8f2cd71f58297e955e75901a7872bc12db2336db3ec62ae40b2d0.jpg"><img alt="Blood Knight (1280x1024)" src="https://i.ormos.uk/d7/6e/d76ed22e9a2ad0a038fcff408b803bfe7394ddb4ca8e0d22c69e2551ed6315cd.jpg" title="Blood Knight (1280x1024)"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/91/44/9144e5bda4c8f2cd71f58297e955e75901a7872bc12db2336db3ec62ae40b2d0.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3e/ba/3ebaf18da209625ee515586fa645583afc92464468483daf0568917949c6bd1c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5e/60/5e60430df600e7a12cd84fadfd245133a89d1da80a58fa98581df40e86b119f6.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Blood Knight" src="https://i.ormos.uk/ad/6a/ad6a9ae358311ccc2a0a6adf0474be5dd3fac6889d6bbcab3a4426bc23918aa9.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

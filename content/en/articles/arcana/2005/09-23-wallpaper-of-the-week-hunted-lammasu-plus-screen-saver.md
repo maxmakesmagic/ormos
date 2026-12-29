@@ -81,6 +81,16 @@ As a bonus, download this screen saver that compiles all of the hilarious and sp
 
 ### Wallpaper
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/14/e1/14e1bca6f5556080a7f2fa01e581353d3795b94c48614cba071cdf4b2883b617.jpg">&#10;        <img alt="Hunted Lammasu (1280x960)" src="https://i.ormos.uk/b6/e9/b6e91dfbe55b28bf30389700b9c4e3b6ebfdd4ba178767aa1eb1b8ef4989a0e6.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/14/e1/14e1bca6f5556080a7f2fa01e581353d3795b94c48614cba071cdf4b2883b617.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ca/18/ca1893f3e7ac8017ba0af20ec6cd874b31b3b12c330b0f11e3c41a9c4dd61cfb.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/27/68/2768f541942ada9c280de37c0f20654df5643ed058c26c9aa3e56dc67b7a170b.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Hunted Lammasu" src="https://i.ormos.uk/4a/ef/4aef1dffa7cc7c44a61c902cb50a684edcf2f0845905871ec502a884562c1008.jpg" title="Hunted Lammasu">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/14/e1/14e1bca6f5556080a7f2fa01e581353d3795b94c48614cba071cdf4b2883b617.jpg"><img alt="Hunted Lammasu (1280x960)" src="https://i.ormos.uk/b6/e9/b6e91dfbe55b28bf30389700b9c4e3b6ebfdd4ba178767aa1eb1b8ef4989a0e6.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/14/e1/14e1bca6f5556080a7f2fa01e581353d3795b94c48614cba071cdf4b2883b617.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ca/18/ca1893f3e7ac8017ba0af20ec6cd874b31b3b12c330b0f11e3c41a9c4dd61cfb.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/27/68/2768f541942ada9c280de37c0f20654df5643ed058c26c9aa3e56dc67b7a170b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Hunted Lammasu" src="https://i.ormos.uk/4a/ef/4aef1dffa7cc7c44a61c902cb50a684edcf2f0845905871ec502a884562c1008.jpg" title="Hunted Lammasu"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

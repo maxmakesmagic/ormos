@@ -72,7 +72,19 @@ This week's desktop wallpaper features Eric Deschamps's Stirring Wildwood art fr
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/d7/36/d7366963e43eb11fe4e43e940a291c82e24a985fb11960a795ccf21673b05d90.jpg">&#10;        <img alt="Stirring Wildwood" src="https://i.ormos.uk/c2/89/c289989b2d068b3d1c76d4458b39ebe36e2f3113c01d9a201350164fe1082420.jpg" title="Stirring Wildwood">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fd/ef/fdef3feffc03e8515a402d2b846b0877f44347f722a450696aee5f9971b41e87.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/d7/36/d7366963e43eb11fe4e43e940a291c82e24a985fb11960a795ccf21673b05d90.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/48/29/482942b75b11069a2f3788a21db3717d490e67cc06eea5e6a3c63b105533e59b.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/a3/14/a314c42b5eeb28cf7b127e5259d71646162ae458178d67b250cdc3db0e1cad51.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b0/6f/b06f659399fb76fe03fc4035486d23ab943b8f1143be55b33fc0ccfaf5b286b9.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Stirring Wildwood" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Stirring%20Wildwood&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d7/36/d7366963e43eb11fe4e43e940a291c82e24a985fb11960a795ccf21673b05d90.jpg"><img alt="Stirring Wildwood" src="https://i.ormos.uk/c2/89/c289989b2d068b3d1c76d4458b39ebe36e2f3113c01d9a201350164fe1082420.jpg" title="Stirring Wildwood"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fd/ef/fdef3feffc03e8515a402d2b846b0877f44347f722a450696aee5f9971b41e87.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d7/36/d7366963e43eb11fe4e43e940a291c82e24a985fb11960a795ccf21673b05d90.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/48/29/482942b75b11069a2f3788a21db3717d490e67cc06eea5e6a3c63b105533e59b.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a3/14/a314c42b5eeb28cf7b127e5259d71646162ae458178d67b250cdc3db0e1cad51.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b0/6f/b06f659399fb76fe03fc4035486d23ab943b8f1143be55b33fc0ccfaf5b286b9.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Stirring Wildwood" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Stirring%20Wildwood&amp;options="></figure>
+</div>
 
   
   

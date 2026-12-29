@@ -92,6 +92,16 @@ This week's desktop wallpaper is Greg Staples' **[Dralnu, Lich Lord](https://web
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg"><img alt="Dralnu, Lich Lord (1280x1024)" src="https://i.ormos.uk/9b/d5/9bd59a3b41f865402f567486fd7a1654a188e015346930ac2e1d3bae5b6d3d5e.jpg"></a><br><a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/06/e3/06e345c88d000adab794668527d1426229cb2d0e8fa3f9bc62e391d5de504e15.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/64/4f/644fef0373c8cb52c10f09382eed20223b771b828fbd629df7f3b7a430401fc3.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Dralnu, Lich Lord" src="https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg"><img alt="Dralnu, Lich Lord (1280x1024)" src="https://i.ormos.uk/9b/d5/9bd59a3b41f865402f567486fd7a1654a188e015346930ac2e1d3bae5b6d3d5e.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ad/b9/adb98862b4a133c783435ef1eb63265cbbc4aa4e0d92323531affd2a5866dcfc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/06/e3/06e345c88d000adab794668527d1426229cb2d0e8fa3f9bc62e391d5de504e15.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/64/4f/644fef0373c8cb52c10f09382eed20223b771b828fbd629df7f3b7a430401fc3.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Dralnu, Lich Lord" src="https://i.ormos.uk/9f/d2/9fd246b23fdd89710b999ba3f84344a0c879ba79a205f14477feb04727d76282.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080512024537/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

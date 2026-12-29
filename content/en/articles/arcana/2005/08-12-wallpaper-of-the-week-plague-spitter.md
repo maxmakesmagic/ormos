@@ -83,6 +83,16 @@ This week's desktop wallpaper is Chippy's **Plague Spitter** from the *Invasion*
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/78/c6/78c652c20a49c92f9d6b5331babe997f20ba92d8d80349894ecc8e071b6f0324.jpg"><img alt="Plague Spitter (1280x960)" src="https://i.ormos.uk/66/d2/66d2fe560e500420400d1cf456e864a79b0eb220586b24f0b3183d6dad8e2014.jpg"></a><br><a href="https://i.ormos.uk/78/c6/78c652c20a49c92f9d6b5331babe997f20ba92d8d80349894ecc8e071b6f0324.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/e4/66/e4669f61e51b7a09706ca5c4803051ae7965fca9225cd72899405212e205509e.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/9a/6c/9a6c6b25106bb53bebed593c692a89bac78cf59a74ba7caf86836adde4c357f1.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Plague Spitter" src="https://i.ormos.uk/29/a3/29a33c5ac889bc8e1fa65455fef11d606533911c71d543888f84a0d9fd54e549.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/78/c6/78c652c20a49c92f9d6b5331babe997f20ba92d8d80349894ecc8e071b6f0324.jpg"><img alt="Plague Spitter (1280x960)" src="https://i.ormos.uk/66/d2/66d2fe560e500420400d1cf456e864a79b0eb220586b24f0b3183d6dad8e2014.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/78/c6/78c652c20a49c92f9d6b5331babe997f20ba92d8d80349894ecc8e071b6f0324.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e4/66/e4669f61e51b7a09706ca5c4803051ae7965fca9225cd72899405212e205509e.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9a/6c/9a6c6b25106bb53bebed593c692a89bac78cf59a74ba7caf86836adde4c357f1.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Plague Spitter" src="https://i.ormos.uk/29/a3/29a33c5ac889bc8e1fa65455fef11d606533911c71d543888f84a0d9fd54e549.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

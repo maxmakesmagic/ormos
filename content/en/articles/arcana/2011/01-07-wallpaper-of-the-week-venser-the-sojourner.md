@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Eric Deschamps's [Venser, the Sojourner](https://web.archive.org/web/20110107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner) artwork from *[Scars of Mirrodin](https://web.archive.org/web/20110107000000/http://archive.wizards.com/magic/tcg/ProductArticle.aspx?x=mtg/tcg/scarsofmirrodin/productinfo)*. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg">&#10;							<img alt="Venser, the Sojourner" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/620_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/0a/f3/0af321b86164ad8b7fb6726c77fb61c860ccbf73e5406de860dd1c5d1aae4e86.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/42/5b/425b2fb8a11c29598ee5609a17b5efe2395bae3a1bd7c241db2d766408f46b70.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/90/57/9057c9febb4ac2957f088d8c34fd5a052e24350b8571deeb9cd4d2615d6ae4fc.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/65/10/65100fcd1156711d7c7697663962d744e6c27b3e968fdb779e98d2702d8a6f01.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Venser, the Sojourner" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Venser%2C+the+Sojourner"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg"><img alt="Venser, the Sojourner" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/620_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/0a/f3/0af321b86164ad8b7fb6726c77fb61c860ccbf73e5406de860dd1c5d1aae4e86.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/42/5b/425b2fb8a11c29598ee5609a17b5efe2395bae3a1bd7c241db2d766408f46b70.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/90/57/9057c9febb4ac2957f088d8c34fd5a052e24350b8571deeb9cd4d2615d6ae4fc.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/65/10/65100fcd1156711d7c7697663962d744e6c27b3e968fdb779e98d2702d8a6f01.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Venser, the Sojourner" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Venser%2C+the+Sojourner"></figure>
+</div>
 
   
   

@@ -72,7 +72,19 @@ This week's wallpaper feature Dan Scott's Near-Death Experience artwork from *Ri
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/b0/4d/b04d1b1b7f9d7f7032998b153873d8eb4b5f0bb5da3ec8b5b042be18031db95b.jpg">&#10;        <img alt="Near-Death Experience" src="https://i.ormos.uk/fa/f3/faf3dbc2a5925b2ab04979f8a2679141c9a6a8c83c60583a744a45368d5e6617.jpg" title="Near-Death Experience">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ac/40/ac40d43ef2e60009794d5c8f3fa1634fbe7d0a8fd9dae696178deed63929ed0e.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b0/4d/b04d1b1b7f9d7f7032998b153873d8eb4b5f0bb5da3ec8b5b042be18031db95b.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/4a/42/4a42d3808850074f8b52e71f797d0e93a8529d02349b1eba3bf5457e95f4b1a9.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/81/12/811264a6df2c54deb7be63a53da2348fc3d6e03fbadc978ff14d7d6ef8723862.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1c/1b/1c1be667186ac94740c0c68d84d2ca31ae91a2c945fd4ad296ac950ba8a8f9c9.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Near-Death Experience" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Near-Death%20Experience&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/b0/4d/b04d1b1b7f9d7f7032998b153873d8eb4b5f0bb5da3ec8b5b042be18031db95b.jpg"><img alt="Near-Death Experience" src="https://i.ormos.uk/fa/f3/faf3dbc2a5925b2ab04979f8a2679141c9a6a8c83c60583a744a45368d5e6617.jpg" title="Near-Death Experience"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ac/40/ac40d43ef2e60009794d5c8f3fa1634fbe7d0a8fd9dae696178deed63929ed0e.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b0/4d/b04d1b1b7f9d7f7032998b153873d8eb4b5f0bb5da3ec8b5b042be18031db95b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4a/42/4a42d3808850074f8b52e71f797d0e93a8529d02349b1eba3bf5457e95f4b1a9.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/81/12/811264a6df2c54deb7be63a53da2348fc3d6e03fbadc978ff14d7d6ef8723862.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1c/1b/1c1be667186ac94740c0c68d84d2ca31ae91a2c945fd4ad296ac950ba8a8f9c9.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Near-Death Experience" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Near-Death%20Experience&amp;options="></figure>
+</div>
 
   
   

@@ -92,6 +92,16 @@ T this week's desktop wallpaper is rk post's **[Simic Sky Swallower](https://web
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg"><img alt="Simic Sky Swallower (1280x1024)" src="https://i.ormos.uk/37/9f/379f29d511150a806578a4fcfcb1e486bc3eff10e243d59308b006bed1481408.jpg"></a><br><a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/fb/c0/fbc00676fe91ea3ce725752cb6ecc8982ca3186046b8ecb6ec41a09e8657448c.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/a8/ec/a8ec2d0685811e5b044a11bfacc0f1d4c4e23190657cf60d8b3ff7ed94b304e4.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Simic Sky Swallower" src="https://i.ormos.uk/0c/48/0c489ab6cffab94f0b8e62f4ff7d4014b2b909fee597858065d8b2592be04823.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg"><img alt="Simic Sky Swallower (1280x1024)" src="https://i.ormos.uk/37/9f/379f29d511150a806578a4fcfcb1e486bc3eff10e243d59308b006bed1481408.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fb/c0/fbc00676fe91ea3ce725752cb6ecc8982ca3186046b8ecb6ec41a09e8657448c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a8/ec/a8ec2d0685811e5b044a11bfacc0f1d4c4e23190657cf60d8b3ff7ed94b304e4.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Simic Sky Swallower" src="https://i.ormos.uk/0c/48/0c489ab6cffab94f0b8e62f4ff7d4014b2b909fee597858065d8b2592be04823.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

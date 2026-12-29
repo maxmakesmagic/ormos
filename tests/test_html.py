@@ -23,6 +23,30 @@ def test_card_frame_keeps_the_original_link_and_caption() -> None:
     assert "onclick" not in html
 
 
+def test_wallpaper_keeps_the_preview_link_and_download_list() -> None:
+    """The preview can link to a file outside the list of sizes."""
+    html = render_body(
+        dedent("""\
+        <div class="archive-wallpaper" style="display:none">
+          <figure>
+            <a href="/large.jpg"><img src="/preview.jpg" alt="Wallpaper"></a>
+            <ul>
+              <li><a href="/small.jpg">800x600 pixels</a></li>
+              <li><a href="/phone.jpg">320x480 pixels (iPhone)</a></li>
+            </ul>
+          </figure>
+          <figure class="card-frame"><img src="/card.jpg" alt="Card"></figure>
+        </div>
+        """)
+    )
+
+    assert '<div class="archive-wallpaper">' in html
+    assert '<a href="/large.jpg"><img ' in html
+    assert '<li><a href="/small.jpg">800x600 pixels</a></li>' in html
+    assert '<li><a href="/phone.jpg">320x480 pixels (iPhone)</a></li>' in html
+    assert '<figure class="card-frame"><img ' in html
+
+
 def test_illustrated_links_and_wrapped_images() -> None:
     """Preserve known image layouts and leave ordinary inline images alone."""
     html = render_body(

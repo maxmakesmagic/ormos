@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is Amy Weber's **Armageddon Clock** from *Antiquities*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040116000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_ArmageddonClock_1024x768.jpg&amp;origin=mtgcom_arcana_483"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/e5/23/e523ce9736abf7112b040d7b948e071e388e121526d72ee3718518bfab54821f.jpg"></a><br><a href="https://web.archive.org/web/20040116000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_ArmageddonClock_1024x768.jpg&amp;origin=mtgcom_arcana_483">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040116000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_ArmageddonClock_800x600.jpg&amp;origin=mtgcom_arcana_483">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Armageddon Clock" src="https://i.ormos.uk/2b/d7/2bd7f83b1c2acb1072b571067e59cacba7c21075fd75a2688245894751081cce.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/25/a9/25a9711af5920e948a54e6ec17f6908bfb39517b9ac368f868da0c577c7f517c.jpg"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/e5/23/e523ce9736abf7112b040d7b948e071e388e121526d72ee3718518bfab54821f.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/25/a9/25a9711af5920e948a54e6ec17f6908bfb39517b9ac368f868da0c577c7f517c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0c/99/0c993435767d553f180630517e85f0de207363101a2c2c41e7450d2823d4b4c4.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Armageddon Clock" src="https://i.ormos.uk/2b/d7/2bd7f83b1c2acb1072b571067e59cacba7c21075fd75a2688245894751081cce.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

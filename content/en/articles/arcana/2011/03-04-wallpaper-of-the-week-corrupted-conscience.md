@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features a brooding golem: Jason Chan's [Corrupted Conscience](https://web.archive.org/web/20110304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Conscience) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110304000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg">&#10;							<img alt="Corrupted Conscience" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/660_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/11/a9/11a9360549182344d166eb1bf1ed6bb9d6bac1b06a9222878e282b5f4ebe6ad2.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/9d/4a/9d4a0f12d29ebf454a50f8e81d3d5c1a5a434e7baeacf443c60701541187bb78.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/9e/2d/9e2d26421893bee4045de6481dc8e3708d22d6f2e5de97714081a33815b0d776.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/3a/6c/3a6ca4928de4193e59a7dd71409bf80a1e3528916b3ac6c7fc5340f96993f1d2.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Corrupted Conscience" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Corrupted+Conscience"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg"><img alt="Corrupted Conscience" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/660_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/11/a9/11a9360549182344d166eb1bf1ed6bb9d6bac1b06a9222878e282b5f4ebe6ad2.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9d/4a/9d4a0f12d29ebf454a50f8e81d3d5c1a5a434e7baeacf443c60701541187bb78.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9e/2d/9e2d26421893bee4045de6481dc8e3708d22d6f2e5de97714081a33815b0d776.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3a/6c/3a6ca4928de4193e59a7dd71409bf80a1e3528916b3ac6c7fc5340f96993f1d2.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Corrupted Conscience" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Corrupted+Conscience"></figure>
+</div>
 
   
   

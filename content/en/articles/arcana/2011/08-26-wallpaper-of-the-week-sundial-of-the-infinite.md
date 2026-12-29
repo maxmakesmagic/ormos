@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Vincent Proce's [Sundial of the Infinite](https://web.archive.org/web/20110826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110826000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg">&#10;							<img alt="Sundial of the Infinite" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/785_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/d6/b9/d6b93d2e743acc222b9351ed04d6b6c4178a6c3921ce7f56abce9ab93c0de17a.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/04/b4/04b4c1b67987a9fa254edb6e02a8b4ca3f2ce662c7e23092256838873646865e.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/68/00/68009cdc7549abf37e5735e0259876d980191f2877d631273189d5313f92e80a.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/f2/87/f2879890ffca84d16896ddfb45f54171dbc34528f7e8eeb9be6b7b9b7e3c038b.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Sundial of the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sundial+of+the+Infinite"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg"><img alt="Sundial of the Infinite" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/785_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/d6/b9/d6b93d2e743acc222b9351ed04d6b6c4178a6c3921ce7f56abce9ab93c0de17a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/04/b4/04b4c1b67987a9fa254edb6e02a8b4ca3f2ce662c7e23092256838873646865e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/68/00/68009cdc7549abf37e5735e0259876d980191f2877d631273189d5313f92e80a.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f2/87/f2879890ffca84d16896ddfb45f54171dbc34528f7e8eeb9be6b7b9b7e3c038b.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Sundial of the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sundial+of+the+Infinite"></figure>
+</div>
 
   
   

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features the last troll of all: Jason Chan's [Thrun, the Last Troll](https://web.archive.org/web/20110128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110128000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/d1/5e/d15e65cdfc96ba14dd77fd0b2e8f8a1668fdb89160c8f21b90b2e354e06fd69e.jpg">&#10;							<img alt="Thrun, the Last Troll" src="https://i.ormos.uk/50/3a/503a18c59c77a7783280ca86b9f284577cf2d72efd994878051eb382b3d6195d.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/dc/d3/dcd370136dca907f623dea3d50999da15f0d4cf3c342aac374b08468cfb26fc0.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/d1/5e/d15e65cdfc96ba14dd77fd0b2e8f8a1668fdb89160c8f21b90b2e354e06fd69e.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/eb/96/eb96acfad986b8a552e2700161053c36ab40a16d2f7a885b86f5ab6828529ebc.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e1/e6/e1e6ad11cec6065ef80b9b38893b1ddd15379dc088671466d86a7bb29f7dad87.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/c3/f7/c3f797400e0c5e0f93bbdf14bae4570d65e1a366f1c2ba07657f5296d1a9a927.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Thrun, the Last Troll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thrun%2C+the+Last+Troll"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/d1/5e/d15e65cdfc96ba14dd77fd0b2e8f8a1668fdb89160c8f21b90b2e354e06fd69e.jpg"><img alt="Thrun, the Last Troll" src="https://i.ormos.uk/50/3a/503a18c59c77a7783280ca86b9f284577cf2d72efd994878051eb382b3d6195d.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/dc/d3/dcd370136dca907f623dea3d50999da15f0d4cf3c342aac374b08468cfb26fc0.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d1/5e/d15e65cdfc96ba14dd77fd0b2e8f8a1668fdb89160c8f21b90b2e354e06fd69e.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/eb/96/eb96acfad986b8a552e2700161053c36ab40a16d2f7a885b86f5ab6828529ebc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e1/e6/e1e6ad11cec6065ef80b9b38893b1ddd15379dc088671466d86a7bb29f7dad87.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c3/f7/c3f797400e0c5e0f93bbdf14bae4570d65e1a366f1c2ba07657f5296d1a9a927.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Thrun, the Last Troll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thrun%2C+the+Last+Troll"></figure>
+</div>
 
   
   

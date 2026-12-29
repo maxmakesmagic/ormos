@@ -88,6 +88,16 @@ This week's desktop wallpaper is Kev Walker's **Glorious Anthem** from the *Urza
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/10/fc/10fcdc321064e0b3825147e9fb4284e4c62d68edd9533a87bc87c9cf0d2b8f55.jpg"><img alt="Glorious Anthem (1280x960)" src="https://i.ormos.uk/43/82/4382403754b1f8c4ec744d778a7a02760a26e26f968a18353835ea71b230bf84.jpg"></a><br><a href="https://i.ormos.uk/10/fc/10fcdc321064e0b3825147e9fb4284e4c62d68edd9533a87bc87c9cf0d2b8f55.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/4c/b6/4cb61ee3088fd5ff92d33bf972a88ef954bed668f2bcf80828b58d615b324f93.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/3d/11/3d11ed524420d44202b7ed3d0a1b8976b022928292a0651f9404c9797db1d4af.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/38/12/38129667c264f01e69907defbe0739c365c33bf8d0c21778de3ef56c0345f117.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/10/fc/10fcdc321064e0b3825147e9fb4284e4c62d68edd9533a87bc87c9cf0d2b8f55.jpg"><img alt="Glorious Anthem (1280x960)" src="https://i.ormos.uk/43/82/4382403754b1f8c4ec744d778a7a02760a26e26f968a18353835ea71b230bf84.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/10/fc/10fcdc321064e0b3825147e9fb4284e4c62d68edd9533a87bc87c9cf0d2b8f55.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4c/b6/4cb61ee3088fd5ff92d33bf972a88ef954bed668f2bcf80828b58d615b324f93.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3d/11/3d11ed524420d44202b7ed3d0a1b8976b022928292a0651f9404c9797db1d4af.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/38/12/38129667c264f01e69907defbe0739c365c33bf8d0c21778de3ef56c0345f117.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -94,6 +94,16 @@ In honor of Swap Week, this week's desktop wallpaper is Daren Bader's **[Cultura
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/0a/23/0a2302ec7c4c36bbb7be8bca3b3835ea77f3c2acbf6927d570d4ac0df09d067f.jpg"><img alt="Cultural Exchange (1280x1024)" src="https://i.ormos.uk/98/77/987758c18fbb7055cada776323f6aff98144719b4a606cfaa4d835020811735a.jpg"></a><br><a href="https://i.ormos.uk/0a/23/0a2302ec7c4c36bbb7be8bca3b3835ea77f3c2acbf6927d570d4ac0df09d067f.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/d5/8b/d58bc14b4ed6644854c75594f881328b9e347a59a928703d09d5a602e6abb108.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/79/f7/79f7393e204555a319a134dd1e28dd3fb8c34d0f284014eb7dfb30019c4bfd5a.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Cultural Exchange" src="https://i.ormos.uk/29/15/29151db073288e36348f1bc943a12811745b88d9b9792faa9172972094bd6218.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/0a/23/0a2302ec7c4c36bbb7be8bca3b3835ea77f3c2acbf6927d570d4ac0df09d067f.jpg"><img alt="Cultural Exchange (1280x1024)" src="https://i.ormos.uk/98/77/987758c18fbb7055cada776323f6aff98144719b4a606cfaa4d835020811735a.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/0a/23/0a2302ec7c4c36bbb7be8bca3b3835ea77f3c2acbf6927d570d4ac0df09d067f.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d5/8b/d58bc14b4ed6644854c75594f881328b9e347a59a928703d09d5a602e6abb108.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/79/f7/79f7393e204555a319a134dd1e28dd3fb8c34d0f284014eb7dfb30019c4bfd5a.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Cultural Exchange" src="https://i.ormos.uk/29/15/29151db073288e36348f1bc943a12811745b88d9b9792faa9172972094bd6218.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

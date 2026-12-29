@@ -73,7 +73,19 @@ This week's desktop wallpaper features Jason Chan's Khalni Heart Expedition art 
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/72/46/7246cf4894566048513f5226099d2a9a677e0d3e11e5114e10fff842ddbc703a.jpg">&#10;        <img alt="Khalni Heart Expedition" src="https://i.ormos.uk/92/8f/928f6f0758b20d2ba64e46a884e9c9b933eb353097fd683771968d067209c5f4.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ce/6b/ce6b92e1748f39336c38e30f365ef7ef02c9515ff606140a5d14b96d35b6f3bd.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/72/46/7246cf4894566048513f5226099d2a9a677e0d3e11e5114e10fff842ddbc703a.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/8f/a2/8fa214558060ebe3fde02650eb237e97c469d911e91923a6d109b874a38d9b04.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/bc/eb/bceb6575aa51e48afbb453fee04ba17eef2e97d8c8fef575c427155f10023b3d.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/92/44/924494fa1f5664d80125d41bb0aee902e6731ed91c35f108151ef0273907b05e.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Khalni Heart Expedition" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Khalni%20Heart%20Expedition&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;      <br>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/72/46/7246cf4894566048513f5226099d2a9a677e0d3e11e5114e10fff842ddbc703a.jpg"><img alt="Khalni Heart Expedition" src="https://i.ormos.uk/92/8f/928f6f0758b20d2ba64e46a884e9c9b933eb353097fd683771968d067209c5f4.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/ce/6b/ce6b92e1748f39336c38e30f365ef7ef02c9515ff606140a5d14b96d35b6f3bd.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/72/46/7246cf4894566048513f5226099d2a9a677e0d3e11e5114e10fff842ddbc703a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8f/a2/8fa214558060ebe3fde02650eb237e97c469d911e91923a6d109b874a38d9b04.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bc/eb/bceb6575aa51e48afbb453fee04ba17eef2e97d8c8fef575c427155f10023b3d.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/92/44/924494fa1f5664d80125d41bb0aee902e6731ed91c35f108151ef0273907b05e.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Khalni Heart Expedition" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Khalni%20Heart%20Expedition&amp;options="></figure>
+</div>
 
   
   

@@ -92,6 +92,16 @@ This week's desktop wallpaper is Wayne Reynolds's **[Wreak Havoc](https://web.ar
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/36/6c/366c68830ceba6b50997b0383134387635455b20ab701b35b8f4cc3cc0cef2bc.jpg"><img alt="Wreak Havoc (1280x1024)" src="https://i.ormos.uk/6f/30/6f3020c9c6dcff287e1c8e6aa3bbb4c3f41c8f578886faff59b7282a467273ff.jpg"></a><br><a href="https://i.ormos.uk/36/6c/366c68830ceba6b50997b0383134387635455b20ab701b35b8f4cc3cc0cef2bc.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/63/6f/636f4ba1c68203fa8884cb924af4ce7b511e3cb062aecbc8df316d863186bcbf.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/2c/57/2c57a0239279b3f8412b6224237230721fe6f62ef0de7af2e20b709040a0a31c.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Wreak Havoc" src="https://i.ormos.uk/61/3a/613a5caa554865aa68e6ecbf48c43a727026ab024893d7e3f7b973238f03aa65.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/36/6c/366c68830ceba6b50997b0383134387635455b20ab701b35b8f4cc3cc0cef2bc.jpg"><img alt="Wreak Havoc (1280x1024)" src="https://i.ormos.uk/6f/30/6f3020c9c6dcff287e1c8e6aa3bbb4c3f41c8f578886faff59b7282a467273ff.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/36/6c/366c68830ceba6b50997b0383134387635455b20ab701b35b8f4cc3cc0cef2bc.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/63/6f/636f4ba1c68203fa8884cb924af4ce7b511e3cb062aecbc8df316d863186bcbf.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2c/57/2c57a0239279b3f8412b6224237230721fe6f62ef0de7af2e20b709040a0a31c.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Wreak Havoc" src="https://i.ormos.uk/61/3a/613a5caa554865aa68e6ecbf48c43a727026ab024893d7e3f7b973238f03aa65.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Ryan Yee's amazing Endless Ranks of the Dead, from [*Innistrad*](https://web.archive.org/web/20110909000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg">&#10;							<img alt="Endless Ranks of the Dead" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/795_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/3f/04/3f04aa9002fbca44414d345ea8690af6067041259be5ac18a7b8e070578f69ef.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/45/2b/452b33cd36abc88bb3296e825e9b145cafd1eef807447afe9ee66a99ecbaef33.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/6e/8c/6e8c6b580b2f888aef36bf32db802468e18857175b25a4938988c4851b95910f.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/a9/7b/a97b0b39709fe8b3743647a59991ad85073634d173386ecaabf1a643727535e3.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><img alt="Endless Ranks of the Dead" src="https://i.ormos.uk/9a/fb/9afb751be65c70459b9b07d269883196b0830d51acd7227fe0d041bc32e2a11e.jpg"></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg"><img alt="Endless Ranks of the Dead" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/795_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/3f/04/3f04aa9002fbca44414d345ea8690af6067041259be5ac18a7b8e070578f69ef.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/45/2b/452b33cd36abc88bb3296e825e9b145cafd1eef807447afe9ee66a99ecbaef33.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6e/8c/6e8c6b580b2f888aef36bf32db802468e18857175b25a4938988c4851b95910f.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a9/7b/a97b0b39709fe8b3743647a59991ad85073634d173386ecaabf1a643727535e3.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Endless Ranks of the Dead" src="https://i.ormos.uk/9a/fb/9afb751be65c70459b9b07d269883196b0830d51acd7227fe0d041bc32e2a11e.jpg"></figure>
+</div>
 
   
   

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features John Stanko's zombie-filled [Rooftop Storm](https://web.archive.org/web/20110930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rooftop+Storm), from [*Innistrad*](https://web.archive.org/web/20110930000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/5d/fd/5dfd1e7c626dba7aec612367d8aeda7ed656d56488f4021838af08363d73a24b.jpg">&#10;							<img alt="Rooftop Storm" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/810_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/78/6c/786c335ce9a387648b3a263a91c9fd9fac68ff2a150fa8a0498ca0193cf90ce9.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/5d/fd/5dfd1e7c626dba7aec612367d8aeda7ed656d56488f4021838af08363d73a24b.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/96/a1/96a1087cac6459602535fa1c449129e97339190c461e03f488c5d26a6fb066b1.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/4a/f5/4af502e5f12ee34c6b1ec2e82d761e72d8e856d9f009e1c92485a56f8242c9d7.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/73/94/7394bf6b5baba4511127314fcae6846fd97466ffa9cc5ed36bc99bb2ea467b3b.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Rooftop Storm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rooftop+Storm"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/5d/fd/5dfd1e7c626dba7aec612367d8aeda7ed656d56488f4021838af08363d73a24b.jpg"><img alt="Rooftop Storm" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/810_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/78/6c/786c335ce9a387648b3a263a91c9fd9fac68ff2a150fa8a0498ca0193cf90ce9.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5d/fd/5dfd1e7c626dba7aec612367d8aeda7ed656d56488f4021838af08363d73a24b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/96/a1/96a1087cac6459602535fa1c449129e97339190c461e03f488c5d26a6fb066b1.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/4a/f5/4af502e5f12ee34c6b1ec2e82d761e72d8e856d9f009e1c92485a56f8242c9d7.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/73/94/7394bf6b5baba4511127314fcae6846fd97466ffa9cc5ed36bc99bb2ea467b3b.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Rooftop Storm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rooftop+Storm"></figure>
+</div>
 
   
   

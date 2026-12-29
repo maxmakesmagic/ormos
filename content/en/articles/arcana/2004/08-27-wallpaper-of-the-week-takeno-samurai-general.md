@@ -76,4 +76,14 @@ render_recovery:
 ---
 This week's desktop wallpaper is Matt Cavotta's **Takeno, Master Samurai** from the upcoming *Champions of Kamigawa* set. Enjoy.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/cc/f8/ccf89479547be47b6f1100a002bb7bbf1553c8e0fa4a77c59a9801987467505f.jpg">&#10;        <img alt="Takeno, Master Samurai (1280x960)" src="https://i.ormos.uk/f8/45/f84538600abc0bc0034d8c3ce9bee9130343a16503d029d8f14ac1bc6ff22497.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/13/ab/13ab14d471aafd48c89b426b4908fd236787bec55c4d0d1406bbde378855a65d.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/cb/4d/cb4d9916c2158d79a6014b90ca0be889fccb4b7254e534742dd6a502c9e99777.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Takeno, Master Samurai" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Takeno,%20Master%20Samurai&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/cc/f8/ccf89479547be47b6f1100a002bb7bbf1553c8e0fa4a77c59a9801987467505f.jpg"><img alt="Takeno, Master Samurai (1280x960)" src="https://i.ormos.uk/f8/45/f84538600abc0bc0034d8c3ce9bee9130343a16503d029d8f14ac1bc6ff22497.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/13/ab/13ab14d471aafd48c89b426b4908fd236787bec55c4d0d1406bbde378855a65d.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/cb/4d/cb4d9916c2158d79a6014b90ca0be889fccb4b7254e534742dd6a502c9e99777.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Takeno, Master Samurai" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Takeno,%20Master%20Samurai&amp;options="></figure>
+</div>

@@ -81,6 +81,15 @@ render_recovery:
 
 This week's desktop wallpaper is Rebecca Guay's **Aura Fracture** from *Prophecy*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20031219000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_AuraFracture_1024x768.jpg&amp;origin=mtgcom_arcana_474"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/8e/c4/8ec40a3de39fbcde949eaea89a0392737a00b80386ff781248d6d688ab69c846.jpg"></a><br><a href="https://web.archive.org/web/20031219000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_AuraFracture_1024x768.jpg&amp;origin=mtgcom_arcana_474">1024x768 pixels</a><br><a href="https://web.archive.org/web/20031219000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/arcana300/Wallpaper_AuraFracture_800x600.jpg&amp;origin=mtgcom_arcana_474">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Aura Fracture" src="https://i.ormos.uk/44/30/443080ea5660f3f94d442b5abd37dad7389bbff7915b5a4d0af1251f3252128f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/e1/37/e1371891f29b7ebb6b82dc8f15f08f0567969ccc933192c6295f9e68f9afa29f.jpg"><img alt="Aura Fracture (1024x768)" src="https://i.ormos.uk/8e/c4/8ec40a3de39fbcde949eaea89a0392737a00b80386ff781248d6d688ab69c846.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/e1/37/e1371891f29b7ebb6b82dc8f15f08f0567969ccc933192c6295f9e68f9afa29f.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9a/81/9a8180c09a1679c3e65ab33b7587e5aad8ddbae8e367d20478dd33e30eb49bce.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Aura Fracture" src="https://i.ormos.uk/44/30/443080ea5660f3f94d442b5abd37dad7389bbff7915b5a4d0af1251f3252128f.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is Matthew D. Wilson's **Dragon Mage** from *Scourge*. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040409000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DragonMage_1280x960.jpg&amp;origin=mtgcom_arcana_542"><img alt="Dragon Mage (1280x960)" src="https://i.ormos.uk/7d/6a/7d6a3487e53d2c9f182236235e950c5233c0c7b3ebde31a7d9521126aee7d022.jpg"></a><br><a href="https://web.archive.org/web/20040409000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DragonMage_1280x960.jpg&amp;origin=mtgcom_arcana_542">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040409000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DragonMage_1024x768.jpg&amp;origin=mtgcom_arcana_542">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040409000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_DragonMage_800x600.jpg&amp;origin=mtgcom_arcana_542">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Dragon Mage" src="https://i.ormos.uk/4e/6e/4e6ea49c239245ccb95360e3c55dc53f22bbf850c3001b5d76fd8e33bb6f6908.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/95/4b/954bd88dbc4cb250d9968cb53b4d32bfbe819617357399a87a89e4cdf7283556.jpg"><img alt="Dragon Mage (1280x960)" src="https://i.ormos.uk/7d/6a/7d6a3487e53d2c9f182236235e950c5233c0c7b3ebde31a7d9521126aee7d022.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/95/4b/954bd88dbc4cb250d9968cb53b4d32bfbe819617357399a87a89e4cdf7283556.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/5a/10/5a10c427f26c68fdf8decb0c958bd4b8a6cc995982e180f78e10f1e902f2b02b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9a/b6/9ab6a25c5bb267713a15f4a18aeaac43c5666f3588c737aeaa0d1ce063ccdbb0.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Dragon Mage" src="https://i.ormos.uk/4e/6e/4e6ea49c239245ccb95360e3c55dc53f22bbf850c3001b5d76fd8e33bb6f6908.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080422054043/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

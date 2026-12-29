@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Eric Deschamps's malefic [Balefire Dragon](https://web.archive.org/web/20111209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Dragon), from [*Innistrad*](https://web.archive.org/web/20111209000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg">&#10;							<img alt="Balefire Dragon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/860_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/94/ee/94ee05bebfe84e72472efe24d727b0cdb6aa6fce4bbc235ded0adfcab56a5b41.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/17/4b/174be97a1b3487ce71e58679859db79c5ff6dba40f65024cbfef05fa674824b2.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fe/19/fe198c088e12308d8132a86af5d80a3867f86794c4fe78f52be722447d83f7f3.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b2/21/b2216117c3ae78acfeba4ab03b3c608604b3f829c2cffd5f4fbaa251c2073f81.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Balefire Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Balefire+Dragon"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg"><img alt="Balefire Dragon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/860_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/94/ee/94ee05bebfe84e72472efe24d727b0cdb6aa6fce4bbc235ded0adfcab56a5b41.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/17/4b/174be97a1b3487ce71e58679859db79c5ff6dba40f65024cbfef05fa674824b2.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fe/19/fe198c088e12308d8132a86af5d80a3867f86794c4fe78f52be722447d83f7f3.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b2/21/b2216117c3ae78acfeba4ab03b3c608604b3f829c2cffd5f4fbaa251c2073f81.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Balefire Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Balefire+Dragon"></figure>
+</div>
 
   
   

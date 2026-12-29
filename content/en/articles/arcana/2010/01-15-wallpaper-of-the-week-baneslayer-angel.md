@@ -72,7 +72,19 @@ This week's desktop wallpaper features Greg Staples's Baneslayer Angel art from 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/0a/03/0a038b38c27bcacfa5b31b101f7a9cfbb25c6e9f42074a9b4f298f79cc64e08f.jpg">&#10;        <img alt="Baneslayer Angel" src="https://i.ormos.uk/12/ea/12eac92171ccb007b184d184c3abd5a8f85d13f5573b68a1086829db6f55f194.jpg" title="Baneslayer Angel">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/59/31/593196d3efdffcdbb98d799580616383b459b56758bdb0a0b67a33defb1b55b6.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/0a/03/0a038b38c27bcacfa5b31b101f7a9cfbb25c6e9f42074a9b4f298f79cc64e08f.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/91/d9/91d9f734ad6c345f9447447b066a0f75eece5d738ef9f433bee511d2d96cbeaa.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/1e/77/1e772423ff4529fbb9207e0dff083482717cc608c74075111abc095d18bdfe73.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b0/3e/b03ea193467729004f169ceaec516d69f91838dc11942fc622e95b02a25fcb3e.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Baneslayer%20Angel&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/0a/03/0a038b38c27bcacfa5b31b101f7a9cfbb25c6e9f42074a9b4f298f79cc64e08f.jpg"><img alt="Baneslayer Angel" src="https://i.ormos.uk/12/ea/12eac92171ccb007b184d184c3abd5a8f85d13f5573b68a1086829db6f55f194.jpg" title="Baneslayer Angel"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/59/31/593196d3efdffcdbb98d799580616383b459b56758bdb0a0b67a33defb1b55b6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0a/03/0a038b38c27bcacfa5b31b101f7a9cfbb25c6e9f42074a9b4f298f79cc64e08f.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/91/d9/91d9f734ad6c345f9447447b066a0f75eece5d738ef9f433bee511d2d96cbeaa.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/1e/77/1e772423ff4529fbb9207e0dff083482717cc608c74075111abc095d18bdfe73.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b0/3e/b03ea193467729004f169ceaec516d69f91838dc11942fc622e95b02a25fcb3e.jpg">320x480 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Baneslayer%20Angel&amp;options="></figure>
+</div>
 
   
   

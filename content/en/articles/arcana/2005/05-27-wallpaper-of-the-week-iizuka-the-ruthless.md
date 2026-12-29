@@ -83,6 +83,16 @@ This week's desktop wallpaper features *Saviors of Kamigawa* art by Darrell Rich
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/2d/85/2d85544a8bc15c7de88409afd5326e3544f7ad5413de687cf9d266a5289a883b.jpg"><img alt="Iizuka the Ruthless (1280x960)" src="https://i.ormos.uk/47/f9/47f9e1331549f128053eb92a3add183a6a5d43c9f0540a7188a9efd52c0c172b.jpg"></a><br><a href="https://i.ormos.uk/2d/85/2d85544a8bc15c7de88409afd5326e3544f7ad5413de687cf9d266a5289a883b.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/c3/bc/c3bc416d035ac45633ffea41678243682e77956ef80cedb9924780df07aa36df.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/f6/a5/f6a5ccd6602feef325eea85fe9967ddb29f580caa334570fb0ae4273014e6704.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Iizuka the Ruthless" src="https://i.ormos.uk/93/f4/93f4492c39a6c93af2fd52ba84bd0c14fb6a0c3e17141b4c6730f9eb8ff0c873.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/2d/85/2d85544a8bc15c7de88409afd5326e3544f7ad5413de687cf9d266a5289a883b.jpg"><img alt="Iizuka the Ruthless (1280x960)" src="https://i.ormos.uk/47/f9/47f9e1331549f128053eb92a3add183a6a5d43c9f0540a7188a9efd52c0c172b.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/2d/85/2d85544a8bc15c7de88409afd5326e3544f7ad5413de687cf9d266a5289a883b.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c3/bc/c3bc416d035ac45633ffea41678243682e77956ef80cedb9924780df07aa36df.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f6/a5/f6a5ccd6602feef325eea85fe9967ddb29f580caa334570fb0ae4273014e6704.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Iizuka the Ruthless" src="https://i.ormos.uk/93/f4/93f4492c39a6c93af2fd52ba84bd0c14fb6a0c3e17141b4c6730f9eb8ff0c873.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

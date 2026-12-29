@@ -81,12 +81,31 @@ render_recovery:
 
 This week's desktop wallpaper is John Avon's **City of Ass** from the upcoming *Unhinged* set. See, it's... a city where... donkeys live... anyway. Enjoy.
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/fb/cd/fbcda5ec5554d9d37678c5787dc0ca620dec8c0a0be8e1af9d426ea0709b9049.jpg"><img alt="City of Ass" src="https://i.ormos.uk/04/5d/045d57bb8f4ace54cce72b6f05e7b3d7cd40deeee02d4c5d2b72e96ffa53c912.jpg"></a><br><a href="https://i.ormos.uk/fb/cd/fbcda5ec5554d9d37678c5787dc0ca620dec8c0a0be8e1af9d426ea0709b9049.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/39/2a/392a50bdd82590df2c1d8695828876277de3e9cbf77d571f90e902e9efa2ae12.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td><a href="https://web.archive.org/web/20080615144715/http://www.wizards.com/default.asp?x=events/magic/prereleases"><img alt="Unhinged" src="https://i.ormos.uk/58/3d/583d0c25c42f5ee6fb12ee09e1ed29e394b5acd3c987e417bec1e7cd49b16486.jpg"></a></td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/fb/cd/fbcda5ec5554d9d37678c5787dc0ca620dec8c0a0be8e1af9d426ea0709b9049.jpg"><img alt="City of Ass" src="https://i.ormos.uk/04/5d/045d57bb8f4ace54cce72b6f05e7b3d7cd40deeee02d4c5d2b72e96ffa53c912.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/fb/cd/fbcda5ec5554d9d37678c5787dc0ca620dec8c0a0be8e1af9d426ea0709b9049.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/39/2a/392a50bdd82590df2c1d8695828876277de3e9cbf77d571f90e902e9efa2ae12.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><a href="https://web.archive.org/web/20080615144715/http://www.wizards.com/default.asp?x=events/magic/prereleases"><img alt="Unhinged" src="https://i.ormos.uk/58/3d/583d0c25c42f5ee6fb12ee09e1ed29e394b5acd3c987e417bec1e7cd49b16486.jpg"></a></figure>
+</div>
 
 ### Bonus Wallpaper!
 
 Lest we forget -- we still owe you all a little Crucible of Worlds action, don't we? It's the second You Make the Card card, it's a Vintage scene wrecking-ball, it's a floor wax... and now Ron Spencer's impressive work is a desktop wallpaper. Voila.
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/10/85/108505276911b2d41a4e13614694ec666a46e3f1223d5b4fd882f4ec3b068e90.jpg"><img alt="Crucible of Worlds (1280x960)" src="https://i.ormos.uk/86/16/861694d22ce2f71d768094f6a35bdeb7ce19300697c80d59f617ebfb3d552861.jpg"></a><br><a href="https://i.ormos.uk/10/85/108505276911b2d41a4e13614694ec666a46e3f1223d5b4fd882f4ec3b068e90.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/c2/1e/c21e65c909e437de8be1e99e3d3f90aa888654a8c868514fc9b0cf5a9b1a1bae.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/80/e4/80e4229818132bb08386bd70057e3df0bd66b7517560b0164febbb5555d5c6ea.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Crucible of Worlds" src="https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/10/85/108505276911b2d41a4e13614694ec666a46e3f1223d5b4fd882f4ec3b068e90.jpg"><img alt="Crucible of Worlds (1280x960)" src="https://i.ormos.uk/86/16/861694d22ce2f71d768094f6a35bdeb7ce19300697c80d59f617ebfb3d552861.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/10/85/108505276911b2d41a4e13614694ec666a46e3f1223d5b4fd882f4ec3b068e90.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c2/1e/c21e65c909e437de8be1e99e3d3f90aa888654a8c868514fc9b0cf5a9b1a1bae.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/80/e4/80e4229818132bb08386bd70057e3df0bd66b7517560b0164febbb5555d5c6ea.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Crucible of Worlds" src="https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

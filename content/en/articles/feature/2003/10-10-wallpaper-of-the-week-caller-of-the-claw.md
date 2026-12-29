@@ -65,7 +65,7 @@ This week's desktop wallpaper is *Legions'* instant-speed elf, **[Caller of the 
 
 ![](https://i.ormos.uk/99/5a/995aad89deb7dbfaa76c902b9d5dad3378b1ea3193b7f9c222c515f17f792f64.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031010000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CalleroftheClaw_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031010000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CalleroftheClaw_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/16/70/1670dfd776b036d74d1fa614b0531fe38e0f397b1d61670ecddeee2dd1073450.jpg)\
+[800x600 pixels](https://i.ormos.uk/88/90/8890887a36e606a1644fafd3755fac4891005d7dc7931fa222f72740c4c3c4c3.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031010000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

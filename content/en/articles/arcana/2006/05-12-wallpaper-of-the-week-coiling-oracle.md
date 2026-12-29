@@ -92,6 +92,16 @@ T this week's desktop wallpaper is Mark Zug's **[Coiling Oracle](https://web.arc
 
 
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg"><img alt="Coiling Oracle (1280x1024)" src="https://i.ormos.uk/db/5f/db5f22b5ada7ca965b3601519496e17199db950e33366e8e81c2cc6ce99a4318.jpg"></a><br><a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/39/05/3905c95f0e79a45fd2ab716c13ea6cc655e12115fb2aa4c42ffe5c590a2f5950.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/f2/ef/f2ef5d758fd51f0505402dabe757b92458d568dea31d937a57e24dbd1bf0f9f2.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Coiling Oracle" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg"><img alt="Coiling Oracle (1280x1024)" src="https://i.ormos.uk/db/5f/db5f22b5ada7ca965b3601519496e17199db950e33366e8e81c2cc6ce99a4318.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/39/05/3905c95f0e79a45fd2ab716c13ea6cc655e12115fb2aa4c42ffe5c590a2f5950.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f2/ef/f2ef5d758fd51f0505402dabe757b92458d568dea31d937a57e24dbd1bf0f9f2.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Coiling Oracle" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

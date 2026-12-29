@@ -81,6 +81,16 @@ render_recovery:
 
 This week's desktop wallpaper is *Mirrodin's* **Gate to the Aether** by Pete Venters. Enjoy.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040312000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_GateToTheAether_1280x960.jpg&amp;origin=mtgcom_arcana_522"><img alt="Gate to the Aether (1280x960)" src="https://i.ormos.uk/0e/cf/0ecf0b2c398f43b33f7a099d075abd3fd363e951b09ade0f0b127cc71bacdf06.jpg"></a><br><a href="https://web.archive.org/web/20040312000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_GateToTheAether_1280x960.jpg&amp;origin=mtgcom_arcana_522">1280x960 pixels</a><br><a href="https://web.archive.org/web/20040312000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_GateToTheAether_1024x768.jpg&amp;origin=mtgcom_arcana_522">1024x768 pixels</a><br><a href="https://web.archive.org/web/20040312000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_GateToTheAether_800x600.jpg&amp;origin=mtgcom_arcana_522">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Gate to the Aether" src="https://i.ormos.uk/3b/8e/3b8ee685d8b02ca73615260c6ba83410d00f13239a8a0cf5615b67a9d6f91e00.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/96/f8/96f83d624afa16b0cec60e6fdd213f2fc3d8844d904bf037e67a2c6bcddbfc67.jpg"><img alt="Gate to the Aether (1280x960)" src="https://i.ormos.uk/0e/cf/0ecf0b2c398f43b33f7a099d075abd3fd363e951b09ade0f0b127cc71bacdf06.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/96/f8/96f83d624afa16b0cec60e6fdd213f2fc3d8844d904bf037e67a2c6bcddbfc67.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e6/76/e676b515790846007a2ce700c6a98ae8f0cc7a7c01f85933c08762e539f7bc9b.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/46/15/461515a6c11d41756f60fbf0fa93257706b606e6bd92f3831e02e8d7851b5eaa.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Gate to the Aether" src="https://i.ormos.uk/3b/8e/3b8ee685d8b02ca73615260c6ba83410d00f13239a8a0cf5615b67a9d6f91e00.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

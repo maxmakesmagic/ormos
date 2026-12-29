@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Michael C. Hayes's somewhat disturbing [Distress](https://web.archive.org/web/20110812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110812000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/bf/b0/bfb0e9154a46be5c75bf20651fc043a68750e633b1a9f3735a6faa2e546e7494.jpg">&#10;							<img alt="Distress" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/775_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/6d/79/6d79028ded5de2379f9a88030b799360f7d0d4f8884d2f8d4045659b6f6bf179.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/bf/b0/bfb0e9154a46be5c75bf20651fc043a68750e633b1a9f3735a6faa2e546e7494.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/8a/c3/8ac33fc5722cf50214b4c2d5fb51c966f7d76fc6d8fcb65dd4bb479a6f9326fe.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/92/9e/929e3ee66c40a90fb1e1111ac98fd41108986b648b456adf70ad04eb64a2d558.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/9b/5f/9b5fd07724e51c31b4b02348eac9ba0f52e15bedc540241ba2037fb4d722e657.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Distress" src="https://i.ormos.uk/80/04/80045cc3a63046a553e4a9c7e13b83e862941c213a715f73537aeb84bc21cf3a.jpg"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/bf/b0/bfb0e9154a46be5c75bf20651fc043a68750e633b1a9f3735a6faa2e546e7494.jpg"><img alt="Distress" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/775_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/6d/79/6d79028ded5de2379f9a88030b799360f7d0d4f8884d2f8d4045659b6f6bf179.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/bf/b0/bfb0e9154a46be5c75bf20651fc043a68750e633b1a9f3735a6faa2e546e7494.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/8a/c3/8ac33fc5722cf50214b4c2d5fb51c966f7d76fc6d8fcb65dd4bb479a6f9326fe.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/92/9e/929e3ee66c40a90fb1e1111ac98fd41108986b648b456adf70ad04eb64a2d558.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/9b/5f/9b5fd07724e51c31b4b02348eac9ba0f52e15bedc540241ba2037fb4d722e657.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Distress" src="https://i.ormos.uk/80/04/80045cc3a63046a553e4a9c7e13b83e862941c213a715f73537aeb84bc21cf3a.jpg"></figure>
+</div>
 
   
   

@@ -83,6 +83,16 @@ This week's desktop wallpaper is Kev Walker's **Hand of Cruelty** from the *Savi
 
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/55/da/55dac7b1f50eaf53129a1ae85134337acf1c92a7082d63a4274301218b32fe08.jpg"><img alt="Hand of Cruelty (1280x960)" src="https://i.ormos.uk/9b/98/9b986253e753ec3ca946aa4266ca73d4bd505e5506d8e62b319296fbfb9a8ba9.jpg"></a><br><a href="https://i.ormos.uk/55/da/55dac7b1f50eaf53129a1ae85134337acf1c92a7082d63a4274301218b32fe08.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/3a/82/3a82ca1877cd04af358481bfe8baab30e42d6da65d6d4efed01f58f9d1bddb71.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/38/de/38de36e7d2961a145f2ffe629d216fb0f0cd081708db4a4e9db30820f3b7df2b.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Hand of Cruelty" src="https://i.ormos.uk/a9/b8/a9b8bbae3ee52c1e929c1e09aa1cb3aadd98d84339ee06d286dee16960256e0f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/55/da/55dac7b1f50eaf53129a1ae85134337acf1c92a7082d63a4274301218b32fe08.jpg"><img alt="Hand of Cruelty (1280x960)" src="https://i.ormos.uk/9b/98/9b986253e753ec3ca946aa4266ca73d4bd505e5506d8e62b319296fbfb9a8ba9.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/55/da/55dac7b1f50eaf53129a1ae85134337acf1c92a7082d63a4274301218b32fe08.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3a/82/3a82ca1877cd04af358481bfe8baab30e42d6da65d6d4efed01f58f9d1bddb71.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/38/de/38de36e7d2961a145f2ffe629d216fb0f0cd081708db4a4e9db30820f3b7df2b.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img alt="Hand of Cruelty" src="https://i.ormos.uk/a9/b8/a9b8bbae3ee52c1e929c1e09aa1cb3aadd98d84339ee06d286dee16960256e0f.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080425203334/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

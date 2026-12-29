@@ -89,6 +89,16 @@ This week's desktop wallpaper is Mark Tedin's **Phyrexian Colossus** from *Urza'
   
   
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/48/9f/489ff22115e0b769af3e0c87a70062f7d1b29ef582078f58e2df1a7c22a21f54.jpg"><img alt="Phyrexian Colossus" src="https://i.ormos.uk/37/f1/37f1b3660a6d4434450c62620b60a9645cd29d5c14b5caa0b49a706e55ace7ce.jpg"></a><br><a href="https://i.ormos.uk/1a/7a/1a7a2a9e04a34c34571f6bb7576f668eeb34f74cab77bd3b27e36adc4c81b4b0.jpg">1280x960 pixels</a><br><a href="https://i.ormos.uk/48/9f/489ff22115e0b769af3e0c87a70062f7d1b29ef582078f58e2df1a7c22a21f54.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/83/b1/83b16306fb5b5a2aa9993742dc0ac2ef39f9e4ea0c1f783b55296283b469032f.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/b4/88/b4889c744dc283d277bf360e96f6b9eb62314cbb4cae9e8083bfda22d9114fb1.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/48/9f/489ff22115e0b769af3e0c87a70062f7d1b29ef582078f58e2df1a7c22a21f54.jpg"><img alt="Phyrexian Colossus" src="https://i.ormos.uk/37/f1/37f1b3660a6d4434450c62620b60a9645cd29d5c14b5caa0b49a706e55ace7ce.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/1a/7a/1a7a2a9e04a34c34571f6bb7576f668eeb34f74cab77bd3b27e36adc4c81b4b0.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/48/9f/489ff22115e0b769af3e0c87a70062f7d1b29ef582078f58e2df1a7c22a21f54.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/83/b1/83b16306fb5b5a2aa9993742dc0ac2ef39f9e4ea0c1f783b55296283b469032f.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure class="card-frame"><img src="https://i.ormos.uk/b4/88/b4889c744dc283d277bf360e96f6b9eb62314cbb4cae9e8083bfda22d9114fb1.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

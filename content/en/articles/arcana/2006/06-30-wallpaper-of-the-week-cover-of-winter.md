@@ -84,6 +84,16 @@ T this week's desktop wallpaper is Wayne Reynolds' **Cover of Winter** from the 
 
 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/63/5d/635d1f8c42653ee02de6ba0e044f9f8fe6f8e33bcbbfb825e97ff0a5f39ba0a5.jpg">&#10;        <img alt="Cover of Winter(1280x1024)" src="https://i.ormos.uk/a6/ca/a6cad1615aa61ff32af416cc9a26f3cbc588457b59af3b88c9b48a8cf02e1c1f.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/63/5d/635d1f8c42653ee02de6ba0e044f9f8fe6f8e33bcbbfb825e97ff0a5f39ba0a5.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/7e/db/7edbfbec81f7c47da23e20a1fe1e5a6548175d83edda5e97c3fa44f4c86ad30a.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/b8/b7/b8b7fd6acec4857e45cc3b2e805055c90c2e870e200e22a8586ed051c544d14a.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a9/78/a9780e73957f4bace86e4e1004eae9e5d41b42007dfe4666b175f94552c54dd0.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/63/5d/635d1f8c42653ee02de6ba0e044f9f8fe6f8e33bcbbfb825e97ff0a5f39ba0a5.jpg"><img alt="Cover of Winter(1280x1024)" src="https://i.ormos.uk/a6/ca/a6cad1615aa61ff32af416cc9a26f3cbc588457b59af3b88c9b48a8cf02e1c1f.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/63/5d/635d1f8c42653ee02de6ba0e044f9f8fe6f8e33bcbbfb825e97ff0a5f39ba0a5.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/7e/db/7edbfbec81f7c47da23e20a1fe1e5a6548175d83edda5e97c3fa44f4c86ad30a.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b8/b7/b8b7fd6acec4857e45cc3b2e805055c90c2e870e200e22a8586ed051c544d14a.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img src="https://i.ormos.uk/a9/78/a9780e73957f4bace86e4e1004eae9e5d41b42007dfe4666b175f94552c54dd0.jpg"></figure>
+</div>
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

@@ -74,7 +74,19 @@ render_recovery: []
 ---
 This week's wallpaper features Bud Cook's delicious [Village Cannibals](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Cannibals), from [*Innistrad*](https://web.archive.org/web/20111118000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad). Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg">&#10;							<img alt="Village Cannibals" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/845_thumb.jpg"></a>&#10;						<br><a href="https://i.ormos.uk/02/04/0204eebaec0931b237c05ad5d3629969672cecabae9614378282b2f54e8afcd9.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg">1280x960 pixels</a>&#10;						<br><a href="https://i.ormos.uk/b5/77/b577ee1b95ee9ee551b0cf14746dc189ea50b12342b2cc888058aadbf6daaba2.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/27/ab/27abcc2453dddfc7078175ff6a8521de35cbf529e8a9503d6899cc414b2b1b62.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/ad/0e/ad0eb4c12887882cf4a0257c71c6a896d9a56bcb185d51e13f5c798baa38e85c.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Village Cannibals" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Village+Cannibals"></div></div></td>&#10;				</tr></tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg"><img alt="Village Cannibals" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/845_thumb.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/02/04/0204eebaec0931b237c05ad5d3629969672cecabae9614378282b2f54e8afcd9.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b5/77/b577ee1b95ee9ee551b0cf14746dc189ea50b12342b2cc888058aadbf6daaba2.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/27/ab/27abcc2453dddfc7078175ff6a8521de35cbf529e8a9503d6899cc414b2b1b62.jpg">2560x1600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ad/0e/ad0eb4c12887882cf4a0257c71c6a896d9a56bcb185d51e13f5c798baa38e85c.jpg">640x960 pixels (iPhone)</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Village Cannibals" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Village+Cannibals"></figure>
+</div>
 
   
   

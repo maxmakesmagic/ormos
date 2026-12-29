@@ -70,4 +70,15 @@ This week's desktop wallpaper is Jason Chan's **Mayael the Anima** from the *Sha
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/f8/5b/f85bcdc00239c5bf05ef0984595621bd9cf793fd08d14355b3a0e971000aa860.jpg">&#10;        <img src="https://i.ormos.uk/ef/b6/efb62dae45aebe20a0af2e739fe75c523cb6a7a39bc3f2c2b531580f1f2751ec.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f8/5b/f85bcdc00239c5bf05ef0984595621bd9cf793fd08d14355b3a0e971000aa860.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/08/b7/08b725deca13e7f82dffa6ee4f7ecc6b15a28fc8a21416f845909f5ff7eb917a.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/ad/72/ad72a7b3b9b7936e64fdbedb6c3d398f0355e806040cfa000503ade9e36a591c.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/f6/8b/f68bcdc0fcac88cb1066d48c78a54aa68c8a84abfe6697b21a14082d93210554.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Mayael the Anima" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mayael%20the%20Anima&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<div class="archive-wallpaper">
+  <figure>
+    <a href="https://i.ormos.uk/f8/5b/f85bcdc00239c5bf05ef0984595621bd9cf793fd08d14355b3a0e971000aa860.jpg"><img src="https://i.ormos.uk/ef/b6/efb62dae45aebe20a0af2e739fe75c523cb6a7a39bc3f2c2b531580f1f2751ec.jpg"></a>
+    <ul>
+      <li><a href="https://i.ormos.uk/f8/5b/f85bcdc00239c5bf05ef0984595621bd9cf793fd08d14355b3a0e971000aa860.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/08/b7/08b725deca13e7f82dffa6ee4f7ecc6b15a28fc8a21416f845909f5ff7eb917a.jpg">1280x1024 pixels</a></li>
+      <li><a href="https://i.ormos.uk/ad/72/ad72a7b3b9b7936e64fdbedb6c3d398f0355e806040cfa000503ade9e36a591c.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f6/8b/f68bcdc0fcac88cb1066d48c78a54aa68c8a84abfe6697b21a14082d93210554.jpg">800x600 pixels</a></li>
+    </ul>
+  </figure>
+  <figure><img alt="Mayael the Anima" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mayael%20the%20Anima&amp;options="></figure>
+</div>
