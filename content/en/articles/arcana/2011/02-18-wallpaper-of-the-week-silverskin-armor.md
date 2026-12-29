@@ -76,7 +76,7 @@ This week's wallpaper features a frequently requested piece of equipment: Terese
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg"><img alt="Silverskin Armor" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/650_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg"><img alt="Silverskin Armor" src="https://i.ormos.uk/23/6f/236f2d21b4714de3bb27ec589286026cb2a16f99d5c13f6772677f07bdca8968.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/ce/b7/ceb79f896a0b544f786fde24802253b0dfea8d24b0e9295b7ca2d05e3b877385.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/af/5b/af5b8fd3b8e5e2d8e4cf28fb993409e1c6c4a40e945684c1a3edd1776c2ddd8b.jpg">1280x960 pixels</a></li>

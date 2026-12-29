@@ -76,7 +76,7 @@ This week's wallpaper features a mighty Phyrexian Praetor: Eric Deschamps's [Jin
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/39/79/3979bc2d0f161ad456418a84a4f461b735d18cce54fb94beaa7bd1a1c325e0ed.jpg"><img alt="Jin-Gitaxias, Core Augur" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/705_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/39/79/3979bc2d0f161ad456418a84a4f461b735d18cce54fb94beaa7bd1a1c325e0ed.jpg"><img alt="Jin-Gitaxias, Core Augur" src="https://i.ormos.uk/74/e9/74e9c26a46da8c9f526da15e51b44e419b34826de113503af4c66f6af2830a78.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/07/2e/072e1443faf30c58431adb598280cd4b3b058c1abe2115ce4e9d5a0f3258bf63.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/39/79/3979bc2d0f161ad456418a84a4f461b735d18cce54fb94beaa7bd1a1c325e0ed.jpg">1280x960 pixels</a></li>

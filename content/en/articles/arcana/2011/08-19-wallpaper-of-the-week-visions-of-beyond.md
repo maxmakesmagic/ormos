@@ -76,7 +76,7 @@ This week's wallpaper features Terese Nielsen's evocative [Visions of Beyond](ht
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg"><img alt="Visions of Beyond" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/780_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg"><img alt="Visions of Beyond" src="https://i.ormos.uk/70/6d/706d6d35590bf46f212766f1491f7b5c81a491960240fb0c9cdc751b84b5c148.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/ee/85/ee8584c9f7d936cb75abe384546821b47091e025464489a7daf9bb57b1457991.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/7f/ba/7fba96b7a0e4186802e4483b3473de426ea46e90a6a88f267be71b7455ced186.jpg">1280x960 pixels</a></li>

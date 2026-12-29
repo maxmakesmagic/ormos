@@ -76,7 +76,7 @@ This week's wallpaper features Raymond Swanland's apocalyptic [Into the Maw of H
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg"><img alt="Into the Maw of Hell" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/815_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg"><img alt="Into the Maw of Hell" src="https://i.ormos.uk/c7/86/c7865f550c1f3aacbad9bc8c7e95eb19b7b590b5993072a91b30cc4384d831c7.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/85/42/8542391c2c15fd709f8085d11b8a284128ac6c3fa163321e3b98d97fc3a9b7a7.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/ac/41/ac415371efb402d429e33353cc5c8ea3ac1973fa94eb9ba6ea770c13ac1c9c59.jpg">1280x960 pixels</a></li>

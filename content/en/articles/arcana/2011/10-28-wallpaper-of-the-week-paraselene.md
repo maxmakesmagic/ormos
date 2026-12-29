@@ -76,7 +76,7 @@ This week's wallpaper features Ryan Yee's lunar [Paraselene](https://web.archive
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/0b/a2/0ba238b1103ce5c6d559d24b8de4f7555185eaff9137bf19e36345e9e737f102.jpg"><img alt="Paraselene" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/830_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/0b/a2/0ba238b1103ce5c6d559d24b8de4f7555185eaff9137bf19e36345e9e737f102.jpg"><img alt="Paraselene" src="https://i.ormos.uk/08/92/0892163edf54bbb939be0abc6c988dfa0ad69910793661adffd66181ca89d683.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/30/ed/30ed90a5a9e9dd8cfa98816c7c19cd24d41ce0099c44513229ab3ae42219ed2c.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/0b/a2/0ba238b1103ce5c6d559d24b8de4f7555185eaff9137bf19e36345e9e737f102.jpg">1280x960 pixels</a></li>

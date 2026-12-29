@@ -76,7 +76,7 @@ This week's wallpaper features Greg Staples's vampiric warrior (or war-like vamp
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/79/f1/79f100a5607446482b731673daf84a40f93fb43a23532f8cc9541e5ada7e4b5f.jpg"><img alt="Bloodlord of Vaasgoth" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/760_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/79/f1/79f100a5607446482b731673daf84a40f93fb43a23532f8cc9541e5ada7e4b5f.jpg"><img alt="Bloodlord of Vaasgoth" src="https://i.ormos.uk/26/c8/26c8882fd9ebf74a902d2149975852ef6024fafeb3ca9ca4a733366551fd9c32.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/18/3d/183d826497fc315278e1d856823364664a0920b35fbbb62436759630660010e7.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/79/f1/79f100a5607446482b731673daf84a40f93fb43a23532f8cc9541e5ada7e4b5f.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Eric Deschamps's [Venser, the Sojourner](https://
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg"><img alt="Venser, the Sojourner" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/620_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg"><img alt="Venser, the Sojourner" src="https://i.ormos.uk/02/c4/02c408f8075a7f4276308309bc6d75780d8b669e529468634d3879b4e45c87ff.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/0a/f3/0af321b86164ad8b7fb6726c77fb61c860ccbf73e5406de860dd1c5d1aae4e86.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/3d/14/3d14489bf323c7b84ac3342e54e0a188574c2e0958435381306f634e9ef44ee7.jpg">1280x960 pixels</a></li>

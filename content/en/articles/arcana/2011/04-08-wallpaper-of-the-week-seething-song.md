@@ -76,7 +76,7 @@ This week's wallpaper features a much-requested card: Jaime Jones's [Seething So
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg"><img alt="Seething Song" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/685_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg"><img alt="Seething Song" src="https://i.ormos.uk/64/6b/646b76eed1eeb178a17f210e00409c6cb6b5ea27303b6dc28dc4dc9203f4205e.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/c0/7c/c07c2f7df38df920be20c399a7c5a3d95b0df363411f440d2ac514b0851f41fb.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/1c/eb/1ceb46762a4d974c4999ba39c660b50c2295f3eb9dc8425a145a8d39380e9746.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Nils Hamm's unsettling Moan of the Unhallowed, fr
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/85/1d/851d84dd7d2ee1d11523225a0d89723a8d37353470e56ebab5082bcdac1e0eda.jpg"><img alt="Moan of the Unhallowed" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/805_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/85/1d/851d84dd7d2ee1d11523225a0d89723a8d37353470e56ebab5082bcdac1e0eda.jpg"><img alt="Moan of the Unhallowed" src="https://i.ormos.uk/64/84/6484b1e12fb9969f537adcc3b07a52edebb513217e20ce698f2aa2eca97825fe.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/5e/1b/5e1b5061731170119b1b380762c26aff273a9afb8282c03570070e3650ddce62.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/85/1d/851d84dd7d2ee1d11523225a0d89723a8d37353470e56ebab5082bcdac1e0eda.jpg">1280x960 pixels</a></li>

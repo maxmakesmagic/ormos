@@ -76,7 +76,7 @@ This week's wallpaper features Ryan Yee's Moonmist, from [*Innistrad*](https://w
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg"><img alt="Moonmist" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/790_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg"><img alt="Moonmist" src="https://i.ormos.uk/75/11/751194f925ffa7fce458020e4a0fbb440634cad128619b45160b7a5b7df26f62.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/86/a8/86a8bfd8e2dc5c2965a36c58aca2bbfd93ce5d9eac56dc7983b68d34633c9cd2.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/9d/10/9d10f89137afff0f07a2bacfe861aff3db3411b2f28bfb3d0b67fbae234029c4.jpg">1280x960 pixels</a></li>

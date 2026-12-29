@@ -76,7 +76,7 @@ This week's wallpaper features Michael Komarck's demonic [Rune-Scarred Demon](ht
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/47/40/4740e9c203ae85302a412788db77fa7e4edf798e87062344cf0f3a5296030f8d.jpg"><img alt="Rune-Scarred Demon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/755_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/47/40/4740e9c203ae85302a412788db77fa7e4edf798e87062344cf0f3a5296030f8d.jpg"><img alt="Rune-Scarred Demon" src="https://i.ormos.uk/04/88/0488c565d9714df493273f09c58bd3fa3a481b23a476a79ed6f8783c9a73e59a.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/63/4c/634ce554fd6a359000f5f59de9e56d3570df5b929d25c4b78f53913010eb1709.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/47/40/4740e9c203ae85302a412788db77fa7e4edf798e87062344cf0f3a5296030f8d.jpg">1280x960 pixels</a></li>

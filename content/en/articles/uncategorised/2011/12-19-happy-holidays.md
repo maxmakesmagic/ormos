@@ -68,7 +68,7 @@ Deck the virtual halls with one of these Magic holiday card wallpapers!
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/76/80/768041cb6218384395abe39e384f7cebeffb27aa790ce5ada5b13a5a4882a9b1.jpg"><img alt="Yule Ooze" src="http://media.wizards.com/images/magic/daily/arcana/865_thumb.jpg" title="Yule Ooze"></a>
+    <a href="https://i.ormos.uk/76/80/768041cb6218384395abe39e384f7cebeffb27aa790ce5ada5b13a5a4882a9b1.jpg"><img alt="Yule Ooze" src="https://i.ormos.uk/6c/f3/6cf320f7d005369720b964c85ce25e802cd3dc6ae216cba62e04cb7082aac179.jpg" title="Yule Ooze"></a>
     <ul>
       <li><a href="https://i.ormos.uk/2e/a0/2ea063aae6a7f0cc76ea8032bcb64611dda2913458c47a9048d936b1a1f83942.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/76/80/768041cb6218384395abe39e384f7cebeffb27aa790ce5ada5b13a5a4882a9b1.jpg">1280x960 pixels</a></li>

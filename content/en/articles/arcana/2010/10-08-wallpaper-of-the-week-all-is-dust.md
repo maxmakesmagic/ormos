@@ -76,7 +76,7 @@ This week's wallpaper features Jason Felix's [All Is Dust](https://web.archive.o
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/39/ac/39acf59a6b7ffa06a3f60d62ab46808ac4afcdc2b131fa255736e254a57312ff.jpg"><img alt="All Is Dust" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/555_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/39/ac/39acf59a6b7ffa06a3f60d62ab46808ac4afcdc2b131fa255736e254a57312ff.jpg"><img alt="All Is Dust" src="https://i.ormos.uk/3c/da/3cda4e2e5e1ff79e7f1a837c8e55c32aa80e4809df15a6aa03a4ce462f2a7b7e.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/39/73/3973cbdee3ce94bf59d5b1bc927c941728e5158b4d3fc0da5c45f0c11c5e5cce.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/39/ac/39acf59a6b7ffa06a3f60d62ab46808ac4afcdc2b131fa255736e254a57312ff.jpg">1280x960 pixels</a></li>

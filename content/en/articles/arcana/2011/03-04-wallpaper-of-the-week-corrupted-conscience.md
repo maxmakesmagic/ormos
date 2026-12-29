@@ -76,7 +76,7 @@ This week's wallpaper features a brooding golem: Jason Chan's [Corrupted Conscie
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg"><img alt="Corrupted Conscience" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/660_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg"><img alt="Corrupted Conscience" src="https://i.ormos.uk/ef/ce/efceffdc858730ddeabfe6d60e7b6cb7b644e7712073d6e5e027eb0dfcd05d74.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/11/a9/11a9360549182344d166eb1bf1ed6bb9d6bac1b06a9222878e282b5f4ebe6ad2.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/2f/83/2f8304e10324c26285315312d10af03918f0d86fb91aaad6bb5ec5c5dc3144ab.jpg">1280x960 pixels</a></li>

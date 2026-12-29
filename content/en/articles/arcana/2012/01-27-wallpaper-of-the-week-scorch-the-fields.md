@@ -76,7 +76,7 @@ This week's wallpaper features Jaime Jones's intimidating **Scorch the Fields**,
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg"><img alt="Scorch the Fields" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/895_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg"><img alt="Scorch the Fields" src="https://i.ormos.uk/90/8b/908bbfc6692042b3b6a2eff7f779d748489b43273cbccbeb3a766fec9e68d643.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/01/e5/01e580a4704b11829a3554331c3b0828f12c657942f2273109c1b5605fc884f9.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/27/2f/272fe85cbfb7351d167f282b60f1ca33555e747f742aa0615c62d197fd10bd20.jpg">1280x960 pixels</a></li>

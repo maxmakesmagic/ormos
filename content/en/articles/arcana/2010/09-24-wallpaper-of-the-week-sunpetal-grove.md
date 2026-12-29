@@ -76,7 +76,7 @@ This week's wallpaper features Jason Chan's [Sunpetal Grove](https://web.archive
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg"><img alt="Sunpetal Grove" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/545_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg"><img alt="Sunpetal Grove" src="https://i.ormos.uk/0a/f4/0af441301b813b6dc8110f2784116a93aebfe572ee963d72287b9214f1ff9f8f.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/8a/09/8a09127b3c38f6e2295571299f77c94245b2cbbcc843fc29167102cebe642589.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f9/a6/f9a63289c0edf75ff3255f3421e5625bdf74afce03f44c1f2756e6af250a8f33.jpg">1280x960 pixels</a></li>

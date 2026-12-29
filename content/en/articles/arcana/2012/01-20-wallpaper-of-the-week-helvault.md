@@ -76,7 +76,7 @@ This week's wallpaper features Jaime Jones's epic **Helvault**, from *[Dark Asce
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/b1/37/b1374dcb43e9a4cdf3227ac19d9844aaa9f34dd4db2528ad9d8c66e5c683502f.jpg"><img alt="Scorch the Fields" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/890_thumb2.jpg"></a>
+    <a href="https://i.ormos.uk/b1/37/b1374dcb43e9a4cdf3227ac19d9844aaa9f34dd4db2528ad9d8c66e5c683502f.jpg"><img alt="Scorch the Fields" src="https://i.ormos.uk/6f/36/6f36abe6089cdc0fc00fdcd26ada55396e9357e758ea739350107f74d33ff77e.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/4c/4f/4c4fbe69cba87b284b00027afbb270820799716f701878ed57287cbce9a118db.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/b1/37/b1374dcb43e9a4cdf3227ac19d9844aaa9f34dd4db2528ad9d8c66e5c683502f.jpg">1280x960 pixels</a></li>

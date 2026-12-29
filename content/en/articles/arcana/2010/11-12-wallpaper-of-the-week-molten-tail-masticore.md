@@ -76,7 +76,7 @@ This week's wallpaper features Whit Brachna's [Molten-Tail Masticore](https://we
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/9d/d2/9dd2f00efe14639a08613f39781ea84b5d53ab1c8a7d98e5bde1e50695aafa15.jpg"><img alt="Molten-Tail Masticore" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/580_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/9d/d2/9dd2f00efe14639a08613f39781ea84b5d53ab1c8a7d98e5bde1e50695aafa15.jpg"><img alt="Molten-Tail Masticore" src="https://i.ormos.uk/a0/e8/a0e8e20a7d6e2acc40def8b2dc354125e9e33eb949a83841039c3a1f9d44bba8.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/b0/3f/b03f7a8a0181d62af49156a3c2629ec59d67b388a7c29aec7a364424877086a5.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/9d/d2/9dd2f00efe14639a08613f39781ea84b5d53ab1c8a7d98e5bde1e50695aafa15.jpg">1280x960 pixels</a></li>

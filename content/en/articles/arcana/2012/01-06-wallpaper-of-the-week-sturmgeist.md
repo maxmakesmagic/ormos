@@ -76,7 +76,7 @@ This week's wallpaper features Terese Nielsen's perfect (ghost) storm [Sturmgeis
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f9/31/f9312e5c8f0ed7fca9576ef95d9a06046d4819324383391de47bae4a929a05f1.jpg"><img alt="Sturmgeist" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/880_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/f9/31/f9312e5c8f0ed7fca9576ef95d9a06046d4819324383391de47bae4a929a05f1.jpg"><img alt="Sturmgeist" src="https://i.ormos.uk/06/9e/069ea77af247e7d556d108af3cfbb9497e41cf3b54102f1be929b84ca085f2df.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/65/d2/65d27c2b81d19b74e9394afdcf017f3b287e932a841a5972c08f01413a928082.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f9/31/f9312e5c8f0ed7fca9576ef95d9a06046d4819324383391de47bae4a929a05f1.jpg">1280x960 pixels</a></li>
